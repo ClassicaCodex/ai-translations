@@ -130,10 +130,19 @@ for path in glob.glob(os.path.join(ROOT, "**", "*"), recursive=True):
     # A whole work's English and notes are ancient text too (Jonathan is Saul's son there), so for those files the names
     # are looked for in everything else: the identifiers and the header.
     whole = files.get(rel, {}).get("whole_work") is True
+    # The whole-works reviews quote that English and its original line by line (before, after, original, english), so the
+    # names are looked for in the rest: the decisions and their reasons.
+    review = rel.startswith("method/reviews/whole-works") and rel.endswith(".json")
     for pat in PRIVATE + ([] if ancient else NAMES):
         hay = text
         if whole and pat in NAMES:
             hay = json.dumps({k: v for k, v in files[rel].items() if k not in ("nodes", "notes")}, ensure_ascii=False)
+        if review and pat in NAMES:
+            def unquoted(x):
+                if isinstance(x, dict):
+                    return {k: unquoted(v) for k, v in x.items() if k not in ("before", "after", "original", "english")}
+                return [unquoted(v) for v in x] if isinstance(x, list) else x
+            hay = json.dumps(unquoted(json.loads(text)), ensure_ascii=False)
         m = re.search(pat, hay, re.I)
         if m:
             problems.append(f"{os.path.relpath(path, ROOT)}: private detail or local path ({m.group(0)!r})")

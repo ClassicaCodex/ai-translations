@@ -53,3 +53,9 @@ The whole works in `translations/` (marked `"whole_work": true`) are made by one
 - **`reviews/whole-works-2.json`:** the review of the second batch, in the same shape.
   - `read_in_full` names the work the reviewer read from first stretch to last, Philodemus's *On Music*, apart from the sample.
   - Each objection's `read` says whether it came from the sample or from the work read in full.
+- **`reviews/whole-works-3.json`** and **`reviews/whole-works-4.json`:** the reviews of the third and fourth batches, in the same shape as the first.
+  - In `whole-works-4.json`, `other_work` marks a correction of the same error in another work of the batch: two errors in Galen's drug recipes, found in one work and corrected in his other drug treatises too.
+- **`reviews/whole-works-4-assembly.json`:** corrections to the fourth batch made before the review, none of them from it.
+  - The checks that assemble each file refused two lines left empty, where a word or a heading ran on to the next line of the original, and two Greek words left in the English.
+  - A check of the whole batch for English that stops short of its original found one line, in Olympiodorus's commentary on the *Categories*. Its last 120 or so words were then translated.
+  - Each entry gives the stretch, the line, the text before and after, and why.
