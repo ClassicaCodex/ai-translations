@@ -1,0 +1,7763 @@
+{
+ "work_urn": "urn:rem:anonymous:m409",
+ "edition_urn": "urn:rem:anonymous:m409.ai-claude",
+ "source_edition": "urn:rem:anonymous:m409:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "St. Pauler Predigten (St. Paul im Lavanttal, Stiftsbibl., Cod. 109/3): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m409:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of it is translated, but the corpus holds only extracts of this work. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of all the extracts that the corpus holds. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "23.13": "23.17 'besweift': sense uncertain; taken as 'endowed/enfolded'. 23.19–24.1: the construction of 'di rât ... nâmen' is loose. 25.6 'wasallen' read as 'was allen' (word division). 26.12 'tôren' taken as 'deaf' (cf. 'ertôret' 28.4), not 'fools'. 28.10: the speech shifts from second to third person ('his tongue') in the original. Latin quotations: Isaiah 35:5–6, Genesis 3:8–9, Luke 21:25. 31.15 'valtstuol': faldstool, folding throne; 'schamel' footstool.",
+  "33.12": "33.12 'kunder' (creatures, beasts) as read. 33.17–19 the construction is loose; rendered by sense. 35.3 'compeditorum' = 'of the fettered' (Ps 101:21). 36.15 'vünte' read as 'vunde' (found). 40.17–18: 'daz was ein engel' must refer to the devil (a fallen angel and lord of the devils); the text is abrupt, perhaps something is lost. 41.6 'versneit' (cut down, wounded) uncertain. 42.6 'wîsen' taken as 'weisen' (orphans) given context; could be 'wise ones'. 41.15 the liturgical formula is truncated in the manuscript.",
+  "43.4": "43.19 sagerære: taken as 'sanctuary' (sacrarium, sacristy). 44.3 erquicket: 'brought to life', i.e. conceived and born. 45.3 pſal⸗míſta read as psalmista. 49.11–12 'den hiezen si marteren': literally 'they ordered it to be tortured', presumably to force an oracle from it; sense uncertain. 49.13 the idol's words are in the third person ('he must fall') in the original, rendered as direct speech. 51.1 tult: 'festival'. 51.5 magetlîchen sâmen: literally 'virginal seed', i.e. her virginity; the expression is unusual.",
+  "52.13": "The stretch jumps from 56.17 to 144.13: the Stephen sermon breaks off and a Lenten sermon begins mid-text; pages are evidently missing from the stretch as supplied. 56.6 'zuo wande' read as 'zuo, wande'. 145.12 'esten' read as branches (of a tree), 'grêden' as steps. 146.15 'kerrîne' = karrîne, the Lenten fast. 147.19 'hoc ie iunium' read as 'hoc ieiunium'. 148.6 'ober' read as 'ob er'. 148.11 'verdienet' lacks an object; '[deliverance]' supplied from sense. 148.18 'sêr' is obscure (perhaps for 'sêre' or a corruption); left untranslated.",
+  "150.1": "Latin quotations are left in Latin as the sermon gives them before its own German rendering: Ezek. 33:11 (150.3–4); 'I would be troubled if I did not know your mercy, Lord' (151.4–5); Matt. 21:1 (154.5–6); John 11:21 (156.6–7); John 11:39 and 11:44 (158.7, 158.13). 152.4 'und gie er' is taken as 'and he went'. 153.4 'mit unde' is unclear, perhaps a corrupt or dittographed word; it is left untranslated. 153.12–13 'vile zorn' is taken as '[a cause of] great anger [to him]'. 157.7 'überdonen' is taken as the grave-cloth (sudarium); the sense is uncertain. 158.14 'êwarten' is rendered 'priests'. 159.2 'brüsten' is literally 'breast', rendered 'womb'.",
+  "159.12": "159.16–17: John 7:6 'My time has not yet come, but your time is always ready.' 162.11: the text has Christ sit on the old ass after the garments are laid on the young one; translated as written. 165.3: 'exulternus' is a scanning error for 'exultemus'. 165.17: 'sehsten wîle unz an di nône' = from the sixth hour to the ninth (None). 166.2–3: 'umbehange' are the temple curtains (the veil). 166.16–17: 'Advenisti desiderabilis…' is from the Harrowing of Hell liturgy ('You have come, desired one, whom we awaited in darkness'). 167.6: 'grisgramenne' = gnashing of teeth. 168.6: 'herze' read as 'her ze' (hither to). 168.18: Psalm 87:6 'inter mortuos liber' ('free among the dead'); word order is jumbled in the text.",
+  "169.1": "The text jumps from 177.10 to 285.10: the end of the sermon for Philip and James and the beginning of a sermon on Saint James the Greater (the Lupa and Hermogenes legends) are not in this stretch. 170.10 'antvanc' ('acceptance, receiving') renders Latin 'conspersio' (lump of dough); the sense is uncertain. Latin scanning or scribal errors read as intended: 'sanctifica' = sanctificat, 'sicitis' = scitis, 'eroum' = eorum. 175.13 'genuhtsam' taken as 'equal to, fit companions of'. 174.4 'nâch im' ('after him'): the referent is unclear.",
+  "287.11": "288.1–2: 'der tult wir ... begên' read as a relative clause (the saints whose festivals). 288.7–8: sense obscure, apparently 'nor anything [of that] with which other souls of sinners are washed'. 289.18: 'dû geruochtest mîn dâze vrônaltær' taken as 'you accepted me (as deacon) at the altar'. 293.5 'toufetein' read as 'toufete in'. 293.8 'küninc' refers to the emperor. 296.13–15: construction obscure; translated literally.",
+  "298.6": "300.4 'Lucianam': probably Saint Lucy (Lucia); kept as the text spells it. 303.7 'vunden wirdet' is present tense ('is found'), apparently echoing scripture. 304.11 'gewin uns' ('win for us') may be a slip for 'gewin dir' ('win for yourself'). 307.3 'schunden' taken as schünden, 'urged, incited'. 305.10–12: the sentence division is uncertain.",
+  "308.8": "313.12 'ab unser sêle' rendered 'at the cost of our souls', uncertain. 316.7 'ginenten' taken as 'gaping'. 318.3 'sancte. N.' is a placeholder for the saint's name (the sermon is a common for virgins), though Mary is named at 315.8.",
+  "318.9": "318.9–10: *mütte* is a dry measure (modius); the sense of the half-line 'the wide chamber full of treasure' is loosely attached in the text. 318.12: *uide* read as Latin *vide*, 'see'. 318.16: Psalm 44(45):12 in the Vulgate. 318.17: 'N.' is the manuscript's placeholder for the saint's name, so the sermon could serve any virgin martyr. 319.18: *kamerærinne*, 'chamberlain' or lady of the chamber. 320.3–4: Psalm 149:2, 'Exultent filiae Sion in rege suo'. 320.1: *bermede* taken as *barmede*, 'mercy'."
+ },
+ "nodes": [
+  {
+   "ref": "23.13",
+   "text": "Now we shall"
+  },
+  {
+   "ref": "23.14",
+   "text": "hear today with the ears of our"
+  },
+  {
+   "ref": "23.15",
+   "text": "soul the spiritual delight of the heavenly"
+  },
+  {
+   "ref": "23.16",
+   "text": "joy: the holy prophets"
+  },
+  {
+   "ref": "23.17",
+   "text": "of almighty God, who were endowed"
+  },
+  {
+   "ref": "23.18",
+   "text": "with wise ordering,"
+  },
+  {
+   "ref": "23.19",
+   "text": "who [their] counsel and knowledge and speech and work"
+  },
+  {
+   "ref": "24.1",
+   "text": "at all times took from the foundation"
+  },
+  {
+   "ref": "24.2",
+   "text": "of the Holy Spirit. They proclaimed to the poor"
+  },
+  {
+   "ref": "24.3",
+   "text": "world that lay there in eternal death"
+  },
+  {
+   "ref": "24.4",
+   "text": "and once lived before God was born,"
+  },
+  {
+   "ref": "24.5",
+   "text": "that when God began to bow down from"
+  },
+  {
+   "ref": "24.6",
+   "text": "heaven here to earth, 'Then the eyes of the blind shall be opened.'"
+  },
+  {
+   "ref": "24.7",
+   "text": "They said that when God himself came in human"
+  },
+  {
+   "ref": "24.8",
+   "text": "form, then many"
+  },
+  {
+   "ref": "24.9",
+   "text": "eyes would be opened which before had been shut"
+  },
+  {
+   "ref": "24.10",
+   "text": "fast. That was fulfilled spiritually and bodily"
+  },
+  {
+   "ref": "24.11",
+   "text": "in the flesh. 'He clothed blind eyes with bright light':"
+  },
+  {
+   "ref": "24.12",
+   "text": "our Lord and the apostles"
+  },
+  {
+   "ref": "24.13",
+   "text": "and other disciples bade many"
+  },
+  {
+   "ref": "24.14",
+   "text": "people see clearly and have bright"
+  },
+  {
+   "ref": "24.15",
+   "text": "eyes who before were blind. Many"
+  },
+  {
+   "ref": "24.16",
+   "text": "were also unseeing in the inner"
+  },
+  {
+   "ref": "24.17",
+   "text": "chamber of their hearts, so that they were faint-hearted"
+  },
+  {
+   "ref": "24.18",
+   "text": "in their faith and did not know"
+  },
+  {
+   "ref": "24.19",
+   "text": "their creator and all his goodness. All those who"
+  },
+  {
+   "ref": "25.1",
+   "text": "bore the heavy burden of sinful things"
+  },
+  {
+   "ref": "25.2",
+   "text": "and would not see the signs of heaven"
+  },
+  {
+   "ref": "25.3",
+   "text": "and earth and sea and air"
+  },
+  {
+   "ref": "25.4",
+   "text": "and of many other things that God has set"
+  },
+  {
+   "ref": "25.5",
+   "text": "before us, they were, with seeing"
+  },
+  {
+   "ref": "25.6",
+   "text": "eyes, blind. They all had need"
+  },
+  {
+   "ref": "25.7",
+   "text": "to be enlightened by God, and"
+  },
+  {
+   "ref": "25.8",
+   "text": "to become seeing and well illumined"
+  },
+  {
+   "ref": "25.9",
+   "text": "in body and in soul. All those who had not"
+  },
+  {
+   "ref": "25.10",
+   "text": "set their foot in the service of their"
+  },
+  {
+   "ref": "25.11",
+   "text": "creator with all their senses,"
+  },
+  {
+   "ref": "25.12",
+   "text": "with loyalty and with truth, with good"
+  },
+  {
+   "ref": "25.13",
+   "text": "works, with good thoughts,"
+  },
+  {
+   "ref": "25.14",
+   "text": "they were lame and had strayed from"
+  },
+  {
+   "ref": "25.15",
+   "text": "the way of eternal life. Those who gladly"
+  },
+  {
+   "ref": "25.16",
+   "text": "heard idle words and gladly listened to"
+  },
+  {
+   "ref": "25.17",
+   "text": "lying talk and unchaste"
+  },
+  {
+   "ref": "25.18",
+   "text": "talk rather than the comfort that was sent to them"
+  },
+  {
+   "ref": "25.19",
+   "text": "in the mouth of the holy prophet,"
+  },
+  {
+   "ref": "26.1",
+   "text": "they had lost the office of their ears"
+  },
+  {
+   "ref": "26.2",
+   "text": "and were deaf to their salvation"
+  },
+  {
+   "ref": "26.3",
+   "text": "and their grace, when they turned to the worse"
+  },
+  {
+   "ref": "26.4",
+   "text": "part. All who would not constrain their tongue"
+  },
+  {
+   "ref": "26.5",
+   "text": "and direct [it] into the"
+  },
+  {
+   "ref": "26.6",
+   "text": "praise and into the grace of their Lord, who"
+  },
+  {
+   "ref": "26.7",
+   "text": "possesses heaven and earth, they were"
+  },
+  {
+   "ref": "26.8",
+   "text": "dumb, and kept silent about the truth."
+  },
+  {
+   "ref": "26.9",
+   "text": "To all these our Lord came to help,"
+  },
+  {
+   "ref": "26.10",
+   "text": "the son of Saint Mary, the eternal virgin."
+  },
+  {
+   "ref": "26.11",
+   "text": "Of this holy scripture says:"
+  },
+  {
+   "ref": "26.12",
+   "text": "the blind become seeing, the deaf"
+  },
+  {
+   "ref": "26.13",
+   "text": "hearing, the lame walking,"
+  },
+  {
+   "ref": "26.14",
+   "text": "the dumb speaking. All these defects"
+  },
+  {
+   "ref": "26.15",
+   "text": "had their beginning in the first"
+  },
+  {
+   "ref": "26.16",
+   "text": "man, Adam, when he forgot himself"
+  },
+  {
+   "ref": "26.17",
+   "text": "and became disobedient to his"
+  },
+  {
+   "ref": "26.18",
+   "text": "creator. Then he was cast out from all honour."
+  },
+  {
+   "ref": "26.19",
+   "text": "Then he became naked and robbed"
+  },
+  {
+   "ref": "27.1",
+   "text": "of the robe and the adornment of immortality."
+  },
+  {
+   "ref": "27.2",
+   "text": "All defects and disgrace and shame and"
+  },
+  {
+   "ref": "27.3",
+   "text": "woe came upon him, and"
+  },
+  {
+   "ref": "27.4",
+   "text": "grim death, as it is written there:"
+  },
+  {
+   "ref": "27.5",
+   "text": "'At the breeze after midday God called and said,"
+  },
+  {
+   "ref": "27.6",
+   "text": "Adam, where are you?' After midday, when the"
+  },
+  {
+   "ref": "27.7",
+   "text": "sun sank toward its seat, there came a"
+  },
+  {
+   "ref": "27.8",
+   "text": "storm, because Adam had fallen,"
+  },
+  {
+   "ref": "27.9",
+   "text": "and our Lord went into his paradise"
+  },
+  {
+   "ref": "27.10",
+   "text": "and said most plaintively, 'Adam, where are you?"
+  },
+  {
+   "ref": "27.11",
+   "text": "Poor Adam, where are you now? You are not"
+  },
+  {
+   "ref": "27.12",
+   "text": "as I left you. You were beautiful and immortal;"
+  },
+  {
+   "ref": "27.13",
+   "text": "now you are poor and will become very wretched,"
+  },
+  {
+   "ref": "27.14",
+   "text": "and very estranged from your Lord, and for very long,"
+  },
+  {
+   "ref": "27.15",
+   "text": "and parted from the heavenly"
+  },
+  {
+   "ref": "27.16",
+   "text": "graces.' As if he were saying: 'Your feet"
+  },
+  {
+   "ref": "27.17",
+   "text": "were not set in my love"
+  },
+  {
+   "ref": "27.18",
+   "text": "when you went to your wife and"
+  },
+  {
+   "ref": "27.19",
+   "text": "took from her hands the lamentable food."
+  },
+  {
+   "ref": "28.1",
+   "text": "When you saw me, your eyes were"
+  },
+  {
+   "ref": "28.2",
+   "text": "dim and displeasing. When you heard"
+  },
+  {
+   "ref": "28.3",
+   "text": "the enemy's counsel and his urging,"
+  },
+  {
+   "ref": "28.4",
+   "text": "your ears were stopped up and deafened,"
+  },
+  {
+   "ref": "28.5",
+   "text": "for you let my words go by"
+  },
+  {
+   "ref": "28.6",
+   "text": "and would not heed what I had"
+  },
+  {
+   "ref": "28.7",
+   "text": "forbidden you. When you did not say, \"Be gone,"
+  },
+  {
+   "ref": "28.8",
+   "text": "accursed villain! I can well be"
+  },
+  {
+   "ref": "28.9",
+   "text": "content with what I may have from my"
+  },
+  {
+   "ref": "28.10",
+   "text": "dear Lord,\"' then his tongue was condemned"
+  },
+  {
+   "ref": "28.11",
+   "text": "and all his speech evil. This misery and"
+  },
+  {
+   "ref": "28.12",
+   "text": "this sorrow that has come to us from it,"
+  },
+  {
+   "ref": "28.13",
+   "text": "that the first man did not stand firm in his"
+  },
+  {
+   "ref": "28.14",
+   "text": "righteousness, we must today and ever"
+  },
+  {
+   "ref": "28.15",
+   "text": "lament, and with it praise our"
+  },
+  {
+   "ref": "28.16",
+   "text": "Lord's mercy, who has unbound us"
+  },
+  {
+   "ref": "28.17",
+   "text": "and redeemed [us] from the prison of the unclean"
+  },
+  {
+   "ref": "28.18",
+   "text": "spirits who were"
+  },
+  {
+   "ref": "28.19",
+   "text": "cast out of heaven. Every person shall"
+  },
+  {
+   "ref": "29.1",
+   "text": "look into his heart and shall rue his misdeed"
+  },
+  {
+   "ref": "29.2",
+   "text": "of many sins that he has done, and"
+  },
+  {
+   "ref": "29.3",
+   "text": "shall turn his eyes upward in hope"
+  },
+  {
+   "ref": "29.4",
+   "text": "of our Lord and of eternal life, so that"
+  },
+  {
+   "ref": "29.5",
+   "text": "our ears may gladly hear the word of God,"
+  },
+  {
+   "ref": "29.6",
+   "text": "that our tongues may fully"
+  },
+  {
+   "ref": "29.7",
+   "text": "speak his praise and his manifold"
+  },
+  {
+   "ref": "29.8",
+   "text": "honour, who has redeemed us; that our"
+  },
+  {
+   "ref": "29.9",
+   "text": "feet may guide us into his mercy. 'Then the lame shall leap"
+  },
+  {
+   "ref": "29.10",
+   "text": "like a hart.' We shall take an example"
+  },
+  {
+   "ref": "29.11",
+   "text": "from the wild hart: wherever he sees thorns"
+  },
+  {
+   "ref": "29.12",
+   "text": "and a miry path, he leaps over it"
+  },
+  {
+   "ref": "29.13",
+   "text": "until he reaches dry ground. So shall we"
+  },
+  {
+   "ref": "29.14",
+   "text": "hasten away from sinful things. Which may he deign to grant."
+  },
+  {
+   "ref": "29.15",
+   "text": "Fourth Sunday. At that time Jesus said to his disciples: 'There shall be"
+  },
+  {
+   "ref": "29.16",
+   "text": "signs in the sun and moon and stars,' and so on. My Lord"
+  },
+  {
+   "ref": "29.17",
+   "text": "announces to his disciples, the apostles,"
+  },
+  {
+   "ref": "29.18",
+   "text": "and to his other beloved ones, both those who were worthy"
+  },
+  {
+   "ref": "29.19",
+   "text": "to see his lordly face in this"
+  },
+  {
+   "ref": "30.1",
+   "text": "world, and also to the people to come, who"
+  },
+  {
+   "ref": "30.2",
+   "text": "will ever be until the Judgement; to them"
+  },
+  {
+   "ref": "30.3",
+   "text": "he said, 'There shall be signs in the sun.' He said,"
+  },
+  {
+   "ref": "30.4",
+   "text": "'Know, my children, my chosen ones, that"
+  },
+  {
+   "ref": "30.5",
+   "text": "I will reward your labour well. Wait"
+  },
+  {
+   "ref": "30.6",
+   "text": "a while until the time of my"
+  },
+  {
+   "ref": "30.7",
+   "text": "ordinance comes to you. At the Last Judgement"
+  },
+  {
+   "ref": "30.8",
+   "text": "the palace of my delight will be opened,"
+  },
+  {
+   "ref": "30.9",
+   "text": "the house of my lordship, the castle"
+  },
+  {
+   "ref": "30.10",
+   "text": "of eternal grace. Into it I will lead"
+  },
+  {
+   "ref": "30.11",
+   "text": "and guide all who are worthy of it, who"
+  },
+  {
+   "ref": "30.12",
+   "text": "are subject and obedient to me. They will find"
+  },
+  {
+   "ref": "30.13",
+   "text": "more delights there than they themselves"
+  },
+  {
+   "ref": "30.14",
+   "text": "can wish for.' Our Lord says"
+  },
+  {
+   "ref": "30.15",
+   "text": "further to his children: 'My very dear"
+  },
+  {
+   "ref": "30.16",
+   "text": "children, I know well that you yearn for"
+  },
+  {
+   "ref": "30.17",
+   "text": "such honours. The while seems very long to you"
+  },
+  {
+   "ref": "30.18",
+   "text": "that you may not"
+  },
+  {
+   "ref": "30.19",
+   "text": "behold your bridegroom, who has created you for"
+  },
+  {
+   "ref": "31.1",
+   "text": "such honours. Now do not grow weary;"
+  },
+  {
+   "ref": "31.2",
+   "text": "only be steadfast and faithful. Your labour"
+  },
+  {
+   "ref": "31.3",
+   "text": "will come to a good end. Your hope and"
+  },
+  {
+   "ref": "31.4",
+   "text": "your confidence, your faith and your"
+  },
+  {
+   "ref": "31.5",
+   "text": "waiting will win eternal rest in the"
+  },
+  {
+   "ref": "31.6",
+   "text": "heavenly delight. Your reward cannot"
+  },
+  {
+   "ref": "31.7",
+   "text": "die. No enemy can"
+  },
+  {
+   "ref": "31.8",
+   "text": "begrudge you the joy that is to come to you"
+  },
+  {
+   "ref": "31.9",
+   "text": "from my ordinance. I will"
+  },
+  {
+   "ref": "31.10",
+   "text": "make known and tell you what things shall"
+  },
+  {
+   "ref": "31.11",
+   "text": "happen before the Day of Judgement. There shall be signs in the sun and moon.'"
+  },
+  {
+   "ref": "31.12",
+   "text": "Our Lord says many signs"
+  },
+  {
+   "ref": "31.13",
+   "text": "shall happen. Now we shall hear in"
+  },
+  {
+   "ref": "31.14",
+   "text": "what things. You shall know well that"
+  },
+  {
+   "ref": "31.15",
+   "text": "what I show you is my faldstool, a footstool"
+  },
+  {
+   "ref": "31.16",
+   "text": "of my might. The heavenly"
+  },
+  {
+   "ref": "31.17",
+   "text": "powers will be shaken. There will appear"
+  },
+  {
+   "ref": "31.18",
+   "text": "signs in the sun, in the moon,"
+  },
+  {
+   "ref": "31.19",
+   "text": "in the stars in the highest height."
+  },
+  {
+   "ref": "32.1",
+   "text": "These things our Lord told his disciples"
+  },
+  {
+   "ref": "32.2",
+   "text": "and us and all holy Christendom,"
+  },
+  {
+   "ref": "32.3",
+   "text": "for all hearts are known to him, and all"
+  },
+  {
+   "ref": "32.4",
+   "text": "that shall ever be. Then he said further"
+  },
+  {
+   "ref": "32.5",
+   "text": "that great hardship and great sorrow must"
+  },
+  {
+   "ref": "32.6",
+   "text": "come about in the world before the Day of Judgement,"
+  },
+  {
+   "ref": "32.7",
+   "text": "so that the fear and the pain of coming"
+  },
+  {
+   "ref": "32.8",
+   "text": "cares would make people doubting."
+  },
+  {
+   "ref": "32.9",
+   "text": "There will be fearful wars."
+  },
+  {
+   "ref": "32.10",
+   "text": "'On earth distress of nations': that the fierce"
+  },
+  {
+   "ref": "32.11",
+   "text": "heathendom would oppress many innocent"
+  },
+  {
+   "ref": "32.12",
+   "text": "people and bring [them] to grief;"
+  },
+  {
+   "ref": "32.13",
+   "text": "that the sea of this world must roar"
+  },
+  {
+   "ref": "32.14",
+   "text": "and be stirred up to fearful"
+  },
+  {
+   "ref": "32.15",
+   "text": "peril, and also many waters"
+  },
+  {
+   "ref": "32.16",
+   "text": "must show unknown things in divine"
+  },
+  {
+   "ref": "32.17",
+   "text": "mystery. He also said, our very"
+  },
+  {
+   "ref": "32.18",
+   "text": "dear Lord, that the people who"
+  },
+  {
+   "ref": "32.19",
+   "text": "lived then must wither from"
+  },
+  {
+   "ref": "33.1",
+   "text": "much sorrow and from cares which they saw"
+  },
+  {
+   "ref": "33.2",
+   "text": "and suffered in themselves and in others, their"
+  },
+  {
+   "ref": "33.3",
+   "text": "fellows. The words of almighty God"
+  },
+  {
+   "ref": "33.4",
+   "text": "are fulfilled in our times and"
+  },
+  {
+   "ref": "33.5",
+   "text": "will hereafter be proven with manifest"
+  },
+  {
+   "ref": "33.6",
+   "text": "signs. In the bright sun many a"
+  },
+  {
+   "ref": "33.7",
+   "text": "wonder has been seen. The moon is often changed;"
+  },
+  {
+   "ref": "33.8",
+   "text": "the fair stars have often lost their"
+  },
+  {
+   "ref": "33.9",
+   "text": "brightness. Many waters have"
+  },
+  {
+   "ref": "33.10",
+   "text": "turned blood-red, with such surging and"
+  },
+  {
+   "ref": "33.11",
+   "text": "changing that the fish that were in them"
+  },
+  {
+   "ref": "33.12",
+   "text": "and other creatures writhed and died."
+  },
+  {
+   "ref": "33.13",
+   "text": "Afterwards there will be still more of it, when the Antichrist"
+  },
+  {
+   "ref": "33.14",
+   "text": "begins to reign before the Judgement."
+  },
+  {
+   "ref": "33.15",
+   "text": "When we see the trees blossom and come into leaf"
+  },
+  {
+   "ref": "33.16",
+   "text": "and grow green, you understand well that the summer"
+  },
+  {
+   "ref": "33.17",
+   "text": "is drawing near. So you may well understand, when you hear"
+  },
+  {
+   "ref": "33.18",
+   "text": "and see these signs which God"
+  },
+  {
+   "ref": "33.19",
+   "text": "himself spoke and named to us beforehand, that"
+  },
+  {
+   "ref": "34.1",
+   "text": "the grim world is about to pass away, and our"
+  },
+  {
+   "ref": "34.2",
+   "text": "redemption will soon come. In that"
+  },
+  {
+   "ref": "34.3",
+   "text": "we may all have hope. The wicked robbers"
+  },
+  {
+   "ref": "34.4",
+   "text": "and thieves and all wicked people,"
+  },
+  {
+   "ref": "34.5",
+   "text": "they may well be anxious, for their master,"
+  },
+  {
+   "ref": "34.6",
+   "text": "the loathsome devil, will take them on that day"
+  },
+  {
+   "ref": "34.7",
+   "text": "into his power, and lead them into the dark"
+  },
+  {
+   "ref": "34.8",
+   "text": "hell, into the fire that never goes out."
+  },
+  {
+   "ref": "34.9",
+   "text": "From that may God himself protect us, and all"
+  },
+  {
+   "ref": "34.10",
+   "text": "his saints, and grant us that we be separated"
+  },
+  {
+   "ref": "34.11",
+   "text": "from the Antichrist"
+  },
+  {
+   "ref": "34.12",
+   "text": "and from all those who are accursed before God's"
+  },
+  {
+   "ref": "34.13",
+   "text": "eyes, and share with us the virtues of his"
+  },
+  {
+   "ref": "34.14",
+   "text": "Holy Spirit so far and so"
+  },
+  {
+   "ref": "34.15",
+   "text": "graciously that we may come"
+  },
+  {
+   "ref": "34.16",
+   "text": "into the company and into the peace where without"
+  },
+  {
+   "ref": "34.17",
+   "text": "fear we may be with God for ever, so that the"
+  },
+  {
+   "ref": "34.18",
+   "text": "holy angels may have their joy with us and"
+  },
+  {
+   "ref": "34.19",
+   "text": "we with them in the heavenly"
+  },
+  {
+   "ref": "35.1",
+   "text": "grace, from ages to ages. Amen."
+  },
+  {
+   "ref": "35.2",
+   "text": "At the Mass at cockcrow. The Lord looked down from heaven"
+  },
+  {
+   "ref": "35.3",
+   "text": "to hear the groaning of the fettered and to set free the children of the slain."
+  },
+  {
+   "ref": "35.4",
+   "text": "All tongues and all wise people,"
+  },
+  {
+   "ref": "35.5",
+   "text": "they could never, with all their wits, from their deep"
+  },
+  {
+   "ref": "35.6",
+   "text": "thoughts, achieve full"
+  },
+  {
+   "ref": "35.7",
+   "text": "praise of the honour of this feast. It is"
+  },
+  {
+   "ref": "35.8",
+   "text": "called Christmas [wîhenaht, 'holy night'] for this reason: that both the night"
+  },
+  {
+   "ref": "35.9",
+   "text": "and the day which we now keep are holy"
+  },
+  {
+   "ref": "35.10",
+   "text": "and sacred, and full of radiance for great"
+  },
+  {
+   "ref": "35.11",
+   "text": "light of heavenly bliss. Today we"
+  },
+  {
+   "ref": "35.12",
+   "text": "shall receive our Lord, the divine"
+  },
+  {
+   "ref": "35.13",
+   "text": "birth which from a maiden's womb"
+  },
+  {
+   "ref": "35.14",
+   "text": "shone and gave light. In this world, were"
+  },
+  {
+   "ref": "35.15",
+   "text": "we certain that an earthly emperor"
+  },
+  {
+   "ref": "35.16",
+   "text": "or a lesser lord was to come"
+  },
+  {
+   "ref": "35.17",
+   "text": "into our house, we would consider in many ways"
+  },
+  {
+   "ref": "35.18",
+   "text": "with what diligence, how fairly and how"
+  },
+  {
+   "ref": "35.19",
+   "text": "praiseworthily we might receive him,"
+  },
+  {
+   "ref": "36.1",
+   "text": "what adornment we might spread out,"
+  },
+  {
+   "ref": "36.2",
+   "text": "how we might put and turn all murky and unclean things"
+  },
+  {
+   "ref": "36.3",
+   "text": "out of the way."
+  },
+  {
+   "ref": "36.4",
+   "text": "How then about the emperor of heaven"
+  },
+  {
+   "ref": "36.5",
+   "text": "and earth? For that all our mind should be awake,"
+  },
+  {
+   "ref": "36.6",
+   "text": "our willing heart; the faithful soul"
+  },
+  {
+   "ref": "36.7",
+   "text": "should be hungry and eager that he be"
+  },
+  {
+   "ref": "36.8",
+   "text": "so received by us that the eyes of his"
+  },
+  {
+   "ref": "36.9",
+   "text": "majesty may not be offended in us."
+  },
+  {
+   "ref": "36.10",
+   "text": "David the holy king, who was mighty"
+  },
+  {
+   "ref": "36.11",
+   "text": "in God, and in the Holy Spirit"
+  },
+  {
+   "ref": "36.12",
+   "text": "well knew things to come, he gave"
+  },
+  {
+   "ref": "36.13",
+   "text": "us this comfort: that God himself would look"
+  },
+  {
+   "ref": "36.14",
+   "text": "from the height of heaven into this world,"
+  },
+  {
+   "ref": "36.15",
+   "text": "and wherever he found those who lamented their"
+  },
+  {
+   "ref": "36.16",
+   "text": "sins, he would comfort them; and all who"
+  },
+  {
+   "ref": "36.17",
+   "text": "were bound and mortally wounded"
+  },
+  {
+   "ref": "36.18",
+   "text": "by the counsel of the loathsome devil,"
+  },
+  {
+   "ref": "36.19",
+   "text": "he would redeem them, and heal those who"
+  },
+  {
+   "ref": "37.1",
+   "text": "made themselves worthy of his grace. That"
+  },
+  {
+   "ref": "37.2",
+   "text": "he, the dear Lord, has today well performed and fulfilled,"
+  },
+  {
+   "ref": "37.3",
+   "text": "for with his birth he has gladdened all"
+  },
+  {
+   "ref": "37.4",
+   "text": "this world. This day today"
+  },
+  {
+   "ref": "37.5",
+   "text": "is a beginning of our salvation, and a sure"
+  },
+  {
+   "ref": "37.6",
+   "text": "sign of our redemption. Today is"
+  },
+  {
+   "ref": "37.7",
+   "text": "a common joy of heaven and earth."
+  },
+  {
+   "ref": "37.8",
+   "text": "Today the good shepherd seeks his sheep, that he"
+  },
+  {
+   "ref": "37.9",
+   "text": "may come to the full number of his choirs. Today"
+  },
+  {
+   "ref": "37.10",
+   "text": "he who was innocent let himself be seen."
+  },
+  {
+   "ref": "37.11",
+   "text": "Today the pure maiden"
+  },
+  {
+   "ref": "37.12",
+   "text": "Saint Mary was greatly honoured, when she was worthy to offer her breast"
+  },
+  {
+   "ref": "37.13",
+   "text": "to the child to whom everything that ever was,"
+  },
+  {
+   "ref": "37.14",
+   "text": "or is today, or ever will be, must willingly"
+  },
+  {
+   "ref": "37.15",
+   "text": "be subject; when she, the holy"
+  },
+  {
+   "ref": "37.16",
+   "text": "lady, saw the holy angels wrap her dear"
+  },
+  {
+   "ref": "37.17",
+   "text": "child in swaddling and worship [him], as is"
+  },
+  {
+   "ref": "37.18",
+   "text": "written there: 'The angels, in the role of midwives, singing together glory to God.'"
+  },
+  {
+   "ref": "37.19",
+   "text": "All that the wise nurses"
+  },
+  {
+   "ref": "38.1",
+   "text": "are accustomed to do for other children, all that"
+  },
+  {
+   "ref": "38.2",
+   "text": "the angels performed for our Lord. Their bright song"
+  },
+  {
+   "ref": "38.3",
+   "text": "was heard today in this exile, on the earthly"
+  },
+  {
+   "ref": "38.4",
+   "text": "frame. Now we shall hear what"
+  },
+  {
+   "ref": "38.5",
+   "text": "they sang. They greeted us poor ones. That same"
+  },
+  {
+   "ref": "38.6",
+   "text": "song must well be pleasing to us, and to all"
+  },
+  {
+   "ref": "38.7",
+   "text": "those who are perfect and who are pure of heart."
+  },
+  {
+   "ref": "38.8",
+   "text": "They sang 'Gloria in excelsis Deo': salvation"
+  },
+  {
+   "ref": "38.9",
+   "text": "and honour and blessing and power and all virtue"
+  },
+  {
+   "ref": "38.10",
+   "text": "be for ever before this child in the height of"
+  },
+  {
+   "ref": "38.11",
+   "text": "heaven, for he is the true God. By"
+  },
+  {
+   "ref": "38.12",
+   "text": "his grace shall be proclaimed peace"
+  },
+  {
+   "ref": "38.13",
+   "text": "and grace to all those people who are of good"
+  },
+  {
+   "ref": "38.14",
+   "text": "will in this world. Oh, how"
+  },
+  {
+   "ref": "38.15",
+   "text": "well they considered our poverty! Today"
+  },
+  {
+   "ref": "38.16",
+   "text": "there are very many in this world who would gladly do great"
+  },
+  {
+   "ref": "38.17",
+   "text": "things for God's sake if they had the means"
+  },
+  {
+   "ref": "38.18",
+   "text": "for it in body and in goods. Many"
+  },
+  {
+   "ref": "38.19",
+   "text": "are hindered by their poverty or their evil will: his"
+  },
+  {
+   "ref": "39.1",
+   "text": "evil heart, his negligence, the envious"
+  },
+  {
+   "ref": "39.2",
+   "text": "enemy's counsel. From that may God protect us,"
+  },
+  {
+   "ref": "39.3",
+   "text": "and the holy angels who at his birth"
+  },
+  {
+   "ref": "39.4",
+   "text": "were messengers into this exile."
+  },
+  {
+   "ref": "39.5",
+   "text": "We should know this: that the will of the poor"
+  },
+  {
+   "ref": "39.6",
+   "text": "rises to heaven if it is good."
+  },
+  {
+   "ref": "39.7",
+   "text": "The rich should do their due with their"
+  },
+  {
+   "ref": "39.8",
+   "text": "offering and with their alms. Wherever an"
+  },
+  {
+   "ref": "39.9",
+   "text": "earthly lady goes to her chamber to [bear] a"
+  },
+  {
+   "ref": "39.10",
+   "text": "child, her neighbours come"
+  },
+  {
+   "ref": "39.11",
+   "text": "with their gifts, with loving welcome,"
+  },
+  {
+   "ref": "39.12",
+   "text": "to her, those who wish to be her intimate friends."
+  },
+  {
+   "ref": "39.13",
+   "text": "All the service which we today offer her,"
+  },
+  {
+   "ref": "39.14",
+   "text": "and all holy Christendom,"
+  },
+  {
+   "ref": "39.15",
+   "text": "that is a welcome and a pure"
+  },
+  {
+   "ref": "39.16",
+   "text": "gift into the lap of Saint Mary, the"
+  },
+  {
+   "ref": "39.17",
+   "text": "eternal virgin. Whatever we bring today"
+  },
+  {
+   "ref": "39.18",
+   "text": "of pure prayer before her face,"
+  },
+  {
+   "ref": "39.19",
+   "text": "that is a seal of our salvation, and"
+  },
+  {
+   "ref": "40.1",
+   "text": "is a transfer from the left"
+  },
+  {
+   "ref": "40.2",
+   "text": "to the right, from the hand into the bosom,"
+  },
+  {
+   "ref": "40.3",
+   "text": "into the chamber of spiritual birth,"
+  },
+  {
+   "ref": "40.4",
+   "text": "into the intimacy and into the friendship"
+  },
+  {
+   "ref": "40.5",
+   "text": "of the heavenly queen. We should"
+  },
+  {
+   "ref": "40.6",
+   "text": "believe this: that God is so beautiful and"
+  },
+  {
+   "ref": "40.7",
+   "text": "so bright in his majesty that"
+  },
+  {
+   "ref": "40.8",
+   "text": "the fleshly eyes of our forefathers could"
+  },
+  {
+   "ref": "40.9",
+   "text": "never have seen him, had he"
+  },
+  {
+   "ref": "40.10",
+   "text": "not girded himself about with flesh"
+  },
+  {
+   "ref": "40.11",
+   "text": "and with bone. When for us poor"
+  },
+  {
+   "ref": "40.12",
+   "text": "people he would fight a pitched battle"
+  },
+  {
+   "ref": "40.13",
+   "text": "with our enemy who first"
+  },
+  {
+   "ref": "40.14",
+   "text": "betrayed us, he girded himself with diligence and"
+  },
+  {
+   "ref": "40.15",
+   "text": "with great wisdom, and put on his"
+  },
+  {
+   "ref": "40.16",
+   "text": "breast a mail-coat of flesh and of human"
+  },
+  {
+   "ref": "40.17",
+   "text": "being. That was an angel"
+  },
+  {
+   "ref": "40.18",
+   "text": "and a lord of the devil and of all his"
+  },
+  {
+   "ref": "40.19",
+   "text": "host, for when he betrayed the holy"
+  },
+  {
+   "ref": "41.1",
+   "text": "Christ to the faithless Jews,"
+  },
+  {
+   "ref": "41.2",
+   "text": "immediately man was set free"
+  },
+  {
+   "ref": "41.3",
+   "text": "from eternal death. He had"
+  },
+  {
+   "ref": "41.4",
+   "text": "succeeded well with Adam, the first"
+  },
+  {
+   "ref": "41.5",
+   "text": "man. That gave him the boldness to"
+  },
+  {
+   "ref": "41.6",
+   "text": "betray the Saviour, and he cut himself down"
+  },
+  {
+   "ref": "41.7",
+   "text": "in the victory of the holy cross."
+  },
+  {
+   "ref": "41.8",
+   "text": "Now he has become well aware of his loss."
+  },
+  {
+   "ref": "41.9",
+   "text": "Now he flees, the coward, all who are sealed"
+  },
+  {
+   "ref": "41.10",
+   "text": "to God, who with righteousness and with"
+  },
+  {
+   "ref": "41.11",
+   "text": "holy works and thoughts are"
+  },
+  {
+   "ref": "41.12",
+   "text": "girt about. Now we should arm our breast and"
+  },
+  {
+   "ref": "41.13",
+   "text": "our heart with the hauberk"
+  },
+  {
+   "ref": "41.14",
+   "text": "of the good life and of good virtue."
+  },
+  {
+   "ref": "41.15",
+   "text": "Which may he himself grant... At the Mass at daybreak."
+  },
+  {
+   "ref": "41.16",
+   "text": "You have blessed, Lord, your land; you have turned away the captivity of Jacob."
+  },
+  {
+   "ref": "41.17",
+   "text": "God has well considered our salvation, as"
+  },
+  {
+   "ref": "41.18",
+   "text": "this feast proclaims to us. He has spread his grace,"
+  },
+  {
+   "ref": "41.19",
+   "text": "which never passes away, well out"
+  },
+  {
+   "ref": "42.1",
+   "text": "over us. An earthly mother sometimes forgets"
+  },
+  {
+   "ref": "42.2",
+   "text": "the child that she has carried"
+  },
+  {
+   "ref": "42.3",
+   "text": "in her breast and brought with anguished things"
+  },
+  {
+   "ref": "42.4",
+   "text": "into this world. Our Lord,"
+  },
+  {
+   "ref": "42.5",
+   "text": "the holy Christ, father and lord"
+  },
+  {
+   "ref": "42.6",
+   "text": "of all orphans, he will not at any"
+  },
+  {
+   "ref": "42.7",
+   "text": "time forget us; he cannot, from his"
+  },
+  {
+   "ref": "42.8",
+   "text": "goodness, ever forsake us. When dear friends"
+  },
+  {
+   "ref": "42.9",
+   "text": "go out of sight, they are"
+  },
+  {
+   "ref": "42.10",
+   "text": "seldom much remembered. The eyes of our"
+  },
+  {
+   "ref": "42.11",
+   "text": "Lord are early and late over all"
+  },
+  {
+   "ref": "42.12",
+   "text": "his children, to increase their joy and to"
+  },
+  {
+   "ref": "42.13",
+   "text": "avert their sorrow. That he well showed when"
+  },
+  {
+   "ref": "42.14",
+   "text": "he was born for our sake, he who was"
+  },
+  {
+   "ref": "42.15",
+   "text": "hidden in the bosom of his Father,"
+  },
+  {
+   "ref": "42.16",
+   "text": "equal to him in rank and equal in power: he"
+  },
+  {
+   "ref": "42.17",
+   "text": "came forth to us poor people,"
+  },
+  {
+   "ref": "42.18",
+   "text": "and let himself be seen and beheld, and spoke"
+  },
+  {
+   "ref": "42.19",
+   "text": "and taught, and healed and comforted"
+  },
+  {
+   "ref": "43.1",
+   "text": "all who were beset with afflictions, who"
+  },
+  {
+   "ref": "43.2",
+   "text": "trusted him and believed in him. In the"
+  },
+  {
+   "ref": "43.3",
+   "text": "old law David, the beloved of our Lord, spoke:"
+  },
+  {
+   "ref": "43.4",
+   "text": "Benedixisti domine terram tuam. Now we shall hear"
+  },
+  {
+   "ref": "43.5",
+   "text": "how he spoke: 'Lord God, your earth"
+  },
+  {
+   "ref": "43.6",
+   "text": "you have well blessed and consecrated. The"
+  },
+  {
+   "ref": "43.7",
+   "text": "blessing is so great and so mighty which"
+  },
+  {
+   "ref": "43.8",
+   "text": "you, Lord, have laid upon your earth, that the"
+  },
+  {
+   "ref": "43.9",
+   "text": "grim captivity of your prophets"
+  },
+  {
+   "ref": "43.10",
+   "text": "and of your faithful is thereby released, and"
+  },
+  {
+   "ref": "43.11",
+   "text": "all are free who before were wrongfully"
+  },
+  {
+   "ref": "43.12",
+   "text": "held captive.' Now we shall see of which"
+  },
+  {
+   "ref": "43.13",
+   "text": "earth this was said, which was for God himself"
+  },
+  {
+   "ref": "43.14",
+   "text": "so carefully kept, [and] had come so far into his intimacy,"
+  },
+  {
+   "ref": "43.15",
+   "text": "that he laid his blessing on it,"
+  },
+  {
+   "ref": "43.16",
+   "text": "which to the good and the righteous"
+  },
+  {
+   "ref": "43.17",
+   "text": "is so profitable, and to all this world so"
+  },
+  {
+   "ref": "43.18",
+   "text": "comforting. That is our Lady, the eternal"
+  },
+  {
+   "ref": "43.19",
+   "text": "virgin Saint Mary. She is a sanctuary"
+  },
+  {
+   "ref": "44.1",
+   "text": "of the holy Christ, a hall of the Godhead,"
+  },
+  {
+   "ref": "44.2",
+   "text": "a door of eternal life. She was by earthly"
+  },
+  {
+   "ref": "44.3",
+   "text": "people brought to life in this world,"
+  },
+  {
+   "ref": "44.4",
+   "text": "as God commanded. From the clay and from the"
+  },
+  {
+   "ref": "44.5",
+   "text": "earth from which Adam the first man was formed,"
+  },
+  {
+   "ref": "44.6",
+   "text": "from there was also the queen"
+  },
+  {
+   "ref": "44.7",
+   "text": "of heaven and earth formed. That was a blessed"
+  },
+  {
+   "ref": "44.8",
+   "text": "soil which God consecrated, which pleased him"
+  },
+  {
+   "ref": "44.9",
+   "text": "so well that her blessing and her holiness"
+  },
+  {
+   "ref": "44.10",
+   "text": "are ever to be praised by all people"
+  },
+  {
+   "ref": "44.11",
+   "text": "and well to be honoured by all the heavenly"
+  },
+  {
+   "ref": "44.12",
+   "text": "host. Now today we shall well consider"
+  },
+  {
+   "ref": "44.13",
+   "text": "God's mercy and the holy virgin"
+  },
+  {
+   "ref": "44.14",
+   "text": "from whom comfort has come to us. Her we shall"
+  },
+  {
+   "ref": "44.15",
+   "text": "praise and honour in our heart, in"
+  },
+  {
+   "ref": "44.16",
+   "text": "the senses of wise thought. We"
+  },
+  {
+   "ref": "44.17",
+   "text": "shall weep before her eyes for our sins,"
+  },
+  {
+   "ref": "44.18",
+   "text": "all our misdeeds, so that she may the worthy"
+  },
+  {
+   "ref": "44.19",
+   "text": "repentance perceive and seek in us,"
+  },
+  {
+   "ref": "45.1",
+   "text": "which she may bring with praise before her holy"
+  },
+  {
+   "ref": "45.2",
+   "text": "child, with the help of all the heavenly"
+  },
+  {
+   "ref": "45.3",
+   "text": "host. Again David the holy psalmist says:"
+  },
+  {
+   "ref": "45.4",
+   "text": "Dominus dabit benignitatem et terra nostra dabit fructum suum."
+  },
+  {
+   "ref": "45.5",
+   "text": "When David and other prophets saw that God"
+  },
+  {
+   "ref": "45.6",
+   "text": "out of his grace and out of his mercy"
+  },
+  {
+   "ref": "45.7",
+   "text": "wished to redeem us and buy us back with his blood,"
+  },
+  {
+   "ref": "45.8",
+   "text": "then he spoke thus: 'Our Lord"
+  },
+  {
+   "ref": "45.9",
+   "text": "wishes to show us his very great goodness, and"
+  },
+  {
+   "ref": "45.10",
+   "text": "has commanded that our earth bring forth a very"
+  },
+  {
+   "ref": "45.11",
+   "text": "pleasing increase.' That, however, is the"
+  },
+  {
+   "ref": "45.12",
+   "text": "holy virgin. How could any"
+  },
+  {
+   "ref": "45.13",
+   "text": "increase ever become so praiseworthy and so precious"
+  },
+  {
+   "ref": "45.14",
+   "text": "as her dear child, who at this time was"
+  },
+  {
+   "ref": "45.15",
+   "text": "born of her, a salvation and hope"
+  },
+  {
+   "ref": "45.16",
+   "text": "of all sinners? That the Scripture says"
+  },
+  {
+   "ref": "45.17",
+   "text": "that she, the holy Lady, is our earth, of that"
+  },
+  {
+   "ref": "45.18",
+   "text": "we may ever be glad, that we"
+  },
+  {
+   "ref": "45.19",
+   "text": "shall acknowledge [it] to her, all the people"
+  },
+  {
+   "ref": "46.1",
+   "text": "who live today or shall ever"
+  },
+  {
+   "ref": "46.2",
+   "text": "be born. By her grace the misdeeds of us all are"
+  },
+  {
+   "ref": "46.3",
+   "text": "forgiven, the sins of us all well"
+  },
+  {
+   "ref": "46.4",
+   "text": "covered. By her worthiness the anger"
+  },
+  {
+   "ref": "46.5",
+   "text": "of our Lord, which we had well deserved,"
+  },
+  {
+   "ref": "46.6",
+   "text": "has been graciously stilled. On the Nativity of the Lord."
+  },
+  {
+   "ref": "46.7",
+   "text": "Puer natus est nobis et filius datus est nobis [A child is born to us, and a son is given to us]."
+  },
+  {
+   "ref": "46.8",
+   "text": "Three offices are celebrated today"
+  },
+  {
+   "ref": "46.9",
+   "text": "with holy song, which God himself shall fulfil"
+  },
+  {
+   "ref": "46.10",
+   "text": "with his manifold glory. We"
+  },
+  {
+   "ref": "46.11",
+   "text": "poor sinners are born into this world"
+  },
+  {
+   "ref": "46.12",
+   "text": "with sorrow and with lament to great hardships"
+  },
+  {
+   "ref": "46.13",
+   "text": "and to great fears. Our Lord"
+  },
+  {
+   "ref": "46.14",
+   "text": "was born so that he might bring us back"
+  },
+  {
+   "ref": "46.15",
+   "text": "from this exile to eternal grace,"
+  },
+  {
+   "ref": "46.16",
+   "text": "from death into eternal life, from"
+  },
+  {
+   "ref": "46.17",
+   "text": "poverty into riches, from servitude"
+  },
+  {
+   "ref": "46.18",
+   "text": "into freedom, from cares and"
+  },
+  {
+   "ref": "46.19",
+   "text": "from sorrow into eternal bliss,"
+  },
+  {
+   "ref": "47.1",
+   "text": "from sickness into the strength of imperishable"
+  },
+  {
+   "ref": "47.2",
+   "text": "glory. The holy testimony of his"
+  },
+  {
+   "ref": "47.3",
+   "text": "birth the books tell us which were written"
+  },
+  {
+   "ref": "47.4",
+   "text": "by holy people, as we have now"
+  },
+  {
+   "ref": "47.5",
+   "text": "said: Puer natus est nobis."
+  },
+  {
+   "ref": "47.6",
+   "text": "To us a child is born, a son is to us"
+  },
+  {
+   "ref": "47.7",
+   "text": "given. He bears his own rule upon"
+  },
+  {
+   "ref": "47.8",
+   "text": "his back and upon his shoulder, and"
+  },
+  {
+   "ref": "47.9",
+   "text": "his name shall be called the wonderful"
+  },
+  {
+   "ref": "47.10",
+   "text": "God, the strong Lord, the father of the world"
+  },
+  {
+   "ref": "47.11",
+   "text": "to come, a mighty prince of"
+  },
+  {
+   "ref": "47.12",
+   "text": "peace, a counsellor of divine redemption."
+  },
+  {
+   "ref": "47.13",
+   "text": "His rule shall be multiplied;"
+  },
+  {
+   "ref": "47.14",
+   "text": "of his kingdom there shall never be an end. Of the"
+  },
+  {
+   "ref": "47.15",
+   "text": "child who is so exalted we should today"
+  },
+  {
+   "ref": "47.16",
+   "text": "speak and converse, with all those who"
+  },
+  {
+   "ref": "47.17",
+   "text": "love God and gladly hear his word."
+  },
+  {
+   "ref": "47.18",
+   "text": "Now today we shall awaken the mercy"
+  },
+  {
+   "ref": "47.19",
+   "text": "of the holy child, to which he, the holy"
+  },
+  {
+   "ref": "48.1",
+   "text": "Lord, is well accustomed, first of all for"
+  },
+  {
+   "ref": "48.2",
+   "text": "ourselves, that our service be acceptable to God"
+  },
+  {
+   "ref": "48.3",
+   "text": "and that he deign all our misdeeds to"
+  },
+  {
+   "ref": "48.4",
+   "text": "extinguish and blot out, and that our minds"
+  },
+  {
+   "ref": "48.5",
+   "text": "and hearts may be directed toward him in his"
+  },
+  {
+   "ref": "48.6",
+   "text": "praise and in his honour. How could any"
+  },
+  {
+   "ref": "48.7",
+   "text": "person ever become so wise that he could worthily"
+  },
+  {
+   "ref": "48.8",
+   "text": "say anything of this"
+  },
+  {
+   "ref": "48.9",
+   "text": "child, who of all wisdom is the beginning,"
+  },
+  {
+   "ref": "48.10",
+   "text": "a mortal body from the immortal"
+  },
+  {
+   "ref": "48.11",
+   "text": "king, a lowly human being from"
+  },
+  {
+   "ref": "48.12",
+   "text": "the great God, who is beyond counting and exalted"
+  },
+  {
+   "ref": "48.13",
+   "text": "and mighty, by whom all things were formed"
+  },
+  {
+   "ref": "48.14",
+   "text": "and created? Therefore"
+  },
+  {
+   "ref": "48.15",
+   "text": "no one could speak fully and rightly"
+  },
+  {
+   "ref": "48.16",
+   "text": "of him. It was foretold"
+  },
+  {
+   "ref": "48.17",
+   "text": "of the Son of God that he should carry his power on"
+  },
+  {
+   "ref": "48.18",
+   "text": "his shoulder. That came to pass when"
+  },
+  {
+   "ref": "48.19",
+   "text": "he went to his passion and the holy"
+  },
+  {
+   "ref": "49.1",
+   "text": "cross took on his shoulder and himself carried the"
+  },
+  {
+   "ref": "49.2",
+   "text": "gallows of our redemption, with the power"
+  },
+  {
+   "ref": "49.3",
+   "text": "of the holy seal. Through the sign"
+  },
+  {
+   "ref": "49.4",
+   "text": "of his goodness we were taken from the hateful"
+  },
+  {
+   "ref": "49.5",
+   "text": "devil. When God was born,"
+  },
+  {
+   "ref": "49.6",
+   "text": "as we celebrate today, great"
+  },
+  {
+   "ref": "49.7",
+   "text": "signs occurred, as I shall now tell you. At Rome"
+  },
+  {
+   "ref": "49.8",
+   "text": "there was an idol under heathen rule."
+  },
+  {
+   "ref": "49.9",
+   "text": "It counselled assault and fighting, how they should"
+  },
+  {
+   "ref": "49.10",
+   "text": "subdue the lands so that they became subject"
+  },
+  {
+   "ref": "49.11",
+   "text": "to the Roman prince. They had it"
+  },
+  {
+   "ref": "49.12",
+   "text": "tortured. It said to the lords: 'When a"
+  },
+  {
+   "ref": "49.13",
+   "text": "virgin bears a child, then I must fall"
+  },
+  {
+   "ref": "49.14",
+   "text": "and can never again be called their god.'"
+  },
+  {
+   "ref": "49.15",
+   "text": "They all said that could"
+  },
+  {
+   "ref": "49.16",
+   "text": "never be, that a virgin should ever"
+  },
+  {
+   "ref": "49.17",
+   "text": "bear a child undefiled. They did not think"
+  },
+  {
+   "ref": "49.18",
+   "text": "of divine power. Straightway at"
+  },
+  {
+   "ref": "49.19",
+   "text": "Christmas there was at Rome a great"
+  },
+  {
+   "ref": "50.1",
+   "text": "din, and the idol fell and went shrieking"
+  },
+  {
+   "ref": "50.2",
+   "text": "out of the city of Rome. All that day"
+  },
+  {
+   "ref": "50.3",
+   "text": "there was a golden ring around the sun."
+  },
+  {
+   "ref": "50.4",
+   "text": "From a hard stone at Rome"
+  },
+  {
+   "ref": "50.5",
+   "text": "oil flowed on that day. By that it was"
+  },
+  {
+   "ref": "50.6",
+   "text": "shown to us that Rome is mother of all"
+  },
+  {
+   "ref": "50.7",
+   "text": "holy Christendom, and that the true"
+  },
+  {
+   "ref": "50.8",
+   "text": "Son of God wishes there to share out the oil of his"
+  },
+  {
+   "ref": "50.9",
+   "text": "mercy. May he deign to share it with us today"
+  },
+  {
+   "ref": "50.10",
+   "text": "in body and in soul. On the Nativity."
+  },
+  {
+   "ref": "50.11",
+   "text": "Cantate domino canticum nouum quia mirabilia fecit [Sing to the Lord a new song, for he has done wonderful things]."
+  },
+  {
+   "ref": "50.12",
+   "text": "Now we shall look upon the mercy of the almighty"
+  },
+  {
+   "ref": "50.13",
+   "text": "God, and shall consider the"
+  },
+  {
+   "ref": "50.14",
+   "text": "many signs of our redemption."
+  },
+  {
+   "ref": "50.15",
+   "text": "The admonition of God's holy word"
+  },
+  {
+   "ref": "50.16",
+   "text": "we shall hear with a good heart and with"
+  },
+  {
+   "ref": "50.17",
+   "text": "good devotion, and turn [it]"
+  },
+  {
+   "ref": "50.18",
+   "text": "to the betterment of body and soul. For today"
+  },
+  {
+   "ref": "50.19",
+   "text": "is a very holy day of the joyful"
+  },
+  {
+   "ref": "51.1",
+   "text": "high feast, the very pure festival of Saint Mary,"
+  },
+  {
+   "ref": "51.2",
+   "text": "in that she gladdened all this world with her"
+  },
+  {
+   "ref": "51.3",
+   "text": "holy childbearing, and that God so preserved her"
+  },
+  {
+   "ref": "51.4",
+   "text": "in his birth that she her virginal"
+  },
+  {
+   "ref": "51.5",
+   "text": "seed never lost, and yet"
+  },
+  {
+   "ref": "51.6",
+   "text": "kept a mother's honour in the king"
+  },
+  {
+   "ref": "51.7",
+   "text": "of heaven and of earth. That was"
+  },
+  {
+   "ref": "51.8",
+   "text": "holy enough and wondrous. Therefore"
+  },
+  {
+   "ref": "51.9",
+   "text": "David said: Cantate domino. He counsels"
+  },
+  {
+   "ref": "51.10",
+   "text": "us that at the new birth, at"
+  },
+  {
+   "ref": "51.11",
+   "text": "the unwonted birth which before was unheard of,"
+  },
+  {
+   "ref": "51.12",
+   "text": "which never happened before nor ever"
+  },
+  {
+   "ref": "51.13",
+   "text": "will happen, we should sing a new song"
+  },
+  {
+   "ref": "51.14",
+   "text": "to the new king whom Saint Mary"
+  },
+  {
+   "ref": "51.15",
+   "text": "the eternal virgin bore for us: so holy"
+  },
+  {
+   "ref": "51.16",
+   "text": "a praise and so new a song that in it there"
+  },
+  {
+   "ref": "51.17",
+   "text": "be nothing of old sin and old shame of human"
+  },
+  {
+   "ref": "51.18",
+   "text": "habit. The holy Christ,"
+  },
+  {
+   "ref": "51.19",
+   "text": "who before was hidden in the bosom of his"
+  },
+  {
+   "ref": "52.1",
+   "text": "Father, and in heaven never had a mother,"
+  },
+  {
+   "ref": "52.2",
+   "text": "lay on earth in the lap of his dear"
+  },
+  {
+   "ref": "52.3",
+   "text": "mother, without father and [without] earthly sin."
+  },
+  {
+   "ref": "52.4",
+   "text": "Cantate domino: it is fitting that we"
+  },
+  {
+   "ref": "52.5",
+   "text": "receive the noble child with praise and with"
+  },
+  {
+   "ref": "52.6",
+   "text": "song, and today diligently greet"
+  },
+  {
+   "ref": "52.7",
+   "text": "the pure virgin, who in all chastity is the equal"
+  },
+  {
+   "ref": "52.8",
+   "text": "of the holy angels. Her dear"
+  },
+  {
+   "ref": "52.9",
+   "text": "child makes heaven and the heavenly"
+  },
+  {
+   "ref": "52.10",
+   "text": "powers a help to the human"
+  },
+  {
+   "ref": "52.11",
+   "text": "race. Cantate: therefore we shall sing"
+  },
+  {
+   "ref": "52.12",
+   "text": "in our heart a new song."
+  },
+  {
+   "ref": "52.13",
+   "text": "for he created us wondrously and"
+  },
+  {
+   "ref": "52.14",
+   "text": "redeemed [us] much more wondrously. He took upon"
+  },
+  {
+   "ref": "52.15",
+   "text": "himself a fleshly coat of mail so that he"
+  },
+  {
+   "ref": "52.16",
+   "text": "might willingly fight with our"
+  },
+  {
+   "ref": "52.17",
+   "text": "enemy, and deliver us out of the jaws of the hateful"
+  },
+  {
+   "ref": "52.18",
+   "text": "devil. Cantate: now consider"
+  },
+  {
+   "ref": "52.19",
+   "text": "how graciously he has"
+  },
+  {
+   "ref": "53.1",
+   "text": "guided us, as a loving father his beloved child."
+  },
+  {
+   "ref": "53.2",
+   "text": "He took upon his shoulders and upon his arms the"
+  },
+  {
+   "ref": "53.3",
+   "text": "sheep which the devil had taken from him with"
+  },
+  {
+   "ref": "53.4",
+   "text": "lying counsel, which he had lost without any fault of his own,"
+  },
+  {
+   "ref": "53.5",
+   "text": "and today very graciously brought it"
+  },
+  {
+   "ref": "53.6",
+   "text": "back into the bosom of Abraham,"
+  },
+  {
+   "ref": "53.7",
+   "text": "into the wide palaces of the heavenly"
+  },
+  {
+   "ref": "53.8",
+   "text": "lordship. Cantate: in return we shall"
+  },
+  {
+   "ref": "53.9",
+   "text": "sing in the secret place of our heart"
+  },
+  {
+   "ref": "53.10",
+   "text": "new virtues, pure thoughts, a sincere"
+  },
+  {
+   "ref": "53.11",
+   "text": "vow of a pure life. On the feast"
+  },
+  {
+   "ref": "53.12",
+   "text": "that we celebrate today the holy angels came"
+  },
+  {
+   "ref": "53.13",
+   "text": "out of the secret dwelling of the heavenly"
+  },
+  {
+   "ref": "53.14",
+   "text": "lodging, and came to Bethlehem,"
+  },
+  {
+   "ref": "53.15",
+   "text": "where shepherds were guarding their cattle. To them they announced"
+  },
+  {
+   "ref": "53.16",
+   "text": "a common joy: that all mankind"
+  },
+  {
+   "ref": "53.17",
+   "text": "was honoured by the birth of our"
+  },
+  {
+   "ref": "53.18",
+   "text": "Lord. They sang praise and honour, salvation and"
+  },
+  {
+   "ref": "53.19",
+   "text": "power, virtue and eternal might to the"
+  },
+  {
+   "ref": "54.1",
+   "text": "newborn child, and peace and blessedness"
+  },
+  {
+   "ref": "54.2",
+   "text": "to all the people who are on earth of any"
+  },
+  {
+   "ref": "54.3",
+   "text": "good will. Cantate domino canticum:"
+  },
+  {
+   "ref": "54.4",
+   "text": "now today we shall sing a new song"
+  },
+  {
+   "ref": "54.5",
+   "text": "to the holy angels of spiritual joy,"
+  },
+  {
+   "ref": "54.6",
+   "text": "the good will, if we cannot accomplish"
+  },
+  {
+   "ref": "54.7",
+   "text": "the works. Today is a beginning"
+  },
+  {
+   "ref": "54.8",
+   "text": "of our blessedness, a new comfort of"
+  },
+  {
+   "ref": "54.9",
+   "text": "eternal life. On Saint Stephen."
+  },
+  {
+   "ref": "54.10",
+   "text": "Stephanus autem plenus gratia et fortitudine faciebat prodigia et signa magna in populo. [But Stephen, full of grace and fortitude, did wonders and great signs among the people.]"
+  },
+  {
+   "ref": "54.11",
+   "text": "Our sins are very manifold."
+  },
+  {
+   "ref": "54.12",
+   "text": "Against them the heavenly Father has"
+  },
+  {
+   "ref": "54.13",
+   "text": "set for us a physician, and much help"
+  },
+  {
+   "ref": "54.14",
+   "text": "from his saints, as is well evident today"
+  },
+  {
+   "ref": "54.15",
+   "text": "in the noble martyr Saint Stephen."
+  },
+  {
+   "ref": "54.16",
+   "text": "Whatever good things we ever heard told"
+  },
+  {
+   "ref": "54.17",
+   "text": "of him, that shall today be our warning"
+  },
+  {
+   "ref": "54.18",
+   "text": "and exhortation to all that is right. Whoever"
+  },
+  {
+   "ref": "54.19",
+   "text": "can bear his holiness and his martyrdom and his"
+  },
+  {
+   "ref": "55.1",
+   "text": "patience after his likeness,"
+  },
+  {
+   "ref": "55.2",
+   "text": "he becomes very blessed; him too the"
+  },
+  {
+   "ref": "55.3",
+   "text": "holy angels lead before God, as they did"
+  },
+  {
+   "ref": "55.4",
+   "text": "Saint Stephen. Yesterday our Creator was"
+  },
+  {
+   "ref": "55.5",
+   "text": "born into this world, so that today Saint"
+  },
+  {
+   "ref": "55.6",
+   "text": "Stephen might go into the wide palaces"
+  },
+  {
+   "ref": "55.7",
+   "text": "of heavenly bliss. He was"
+  },
+  {
+   "ref": "55.8",
+   "text": "laid in the narrow manger, so that this"
+  },
+  {
+   "ref": "55.9",
+   "text": "noble martyr and all his followers"
+  },
+  {
+   "ref": "55.10",
+   "text": "might occupy the wide lordship which is"
+  },
+  {
+   "ref": "55.11",
+   "text": "eternal for ever, before the sight of the holy Christ"
+  },
+  {
+   "ref": "55.12",
+   "text": "in the kingdom of God. Now we shall"
+  },
+  {
+   "ref": "55.13",
+   "text": "hear how the holy lord Saint Stephen"
+  },
+  {
+   "ref": "55.14",
+   "text": "was martyred, and how he won by fighting"
+  },
+  {
+   "ref": "55.15",
+   "text": "eternal bliss. A Roman"
+  },
+  {
+   "ref": "55.16",
+   "text": "emperor, a heathen man, became"
+  },
+  {
+   "ref": "55.17",
+   "text": "leprous. He was told that at"
+  },
+  {
+   "ref": "55.18",
+   "text": "Jerusalem there was a mighty physician, who was"
+  },
+  {
+   "ref": "55.19",
+   "text": "so powerful that without ointments and without"
+  },
+  {
+   "ref": "56.1",
+   "text": "herbs he could well drive out all sickness"
+  },
+  {
+   "ref": "56.2",
+   "text": "with a word, and make all those well"
+  },
+  {
+   "ref": "56.3",
+   "text": "who would believe in him. That"
+  },
+  {
+   "ref": "56.4",
+   "text": "was said of the Virgin's son, our"
+  },
+  {
+   "ref": "56.5",
+   "text": "Lord the holy Christ. Then the"
+  },
+  {
+   "ref": "56.6",
+   "text": "same emperor set about it, for the infirmity"
+  },
+  {
+   "ref": "56.7",
+   "text": "of his body oppressed him, and sent messengers to"
+  },
+  {
+   "ref": "56.8",
+   "text": "Jerusalem for the wise physician. Then"
+  },
+  {
+   "ref": "56.9",
+   "text": "Pilate said the wicked Jews had martyred him;"
+  },
+  {
+   "ref": "56.10",
+   "text": "were he alive anywhere, he would send him"
+  },
+  {
+   "ref": "56.11",
+   "text": "to him very gladly. Against that the Jews said"
+  },
+  {
+   "ref": "56.12",
+   "text": "the guilt was all their king"
+  },
+  {
+   "ref": "56.13",
+   "text": "Pilate's. And both sides feared the"
+  },
+  {
+   "ref": "56.14",
+   "text": "emperor very greatly. Then the Jews"
+  },
+  {
+   "ref": "56.15",
+   "text": "agreed that they would send a capable messenger"
+  },
+  {
+   "ref": "56.16",
+   "text": "who could well plead their innocence,"
+  },
+  {
+   "ref": "56.17",
+   "text": "and they were advised [to choose] Saint Stephen."
+  },
+  {
+   "ref": "144.13",
+   "text": "However well it may be known"
+  },
+  {
+   "ref": "144.14",
+   "text": "to us all that before Easter we ought"
+  },
+  {
+   "ref": "144.15",
+   "text": "to prepare ourselves with spiritual virtues, yet"
+  },
+  {
+   "ref": "144.16",
+   "text": "we ought to exhort one another and speak"
+  },
+  {
+   "ref": "144.17",
+   "text": "the word of God. Those who are heavy and"
+  },
+  {
+   "ref": "144.18",
+   "text": "sluggish and fickle, they should"
+  },
+  {
+   "ref": "144.19",
+   "text": "know that they have need of good warning"
+  },
+  {
+   "ref": "145.1",
+   "text": "so that they may gain a light spirit and a willing"
+  },
+  {
+   "ref": "145.2",
+   "text": "heart for the service of their Creator. But those who"
+  },
+  {
+   "ref": "145.3",
+   "text": "have kept themselves well and are gladly devout"
+  },
+  {
+   "ref": "145.4",
+   "text": "towards the honours to come which"
+  },
+  {
+   "ref": "145.5",
+   "text": "God has kept for his beloved, let them hear"
+  },
+  {
+   "ref": "145.6",
+   "text": "the word of God so that their blessedness may"
+  },
+  {
+   "ref": "145.7",
+   "text": "take root all the better. This is the highest"
+  },
+  {
+   "ref": "145.8",
+   "text": "rule: that no one should think himself so perfect"
+  },
+  {
+   "ref": "145.9",
+   "text": "that he does not still recognise that he has need of"
+  },
+  {
+   "ref": "145.10",
+   "text": "improvement. No one is so holy"
+  },
+  {
+   "ref": "145.11",
+   "text": "in this world that he could not well become"
+  },
+  {
+   "ref": "145.12",
+   "text": "holier, and climb ever higher on the branches"
+  },
+  {
+   "ref": "145.13",
+   "text": "and other steps of the right faith"
+  },
+  {
+   "ref": "145.14",
+   "text": "and of spiritual works. Of this speaks"
+  },
+  {
+   "ref": "145.15",
+   "text": "Saint Paul, who gives powerful teaching to holy"
+  },
+  {
+   "ref": "145.16",
+   "text": "Christendom: hortamur vos ne in vacuum [we exhort you, not in vain]."
+  },
+  {
+   "ref": "145.17",
+   "text": "He could well command us; this he does"
+  },
+  {
+   "ref": "145.18",
+   "text": "not do. He urges and asks us that"
+  },
+  {
+   "ref": "145.19",
+   "text": "we should not unworthily"
+  },
+  {
+   "ref": "146.1",
+   "text": "receive the grace of our Lord, to no profit to ourselves"
+  },
+  {
+   "ref": "146.2",
+   "text": "and without gain of eternal joy. For"
+  },
+  {
+   "ref": "146.3",
+   "text": "this time is acceptable, and these are the days"
+  },
+  {
+   "ref": "146.4",
+   "text": "of our salvation. No one is burdened by the holy"
+  },
+  {
+   "ref": "146.5",
+   "text": "fast except the devil and his followers."
+  },
+  {
+   "ref": "146.6",
+   "text": "Let us thus heal ourselves and blot out our"
+  },
+  {
+   "ref": "146.7",
+   "text": "sins. Ut non vituperetur ministerium nostrum: that our"
+  },
+  {
+   "ref": "146.8",
+   "text": "service be not reproached before God"
+  },
+  {
+   "ref": "146.9",
+   "text": "and not mocked by the devil."
+  },
+  {
+   "ref": "146.10",
+   "text": "He shows us with all diligence that we"
+  },
+  {
+   "ref": "146.11",
+   "text": "should not be tempted to disobedience,"
+  },
+  {
+   "ref": "146.12",
+   "text": "so that we may carry the banner of truth with right"
+  },
+  {
+   "ref": "146.13",
+   "text": "works at our"
+  },
+  {
+   "ref": "146.14",
+   "text": "departure before almighty God. This"
+  },
+  {
+   "ref": "146.15",
+   "text": "Lenten fast which we now keep is not"
+  },
+  {
+   "ref": "146.16",
+   "text": "a new commandment, nor devised by contemptible"
+  },
+  {
+   "ref": "146.17",
+   "text": "teachers. Lex et prophetae primitus hoc protulerunt [the Law and the prophets first set this forth]."
+  },
+  {
+   "ref": "146.18",
+   "text": "The Old Law and the holy prophets, they"
+  },
+  {
+   "ref": "146.19",
+   "text": "were a beginning of this amendment,"
+  },
+  {
+   "ref": "147.1",
+   "text": "of this warning. Postmodum Christus sacravit omnium"
+  },
+  {
+   "ref": "147.2",
+   "text": "rex: afterwards the king of this whole world hallowed and blessed these"
+  },
+  {
+   "ref": "147.3",
+   "text": "forty days,"
+  },
+  {
+   "ref": "147.4",
+   "text": "et factor temporum, and he who bade all times come into being"
+  },
+  {
+   "ref": "147.5",
+   "text": "and has appointed them to his praise."
+  },
+  {
+   "ref": "147.6",
+   "text": "This fast is bright and shown from heaven."
+  },
+  {
+   "ref": "147.7",
+   "text": "Through this same fast Moses became"
+  },
+  {
+   "ref": "147.8",
+   "text": "very dear to his Creator, and became"
+  },
+  {
+   "ref": "147.9",
+   "text": "worthy to see upon a high mountain"
+  },
+  {
+   "ref": "147.10",
+   "text": "the glorious face of our Lord. Thereby"
+  },
+  {
+   "ref": "147.11",
+   "text": "the earthly man became so bright and so"
+  },
+  {
+   "ref": "147.12",
+   "text": "beautiful that no one could look at him,"
+  },
+  {
+   "ref": "147.13",
+   "text": "when he carried the Old Law which God had"
+  },
+  {
+   "ref": "147.14",
+   "text": "written with his fingers on a hard"
+  },
+  {
+   "ref": "147.15",
+   "text": "stone. So bright will our soul become before"
+  },
+  {
+   "ref": "147.16",
+   "text": "almighty God if in this time we"
+  },
+  {
+   "ref": "147.17",
+   "text": "wash and cleanse ourselves of our sins."
+  },
+  {
+   "ref": "147.18",
+   "text": "Another prophet was called Elijah, of whom"
+  },
+  {
+   "ref": "147.19",
+   "text": "it is written: hoc ieiunium Heliam per aera"
+  },
+  {
+   "ref": "148.1",
+   "text": "curru levavit igneo [this fast raised Elijah through the air in a fiery chariot]. When this same lord"
+  },
+  {
+   "ref": "148.2",
+   "text": "kept well and observed purely"
+  },
+  {
+   "ref": "148.3",
+   "text": "these forty days, he was so close to God"
+  },
+  {
+   "ref": "148.4",
+   "text": "and so pleasing that he bade his angel"
+  },
+  {
+   "ref": "148.5",
+   "text": "come from heaven towards him with a chariot"
+  },
+  {
+   "ref": "148.6",
+   "text": "that burned with fire as if it were"
+  },
+  {
+   "ref": "148.7",
+   "text": "golden. On it he was carried in body"
+  },
+  {
+   "ref": "148.8",
+   "text": "and soul before the majesty of our"
+  },
+  {
+   "ref": "148.9",
+   "text": "Lord into the heavenly bliss. Hinc"
+  },
+  {
+   "ref": "148.10",
+   "text": "Daniel mysterium victor leonum viderat [hence Daniel, victor over the lions, had seen the mystery]. Again, another"
+  },
+  {
+   "ref": "148.11",
+   "text": "prophet was called Daniel, who earned by this"
+  },
+  {
+   "ref": "148.12",
+   "text": "fast [deliverance]: when his enemies, the unbaptised"
+  },
+  {
+   "ref": "148.13",
+   "text": "heathens, threw him into a prison, into a pit where"
+  },
+  {
+   "ref": "148.14",
+   "text": "there were seven lions inside, and they were"
+  },
+  {
+   "ref": "148.15",
+   "text": "made hungry so that they would be the fiercer."
+  },
+  {
+   "ref": "148.16",
+   "text": "When he was thrown among them,"
+  },
+  {
+   "ref": "148.17",
+   "text": "they could do him no harm,"
+  },
+  {
+   "ref": "148.18",
+   "text": "and unharmed and without any sorrow he was from there"
+  },
+  {
+   "ref": "148.19",
+   "text": "set free. If we too will"
+  },
+  {
+   "ref": "149.1",
+   "text": "serve with diligence and be without gall in these days,"
+  },
+  {
+   "ref": "149.2",
+   "text": "then the grim lion, the"
+  },
+  {
+   "ref": "149.3",
+   "text": "devil, will be bound before us; however wide he"
+  },
+  {
+   "ref": "149.4",
+   "text": "gapes, he will not dare to touch our soul"
+  },
+  {
+   "ref": "149.5",
+   "text": "on the Last Day. On Laetare Sunday."
+  },
+  {
+   "ref": "149.6",
+   "text": "Vivo ego, dicit dominus, nolo mortem peccatoris [As I live, says the Lord, I do not desire the death of the sinner]."
+  },
+  {
+   "ref": "149.7",
+   "text": "We shall listen today and shall"
+  },
+  {
+   "ref": "149.8",
+   "text": "not delay; we hear joyfully our"
+  },
+  {
+   "ref": "149.9",
+   "text": "Lord's message. We shall be awake"
+  },
+  {
+   "ref": "149.10",
+   "text": "and alert and very finely raised up"
+  },
+  {
+   "ref": "149.11",
+   "text": "out of the sleep of eternal death. The"
+  },
+  {
+   "ref": "149.12",
+   "text": "watchman is on a castle; he calls"
+  },
+  {
+   "ref": "149.13",
+   "text": "and sings loudly and goes all around"
+  },
+  {
+   "ref": "149.14",
+   "text": "so that no enemy may gain the opportunity"
+  },
+  {
+   "ref": "149.15",
+   "text": "to harm those who are inside."
+  },
+  {
+   "ref": "149.16",
+   "text": "However quietly we speak, however secretly"
+  },
+  {
+   "ref": "149.17",
+   "text": "we think, our Lord perceives"
+  },
+  {
+   "ref": "149.18",
+   "text": "it all well, and brings it all"
+  },
+  {
+   "ref": "149.19",
+   "text": "to an end entirely according to our faith."
+  },
+  {
+   "ref": "150.1",
+   "text": "Our Lord, who always was in divine radiance"
+  },
+  {
+   "ref": "150.2",
+   "text": "and always is, speaks to us very fatherly"
+  },
+  {
+   "ref": "150.3",
+   "text": "and very graciously: Vivo ego, dicit Dominus,"
+  },
+  {
+   "ref": "150.4",
+   "text": "nolo mortem peccatoris. 'I live for ever eternally,' says"
+  },
+  {
+   "ref": "150.5",
+   "text": "our Lord. 'What would the death of the"
+  },
+  {
+   "ref": "150.6",
+   "text": "sinner help me? I do not want his death. I want"
+  },
+  {
+   "ref": "150.7",
+   "text": "that he should turn back and for ever together"
+  },
+  {
+   "ref": "150.8",
+   "text": "with me live.' Alas, how could we ever"
+  },
+  {
+   "ref": "150.9",
+   "text": "deserve such words, such mercy?"
+  },
+  {
+   "ref": "150.10",
+   "text": "If we could now in ourselves fulfil his will,"
+  },
+  {
+   "ref": "150.11",
+   "text": "that would be a pure bargain and much"
+  },
+  {
+   "ref": "150.12",
+   "text": "better than red gold or white silver"
+  },
+  {
+   "ref": "150.13",
+   "text": "or any other thing that ever"
+  },
+  {
+   "ref": "150.14",
+   "text": "can be thought of. He gladly grants it to us,"
+  },
+  {
+   "ref": "150.15",
+   "text": "and it is his will that we turn back"
+  },
+  {
+   "ref": "150.16",
+   "text": "and atone for our wrongs. If we are"
+  },
+  {
+   "ref": "150.17",
+   "text": "true to ourselves, then let us mark these words"
+  },
+  {
+   "ref": "150.18",
+   "text": "and give him thanks and ask him for help,"
+  },
+  {
+   "ref": "150.19",
+   "text": "that our conversion not be put off,"
+  },
+  {
+   "ref": "151.1",
+   "text": "that his Holy Spirit may show us all"
+  },
+  {
+   "ref": "151.2",
+   "text": "that is pleasing to him in us."
+  },
+  {
+   "ref": "151.3",
+   "text": "May God deign to bring it to fulfilment, that his purchase"
+  },
+  {
+   "ref": "151.4",
+   "text": "in us may not be lost. Tribularer si"
+  },
+  {
+   "ref": "151.5",
+   "text": "nescirem misericordiam tuam, Domine. We poor"
+  },
+  {
+   "ref": "151.6",
+   "text": "sinners might well have fear"
+  },
+  {
+   "ref": "151.7",
+   "text": "if we did not know the many mercies"
+  },
+  {
+   "ref": "151.8",
+   "text": "of our Lord, his great goodness, his many"
+  },
+  {
+   "ref": "151.9",
+   "text": "graces, the will of his comfort. If we did not know"
+  },
+  {
+   "ref": "151.10",
+   "text": "all this, then our"
+  },
+  {
+   "ref": "151.11",
+   "text": "heart would long be gripped by doubt"
+  },
+  {
+   "ref": "151.12",
+   "text": "and by fears and woeful cares."
+  },
+  {
+   "ref": "151.13",
+   "text": "We shall give our alms into"
+  },
+  {
+   "ref": "151.14",
+   "text": "his right hand and worship his majesty,"
+  },
+  {
+   "ref": "151.15",
+   "text": "and set before us the example"
+  },
+  {
+   "ref": "151.16",
+   "text": "of our old forefathers. Moses was called a"
+  },
+  {
+   "ref": "151.17",
+   "text": "patriarch, a father and a teacher"
+  },
+  {
+   "ref": "151.18",
+   "text": "of the Israelite people. To him a heathen"
+  },
+  {
+   "ref": "151.19",
+   "text": "king was hostile, who was called"
+  },
+  {
+   "ref": "152.1",
+   "text": "Amalek; he wanted to have slain Moses and all his"
+  },
+  {
+   "ref": "152.2",
+   "text": "people. When he rode up with"
+  },
+  {
+   "ref": "152.3",
+   "text": "his army, the holy prophet commanded"
+  },
+  {
+   "ref": "152.4",
+   "text": "his subjects to fight, and he went with"
+  },
+  {
+   "ref": "152.5",
+   "text": "some elders up a high"
+  },
+  {
+   "ref": "152.6",
+   "text": "mountain and raised both his hands up to"
+  },
+  {
+   "ref": "152.7",
+   "text": "almighty God. He did not desire earthly"
+  },
+  {
+   "ref": "152.8",
+   "text": "help, but [help] from heaven. He did not put"
+  },
+  {
+   "ref": "152.9",
+   "text": "on a coat of mail nor a helmet nor"
+  },
+  {
+   "ref": "152.10",
+   "text": "shield nor any weapon. His pure"
+  },
+  {
+   "ref": "152.11",
+   "text": "prayer was to him best of all, and useful"
+  },
+  {
+   "ref": "152.12",
+   "text": "to all his people. When he raised his arms up"
+  },
+  {
+   "ref": "152.13",
+   "text": "toward heaven, his people before"
+  },
+  {
+   "ref": "152.14",
+   "text": "the mountain won the victory. When he let them down"
+  },
+  {
+   "ref": "152.15",
+   "text": "because he became tired, the heathens prevailed."
+  },
+  {
+   "ref": "152.16",
+   "text": "When the elders who were with him on the"
+  },
+  {
+   "ref": "152.17",
+   "text": "mountain saw this wonder, they stood"
+  },
+  {
+   "ref": "152.18",
+   "text": "under his arms and were a support to him"
+  },
+  {
+   "ref": "152.19",
+   "text": "in his thoughts toward God and in his prayer."
+  },
+  {
+   "ref": "153.1",
+   "text": "By the good words that went out of his mouth,"
+  },
+  {
+   "ref": "153.2",
+   "text": "and when he had stretched up his right hand, there"
+  },
+  {
+   "ref": "153.3",
+   "text": "the heathen king was overcome"
+  },
+  {
+   "ref": "153.4",
+   "text": "and [left] without victory, and all his army to its sorrow."
+  },
+  {
+   "ref": "153.5",
+   "text": "If we could now follow God's beloved"
+  },
+  {
+   "ref": "153.6",
+   "text": "Moses, then our"
+  },
+  {
+   "ref": "153.7",
+   "text": "fast would be praiseworthy and very pleasing to God. The"
+  },
+  {
+   "ref": "153.8",
+   "text": "hateful devil will not let us off"
+  },
+  {
+   "ref": "153.9",
+   "text": "from his battling with us day and"
+  },
+  {
+   "ref": "153.10",
+   "text": "night. Our fasting is hateful to him, our alms"
+  },
+  {
+   "ref": "153.11",
+   "text": "worthless, our prayer unpleasing,"
+  },
+  {
+   "ref": "153.12",
+   "text": "all our good deeds very grievous and great"
+  },
+  {
+   "ref": "153.13",
+   "text": "anger [to him]. When the priests go to the altar,"
+  },
+  {
+   "ref": "153.14",
+   "text": "they climb up the mountain and stretch"
+  },
+  {
+   "ref": "153.15",
+   "text": "their hands up and pray for our"
+  },
+  {
+   "ref": "153.16",
+   "text": "salvation, that the devil and all his army be left without victory"
+  },
+  {
+   "ref": "153.17",
+   "text": "and that we from his envy and"
+  },
+  {
+   "ref": "153.18",
+   "text": "his enmity and from all his"
+  },
+  {
+   "ref": "153.19",
+   "text": "treacheries be delivered. Now we"
+  },
+  {
+   "ref": "154.1",
+   "text": "poor people shall rise up and be diligent"
+  },
+  {
+   "ref": "154.2",
+   "text": "in our prayer, that in this holy fast"
+  },
+  {
+   "ref": "154.3",
+   "text": "our virtues be increased and"
+  },
+  {
+   "ref": "154.4",
+   "text": "our sins lessened. On Palm Sunday."
+  },
+  {
+   "ref": "154.5",
+   "text": "Cum appropinquasset Iesus Ierosolymis"
+  },
+  {
+   "ref": "154.6",
+   "text": "et venissent Bethphage ad montem Oliveti, tunc misit duos ex discipulis [When Jesus had drawn near to Jerusalem, and they had come to Bethphage, to the Mount of Olives, then he sent two of the disciples]"
+  },
+  {
+   "ref": "154.7",
+   "text": "et cetera. We shall know and believe that"
+  },
+  {
+   "ref": "154.8",
+   "text": "this feast is pleasing to God himself"
+  },
+  {
+   "ref": "154.9",
+   "text": "and useful and good to all blessed people."
+  },
+  {
+   "ref": "154.10",
+   "text": "This admonition is widely spread"
+  },
+  {
+   "ref": "154.11",
+   "text": "and is very open in heaven and on"
+  },
+  {
+   "ref": "154.12",
+   "text": "earth. We shall believe that no"
+  },
+  {
+   "ref": "154.13",
+   "text": "person is so sinful that he should today"
+  },
+  {
+   "ref": "154.14",
+   "text": "exclude himself from the common joy which today"
+  },
+  {
+   "ref": "154.15",
+   "text": "is proclaimed throughout all holy"
+  },
+  {
+   "ref": "154.16",
+   "text": "Christendom. The delightful season which"
+  },
+  {
+   "ref": "154.17",
+   "text": "has come to us in the trees, in the"
+  },
+  {
+   "ref": "154.18",
+   "text": "flowers, urges us to true conversion,"
+  },
+  {
+   "ref": "154.19",
+   "text": "that we do not remain so withered,"
+  },
+  {
+   "ref": "155.1",
+   "text": "that our heart may grow green with the"
+  },
+  {
+   "ref": "155.2",
+   "text": "flowers of spiritual virtues, with the"
+  },
+  {
+   "ref": "155.3",
+   "text": "palms of praiseworthy victory, so that the devil"
+  },
+  {
+   "ref": "155.4",
+   "text": "may be put to flight and with shame"
+  },
+  {
+   "ref": "155.5",
+   "text": "part from us today, so that we have nothing in common"
+  },
+  {
+   "ref": "155.6",
+   "text": "with him, the unclean one. In this"
+  },
+  {
+   "ref": "155.7",
+   "text": "the common prayer shall help us which today"
+  },
+  {
+   "ref": "155.8",
+   "text": "is brought before our Lord by all"
+  },
+  {
+   "ref": "155.9",
+   "text": "his faithful. Cum appropinquasset."
+  },
+  {
+   "ref": "155.10",
+   "text": "How our Lord went to Jerusalem and with"
+  },
+  {
+   "ref": "155.11",
+   "text": "what praise he came there, that"
+  },
+  {
+   "ref": "155.12",
+   "text": "the holy Gospel tells us today. He came into"
+  },
+  {
+   "ref": "155.13",
+   "text": "a town that was called Bethany; in it"
+  },
+  {
+   "ref": "155.14",
+   "text": "dwelt Saint Martha and her sister"
+  },
+  {
+   "ref": "155.15",
+   "text": "Saint Mary Magdalene; they had a"
+  },
+  {
+   "ref": "155.16",
+   "text": "brother who was called Lazarus. He died in those"
+  },
+  {
+   "ref": "155.17",
+   "text": "times. Therefore the true Son of God came"
+  },
+  {
+   "ref": "155.18",
+   "text": "to that same town with his disciples,"
+  },
+  {
+   "ref": "155.19",
+   "text": "with the apostles. They were all"
+  },
+  {
+   "ref": "156.1",
+   "text": "very sad and wept for the death of their friend"
+  },
+  {
+   "ref": "156.2",
+   "text": "Lazarus. When the holy lady Saint"
+  },
+  {
+   "ref": "156.3",
+   "text": "Martha learned that our Lord"
+  },
+  {
+   "ref": "156.4",
+   "text": "had come to the town gate, she went"
+  },
+  {
+   "ref": "156.5",
+   "text": "very quickly and fell at his feet and"
+  },
+  {
+   "ref": "156.6",
+   "text": "said: Domine, si fuisses hic, frater meus non fuisset"
+  },
+  {
+   "ref": "156.7",
+   "text": "mortuus. 'Dear Lord,' she said, 'if you had been"
+  },
+  {
+   "ref": "156.8",
+   "text": "here, my brother would not be"
+  },
+  {
+   "ref": "156.9",
+   "text": "dead.' Then our Lord said: 'Your brother"
+  },
+  {
+   "ref": "156.10",
+   "text": "will rise and become alive.' To this"
+  },
+  {
+   "ref": "156.11",
+   "text": "the lady Martha answered him: 'I know well,"
+  },
+  {
+   "ref": "156.12",
+   "text": "Lord, that he will rise on the last"
+  },
+  {
+   "ref": "156.13",
+   "text": "day, when all people rise.' Then"
+  },
+  {
+   "ref": "156.14",
+   "text": "our Lord spoke again: 'I am a resurrection"
+  },
+  {
+   "ref": "156.15",
+   "text": "and the eternal life. Whoever believes in me"
+  },
+  {
+   "ref": "156.16",
+   "text": "will never die the eternal death.'"
+  },
+  {
+   "ref": "156.17",
+   "text": "Soon Saint Mary Magdalene came too"
+  },
+  {
+   "ref": "156.18",
+   "text": "and spoke the same words. For love of them both"
+  },
+  {
+   "ref": "156.19",
+   "text": "he, the very mighty Lord, came into"
+  },
+  {
+   "ref": "157.1",
+   "text": "that same town and wept in the sight of the"
+  },
+  {
+   "ref": "157.2",
+   "text": "Jews, and commanded the stone which was laid over the dead man"
+  },
+  {
+   "ref": "157.3",
+   "text": "to be thrown off, and called very"
+  },
+  {
+   "ref": "157.4",
+   "text": "loudly: 'Lazarus, wake and stand up, become alive,"
+  },
+  {
+   "ref": "157.5",
+   "text": "and come out here to us.' At once at the"
+  },
+  {
+   "ref": "157.6",
+   "text": "word Lazarus sprang up, and was still"
+  },
+  {
+   "ref": "157.7",
+   "text": "bound with the grave-cloth. Then"
+  },
+  {
+   "ref": "157.8",
+   "text": "our Lord had him loosed and [let him] go"
+  },
+  {
+   "ref": "157.9",
+   "text": "freely wherever he wished. That sign"
+  },
+  {
+   "ref": "157.10",
+   "text": "the Father of all the world performed in the town of Bethany."
+  },
+  {
+   "ref": "157.11",
+   "text": "Now we shall consider the spiritual"
+  },
+  {
+   "ref": "157.12",
+   "text": "meanings which can come to us"
+  },
+  {
+   "ref": "157.13",
+   "text": "from it. Whoever is gripped by mortal"
+  },
+  {
+   "ref": "157.14",
+   "text": "sins, his soul is departed [in death]."
+  },
+  {
+   "ref": "157.15",
+   "text": "Then we shall consider that our Lord"
+  },
+  {
+   "ref": "157.16",
+   "text": "said: 'I am a resurrection and the eternal"
+  },
+  {
+   "ref": "157.17",
+   "text": "life,' and shall by his grace rise up"
+  },
+  {
+   "ref": "157.18",
+   "text": "with true remorse and with pure penance."
+  },
+  {
+   "ref": "157.19",
+   "text": "That our Lord began to sigh and"
+  },
+  {
+   "ref": "158.1",
+   "text": "weep, that is a token of his humility."
+  },
+  {
+   "ref": "158.2",
+   "text": "He did not lament him alone, for he was able"
+  },
+  {
+   "ref": "158.3",
+   "text": "to revive him from death;"
+  },
+  {
+   "ref": "158.4",
+   "text": "he pitied the fall of us all, that we"
+  },
+  {
+   "ref": "158.5",
+   "text": "were driven out of paradise and"
+  },
+  {
+   "ref": "158.6",
+   "text": "have become mortal. He said, when the"
+  },
+  {
+   "ref": "158.7",
+   "text": "dead man was to rise: Tollite lapidem, 'throw"
+  },
+  {
+   "ref": "158.8",
+   "text": "the stone away.' The stone signifies"
+  },
+  {
+   "ref": "158.9",
+   "text": "the hardness of our heart; we shall throw it"
+  },
+  {
+   "ref": "158.10",
+   "text": "away, envy and hatred and all deceit,"
+  },
+  {
+   "ref": "158.11",
+   "text": "if we want our soul to rise from"
+  },
+  {
+   "ref": "158.12",
+   "text": "the eternal death. What does our Lord"
+  },
+  {
+   "ref": "158.13",
+   "text": "say? Solvite eum et sinite eum abire."
+  },
+  {
+   "ref": "158.14",
+   "text": "He commands his priests, when people"
+  },
+  {
+   "ref": "158.15",
+   "text": "turn back, that they loose them from the bonds"
+  },
+  {
+   "ref": "158.16",
+   "text": "of their sins, with which they were bound"
+  },
+  {
+   "ref": "158.17",
+   "text": "by the devil's counsels. Et venissent Bethphage."
+  },
+  {
+   "ref": "158.18",
+   "text": "From there holy Christ went to Bethphage,"
+  },
+  {
+   "ref": "158.19",
+   "text": "hoc est domus obedientiae; that means"
+  },
+  {
+   "ref": "159.1",
+   "text": "a house of obedience. In it dwelt"
+  },
+  {
+   "ref": "159.2",
+   "text": "our Lord when he was enclosed in the womb"
+  },
+  {
+   "ref": "159.3",
+   "text": "of Saint Mary, the eternal virgin; then"
+  },
+  {
+   "ref": "159.4",
+   "text": "he had become obedient to the heavenly"
+  },
+  {
+   "ref": "159.5",
+   "text": "Father. In monte Oliveti: he was also on the"
+  },
+  {
+   "ref": "159.6",
+   "text": "mountain of the olive trees. The oil signifies"
+  },
+  {
+   "ref": "159.7",
+   "text": "his mercy, that he anoints and heals all sinners who trust"
+  },
+  {
+   "ref": "159.8",
+   "text": "in him. From there he sent"
+  },
+  {
+   "ref": "159.9",
+   "text": "two messengers to Jerusalem; that was the old"
+  },
+  {
+   "ref": "159.10",
+   "text": "law and the new. By them was made ready for him"
+  },
+  {
+   "ref": "159.11",
+   "text": "the ass which he wished to ride, out of his humility."
+  },
+  {
+   "ref": "159.12",
+   "text": "in the reception as he was received there,"
+  },
+  {
+   "ref": "159.13",
+   "text": "so shall we appear today"
+  },
+  {
+   "ref": "159.14",
+   "text": "with praise and with song, with true conversion."
+  },
+  {
+   "ref": "159.15",
+   "text": "May the Father help us to this. On Palm Sunday."
+  },
+  {
+   "ref": "159.16",
+   "text": "Tempus meum nondum advenit, tempus autem vestrum"
+  },
+  {
+   "ref": "159.17",
+   "text": "semper est paratum. Grace and salvation, and blessing and"
+  },
+  {
+   "ref": "159.18",
+   "text": "strength, and every virtue be proclaimed to us today"
+  },
+  {
+   "ref": "159.19",
+   "text": "from God, that we may so celebrate this festival, this"
+  },
+  {
+   "ref": "160.1",
+   "text": "joyful feast,"
+  },
+  {
+   "ref": "160.2",
+   "text": "as may be pleasing to God, and that all right in us"
+  },
+  {
+   "ref": "160.3",
+   "text": "may be sealed. It was proclaimed long before"
+  },
+  {
+   "ref": "160.4",
+   "text": "concerning his death by the prophets in"
+  },
+  {
+   "ref": "160.5",
+   "text": "the old law, how the King of all kings"
+  },
+  {
+   "ref": "160.6",
+   "text": "was to come to Jerusalem on an ass,"
+  },
+  {
+   "ref": "160.7",
+   "text": "and how well he would be received by the"
+  },
+  {
+   "ref": "160.8",
+   "text": "young children, by the pure multitude."
+  },
+  {
+   "ref": "160.9",
+   "text": "The old Jews were blinded and"
+  },
+  {
+   "ref": "160.10",
+   "text": "turned to stone. Therefore our Lord said to them:"
+  },
+  {
+   "ref": "160.11",
+   "text": "Tempus meum nondum advenit. 'My time,' he said,"
+  },
+  {
+   "ref": "160.12",
+   "text": "'has not yet come, that I should free"
+  },
+  {
+   "ref": "160.13",
+   "text": "the world. Your time, you wicked Jews, is"
+  },
+  {
+   "ref": "160.14",
+   "text": "ready at all times, in that you"
+  },
+  {
+   "ref": "160.15",
+   "text": "wish to torture, though he is guiltless, your Saviour, who was long"
+  },
+  {
+   "ref": "160.16",
+   "text": "promised to you and has now come, who"
+  },
+  {
+   "ref": "160.17",
+   "text": "led your forefathers through a great"
+  },
+  {
+   "ref": "160.18",
+   "text": "wilderness, who fed you finely with the bread of heaven,"
+  },
+  {
+   "ref": "160.19",
+   "text": "who quenched your thirst"
+  },
+  {
+   "ref": "161.1",
+   "text": "with the water that he bade flow out of"
+  },
+  {
+   "ref": "161.2",
+   "text": "the echoing rock, who has shown countless"
+  },
+  {
+   "ref": "161.3",
+   "text": "mercy to you. Against him"
+  },
+  {
+   "ref": "161.4",
+   "text": "you have the will at all times that you"
+  },
+  {
+   "ref": "161.5",
+   "text": "would repay him with evil. When my time comes,'"
+  },
+  {
+   "ref": "161.6",
+   "text": "said our Lord, 'then I shall go silent"
+  },
+  {
+   "ref": "161.7",
+   "text": "as a sheep, and be offered up for my own sake"
+  },
+  {
+   "ref": "161.8",
+   "text": "and for the sake of all sinners.' Now we should"
+  },
+  {
+   "ref": "161.9",
+   "text": "note: as long as God did not will it,"
+  },
+  {
+   "ref": "161.10",
+   "text": "the Jews could not seize him,"
+  },
+  {
+   "ref": "161.11",
+   "text": "however great their faithlessness was, however much they"
+  },
+  {
+   "ref": "161.12",
+   "text": "pursued him. When he then permitted it"
+  },
+  {
+   "ref": "161.13",
+   "text": "and the holy time came, then he suffered"
+  },
+  {
+   "ref": "161.14",
+   "text": "death for our sake. What do we now suffer for his sake?"
+  },
+  {
+   "ref": "161.15",
+   "text": "What can we show him on the"
+  },
+  {
+   "ref": "161.16",
+   "text": "Last Day, when he shows us his"
+  },
+  {
+   "ref": "161.17",
+   "text": "five wounds which he has suffered for all"
+  },
+  {
+   "ref": "161.18",
+   "text": "Christendom? His death is our life;"
+  },
+  {
+   "ref": "161.19",
+   "text": "his humility is our exaltation, our"
+  },
+  {
+   "ref": "162.1",
+   "text": "honour and our salvation. The blood of his"
+  },
+  {
+   "ref": "162.2",
+   "text": "wounds is a healing water for the sinful"
+  },
+  {
+   "ref": "162.3",
+   "text": "soul. When the holy Christ wished to fulfil his grace"
+  },
+  {
+   "ref": "162.4",
+   "text": "in us, at once he sent"
+  },
+  {
+   "ref": "162.5",
+   "text": "his disciples to Jerusalem, and told them they"
+  },
+  {
+   "ref": "162.6",
+   "text": "would find an ass tied at a crossroads,"
+  },
+  {
+   "ref": "162.7",
+   "text": "and the young one beside her, and"
+  },
+  {
+   "ref": "162.8",
+   "text": "commanded that they loose the mother and bring them both"
+  },
+  {
+   "ref": "162.9",
+   "text": "before him. When they had been brought,"
+  },
+  {
+   "ref": "162.10",
+   "text": "then the apostles laid upon the young"
+  },
+  {
+   "ref": "162.11",
+   "text": "ass their garments, and then he himself sat upon the old one and rode to"
+  },
+  {
+   "ref": "162.12",
+   "text": "Jerusalem. There was a great running out, great"
+  },
+  {
+   "ref": "162.13",
+   "text": "joy of a spiritual reception. The"
+  },
+  {
+   "ref": "162.14",
+   "text": "young folk who were within it broke"
+  },
+  {
+   "ref": "162.15",
+   "text": "their palms from the trees, and olive branches,"
+  },
+  {
+   "ref": "162.16",
+   "text": "[and took] their fine garments from their breasts,"
+  },
+  {
+   "ref": "162.17",
+   "text": "and said: 'This is the Lord who"
+  },
+  {
+   "ref": "162.18",
+   "text": "raised the dead Lazarus. Our"
+  },
+  {
+   "ref": "162.19",
+   "text": "elders will not acknowledge him;"
+  },
+  {
+   "ref": "163.1",
+   "text": "but we in our lowliness shall"
+  },
+  {
+   "ref": "163.2",
+   "text": "acknowledge him well.' A great multitude"
+  },
+  {
+   "ref": "163.3",
+   "text": "went before and after, and sang: Benedictus"
+  },
+  {
+   "ref": "163.4",
+   "text": "qui venit in nomine Domini, rex Israel. 'You are"
+  },
+  {
+   "ref": "163.5",
+   "text": "king of the people of Israel. Now be"
+  },
+  {
+   "ref": "163.6",
+   "text": "eternally blessed in the height of"
+  },
+  {
+   "ref": "163.7",
+   "text": "heaven, and save us.' This office and"
+  },
+  {
+   "ref": "163.8",
+   "text": "these words shall be fulfilled in us today"
+  },
+  {
+   "ref": "163.9",
+   "text": "with spiritual comfort. This she-ass"
+  },
+  {
+   "ref": "163.10",
+   "text": "that was tied signifies"
+  },
+  {
+   "ref": "163.11",
+   "text": "the wicked Jews, who are bound forever"
+  },
+  {
+   "ref": "163.12",
+   "text": "with fiery bonds in hell, who in"
+  },
+  {
+   "ref": "163.13",
+   "text": "this world are not converted."
+  },
+  {
+   "ref": "163.14",
+   "text": "They are found at the crossroads,"
+  },
+  {
+   "ref": "163.15",
+   "text": "for they carry much error"
+  },
+  {
+   "ref": "163.16",
+   "text": "in their hearts. The young one, which was untamed"
+  },
+  {
+   "ref": "163.17",
+   "text": "and drew a heavy burden, signifies"
+  },
+  {
+   "ref": "163.18",
+   "text": "all holy Christendom. Upon"
+  },
+  {
+   "ref": "163.19",
+   "text": "us our Lord wishes to sit, and in our"
+  },
+  {
+   "ref": "164.1",
+   "text": "hearts to dwell. The holy apostles"
+  },
+  {
+   "ref": "164.2",
+   "text": "have laid their garments upon us, and our other"
+  },
+  {
+   "ref": "164.3",
+   "text": "teachers, who with their good teaching"
+  },
+  {
+   "ref": "164.4",
+   "text": "invite us and guide us to the best. We should"
+  },
+  {
+   "ref": "164.5",
+   "text": "also today cast our garments before his feet,"
+  },
+  {
+   "ref": "164.6",
+   "text": "to his praise and honour; that is"
+  },
+  {
+   "ref": "164.7",
+   "text": "our body and all the strength that we can"
+  },
+  {
+   "ref": "164.8",
+   "text": "muster. Let us bring palms"
+  },
+  {
+   "ref": "164.9",
+   "text": "before his eyes, that we may withstand the hateful"
+  },
+  {
+   "ref": "164.10",
+   "text": "enemy and all his"
+  },
+  {
+   "ref": "164.11",
+   "text": "incitement. The multitude that went before"
+  },
+  {
+   "ref": "164.12",
+   "text": "him to praise him, those are our forefathers"
+  },
+  {
+   "ref": "164.13",
+   "text": "who have lived purely"
+  },
+  {
+   "ref": "164.14",
+   "text": "in this world and have received the eternal reward."
+  },
+  {
+   "ref": "164.15",
+   "text": "Those who followed after, that"
+  },
+  {
+   "ref": "164.16",
+   "text": "are we, who are still in this world."
+  },
+  {
+   "ref": "164.17",
+   "text": "We should follow them with praise and with song,"
+  },
+  {
+   "ref": "164.18",
+   "text": "that the host of almighty"
+  },
+  {
+   "ref": "164.19",
+   "text": "God may be increased by us. May God help"
+  },
+  {
+   "ref": "165.1",
+   "text": "us to this for the honour of his passion. Amen."
+  },
+  {
+   "ref": "165.2",
+   "text": "At Easter. Haec est dies quam fecit"
+  },
+  {
+   "ref": "165.3",
+   "text": "Dominus, exultemus et laetemur in ea [This is the day which the Lord has made; let us exult and rejoice in it]. Today is the holy"
+  },
+  {
+   "ref": "165.4",
+   "text": "day which no one can fully honour"
+  },
+  {
+   "ref": "165.5",
+   "text": "with praise or with song. Of this"
+  },
+  {
+   "ref": "165.6",
+   "text": "feast David speaks. Although God has created"
+  },
+  {
+   "ref": "165.7",
+   "text": "all days, and all time, to his"
+  },
+  {
+   "ref": "165.8",
+   "text": "honour and to our joy, yet this"
+  },
+  {
+   "ref": "165.9",
+   "text": "day is so far set apart by the holy"
+  },
+  {
+   "ref": "165.10",
+   "text": "resurrection of our Lord that this"
+  },
+  {
+   "ref": "165.11",
+   "text": "day is given to him especially. For"
+  },
+  {
+   "ref": "165.12",
+   "text": "all this world shall be honoured"
+  },
+  {
+   "ref": "165.13",
+   "text": "by his lordship, by his comfort,"
+  },
+  {
+   "ref": "165.14",
+   "text": "by his radiance of eternal life."
+  },
+  {
+   "ref": "165.15",
+   "text": "When God was raised up on the holy"
+  },
+  {
+   "ref": "165.16",
+   "text": "cross, then all this world grew dark"
+  },
+  {
+   "ref": "165.17",
+   "text": "from the sixth hour until the ninth."
+  },
+  {
+   "ref": "165.18",
+   "text": "Then the hard stones leapt against one another"
+  },
+  {
+   "ref": "165.19",
+   "text": "until they burst. The sun and the"
+  },
+  {
+   "ref": "166.1",
+   "text": "moon hid their light. The broad curtains"
+  },
+  {
+   "ref": "166.2",
+   "text": "which were stretched up at Jerusalem in the"
+  },
+  {
+   "ref": "166.3",
+   "text": "temple began to crack and"
+  },
+  {
+   "ref": "166.4",
+   "text": "were torn from one end to"
+  },
+  {
+   "ref": "166.5",
+   "text": "the other without human hand. The graves"
+  },
+  {
+   "ref": "166.6",
+   "text": "that were in their churchyards opened,"
+  },
+  {
+   "ref": "166.7",
+   "text": "and many who had been dead before came alive"
+  },
+  {
+   "ref": "166.8",
+   "text": "and appeared at Jerusalem to the people who"
+  },
+  {
+   "ref": "166.9",
+   "text": "were worthy to see it. They bore"
+  },
+  {
+   "ref": "166.10",
+   "text": "witness to the holy Christ, how mightily"
+  },
+  {
+   "ref": "166.11",
+   "text": "he broke hell, how"
+  },
+  {
+   "ref": "166.12",
+   "text": "he redeemed Adam out of it, and all mankind"
+  },
+  {
+   "ref": "166.13",
+   "text": "who were bound in it"
+  },
+  {
+   "ref": "166.14",
+   "text": "for their disobedience. Those who had been"
+  },
+  {
+   "ref": "166.15",
+   "text": "long in hell with sorrow"
+  },
+  {
+   "ref": "166.16",
+   "text": "spoke very joyfully: Advenisti desiderabilis,"
+  },
+  {
+   "ref": "166.17",
+   "text": "quem expectabamus in tenebris. They sang: 'Lord,"
+  },
+  {
+   "ref": "166.18",
+   "text": "mighty God, comfort and help,"
+  },
+  {
+   "ref": "166.19",
+   "text": "grace and joy of all believing"
+  },
+  {
+   "ref": "167.1",
+   "text": "souls, now you have come to our redemption."
+  },
+  {
+   "ref": "167.2",
+   "text": "You have well considered our torment in hell"
+  },
+  {
+   "ref": "167.3",
+   "text": "and your own mercy. We have long"
+  },
+  {
+   "ref": "167.4",
+   "text": "waited for you, and sighed for you"
+  },
+  {
+   "ref": "167.5",
+   "text": "very many a time. When we had to wring"
+  },
+  {
+   "ref": "167.6",
+   "text": "our hands from gnashing of teeth, then we thought"
+  },
+  {
+   "ref": "167.7",
+   "text": "of you, Lord, and longed for you."
+  },
+  {
+   "ref": "167.8",
+   "text": "Now our hope is fulfilled in you."
+  },
+  {
+   "ref": "167.9",
+   "text": "Now release us, gracious Father, from this"
+  },
+  {
+   "ref": "167.10",
+   "text": "prison in which we were bound."
+  },
+  {
+   "ref": "167.11",
+   "text": "Leave us no longer in this distress.'"
+  },
+  {
+   "ref": "167.12",
+   "text": "Now we shall hear how the unclean"
+  },
+  {
+   "ref": "167.13",
+   "text": "spirits spoke, the devils who lay in the abyss"
+  },
+  {
+   "ref": "167.14",
+   "text": "and tortured the poor"
+  },
+  {
+   "ref": "167.15",
+   "text": "souls. They rushed here and there, and ran"
+  },
+  {
+   "ref": "167.16",
+   "text": "in anger before their master, the old warden of hell,"
+  },
+  {
+   "ref": "167.17",
+   "text": "and began to reproach him"
+  },
+  {
+   "ref": "167.18",
+   "text": "and said: 'This harm and this"
+  },
+  {
+   "ref": "167.19",
+   "text": "misery has all come upon us from you."
+  },
+  {
+   "ref": "168.1",
+   "text": "You advised us to go to the"
+  },
+  {
+   "ref": "168.2",
+   "text": "wretched Jews and incite them and"
+  },
+  {
+   "ref": "168.3",
+   "text": "counsel that this Saviour, who is shining here,"
+  },
+  {
+   "ref": "168.4",
+   "text": "that they should torture him."
+  },
+  {
+   "ref": "168.5",
+   "text": "You said that if he alone were betrayed,"
+  },
+  {
+   "ref": "168.6",
+   "text": "then ever after all souls would be brought here to us"
+  },
+  {
+   "ref": "168.7",
+   "text": "and could not get away"
+  },
+  {
+   "ref": "168.8",
+   "text": "from us. Now see, unclean master,"
+  },
+  {
+   "ref": "168.9",
+   "text": "how it has gone with us. The Virgin's son"
+  },
+  {
+   "ref": "168.10",
+   "text": "has come. See, you monstrous one, see, you most"
+  },
+  {
+   "ref": "168.11",
+   "text": "accursed one, how he shines in our"
+  },
+  {
+   "ref": "168.12",
+   "text": "prison, which was never light before, until"
+  },
+  {
+   "ref": "168.13",
+   "text": "he came here. He has driven out"
+  },
+  {
+   "ref": "168.14",
+   "text": "with might the darkness in which we"
+  },
+  {
+   "ref": "168.15",
+   "text": "dwelt. All whom we ever brought here"
+  },
+  {
+   "ref": "168.16",
+   "text": "became sorrowful and grieved,"
+  },
+  {
+   "ref": "168.17",
+   "text": "seized with great fear. Now"
+  },
+  {
+   "ref": "168.18",
+   "text": "he is a liber inter mortuos; now he is free"
+  },
+  {
+   "ref": "168.19",
+   "text": "and without care among all the dead,"
+  },
+  {
+   "ref": "169.1",
+   "text": "and powerful over all the dead. The souls that"
+  },
+  {
+   "ref": "169.2",
+   "text": "used to fear us now begin to mock [us] for this,"
+  },
+  {
+   "ref": "169.3",
+   "text": "that they are to go to heaven, and"
+  },
+  {
+   "ref": "169.4",
+   "text": "we deeper into hell. How have we"
+  },
+  {
+   "ref": "169.5",
+   "text": "so lost our toil, that we cannot"
+  },
+  {
+   "ref": "169.6",
+   "text": "avert this plunder which"
+  },
+  {
+   "ref": "169.7",
+   "text": "the maiden's son inflicts on us? All the devils were"
+  },
+  {
+   "ref": "169.8",
+   "text": "put to shame when our Lord carried the"
+  },
+  {
+   "ref": "169.9",
+   "text": "banner of our redemption to the heavenly"
+  },
+  {
+   "ref": "169.10",
+   "text": "graces, and all around him"
+  },
+  {
+   "ref": "169.11",
+   "text": "there was great rejoicing among his"
+  },
+  {
+   "ref": "169.12",
+   "text": "children, who by his grace had overcome their fears"
+  },
+  {
+   "ref": "169.13",
+   "text": "[and come] out of the seething"
+  },
+  {
+   "ref": "169.14",
+   "text": "fire of sulphur and pitch. May such joy"
+  },
+  {
+   "ref": "169.15",
+   "text": "and such well-being befall us on the"
+  },
+  {
+   "ref": "169.16",
+   "text": "Last Day, when the devil and all"
+  },
+  {
+   "ref": "169.17",
+   "text": "his host [will] have to dwell in dark hell,"
+  },
+  {
+   "ref": "169.18",
+   "text": "that we may then come to our"
+  },
+  {
+   "ref": "169.19",
+   "text": "Lord's face and be led into"
+  },
+  {
+   "ref": "170.1",
+   "text": "the kingdom which he has prepared for his children"
+  },
+  {
+   "ref": "170.2",
+   "text": "from the beginning of this world, with"
+  },
+  {
+   "ref": "170.3",
+   "text": "the seal of his five wounds, which"
+  },
+  {
+   "ref": "170.4",
+   "text": "have saved us from eternal death."
+  },
+  {
+   "ref": "170.5",
+   "text": "Now let us do as Saint Paul counsels us: Purge out"
+  },
+  {
+   "ref": "170.6",
+   "text": "the old leaven, that you may be a new lump. He says:"
+  },
+  {
+   "ref": "170.7",
+   "text": "Turn out of your minds and out of your"
+  },
+  {
+   "ref": "170.8",
+   "text": "breasts the old and the evil habits,"
+  },
+  {
+   "ref": "170.9",
+   "text": "so that you may be a new"
+  },
+  {
+   "ref": "170.10",
+   "text": "acceptance before our Lord's"
+  },
+  {
+   "ref": "170.11",
+   "text": "eyes. Now we shall hear"
+  },
+  {
+   "ref": "170.12",
+   "text": "what is meant by this. In the Old Law"
+  },
+  {
+   "ref": "170.13",
+   "text": "there was a custom: they took cattle"
+  },
+  {
+   "ref": "170.14",
+   "text": "and sheep and goats, and brought it"
+  },
+  {
+   "ref": "170.15",
+   "text": "all before the Lord's altar as an offering for"
+  },
+  {
+   "ref": "170.16",
+   "text": "their sins. Then they took the blood and burnt"
+  },
+  {
+   "ref": "170.17",
+   "text": "some of it, and then took the"
+  },
+  {
+   "ref": "170.18",
+   "text": "ash and sprinkled their people with it"
+  },
+  {
+   "ref": "170.19",
+   "text": "and all their subjects. Of this"
+  },
+  {
+   "ref": "171.1",
+   "text": "Saint Paul says again: For if the blood of goats"
+  },
+  {
+   "ref": "171.2",
+   "text": "and the ash of a heifer, sprinkled, sanctifies the defiled"
+  },
+  {
+   "ref": "171.3",
+   "text": "to the cleansing of the flesh, how much more"
+  },
+  {
+   "ref": "171.4",
+   "text": "the blood of Christ. He means: if they became the purer"
+  },
+  {
+   "ref": "171.5",
+   "text": "who were sprinkled with the"
+  },
+  {
+   "ref": "171.6",
+   "text": "blood and with the ash that was taken from"
+  },
+  {
+   "ref": "171.7",
+   "text": "the beasts, who should now doubt"
+  },
+  {
+   "ref": "171.8",
+   "text": "that they are all holy who with the"
+  },
+  {
+   "ref": "171.9",
+   "text": "blood of almighty God are"
+  },
+  {
+   "ref": "171.10",
+   "text": "sprinkled? To whom be honour. At Easter."
+  },
+  {
+   "ref": "171.11",
+   "text": "If you have risen with Christ, the things that are above"
+  },
+  {
+   "ref": "171.12",
+   "text": "seek, where Christ is, sitting at the right hand of God."
+  },
+  {
+   "ref": "171.13",
+   "text": "Now we should increase in ourselves spiritual"
+  },
+  {
+   "ref": "171.14",
+   "text": "delight. Beasts and birds, wood and field,"
+  },
+  {
+   "ref": "171.15",
+   "text": "and all creation are now in the best"
+  },
+  {
+   "ref": "171.16",
+   "text": "state, and well arrayed for joy by"
+  },
+  {
+   "ref": "171.17",
+   "text": "our Lord's resurrection. If we wish"
+  },
+  {
+   "ref": "171.18",
+   "text": "now to profit by his resurrection, let us free"
+  },
+  {
+   "ref": "171.19",
+   "text": "our souls from earthly things, and"
+  },
+  {
+   "ref": "172.1",
+   "text": "seek out the things that lead us"
+  },
+  {
+   "ref": "172.2",
+   "text": "to the kingdom of heaven, where our Lord sits"
+  },
+  {
+   "ref": "172.3",
+   "text": "at the right hand of his Father, equal to him in dignity"
+  },
+  {
+   "ref": "172.4",
+   "text": "and equal in power. There we may well"
+  },
+  {
+   "ref": "172.5",
+   "text": "come if we will. We have help"
+  },
+  {
+   "ref": "172.6",
+   "text": "in his mercy, and in his faithful"
+  },
+  {
+   "ref": "172.7",
+   "text": "mother, and in all his saints,"
+  },
+  {
+   "ref": "172.8",
+   "text": "and in three women who with their ointments"
+  },
+  {
+   "ref": "172.9",
+   "text": "came to the holy sepulchre"
+  },
+  {
+   "ref": "172.10",
+   "text": "and were well received. Very early"
+  },
+  {
+   "ref": "172.11",
+   "text": "on the holy day of Easter they"
+  },
+  {
+   "ref": "172.12",
+   "text": "agreed that they would go to our Lord's"
+  },
+  {
+   "ref": "172.13",
+   "text": "sepulchre, and they carried with them the very precious"
+  },
+  {
+   "ref": "172.14",
+   "text": "ointments and incense. Now hear how it"
+  },
+  {
+   "ref": "172.15",
+   "text": "went with them. When the wicked Jews had committed"
+  },
+  {
+   "ref": "172.16",
+   "text": "the outrage upon our Lord, they went"
+  },
+  {
+   "ref": "172.17",
+   "text": "to their king Pilate and said:"
+  },
+  {
+   "ref": "172.18",
+   "text": "Lord, we have bethought ourselves that the"
+  },
+  {
+   "ref": "172.19",
+   "text": "deceiver whom we have put to death there"
+  },
+  {
+   "ref": "173.1",
+   "text": "said he would rise on the"
+  },
+  {
+   "ref": "173.2",
+   "text": "third day. Now command, lord"
+  },
+  {
+   "ref": "173.3",
+   "text": "king, that his grave be well guarded,"
+  },
+  {
+   "ref": "173.4",
+   "text": "so that nothing goes wrong for us in it. The king"
+  },
+  {
+   "ref": "173.5",
+   "text": "answered them then and said: You have a guard;"
+  },
+  {
+   "ref": "173.6",
+   "text": "go, guard [it] as you know [how]. You have"
+  },
+  {
+   "ref": "173.7",
+   "text": "good opportunity for it, so that you can guard well."
+  },
+  {
+   "ref": "173.8",
+   "text": "Go, arrange your affair yourselves as"
+  },
+  {
+   "ref": "173.9",
+   "text": "is best for you. At once the accursed"
+  },
+  {
+   "ref": "173.10",
+   "text": "Jews went and ordered to keep good watch"
+  },
+  {
+   "ref": "173.11",
+   "text": "their knights and their servants. They made"
+  },
+  {
+   "ref": "173.12",
+   "text": "their fires and made a great noise around"
+  },
+  {
+   "ref": "173.13",
+   "text": "the holy sepulchre. When the time came that"
+  },
+  {
+   "ref": "173.14",
+   "text": "our Lord should rise, the watchmen"
+  },
+  {
+   "ref": "173.15",
+   "text": "all fell into a swoon and saw his"
+  },
+  {
+   "ref": "173.16",
+   "text": "majesty, which they with their malice could not"
+  },
+  {
+   "ref": "173.17",
+   "text": "avert. In the same garden"
+  },
+  {
+   "ref": "173.18",
+   "text": "in which the most holy sepulchre was made"
+  },
+  {
+   "ref": "173.19",
+   "text": "(the garden was walled high around),"
+  },
+  {
+   "ref": "174.1",
+   "text": "before the little door through which they had"
+  },
+  {
+   "ref": "174.2",
+   "text": "gone in, a great stone had been thrown,"
+  },
+  {
+   "ref": "174.3",
+   "text": "so great that they were without fear"
+  },
+  {
+   "ref": "174.4",
+   "text": "that anyone could come in after him."
+  },
+  {
+   "ref": "174.5",
+   "text": "When the three women saw the"
+  },
+  {
+   "ref": "174.6",
+   "text": "enormous stone, their sorrow became"
+  },
+  {
+   "ref": "174.7",
+   "text": "great, and they said to one another: Who will roll"
+  },
+  {
+   "ref": "174.8",
+   "text": "away the stone for us from the door of the tomb?"
+  },
+  {
+   "ref": "174.9",
+   "text": "Who will throw this stone away for us from the"
+  },
+  {
+   "ref": "174.10",
+   "text": "little door? We cannot accomplish [it]"
+  },
+  {
+   "ref": "174.11",
+   "text": "as we had intended. When they had for a"
+  },
+  {
+   "ref": "174.12",
+   "text": "while looked about, that same"
+  },
+  {
+   "ref": "174.13",
+   "text": "stone had been thrown aside, and they saw"
+  },
+  {
+   "ref": "174.14",
+   "text": "an angel from heaven sitting on it, and"
+  },
+  {
+   "ref": "174.15",
+   "text": "he said: Do not be afraid. You women,"
+  },
+  {
+   "ref": "174.16",
+   "text": "you need not fear. You are fellow members of the household"
+  },
+  {
+   "ref": "174.17",
+   "text": "of all the heavenly host."
+  },
+  {
+   "ref": "174.18",
+   "text": "You have a sure share with all God's"
+  },
+  {
+   "ref": "174.19",
+   "text": "saints. All who esteem earthly things,"
+  },
+  {
+   "ref": "175.1",
+   "text": "they may well be anxious. You shall with joy"
+  },
+  {
+   "ref": "175.2",
+   "text": "see today your neighbours, the angels."
+  },
+  {
+   "ref": "175.3",
+   "text": "When they went in, our"
+  },
+  {
+   "ref": "175.4",
+   "text": "Lord had risen, and one angel sat at the"
+  },
+  {
+   "ref": "175.5",
+   "text": "head, the other at the feet. They were"
+  },
+  {
+   "ref": "175.6",
+   "text": "bright and beautiful, and white as snow. That"
+  },
+  {
+   "ref": "175.7",
+   "text": "signifies the joyful feast"
+  },
+  {
+   "ref": "175.8",
+   "text": "which we now celebrate. The ointment and the incense"
+  },
+  {
+   "ref": "175.9",
+   "text": "that the women carried in their hands"
+  },
+  {
+   "ref": "175.10",
+   "text": "signify the many virtues with which the"
+  },
+  {
+   "ref": "175.11",
+   "text": "soul is to be cleansed. Those who have good ways"
+  },
+  {
+   "ref": "175.12",
+   "text": "in this world will"
+  },
+  {
+   "ref": "175.13",
+   "text": "be equal to the pure women of whom"
+  },
+  {
+   "ref": "175.14",
+   "text": "we have now spoken. The angel"
+  },
+  {
+   "ref": "175.15",
+   "text": "told Saint Mary Magdalene that she should be messenger"
+  },
+  {
+   "ref": "175.16",
+   "text": "to Saint Peter, that he should not doubt"
+  },
+  {
+   "ref": "175.17",
+   "text": "because, from fear for his life, he had"
+  },
+  {
+   "ref": "175.18",
+   "text": "denied his Lord. When the message"
+  },
+  {
+   "ref": "175.19",
+   "text": "had been delivered and Saint Peter"
+  },
+  {
+   "ref": "176.1",
+   "text": "heard of our Lord's mercy, he came,"
+  },
+  {
+   "ref": "176.2",
+   "text": "he and Saint John the Evangelist, and they ran in a race"
+  },
+  {
+   "ref": "176.3",
+   "text": "to our Lord's sepulchre. Saint Peter came"
+  },
+  {
+   "ref": "176.4",
+   "text": "last; Saint John [came] first and stood still."
+  },
+  {
+   "ref": "176.5",
+   "text": "He who came last went into the tomb"
+  },
+  {
+   "ref": "176.6",
+   "text": "and found the cloths on which our Lord's"
+  },
+  {
+   "ref": "176.7",
+   "text": "sweat was. Then the [other] disciple too went"
+  },
+  {
+   "ref": "176.8",
+   "text": "into the tomb. That signifies that we"
+  },
+  {
+   "ref": "176.9",
+   "text": "first, with good works and"
+  },
+  {
+   "ref": "176.10",
+   "text": "with good faith, are to rise with"
+  },
+  {
+   "ref": "176.11",
+   "text": "the holy Christ, and that he is so"
+  },
+  {
+   "ref": "176.12",
+   "text": "merciful that at the last"
+  },
+  {
+   "ref": "176.13",
+   "text": "he will convert the Jews and will let them"
+  },
+  {
+   "ref": "176.14",
+   "text": "come to knowledge of him. May the merciful"
+  },
+  {
+   "ref": "176.15",
+   "text": "God deign to increase his flock with"
+  },
+  {
+   "ref": "176.16",
+   "text": "us sinners in these Easter"
+  },
+  {
+   "ref": "176.17",
+   "text": "days. Amen. [Feast of] Philip and James."
+  },
+  {
+   "ref": "176.18",
+   "text": "The just shall stand with great constancy"
+  },
+  {
+   "ref": "176.19",
+   "text": "against those who have afflicted them and who have taken away their labours."
+  },
+  {
+   "ref": "177.1",
+   "text": "We have often heard from"
+  },
+  {
+   "ref": "177.2",
+   "text": "holy Scripture how many torments"
+  },
+  {
+   "ref": "177.3",
+   "text": "our forebears had to suffer in this"
+  },
+  {
+   "ref": "177.4",
+   "text": "world who wished to be found in the right,"
+  },
+  {
+   "ref": "177.5",
+   "text": "as these dear lords have"
+  },
+  {
+   "ref": "177.6",
+   "text": "done whose festival we keep today. They suffered"
+  },
+  {
+   "ref": "177.7",
+   "text": "great anguish and distress for our"
+  },
+  {
+   "ref": "177.8",
+   "text": "Lord's favour, and very many others"
+  },
+  {
+   "ref": "177.9",
+   "text": "who with the fire of the Holy Spirit"
+  },
+  {
+   "ref": "177.10",
+   "text": "were kindled."
+  },
+  {
+   "ref": "285.10",
+   "text": "In it there was a queen"
+  },
+  {
+   "ref": "285.11",
+   "text": "who was called Lupa; that"
+  },
+  {
+   "ref": "285.12",
+   "text": "means a she-wolf. She was a very"
+  },
+  {
+   "ref": "285.13",
+   "text": "wicked woman and fierce as a"
+  },
+  {
+   "ref": "285.14",
+   "text": "she-wolf. She had often before opposed"
+  },
+  {
+   "ref": "285.15",
+   "text": "the sweet teaching of Saint James and drove"
+  },
+  {
+   "ref": "285.16",
+   "text": "him out of her land. When he came [there] dead, she"
+  },
+  {
+   "ref": "285.17",
+   "text": "had set upon it more than"
+  },
+  {
+   "ref": "285.18",
+   "text": "sixty oxen; they could not, all of them,"
+  },
+  {
+   "ref": "285.19",
+   "text": "move him. Then that same"
+  },
+  {
+   "ref": "286.1",
+   "text": "lady perceived well that the miracle came"
+  },
+  {
+   "ref": "286.2",
+   "text": "from divine power, and she was"
+  },
+  {
+   "ref": "286.3",
+   "text": "converted. She who had been like a wolf"
+  },
+  {
+   "ref": "286.4",
+   "text": "became gentle as a lamb. And Saint James has"
+  },
+  {
+   "ref": "286.5",
+   "text": "since won great honour there."
+  },
+  {
+   "ref": "286.6",
+   "text": "When he was formerly alive, there came"
+  },
+  {
+   "ref": "286.7",
+   "text": "into the land a sorcerer named Hermogenes,"
+  },
+  {
+   "ref": "286.8",
+   "text": "and he had a disciple named"
+  },
+  {
+   "ref": "286.9",
+   "text": "Philetus. His master sent him to the"
+  },
+  {
+   "ref": "286.10",
+   "text": "good Saint James, and bade him"
+  },
+  {
+   "ref": "286.11",
+   "text": "argue that Saint Mary's son was not"
+  },
+  {
+   "ref": "286.12",
+   "text": "the true Son of God. Him overcame,"
+  },
+  {
+   "ref": "286.13",
+   "text": "as was right, the beloved of our"
+  },
+  {
+   "ref": "286.14",
+   "text": "Lord, Saint James, with proven"
+  },
+  {
+   "ref": "286.15",
+   "text": "evidence, with the testimony of the holy"
+  },
+  {
+   "ref": "286.16",
+   "text": "angels. And whatever the sorcerer"
+  },
+  {
+   "ref": "286.17",
+   "text": "ever did with the devil's craft,"
+  },
+  {
+   "ref": "286.18",
+   "text": "Saint James undid with God's power"
+  },
+  {
+   "ref": "286.19",
+   "text": "so far and so well, against"
+  },
+  {
+   "ref": "287.1",
+   "text": "master and disciple; and he burned all"
+  },
+  {
+   "ref": "287.2",
+   "text": "the deceptions of the devil's phantoms"
+  },
+  {
+   "ref": "287.3",
+   "text": "that were found with them, and won"
+  },
+  {
+   "ref": "287.4",
+   "text": "God's favour for them both. For he is"
+  },
+  {
+   "ref": "287.5",
+   "text": "a helper in need of all holy"
+  },
+  {
+   "ref": "287.6",
+   "text": "Christendom. Therefore we should today very"
+  },
+  {
+   "ref": "287.7",
+   "text": "firmly trust in our Lord God"
+  },
+  {
+   "ref": "287.8",
+   "text": "that he will let us, in all our"
+  },
+  {
+   "ref": "287.9",
+   "text": "affairs, well and in fatherly fashion"
+  },
+  {
+   "ref": "287.10",
+   "text": "profit by his beloved, that he may convert us,"
+  },
+  {
+   "ref": "287.11",
+   "text": "and set us upon the foundation"
+  },
+  {
+   "ref": "287.12",
+   "text": "of his mercy, so that we may drive the devil"
+  },
+  {
+   "ref": "287.13",
+   "text": "away from us and all his enticements."
+  },
+  {
+   "ref": "287.14",
+   "text": "Amen. On Saint Laurence."
+  },
+  {
+   "ref": "287.15",
+   "text": "\"With fire you have tested me, and no iniquity was found"
+  },
+  {
+   "ref": "287.16",
+   "text": "in me.\" The daily sins,"
+  },
+  {
+   "ref": "287.17",
+   "text": "the manifold misdeeds that"
+  },
+  {
+   "ref": "287.18",
+   "text": "we commit at all times, these we must"
+  },
+  {
+   "ref": "287.19",
+   "text": "quench and wipe out with"
+  },
+  {
+   "ref": "288.1",
+   "text": "the help of the saints whose festivals we"
+  },
+  {
+   "ref": "288.2",
+   "text": "keep in the year, as we today are invited"
+  },
+  {
+   "ref": "288.3",
+   "text": "to the joy that the whole heavenly host"
+  },
+  {
+   "ref": "288.4",
+   "text": "has, and Saint Laurence's soul, which by fire"
+  },
+  {
+   "ref": "288.5",
+   "text": "was so well purified that no"
+  },
+  {
+   "ref": "288.6",
+   "text": "stain nor blemish was found on it"
+  },
+  {
+   "ref": "288.7",
+   "text": "nor any thing with which other souls"
+  },
+  {
+   "ref": "288.8",
+   "text": "of sinners are washed."
+  },
+  {
+   "ref": "288.9",
+   "text": "He was a young nobleman at Rome"
+  },
+  {
+   "ref": "288.10",
+   "text": "and was the disciple of a pope who"
+  },
+  {
+   "ref": "288.11",
+   "text": "is called Saint Sixtus, a servant of God"
+  },
+  {
+   "ref": "288.12",
+   "text": "faithful and true in all his"
+  },
+  {
+   "ref": "288.13",
+   "text": "duty. He brought up this young man whose"
+  },
+  {
+   "ref": "288.14",
+   "text": "festival we keep today, and in whom we are to have comfort and"
+  },
+  {
+   "ref": "288.15",
+   "text": "joy. In his"
+  },
+  {
+   "ref": "288.16",
+   "text": "master Saint Laurence saw nothing blameworthy;"
+  },
+  {
+   "ref": "288.17",
+   "text": "all his holiness"
+  },
+  {
+   "ref": "288.18",
+   "text": "he followed. He was ordained to"
+  },
+  {
+   "ref": "288.19",
+   "text": "the Gospel. This same pope was"
+  },
+  {
+   "ref": "289.1",
+   "text": "taken captive by a heathen"
+  },
+  {
+   "ref": "289.2",
+   "text": "emperor at Rome who was called Decius,"
+  },
+  {
+   "ref": "289.3",
+   "text": "and he put him under his ban, and all those"
+  },
+  {
+   "ref": "289.4",
+   "text": "who bore the Christian name, who"
+  },
+  {
+   "ref": "289.5",
+   "text": "were denounced to him. When they led Saint Sixtus"
+  },
+  {
+   "ref": "289.6",
+   "text": "to martyrdom and the"
+  },
+  {
+   "ref": "289.7",
+   "text": "emperor commanded that he be beheaded,"
+  },
+  {
+   "ref": "289.8",
+   "text": "then came the dear disciple who today is"
+  },
+  {
+   "ref": "289.9",
+   "text": "to help us, the good Saint Laurence. He"
+  },
+  {
+   "ref": "289.10",
+   "text": "said to his master: \"Father, lord,"
+  },
+  {
+   "ref": "289.11",
+   "text": "where are you hurrying to so? How can you leave behind"
+  },
+  {
+   "ref": "289.12",
+   "text": "your disciple? Will you go to"
+  },
+  {
+   "ref": "289.13",
+   "text": "grace and leave me in exile,"
+  },
+  {
+   "ref": "289.14",
+   "text": "so that I am not"
+  },
+  {
+   "ref": "289.15",
+   "text": "martyred with you? What are you doing, dear lord?"
+  },
+  {
+   "ref": "289.16",
+   "text": "Does anything in me displease you, that I"
+  },
+  {
+   "ref": "289.17",
+   "text": "should be unworthy of the heavenly crown?"
+  },
+  {
+   "ref": "289.18",
+   "text": "You thought me worthy at the holy altar;"
+  },
+  {
+   "ref": "289.19",
+   "text": "why do you now forsake me in this"
+  },
+  {
+   "ref": "290.1",
+   "text": "fearful life?\" Then the holy pope"
+  },
+  {
+   "ref": "290.2",
+   "text": "answered him thus: \"Dear child, I do not"
+  },
+  {
+   "ref": "290.3",
+   "text": "leave you. You will not be separated"
+  },
+  {
+   "ref": "290.4",
+   "text": "from heavenly comfort. After three"
+  },
+  {
+   "ref": "290.5",
+   "text": "days you will follow me, with the victory"
+  },
+  {
+   "ref": "290.6",
+   "text": "of great martyrdom. More anguish must you"
+  },
+  {
+   "ref": "290.7",
+   "text": "suffer than I; your reward too will be"
+  },
+  {
+   "ref": "290.8",
+   "text": "eternal before God.\" The sweet exchange"
+  },
+  {
+   "ref": "290.9",
+   "text": "between the two of them was as we have"
+  },
+  {
+   "ref": "290.10",
+   "text": "told. Where now are such good"
+  },
+  {
+   "ref": "290.11",
+   "text": "people? We are not like them; therefore"
+  },
+  {
+   "ref": "290.12",
+   "text": "our reward is small. If we saw"
+  },
+  {
+   "ref": "290.13",
+   "text": "our fellow Christian being led to"
+  },
+  {
+   "ref": "290.14",
+   "text": "martyrdom, we would flee and hide"
+  },
+  {
+   "ref": "290.15",
+   "text": "wherever we could, and suffer"
+  },
+  {
+   "ref": "290.16",
+   "text": "no martyrdom. Saint Laurence went without"
+  },
+  {
+   "ref": "290.17",
+   "text": "fear to the fire in which he was"
+  },
+  {
+   "ref": "290.18",
+   "text": "roasted. His master had entrusted to him his"
+  },
+  {
+   "ref": "290.19",
+   "text": "treasury, so that he should"
+  },
+  {
+   "ref": "291.1",
+   "text": "give it to widows and orphans for God's sake."
+  },
+  {
+   "ref": "291.2",
+   "text": "When the faithless heathen heard this,"
+  },
+  {
+   "ref": "291.3",
+   "text": "he had Saint Laurence seized,"
+  },
+  {
+   "ref": "291.4",
+   "text": "and the emperor commanded him on pain of his"
+  },
+  {
+   "ref": "291.5",
+   "text": "life to give him his master's"
+  },
+  {
+   "ref": "291.6",
+   "text": "treasure, near and far. Then"
+  },
+  {
+   "ref": "291.7",
+   "text": "God's beloved asked for a respite of three days;"
+  },
+  {
+   "ref": "291.8",
+   "text": "he would then show him where the"
+  },
+  {
+   "ref": "291.9",
+   "text": "treasure was. The respite was"
+  },
+  {
+   "ref": "291.10",
+   "text": "granted him. At once he went"
+  },
+  {
+   "ref": "291.11",
+   "text": "everywhere he knew Christians to be"
+  },
+  {
+   "ref": "291.12",
+   "text": "who were hidden, on the mountain,"
+  },
+  {
+   "ref": "291.13",
+   "text": "in the valley, in the forest, for fear of the"
+  },
+  {
+   "ref": "291.14",
+   "text": "heathens, and washed their feet"
+  },
+  {
+   "ref": "291.15",
+   "text": "and gave them clothing and pennies,"
+  },
+  {
+   "ref": "291.16",
+   "text": "according as each of them had need,"
+  },
+  {
+   "ref": "291.17",
+   "text": "and commended himself to their prayers"
+  },
+  {
+   "ref": "291.18",
+   "text": "and to their grace. After that he had"
+  },
+  {
+   "ref": "291.19",
+   "text": "widows and orphans gathered,"
+  },
+  {
+   "ref": "292.1",
+   "text": "the crippled and the blind who wanted alms,"
+  },
+  {
+   "ref": "292.2",
+   "text": "and gave to them with a generous hand"
+  },
+  {
+   "ref": "292.3",
+   "text": "for the sake of his master's soul and for"
+  },
+  {
+   "ref": "292.4",
+   "text": "the love of God. When it had all been given out"
+  },
+  {
+   "ref": "292.5",
+   "text": "and shared among widows, after"
+  },
+  {
+   "ref": "292.6",
+   "text": "the three days, as his master had said,"
+  },
+  {
+   "ref": "292.7",
+   "text": "then Saint Laurence went"
+  },
+  {
+   "ref": "292.8",
+   "text": "to stand before the emperor with strong"
+  },
+  {
+   "ref": "292.9",
+   "text": "courage. The treasure was demanded of him,"
+  },
+  {
+   "ref": "292.10",
+   "text": "and he said to the emperor:"
+  },
+  {
+   "ref": "292.11",
+   "text": "\"The wealth that you demand, I will"
+  },
+  {
+   "ref": "292.12",
+   "text": "show you. It has been shared among widows."
+  },
+  {
+   "ref": "292.13",
+   "text": "I have given it out into the hands of poor"
+  },
+  {
+   "ref": "292.14",
+   "text": "people, into the bosoms of widows"
+  },
+  {
+   "ref": "292.15",
+   "text": "and orphans, so that the pure treasure, which"
+  },
+  {
+   "ref": "292.16",
+   "text": "was well gained, might be brought into the heavenly"
+  },
+  {
+   "ref": "292.17",
+   "text": "chamber and kept."
+  },
+  {
+   "ref": "292.18",
+   "text": "If you want to get it back, you must"
+  },
+  {
+   "ref": "292.19",
+   "text": "hurry before the poor relieve their need"
+  },
+  {
+   "ref": "293.1",
+   "text": "with it.\" These words were displeasing"
+  },
+  {
+   "ref": "293.2",
+   "text": "to the emperor, and he had him thrown into"
+  },
+  {
+   "ref": "293.3",
+   "text": "prison. In it was a blind"
+  },
+  {
+   "ref": "293.4",
+   "text": "man who was called Lucillus. Him"
+  },
+  {
+   "ref": "293.5",
+   "text": "Saint Laurence converted, and baptised him, and obtained"
+  },
+  {
+   "ref": "293.6",
+   "text": "for him from God that he became seeing,"
+  },
+  {
+   "ref": "293.7",
+   "text": "fully and well. At night, when the"
+  },
+  {
+   "ref": "293.8",
+   "text": "people dispersed, the king"
+  },
+  {
+   "ref": "293.9",
+   "text": "resolved that a gridiron be made"
+  },
+  {
+   "ref": "293.10",
+   "text": "of iron rings, and onto it was"
+  },
+  {
+   "ref": "293.11",
+   "text": "thrown the holy body of Saint"
+  },
+  {
+   "ref": "293.12",
+   "text": "Laurence, and it was tormented with fire"
+  },
+  {
+   "ref": "293.13",
+   "text": "and martyred; and yet there was on him"
+  },
+  {
+   "ref": "293.14",
+   "text": "no stain nor sinful thing."
+  },
+  {
+   "ref": "293.15",
+   "text": "The emperor Decius came there when"
+  },
+  {
+   "ref": "293.16",
+   "text": "his torment was very great, and"
+  },
+  {
+   "ref": "293.17",
+   "text": "spoke with him, and wanted to have turned him"
+  },
+  {
+   "ref": "293.18",
+   "text": "from his faith. With"
+  },
+  {
+   "ref": "293.19",
+   "text": "shameful words Laurence told him"
+  },
+  {
+   "ref": "294.1",
+   "text": "to be gone; and he gave up his most pure soul"
+  },
+  {
+   "ref": "294.2",
+   "text": "to holy Christ. Now we call upon"
+  },
+  {
+   "ref": "294.3",
+   "text": "him today that we may be spared the eternal fire"
+  },
+  {
+   "ref": "294.4",
+   "text": "and all distress of body"
+  },
+  {
+   "ref": "294.5",
+   "text": "and soul. Amen. On All Saints."
+  },
+  {
+   "ref": "294.6",
+   "text": "Fear the Lord, all you his saints, for nothing"
+  },
+  {
+   "ref": "294.7",
+   "text": "is lacking to those who fear him. Behold, the eyes of the Lord are upon the righteous, etc."
+  },
+  {
+   "ref": "294.8",
+   "text": "Today is a commemoration of all God's"
+  },
+  {
+   "ref": "294.9",
+   "text": "saints, a remembrance of the whole heavenly"
+  },
+  {
+   "ref": "294.10",
+   "text": "host. On them rests our salvation,"
+  },
+  {
+   "ref": "294.11",
+   "text": "our deliverance, our ordering, our"
+  },
+  {
+   "ref": "294.12",
+   "text": "confidence, our comfort, and all our"
+  },
+  {
+   "ref": "294.13",
+   "text": "honour in body and soul. God has"
+  },
+  {
+   "ref": "294.14",
+   "text": "gathered them into his feast, before"
+  },
+  {
+   "ref": "294.15",
+   "text": "his face, for his own delight"
+  },
+  {
+   "ref": "294.16",
+   "text": "and for our help, so that when we go astray"
+  },
+  {
+   "ref": "294.17",
+   "text": "and with our sins"
+  },
+  {
+   "ref": "294.18",
+   "text": "rouse his anger, they may atone for our"
+  },
+  {
+   "ref": "294.19",
+   "text": "wrongdoing and avert from him the deserved"
+  },
+  {
+   "ref": "295.1",
+   "text": "vengeance which we earn daily."
+  },
+  {
+   "ref": "295.2",
+   "text": "Now we should beg and implore their"
+  },
+  {
+   "ref": "295.3",
+   "text": "great holiness, the company of countless"
+  },
+  {
+   "ref": "295.4",
+   "text": "lords who are before God, the"
+  },
+  {
+   "ref": "295.5",
+   "text": "household members of heavenly joy, that"
+  },
+  {
+   "ref": "295.6",
+   "text": "they do not fail us, that they bring us"
+  },
+  {
+   "ref": "295.7",
+   "text": "to our inheritance, which God has"
+  },
+  {
+   "ref": "295.8",
+   "text": "opened to us with his five wounds."
+  },
+  {
+   "ref": "295.9",
+   "text": "Scripture says: Timete dominum."
+  },
+  {
+   "ref": "295.10",
+   "text": "All who are holy today or wish to"
+  },
+  {
+   "ref": "295.11",
+   "text": "become holy, they fear our"
+  },
+  {
+   "ref": "295.12",
+   "text": "Lord and acknowledge his majesty,"
+  },
+  {
+   "ref": "295.13",
+   "text": "since they ought to do so."
+  },
+  {
+   "ref": "295.14",
+   "text": "What is promised them for it,"
+  },
+  {
+   "ref": "295.15",
+   "text": "we may gladly hear: Quoniam"
+  },
+  {
+   "ref": "295.16",
+   "text": "nichil deest timentibus eum. For nothing is lacking to all"
+  },
+  {
+   "ref": "295.17",
+   "text": "who love God, fear him,"
+  },
+  {
+   "ref": "295.18",
+   "text": "cherish him and keep him before their eyes;"
+  },
+  {
+   "ref": "295.19",
+   "text": "all his friends can lack nothing"
+  },
+  {
+   "ref": "296.1",
+   "text": "in body and in soul, in this"
+  },
+  {
+   "ref": "296.2",
+   "text": "world and in eternal life. The"
+  },
+  {
+   "ref": "296.3",
+   "text": "eyes of holy Christ are at all"
+  },
+  {
+   "ref": "296.4",
+   "text": "times open to his subjects, and his"
+  },
+  {
+   "ref": "296.5",
+   "text": "ears are turned to their prayer, so that he"
+  },
+  {
+   "ref": "296.6",
+   "text": "will hear them in fatherly fashion in whatever they ask"
+  },
+  {
+   "ref": "296.7",
+   "text": "for themselves and for all who"
+  },
+  {
+   "ref": "296.8",
+   "text": "trust in him. Throughout the year there come to us"
+  },
+  {
+   "ref": "296.9",
+   "text": "many feasts which we keep carelessly;"
+  },
+  {
+   "ref": "296.10",
+   "text": "that we should make amends for today"
+  },
+  {
+   "ref": "296.11",
+   "text": "at the festival of all God's saints, which"
+  },
+  {
+   "ref": "296.12",
+   "text": "is established for this, that they show in us"
+  },
+  {
+   "ref": "296.13",
+   "text": "how worthily God grants them"
+  },
+  {
+   "ref": "296.14",
+   "text": "in us his thousandfold"
+  },
+  {
+   "ref": "296.15",
+   "text": "mercy and true forgiveness. Now let us turn"
+  },
+  {
+   "ref": "296.16",
+   "text": "first of all to the son of Saint Mary,"
+  },
+  {
+   "ref": "296.17",
+   "text": "who is a holy one of all holy ones, a"
+  },
+  {
+   "ref": "296.18",
+   "text": "foundation of all believing souls, and"
+  },
+  {
+   "ref": "296.19",
+   "text": "pray him, the Saviour, that he let us profit"
+  },
+  {
+   "ref": "297.1",
+   "text": "by all his saints, and call upon"
+  },
+  {
+   "ref": "297.2",
+   "text": "the holy virgin who bore him"
+  },
+  {
+   "ref": "297.3",
+   "text": "for our comfort and that of all Christendom,"
+  },
+  {
+   "ref": "297.4",
+   "text": "that in her mercy she may today make a"
+  },
+  {
+   "ref": "297.5",
+   "text": "prostration at his feet, he who chose her out"
+  },
+  {
+   "ref": "297.6",
+   "text": "of all this world to be his mother,"
+  },
+  {
+   "ref": "297.7",
+   "text": "so that, undefiled, without stain, without"
+  },
+  {
+   "ref": "297.8",
+   "text": "sin, she might be a hall of the Holy"
+  },
+  {
+   "ref": "297.9",
+   "text": "Spirit, that for her sake he may consider"
+  },
+  {
+   "ref": "297.10",
+   "text": "in us all our need and our"
+  },
+  {
+   "ref": "297.11",
+   "text": "frailty and grant us time to atone for our"
+  },
+  {
+   "ref": "297.12",
+   "text": "wrongdoing. We should also address"
+  },
+  {
+   "ref": "297.13",
+   "text": "Saint Michael and all"
+  },
+  {
+   "ref": "297.14",
+   "text": "God's angels with pure prayer,"
+  },
+  {
+   "ref": "297.15",
+   "text": "that they may deign to be our champions"
+  },
+  {
+   "ref": "297.16",
+   "text": "against the loathsome devil and"
+  },
+  {
+   "ref": "297.17",
+   "text": "all his helpers, for never did any"
+  },
+  {
+   "ref": "297.18",
+   "text": "bondservant fear his born lord"
+  },
+  {
+   "ref": "297.19",
+   "text": "so greatly as the devil [fears] Saint"
+  },
+  {
+   "ref": "298.1",
+   "text": "Michael. Let us pray the holy patriarchs"
+  },
+  {
+   "ref": "298.2",
+   "text": "and all God's prophets that"
+  },
+  {
+   "ref": "298.3",
+   "text": "they do not forget us, there where today they"
+  },
+  {
+   "ref": "298.4",
+   "text": "dwell in the inner chamber of the divine"
+  },
+  {
+   "ref": "298.5",
+   "text": "mysteries: that is Jeremiah, Isaiah,"
+  },
+  {
+   "ref": "298.6",
+   "text": "Isaac, Jacob, Saint John the Baptist,"
+  },
+  {
+   "ref": "298.7",
+   "text": "and others of their companions. They were a"
+  },
+  {
+   "ref": "298.8",
+   "text": "beginning of our salvation, and have"
+  },
+  {
+   "ref": "298.9",
+   "text": "shown and taught us how we"
+  },
+  {
+   "ref": "298.10",
+   "text": "should love God, who all this world"
+  },
+  {
+   "ref": "298.11",
+   "text": "has created. The next order"
+  },
+  {
+   "ref": "298.12",
+   "text": "is the apostles, the intimate"
+  },
+  {
+   "ref": "298.13",
+   "text": "friends of the holy Christ."
+  },
+  {
+   "ref": "298.14",
+   "text": "They were at all times obedient to him."
+  },
+  {
+   "ref": "298.15",
+   "text": "They carried out his command; they saw his"
+  },
+  {
+   "ref": "298.16",
+   "text": "signs; they ate and drank before"
+  },
+  {
+   "ref": "298.17",
+   "text": "him; they wrote down his wonders, and"
+  },
+  {
+   "ref": "298.18",
+   "text": "suffered much anguish for the sake of his favour."
+  },
+  {
+   "ref": "298.19",
+   "text": "They are princes in heaven, powerful"
+  },
+  {
+   "ref": "299.1",
+   "text": "on earth. They do not neglect"
+  },
+  {
+   "ref": "299.2",
+   "text": "any sinner who believes in God"
+  },
+  {
+   "ref": "299.3",
+   "text": "and trusts in him. Now we should today"
+  },
+  {
+   "ref": "299.4",
+   "text": "weep at their feet, that they may guide us there"
+  },
+  {
+   "ref": "299.5",
+   "text": "where we shall never have sorrow,"
+  },
+  {
+   "ref": "299.6",
+   "text": "nor any grief, nor distress, nor"
+  },
+  {
+   "ref": "299.7",
+   "text": "hear anything but eternal joy."
+  },
+  {
+   "ref": "299.8",
+   "text": "Now let us further seek help and comfort"
+  },
+  {
+   "ref": "299.9",
+   "text": "from the noble martyrs, Saint Laurence,"
+  },
+  {
+   "ref": "299.10",
+   "text": "from Saint George and others of their companions."
+  },
+  {
+   "ref": "299.11",
+   "text": "They were perfect and had steadfast"
+  },
+  {
+   "ref": "299.12",
+   "text": "minds. They were rooted in faithfulness"
+  },
+  {
+   "ref": "299.13",
+   "text": "and in truth, in the love"
+  },
+  {
+   "ref": "299.14",
+   "text": "which God well recognised. They gave this"
+  },
+  {
+   "ref": "299.15",
+   "text": "life for the eternal one. Now their face"
+  },
+  {
+   "ref": "299.16",
+   "text": "in heaven is fairer and brighter"
+  },
+  {
+   "ref": "299.17",
+   "text": "than the bright sun in this world."
+  },
+  {
+   "ref": "299.18",
+   "text": "They can well show us mercy"
+  },
+  {
+   "ref": "299.19",
+   "text": "and bring forgiveness. For this we should"
+  },
+  {
+   "ref": "300.1",
+   "text": "call on them from our inmost heart. All"
+  },
+  {
+   "ref": "300.2",
+   "text": "pure virgins who are with Saint Mary,"
+  },
+  {
+   "ref": "300.3",
+   "text": "them we should call on today for our salvation:"
+  },
+  {
+   "ref": "300.4",
+   "text": "Saint Margaret, Saint Luciana, Saint Juliana,"
+  },
+  {
+   "ref": "300.5",
+   "text": "and all their companions; and beseech the"
+  },
+  {
+   "ref": "300.6",
+   "text": "holy confessors, Saint Martin, Nicholas,"
+  },
+  {
+   "ref": "300.7",
+   "text": "and other pure bishops, all"
+  },
+  {
+   "ref": "300.8",
+   "text": "good monks, hermits, recluses,"
+  },
+  {
+   "ref": "300.9",
+   "text": "who have departed hence with holy"
+  },
+  {
+   "ref": "300.10",
+   "text": "testimony and shine before God's eyes,"
+  },
+  {
+   "ref": "300.11",
+   "text": "that we may keep their feast well in ourselves,"
+  },
+  {
+   "ref": "300.12",
+   "text": "that we may come to know their help"
+  },
+  {
+   "ref": "300.13",
+   "text": "in body and in soul; that all the saints"
+  },
+  {
+   "ref": "300.14",
+   "text": "whom Saint John saw in heaven"
+  },
+  {
+   "ref": "300.15",
+   "text": "with living testimony may increase our"
+  },
+  {
+   "ref": "300.16",
+   "text": "salvation and diminish our sins"
+  },
+  {
+   "ref": "300.17",
+   "text": "before God. Amen. On the Apostles."
+  },
+  {
+   "ref": "300.18",
+   "text": "In place of your fathers sons are born to you;"
+  },
+  {
+   "ref": "300.19",
+   "text": "you shall make them princes over all the earth. We must"
+  },
+  {
+   "ref": "301.1",
+   "text": "undertake a lofty discourse, a wise account"
+  },
+  {
+   "ref": "301.2",
+   "text": "of the Last Day, when God comes"
+  },
+  {
+   "ref": "301.3",
+   "text": "in his majesty to judge all"
+  },
+  {
+   "ref": "301.4",
+   "text": "this world according to its works. Those who then"
+  },
+  {
+   "ref": "301.5",
+   "text": "are princes and shall pronounce judgements,"
+  },
+  {
+   "ref": "301.6",
+   "text": "we should honour them well here with"
+  },
+  {
+   "ref": "301.7",
+   "text": "pure service, that they may pronounce merciful"
+  },
+  {
+   "ref": "301.8",
+   "text": "judgements on us. Then our ears will be"
+  },
+  {
+   "ref": "301.9",
+   "text": "wide open to what they say, whether it be"
+  },
+  {
+   "ref": "301.10",
+   "text": "harsh or gentle. Now they too"
+  },
+  {
+   "ref": "301.11",
+   "text": "gladly hear how we love them, whether we"
+  },
+  {
+   "ref": "301.12",
+   "text": "love and honour them. If we are neglectful here,"
+  },
+  {
+   "ref": "301.13",
+   "text": "then they will say on the Last Day:"
+  },
+  {
+   "ref": "301.14",
+   "text": "\"What is your toil? What do you"
+  },
+  {
+   "ref": "301.15",
+   "text": "seek now? You come far too late."
+  },
+  {
+   "ref": "301.16",
+   "text": "You lived according to your will; our teaching"
+  },
+  {
+   "ref": "301.17",
+   "text": "meant nothing to you. You would not subdue"
+  },
+  {
+   "ref": "301.18",
+   "text": "the frailty of your body. You ate and"
+  },
+  {
+   "ref": "301.19",
+   "text": "drank beyond measure. When you did much wrong,"
+  },
+  {
+   "ref": "302.1",
+   "text": "that was your boast. Where now is all"
+  },
+  {
+   "ref": "302.2",
+   "text": "your greed? Where is your road now?\" Into the fire"
+  },
+  {
+   "ref": "302.3",
+   "text": "eternal: so the holy apostles speak"
+  },
+  {
+   "ref": "302.4",
+   "text": "to the sinners who depart unconverted"
+  },
+  {
+   "ref": "302.5",
+   "text": "from this world. Then speaks"
+  },
+  {
+   "ref": "302.6",
+   "text": "our Lord, who shows the five"
+  },
+  {
+   "ref": "302.7",
+   "text": "wounds: \"Go into the eternal fire that is prepared"
+  },
+  {
+   "ref": "302.8",
+   "text": "for the devil and his angels"
+  },
+  {
+   "ref": "302.9",
+   "text": "and all his followers. Your life"
+  },
+  {
+   "ref": "302.10",
+   "text": "was displeasing. Your unruliness took from"
+  },
+  {
+   "ref": "302.11",
+   "text": "you the fear of eternal death. You would"
+  },
+  {
+   "ref": "302.12",
+   "text": "not quench my thirst\" (and he lists"
+  },
+  {
+   "ref": "302.13",
+   "text": "seven works of mercy). \"Now go from"
+  },
+  {
+   "ref": "302.14",
+   "text": "my face; hell stands open to you.\""
+  },
+  {
+   "ref": "302.15",
+   "text": "Alas, what grief the poor soul then"
+  },
+  {
+   "ref": "302.16",
+   "text": "suffers! May the divine mercy avert that"
+  },
+  {
+   "ref": "302.17",
+   "text": "from us. The noble apostles,"
+  },
+  {
+   "ref": "302.18",
+   "text": "the mighty princes, whose festival"
+  },
+  {
+   "ref": "302.19",
+   "text": "we keep today: let us hear how of them"
+  },
+  {
+   "ref": "303.1",
+   "text": "it is written: In place of your fathers sons are born to you."
+  },
+  {
+   "ref": "303.2",
+   "text": "The son of Saint Mary had good cause to lament"
+  },
+  {
+   "ref": "303.3",
+   "text": "in his humanity our forefathers,"
+  },
+  {
+   "ref": "303.4",
+   "text": "who once lived under the old law,"
+  },
+  {
+   "ref": "303.5",
+   "text": "Abraham, Isaac, Jacob, the holy"
+  },
+  {
+   "ref": "303.6",
+   "text": "lords, because they were perfect"
+  },
+  {
+   "ref": "303.7",
+   "text": "and no falsehood is found in their mouth."
+  },
+  {
+   "ref": "303.8",
+   "text": "There were many before this who God's goodness"
+  },
+  {
+   "ref": "303.9",
+   "text": "well recognised and lived"
+  },
+  {
+   "ref": "303.10",
+   "text": "purely. So then the holy Christ came"
+  },
+  {
+   "ref": "303.11",
+   "text": "into this world. Do you think he will find faith"
+  },
+  {
+   "ref": "303.12",
+   "text": "on earth? Do you suppose that he then found"
+  },
+  {
+   "ref": "303.13",
+   "text": "faithfulness and truth on earth?"
+  },
+  {
+   "ref": "303.14",
+   "text": "Sadly there was none. And his own did not"
+  },
+  {
+   "ref": "303.15",
+   "text": "receive him. Those who were his own, his handiwork,"
+  },
+  {
+   "ref": "303.16",
+   "text": "his bridal dowry, they would"
+  },
+  {
+   "ref": "303.17",
+   "text": "not acknowledge him; they wanted to stone him,"
+  },
+  {
+   "ref": "303.18",
+   "text": "and became guilty of his death."
+  },
+  {
+   "ref": "303.19",
+   "text": "Then he might well lament his old"
+  },
+  {
+   "ref": "304.1",
+   "text": "friends, his patriarchs, his prophets, and"
+  },
+  {
+   "ref": "304.2",
+   "text": "others of their companions. Then the heavenly"
+  },
+  {
+   "ref": "304.3",
+   "text": "Father comforted him from the throne of his majesty"
+  },
+  {
+   "ref": "304.4",
+   "text": "and said: In place of your fathers sons are born to you."
+  },
+  {
+   "ref": "304.5",
+   "text": "Take good heart, dearest child. You"
+  },
+  {
+   "ref": "304.6",
+   "text": "were in the bosom of my Godhead;"
+  },
+  {
+   "ref": "304.7",
+   "text": "from there you came into the womb of the pure"
+  },
+  {
+   "ref": "304.8",
+   "text": "virgin, from there into the exile of worldly"
+  },
+  {
+   "ref": "304.9",
+   "text": "existence. There you suffered the passion"
+  },
+  {
+   "ref": "304.10",
+   "text": "for my sake and for the"
+  },
+  {
+   "ref": "304.11",
+   "text": "need of all sinners. Win for us, dear"
+  },
+  {
+   "ref": "304.12",
+   "text": "child, a new people, a faithful"
+  },
+  {
+   "ref": "304.13",
+   "text": "nation, such as those were whom you lament, Abraham"
+  },
+  {
+   "ref": "304.14",
+   "text": "and his companions. \"I have ordained"
+  },
+  {
+   "ref": "304.15",
+   "text": "that a good end shall come,\" says the mighty"
+  },
+  {
+   "ref": "304.16",
+   "text": "Father to his child, \"that a"
+  },
+  {
+   "ref": "304.17",
+   "text": "new generation comes to your help,"
+  },
+  {
+   "ref": "304.18",
+   "text": "which will well make up to you for the old forefathers."
+  },
+  {
+   "ref": "304.19",
+   "text": "The fathers were holy; these"
+  },
+  {
+   "ref": "305.1",
+   "text": "much holier. I make them so fair"
+  },
+  {
+   "ref": "305.2",
+   "text": "and so worthy that their honour will be great and"
+  },
+  {
+   "ref": "305.3",
+   "text": "wide; and I give you the power,"
+  },
+  {
+   "ref": "305.4",
+   "text": "holy Christ, that their power may never"
+  },
+  {
+   "ref": "305.5",
+   "text": "pass away. You shall make them princes over all the earth:"
+  },
+  {
+   "ref": "305.6",
+   "text": "command yourself and ordain that they be princes"
+  },
+  {
+   "ref": "305.7",
+   "text": "over all this world, over all who"
+  },
+  {
+   "ref": "305.8",
+   "text": "dwell in it.\" Now we should hear"
+  },
+  {
+   "ref": "305.9",
+   "text": "how lofty and how deep the foundation"
+  },
+  {
+   "ref": "305.10",
+   "text": "is of the divine testimony. He who"
+  },
+  {
+   "ref": "305.11",
+   "text": "is witness for them to such honour, and has given testimony,"
+  },
+  {
+   "ref": "305.12",
+   "text": "he knows all"
+  },
+  {
+   "ref": "305.13",
+   "text": "hearts; he knows well that they are worthy"
+  },
+  {
+   "ref": "305.14",
+   "text": "of such words, because of the great"
+  },
+  {
+   "ref": "305.15",
+   "text": "virtues which they practised in this"
+  },
+  {
+   "ref": "305.16",
+   "text": "world. They were chaste and pure,"
+  },
+  {
+   "ref": "305.17",
+   "text": "generous and patient; their thoughts were"
+  },
+  {
+   "ref": "305.18",
+   "text": "praiseworthy; their works were holy."
+  },
+  {
+   "ref": "305.19",
+   "text": "What they strove for, that they have found."
+  },
+  {
+   "ref": "306.1",
+   "text": "They saw with their eyes the many"
+  },
+  {
+   "ref": "306.2",
+   "text": "signs which God performed in this world."
+  },
+  {
+   "ref": "306.3",
+   "text": "Their faith was so firm that power was given"
+  },
+  {
+   "ref": "306.4",
+   "text": "them, so that they could"
+  },
+  {
+   "ref": "306.5",
+   "text": "heal the sick and performed manifest signs"
+  },
+  {
+   "ref": "306.6",
+   "text": "on sinners, and their word was not"
+  },
+  {
+   "ref": "306.7",
+   "text": "altered. Their prayer was fruitful;"
+  },
+  {
+   "ref": "306.8",
+   "text": "their faithfulness shone like gold;"
+  },
+  {
+   "ref": "306.9",
+   "text": "their love shone like the noble gem."
+  },
+  {
+   "ref": "306.10",
+   "text": "In place of your fathers, etc. Their fathers said that"
+  },
+  {
+   "ref": "306.11",
+   "text": "God would come into this world,"
+  },
+  {
+   "ref": "306.12",
+   "text": "and by his birth all believing"
+  },
+  {
+   "ref": "306.13",
+   "text": "souls would be set free. These blessed"
+  },
+  {
+   "ref": "306.14",
+   "text": "children have honoured all their posterity"
+  },
+  {
+   "ref": "306.15",
+   "text": "well, and did more and better"
+  },
+  {
+   "ref": "306.16",
+   "text": "than their old forefathers ever did."
+  },
+  {
+   "ref": "306.17",
+   "text": "They were without doubt, without wavering,"
+  },
+  {
+   "ref": "306.18",
+   "text": "and showed them their very dear Lord,"
+  },
+  {
+   "ref": "306.19",
+   "text": "who had once been promised to them, that he"
+  },
+  {
+   "ref": "307.1",
+   "text": "had come. And they went barefoot"
+  },
+  {
+   "ref": "307.2",
+   "text": "in humble clothing, and invited"
+  },
+  {
+   "ref": "307.3",
+   "text": "and urged all who were asleep"
+  },
+  {
+   "ref": "307.4",
+   "text": "in death and sat in darkness"
+  },
+  {
+   "ref": "307.5",
+   "text": "to turn, and to recognise the light"
+  },
+  {
+   "ref": "307.6",
+   "text": "that had sprung up"
+  },
+  {
+   "ref": "307.7",
+   "text": "from the virginal flower. Now"
+  },
+  {
+   "ref": "307.8",
+   "text": "let us honour today their feast, their day, and"
+  },
+  {
+   "ref": "307.9",
+   "text": "their festival in ourselves; commend to them"
+  },
+  {
+   "ref": "307.10",
+   "text": "body and soul into their grace, that they may"
+  },
+  {
+   "ref": "307.11",
+   "text": "deliver us to him whose messengers they are called,"
+  },
+  {
+   "ref": "307.12",
+   "text": "who has shared with them the"
+  },
+  {
+   "ref": "307.13",
+   "text": "heavenly bliss, that we may yet see them"
+  },
+  {
+   "ref": "307.14",
+   "text": "there where the holy Christ"
+  },
+  {
+   "ref": "307.15",
+   "text": "sits at the right hand of his Father. Amen."
+  },
+  {
+   "ref": "307.16",
+   "text": "On the Martyrs. Precious in the sight"
+  },
+  {
+   "ref": "307.17",
+   "text": "of the Lord is the death of his saints, which we sing"
+  },
+  {
+   "ref": "307.18",
+   "text": "throughout the year. That should be hidden in our"
+  },
+  {
+   "ref": "307.19",
+   "text": "mind, and we should keep it"
+  },
+  {
+   "ref": "308.1",
+   "text": "well. Among other prophets"
+  },
+  {
+   "ref": "308.2",
+   "text": "of divine teaching we find these words,"
+  },
+  {
+   "ref": "308.3",
+   "text": "which are finely fulfilled with true"
+  },
+  {
+   "ref": "308.4",
+   "text": "meaning. How does David, the wise"
+  },
+  {
+   "ref": "308.5",
+   "text": "king, say? Precious, etc. That means: the"
+  },
+  {
+   "ref": "308.6",
+   "text": "death of our Lord's saints is very"
+  },
+  {
+   "ref": "308.7",
+   "text": "noble and very precious in God's eyes."
+  },
+  {
+   "ref": "308.8",
+   "text": "Their death, of those who were martyred for God's sake,"
+  },
+  {
+   "ref": "308.9",
+   "text": "is rightly dear and pleasing to him,"
+  },
+  {
+   "ref": "308.10",
+   "text": "and very noble in his eyes, because"
+  },
+  {
+   "ref": "308.11",
+   "text": "very precious was and is the price that for"
+  },
+  {
+   "ref": "308.12",
+   "text": "them was given. That was the blood"
+  },
+  {
+   "ref": "308.13",
+   "text": "of divine mercy. All this world"
+  },
+  {
+   "ref": "308.14",
+   "text": "could not outweigh the purchase of his body,"
+  },
+  {
+   "ref": "308.15",
+   "text": "he who has created all this world."
+  },
+  {
+   "ref": "308.16",
+   "text": "For this reason he became flesh and"
+  },
+  {
+   "ref": "308.17",
+   "text": "bone, so that on the charter of his redemption"
+  },
+  {
+   "ref": "308.18",
+   "text": "blood might be written. Very"
+  },
+  {
+   "ref": "308.19",
+   "text": "dear to him was his own blood; much"
+  },
+  {
+   "ref": "309.1",
+   "text": "dearer all those whom he redeemed with it, that"
+  },
+  {
+   "ref": "309.2",
+   "text": "is, the poor sinners. How precious"
+  },
+  {
+   "ref": "309.3",
+   "text": "they might be reckoned, that God"
+  },
+  {
+   "ref": "309.4",
+   "text": "died for their sake! Now hear how Saint Paul"
+  },
+  {
+   "ref": "309.5",
+   "text": "speaks: While we were ungodly, Christ suffered"
+  },
+  {
+   "ref": "309.6",
+   "text": "for us. We recognise in this our"
+  },
+  {
+   "ref": "309.7",
+   "text": "Lord's deep love. When we were wicked"
+  },
+  {
+   "ref": "309.8",
+   "text": "and unbelieving and open sinners,"
+  },
+  {
+   "ref": "309.9",
+   "text": "then God suffered for our sake bloody"
+  },
+  {
+   "ref": "309.10",
+   "text": "sweat and the bitter martyrdom, and his precious"
+  },
+  {
+   "ref": "309.11",
+   "text": "purchase made us noble. For without his"
+  },
+  {
+   "ref": "309.12",
+   "text": "help we are dust and dung"
+  },
+  {
+   "ref": "309.13",
+   "text": "and a very slight ash. If we want"
+  },
+  {
+   "ref": "309.14",
+   "text": "to remain sinners long, then we are"
+  },
+  {
+   "ref": "309.15",
+   "text": "worth nothing. He who has bought us"
+  },
+  {
+   "ref": "309.16",
+   "text": "seeks amendment. It would grieve"
+  },
+  {
+   "ref": "309.17",
+   "text": "him if he should regret his purchase. He bought"
+  },
+  {
+   "ref": "309.18",
+   "text": "sinners and wants to gain from it"
+  },
+  {
+   "ref": "309.19",
+   "text": "holy people. Consider how displeasing"
+  },
+  {
+   "ref": "310.1",
+   "text": "we were before God's birth, when"
+  },
+  {
+   "ref": "310.2",
+   "text": "the kingdom of heaven was shut to us before,"
+  },
+  {
+   "ref": "310.3",
+   "text": "and how pure we have now become, if"
+  },
+  {
+   "ref": "310.4",
+   "text": "we ourselves will. Precious in the sight of the Lord is the death of his saints."
+  },
+  {
+   "ref": "310.5",
+   "text": "Those who now thank him well and for his"
+  },
+  {
+   "ref": "310.6",
+   "text": "love's sake suffer toil and hardship, they are"
+  },
+  {
+   "ref": "310.7",
+   "text": "as precious and as dear to him as the light"
+  },
+  {
+   "ref": "310.8",
+   "text": "in his own eyes. As this martyr"
+  },
+  {
+   "ref": "310.9",
+   "text": "has done, whose festival we today"
+  },
+  {
+   "ref": "310.10",
+   "text": "celebrate: he had nothing so dear as his"
+  },
+  {
+   "ref": "310.11",
+   "text": "own body; that he gave for the favour"
+  },
+  {
+   "ref": "310.12",
+   "text": "of our Lord. Precious in the sight of the Lord is the death of his saints."
+  },
+  {
+   "ref": "310.13",
+   "text": "David does not say how noble their property"
+  },
+  {
+   "ref": "310.14",
+   "text": "was, how precious their castles and fiefs"
+  },
+  {
+   "ref": "310.15",
+   "text": "were. He says their death, which they suffered in"
+  },
+  {
+   "ref": "310.16",
+   "text": "his love, is highly esteemed"
+  },
+  {
+   "ref": "310.17",
+   "text": "before God. The loss of all things is"
+  },
+  {
+   "ref": "310.18",
+   "text": "nothing compared with the change of"
+  },
+  {
+   "ref": "310.19",
+   "text": "the body. And yet our Lord says:"
+  },
+  {
+   "ref": "311.1",
+   "text": "Everyone who has left house or field"
+  },
+  {
+   "ref": "311.2",
+   "text": "for my name's sake shall receive a hundredfold. Our Lord"
+  },
+  {
+   "ref": "311.3",
+   "text": "says: whoever for his sake gives up and"
+  },
+  {
+   "ref": "311.4",
+   "text": "renounces, in his name, property"
+  },
+  {
+   "ref": "311.5",
+   "text": "and fief, friends and other"
+  },
+  {
+   "ref": "311.6",
+   "text": "possessions, to him he will give a hundredfold"
+  },
+  {
+   "ref": "311.7",
+   "text": "reward and very great honour. Precious"
+  },
+  {
+   "ref": "311.8",
+   "text": "in the sight of the Lord, and blessed are the dead who die in the Lord."
+  },
+  {
+   "ref": "311.9",
+   "text": "Since our Lord gives such good reward for"
+  },
+  {
+   "ref": "311.10",
+   "text": "earthly riches, now we may"
+  },
+  {
+   "ref": "311.11",
+   "text": "well know that this beloved of God"
+  },
+  {
+   "ref": "311.12",
+   "text": "has received great martyrdom, he who"
+  },
+  {
+   "ref": "311.13",
+   "text": "offered all his limbs, head, heart, feet"
+  },
+  {
+   "ref": "311.14",
+   "text": "and hands, with complete faithfulness,"
+  },
+  {
+   "ref": "311.15",
+   "text": "to our Lord. The death was so welcome"
+  },
+  {
+   "ref": "311.16",
+   "text": "to almighty God and"
+  },
+  {
+   "ref": "311.17",
+   "text": "became so known in the heavenly"
+  },
+  {
+   "ref": "311.18",
+   "text": "choirs before all God's saints, that"
+  },
+  {
+   "ref": "311.19",
+   "text": "his soul shall have joy for ever without end,"
+  },
+  {
+   "ref": "312.1",
+   "text": "and his departure is so precious and so"
+  },
+  {
+   "ref": "312.2",
+   "text": "highly praised that we may well"
+  },
+  {
+   "ref": "312.3",
+   "text": "benefit from him. That is the good Saint Nicholas,"
+  },
+  {
+   "ref": "312.4",
+   "text": "the faithful helper in need, a pillar"
+  },
+  {
+   "ref": "312.5",
+   "text": "of all sinners, a firm wall and a"
+  },
+  {
+   "ref": "312.6",
+   "text": "strong arch of Christian"
+  },
+  {
+   "ref": "312.7",
+   "text": "ordinance, the champion of all truth,"
+  },
+  {
+   "ref": "312.8",
+   "text": "a seal of pure love, a mirror"
+  },
+  {
+   "ref": "312.9",
+   "text": "of pure works, a comfort in sorrows"
+  },
+  {
+   "ref": "312.10",
+   "text": "to all those who with a pure heart"
+  },
+  {
+   "ref": "312.11",
+   "text": "know God. With his"
+  },
+  {
+   "ref": "312.12",
+   "text": "help we shall today wipe out our old sins"
+  },
+  {
+   "ref": "312.13",
+   "text": "and abandon all injustice, and thank"
+  },
+  {
+   "ref": "312.14",
+   "text": "him who has created us, that he"
+  },
+  {
+   "ref": "312.15",
+   "text": "for the sake of his enemies suffered the grim"
+  },
+  {
+   "ref": "312.16",
+   "text": "death. Now if we"
+  },
+  {
+   "ref": "312.17",
+   "text": "wish to be his friends, so that he may have mercy on us, let"
+  },
+  {
+   "ref": "312.18",
+   "text": "us not be loath to suffer hardship"
+  },
+  {
+   "ref": "312.19",
+   "text": "for his sake, for he"
+  },
+  {
+   "ref": "313.1",
+   "text": "has gone before with divine faithfulness,"
+  },
+  {
+   "ref": "313.2",
+   "text": "and he has shown us more mercies"
+  },
+  {
+   "ref": "313.3",
+   "text": "than any tongue can"
+  },
+  {
+   "ref": "313.4",
+   "text": "set forth. Now we must be so steadfast"
+  },
+  {
+   "ref": "313.5",
+   "text": "and so constant that all terror"
+  },
+  {
+   "ref": "313.6",
+   "text": "and all fear and care weigh"
+  },
+  {
+   "ref": "313.7",
+   "text": "little against his favour; the counsel and the"
+  },
+  {
+   "ref": "313.8",
+   "text": "urging of the hateful devil"
+  },
+  {
+   "ref": "313.9",
+   "text": "throw back. If our worldly friends want to"
+  },
+  {
+   "ref": "313.10",
+   "text": "turn us away from the obedience"
+  },
+  {
+   "ref": "313.11",
+   "text": "that we owe to God, at the cost of"
+  },
+  {
+   "ref": "313.12",
+   "text": "our souls, [we must] part from them, avoid"
+  },
+  {
+   "ref": "313.13",
+   "text": "their houses, let their food and their drink"
+  },
+  {
+   "ref": "313.14",
+   "text": "be strange to us. Let him be to you as a heathen"
+  },
+  {
+   "ref": "313.15",
+   "text": "and a publican: no higher shall they"
+  },
+  {
+   "ref": "313.16",
+   "text": "be in our hearts than the heathens"
+  },
+  {
+   "ref": "313.17",
+   "text": "who do not believe, and to God"
+  },
+  {
+   "ref": "313.18",
+   "text": "can render neither faith nor"
+  },
+  {
+   "ref": "313.19",
+   "text": "service. Saint Paul says:"
+  },
+  {
+   "ref": "314.1",
+   "text": "I am certain that no creature shall separate us"
+  },
+  {
+   "ref": "314.2",
+   "text": "from the love of Christ. He says: I am sure of"
+  },
+  {
+   "ref": "314.3",
+   "text": "myself, and I also want to believe of all"
+  },
+  {
+   "ref": "314.4",
+   "text": "Christians that no terror that is today"
+  },
+  {
+   "ref": "314.5",
+   "text": "or ever may be, or that anyone"
+  },
+  {
+   "ref": "314.6",
+   "text": "can devise, can separate us from the love of our"
+  },
+  {
+   "ref": "314.7",
+   "text": "Lord. That has"
+  },
+  {
+   "ref": "314.8",
+   "text": "well proved the noble martyr"
+  },
+  {
+   "ref": "314.9",
+   "text": "whose festival we celebrate today. Him we shall"
+  },
+  {
+   "ref": "314.10",
+   "text": "beseech and pray that he"
+  },
+  {
+   "ref": "314.11",
+   "text": "let us benefit from his martyrdom, and"
+  },
+  {
+   "ref": "314.12",
+   "text": "be our messenger to almighty God,"
+  },
+  {
+   "ref": "314.13",
+   "text": "that he after this life may grant us a share in eternal"
+  },
+  {
+   "ref": "314.14",
+   "text": "life. Amen. On Virgins."
+  },
+  {
+   "ref": "314.15",
+   "text": "Hear, daughter, and see, and incline your ear, for"
+  },
+  {
+   "ref": "314.16",
+   "text": "the king has desired your beauty. Today is the festival and"
+  },
+  {
+   "ref": "314.17",
+   "text": "feast of a holy lady, a"
+  },
+  {
+   "ref": "314.18",
+   "text": "very pure maiden, who is a beloved"
+  },
+  {
+   "ref": "314.19",
+   "text": "of almighty God, a seal"
+  },
+  {
+   "ref": "315.1",
+   "text": "of chastity, an admonition of truth,"
+  },
+  {
+   "ref": "315.2",
+   "text": "a letter and a charter of heavenly"
+  },
+  {
+   "ref": "315.3",
+   "text": "grace, who is bright as the"
+  },
+  {
+   "ref": "315.4",
+   "text": "sun, beautiful as the moon, shining"
+  },
+  {
+   "ref": "315.5",
+   "text": "as the stars, a light in darkness;"
+  },
+  {
+   "ref": "315.6",
+   "text": "the gate that against all sins, against"
+  },
+  {
+   "ref": "315.7",
+   "text": "all unchastity was locked: that is"
+  },
+  {
+   "ref": "315.8",
+   "text": "the noble maiden, my lady Saint Mary,"
+  },
+  {
+   "ref": "315.9",
+   "text": "whose festival we celebrate today, who is queen"
+  },
+  {
+   "ref": "315.10",
+   "text": "and powerful mistress of the house"
+  },
+  {
+   "ref": "315.11",
+   "text": "in many a house of Christian honour,"
+  },
+  {
+   "ref": "315.12",
+   "text": "in very many a church that is consecrated in her"
+  },
+  {
+   "ref": "315.13",
+   "text": "name, where many a sinner"
+  },
+  {
+   "ref": "315.14",
+   "text": "trusts her well, where many a tear"
+  },
+  {
+   "ref": "315.15",
+   "text": "is shed at her feet,"
+  },
+  {
+   "ref": "315.16",
+   "text": "and much is whispered to her in sweet"
+  },
+  {
+   "ref": "315.17",
+   "text": "stillness, as she is well worthy"
+  },
+  {
+   "ref": "315.18",
+   "text": "here in this world and in the heavenly"
+  },
+  {
+   "ref": "315.19",
+   "text": "Jerusalem, for no one through her"
+  },
+  {
+   "ref": "316.1",
+   "text": "fault is neglected. The poor she does not scorn"
+  },
+  {
+   "ref": "316.2",
+   "text": "today; to the rich she is"
+  },
+  {
+   "ref": "316.3",
+   "text": "ready, and helps them to amendment; the"
+  },
+  {
+   "ref": "316.4",
+   "text": "wrongdoers she helps to favour. She is"
+  },
+  {
+   "ref": "316.5",
+   "text": "a gracious protectress against the black"
+  },
+  {
+   "ref": "316.6",
+   "text": "host and the dreadful multitude"
+  },
+  {
+   "ref": "316.7",
+   "text": "of the gaping devil, and all his wickedness."
+  },
+  {
+   "ref": "316.8",
+   "text": "Now hear how beautifully it is written of her,"
+  },
+  {
+   "ref": "316.9",
+   "text": "what deep words are spoken."
+  },
+  {
+   "ref": "316.10",
+   "text": "Our Lord God, to whom all hearts"
+  },
+  {
+   "ref": "316.11",
+   "text": "and minds are open, and from whom nothing"
+  },
+  {
+   "ref": "316.12",
+   "text": "is hidden, speaks to his"
+  },
+  {
+   "ref": "316.13",
+   "text": "maiden, to this dear lady whose festival"
+  },
+  {
+   "ref": "316.14",
+   "text": "is today: Hear, daughter, and see. Dear"
+  },
+  {
+   "ref": "316.15",
+   "text": "daughter, says our Lord, hear my"
+  },
+  {
+   "ref": "316.16",
+   "text": "words, and incline your ear here to"
+  },
+  {
+   "ref": "316.17",
+   "text": "me, so that you may perceive the"
+  },
+  {
+   "ref": "316.18",
+   "text": "speech of my secrets, and also the"
+  },
+  {
+   "ref": "316.19",
+   "text": "strong love that I have for you,"
+  },
+  {
+   "ref": "317.1",
+   "text": "how far I set you apart from earthly"
+  },
+  {
+   "ref": "317.2",
+   "text": "existence, and what I"
+  },
+  {
+   "ref": "317.3",
+   "text": "promise you and also will perform. Hear, now"
+  },
+  {
+   "ref": "317.4",
+   "text": "our Lord says again to his bride:"
+  },
+  {
+   "ref": "317.5",
+   "text": "Hear him who has chosen you for himself,"
+  },
+  {
+   "ref": "317.6",
+   "text": "who knows you worthy of his"
+  },
+  {
+   "ref": "317.7",
+   "text": "grace [and] of his kingdom. Hear: leave all"
+  },
+  {
+   "ref": "317.8",
+   "text": "things aside, dear daughter."
+  },
+  {
+   "ref": "317.9",
+   "text": "If anyone wants to speak with you of"
+  },
+  {
+   "ref": "317.10",
+   "text": "evil things, of the falseness of this"
+  },
+  {
+   "ref": "317.11",
+   "text": "world, of human frailty,"
+  },
+  {
+   "ref": "317.12",
+   "text": "bid him go on his way; you shall"
+  },
+  {
+   "ref": "317.13",
+   "text": "not follow him; he wants to betray you"
+  },
+  {
+   "ref": "317.14",
+   "text": "and cut you without a weapon. Hear: listen"
+  },
+  {
+   "ref": "317.15",
+   "text": "to me alone. I am king"
+  },
+  {
+   "ref": "317.16",
+   "text": "of heaven and prince of the earth,"
+  },
+  {
+   "ref": "317.17",
+   "text": "of water and air, and a father"
+  },
+  {
+   "ref": "317.18",
+   "text": "of all justice. I am without arrogance."
+  },
+  {
+   "ref": "317.19",
+   "text": "I do not grant your body and your soul"
+  },
+  {
+   "ref": "318.1",
+   "text": "to anyone but me alone. You are my"
+  },
+  {
+   "ref": "318.2",
+   "text": "daughter and my bride, God himself says"
+  },
+  {
+   "ref": "318.3",
+   "text": "to the lady Saint N. Incline your"
+  },
+  {
+   "ref": "318.4",
+   "text": "ear to me, and hear what I tell you,"
+  },
+  {
+   "ref": "318.5",
+   "text": "for it will come to you in great abundance."
+  },
+  {
+   "ref": "318.6",
+   "text": "Hear: since I am powerful and gracious,"
+  },
+  {
+   "ref": "318.7",
+   "text": "now you may love my words"
+  },
+  {
+   "ref": "318.8",
+   "text": "and cherish them. I will not deceive you."
+  },
+  {
+   "ref": "318.9",
+   "text": "beloved, I give you a *mütte* [bushel measure]"
+  },
+  {
+   "ref": "318.10",
+   "text": "of gold, the wide chamber full of treasure."
+  },
+  {
+   "ref": "318.11",
+   "text": "That would not be so precious as that which"
+  },
+  {
+   "ref": "318.12",
+   "text": "I will tell you. See: you shall see"
+  },
+  {
+   "ref": "318.13",
+   "text": "for ever the eternal light. You shall see"
+  },
+  {
+   "ref": "318.14",
+   "text": "more delight and honour than any"
+  },
+  {
+   "ref": "318.15",
+   "text": "tongue could recount or tell"
+  },
+  {
+   "ref": "318.16",
+   "text": "in this world. Because the king has desired your beauty."
+  },
+  {
+   "ref": "318.17",
+   "text": "Of this may this noble lady Saint N.,"
+  },
+  {
+   "ref": "318.18",
+   "text": "whose subjects we are today and for ever,"
+  },
+  {
+   "ref": "318.19",
+   "text": "well be glad: that"
+  },
+  {
+   "ref": "319.1",
+   "text": "the king of all kings has desired her"
+  },
+  {
+   "ref": "319.2",
+   "text": "as a bride, that she should be with him,"
+  },
+  {
+   "ref": "319.3",
+   "text": "that he might behold her face. That"
+  },
+  {
+   "ref": "319.4",
+   "text": "was earned by this: that she in this"
+  },
+  {
+   "ref": "319.5",
+   "text": "world was pure and chaste, without gall"
+  },
+  {
+   "ref": "319.6",
+   "text": "and without envy, wise and fair in all"
+  },
+  {
+   "ref": "319.7",
+   "text": "her mind. She plays before the heavenly"
+  },
+  {
+   "ref": "319.8",
+   "text": "gate, how she might win the golden"
+  },
+  {
+   "ref": "319.9",
+   "text": "crown that can never decay"
+  },
+  {
+   "ref": "319.10",
+   "text": "before the almighty God. When she began"
+  },
+  {
+   "ref": "319.11",
+   "text": "to have hardship and distress for"
+  },
+  {
+   "ref": "319.12",
+   "text": "his favour, then God, the dear son"
+  },
+  {
+   "ref": "319.13",
+   "text": "of Saint Mary, helped her, so that she gained the strength"
+  },
+  {
+   "ref": "319.14",
+   "text": "and was so honoured that she by martyrdom"
+  },
+  {
+   "ref": "319.15",
+   "text": "gave up this life and the eternal"
+  },
+  {
+   "ref": "319.16",
+   "text": "life won. How does Holy Scripture speak"
+  },
+  {
+   "ref": "319.17",
+   "text": "of the sweet maiden? Those who wish to follow"
+  },
+  {
+   "ref": "319.18",
+   "text": "her, the pure chamberlain"
+  },
+  {
+   "ref": "319.19",
+   "text": "of my Lady Saint Mary,"
+  },
+  {
+   "ref": "320.1",
+   "text": "whose grace and mercy no one"
+  },
+  {
+   "ref": "320.2",
+   "text": "can recount, how they are greeted and"
+  },
+  {
+   "ref": "320.3",
+   "text": "praised; that we shall hear. Let"
+  },
+  {
+   "ref": "320.4",
+   "text": "the daughters of Sion rejoice in their king. Sion is a"
+  },
+  {
+   "ref": "320.5",
+   "text": "delightful mountain, where all believing"
+  },
+  {
+   "ref": "320.6",
+   "text": "souls shall rest. Those who turn to it"
+  },
+  {
+   "ref": "320.7",
+   "text": "and are children there are called daughters"
+  },
+  {
+   "ref": "320.8",
+   "text": "of true love, and they shall have eyes"
+  },
+  {
+   "ref": "320.9",
+   "text": "over all their body, so that all around"
+  },
+  {
+   "ref": "320.10",
+   "text": "they see where their enemies come who wish"
+  },
+  {
+   "ref": "320.11",
+   "text": "to betray them, the black devils,"
+  },
+  {
+   "ref": "320.12",
+   "text": "so that they may withstand them. Those who on the watchtower"
+  },
+  {
+   "ref": "320.13",
+   "text": "have kept good watch and are"
+  },
+  {
+   "ref": "320.14",
+   "text": "found there, they may well have joy"
+  },
+  {
+   "ref": "320.15",
+   "text": "and may well be glad that their king"
+  },
+  {
+   "ref": "320.16",
+   "text": "is so excellent, whose power ever was and"
+  },
+  {
+   "ref": "320.17",
+   "text": "ever is. He is blessed and praiseworthy"
+  },
+  {
+   "ref": "320.18",
+   "text": "in heaven and on earth and in the"
+  },
+  {
+   "ref": "320.19",
+   "text": "abyss. Him they may gladly behold."
+  }
+ ]
+}

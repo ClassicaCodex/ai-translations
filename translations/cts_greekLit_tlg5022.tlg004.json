@@ -1,0 +1,598 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg5022.tlg004",
+ "edition_urn": "urn:cts:greekLit:tlg5022.tlg004.ai-claude",
+ "source_edition": "tlg5022.tlg004.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Scholia in opticorum recensionem Theonis (scholia vetera): AI translation (Claude)",
+  "author": "Scholia in Euclidem",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg5022.tlg004.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. In five places its source file marks a gap or an omission that the library's text does not show, so the English may run on there without a sign. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.head": "The sign ∠ throughout the edition text is a scanning error for the letter Δ and is rendered as Δ. Scholion 9 breaks off mid-word (τὸ ἕτερ[ον]). Scholion 11: 'στηρίζουσιν' is syntactically odd and 'ὡς θ τι' appears corrupt (perhaps ὅτι); translated by sense. Scholion 16: 'μείζων ἄρα ἡ καὶ τῆς Λ' lacks the letter Θ, supplied. Scholion 18: 'ΑΜ, ΜΑ' read as ΑΜ, ΜΛ, as the argument requires. Scholion 17 appears to bear on prop. IV, scholion 15.",
+  "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.19.1": "The Greek letters of the diagrams are transliterated: Α A, Β B, Γ G, Δ (printed ∠) D, Ε E, Ζ Z, Η H, Θ T, Κ K, Λ L, Μ M, Ν N, Ξ X, Ο O, Π P, Ρ R, Σ S, Φ F. 23: Ἴαη read as Ἴση ('equal'). 21: 'the angle at DA be right' renders the incomplete ὀρθὴ ἡ ὑπὸ ∠Α, where a letter seems lost; 'angle AKZ' in the text is evidently a slip for AEZ, and is so translated. 26: 'angle SR' and 'angle R' are as the text names them, referring to the diagram.",
+  "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.28.2": "The edition prints ∠ for the letter Δ throughout; rendered D. In 38.2 'Κνήσεται, ∠ἡ δὲ' is a scanning error for 'ΚΔ, ἡ δὲ' and is translated so. In 38.4 ἀσχάλασμα is read as χάλασμα ('slack, sag').",
+  "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.46.1": "The sign ∠ in the letter-labels is evidently a misread Δ and is rendered D; 'p. 20Ο' read as p. 200; 'Αῆμμα' read as Λῆμμα (Lemma). Scholion 59 is obscure and its text may be defective (it opens with a stray point). In 65 the text has both ἀναστρέψαντι and ἀντιστρέψαντι; both are taken as 'by conversion'. In 68 'Solids of the 1st book' presumably means the first book of solid geometry (Elements XI).",
+  "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.70.1": "Letters are transliterated as in Greek (Γ = G, Θ = Θ, Ξ = X, Η = H); the scan's ∠ stands for Δ (D). 73: the page number after p. 212 is missing. 79: the subject of 'was supposed' is not expressed; ZD is supplied. 82: in the first proof the text has 'the angle BZD … DZG'; BZA is meant and is translated. 84.3: the text has 'ΓΚΗ, ΒΚΔ' as the angles equal to two right angles; ΓΚΗ, ΗΚΔ is required and is translated. 84.5: 'S5' is a scanning error for 85. 85: the argument as given (with the circle and lines BZ, BH) seems to rely on a figure not described in the text. 86: in 'GBD at the point B' and 'G equal to B' the angles at the base are meant.",
+  "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.86.2": "91: the text has \"Β\" for the second line; read \"ΒΕ\", as the sequel requires. 92: \"Εσαν\" is corrupt; read \"Ε∠\" (ED), as the angle GED that follows requires. 87: the sense of \"by their coinciding\" is obscure without the figure."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.head",
+   "text": "SCHOLIA ON THEON'S RECENSION OF THE OPTICS."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.1",
+   "text": "On the preface."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.1.1",
+   "text": "1. That is, in continuity p. 148, 18–19: he does not seem to mean by \"in continuity\" continuously and always contiguously; for that would be contrary to [the rays] travelling with an interval and to their existing at intervals. By \"in continuity\" he means that they shift in succession and not at random, but advance and move by transition."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.2.1",
+   "text": "2. He brought charges p. 148, 22: that is, accusations, blaming it as something said not according to reason."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.3.1",
+   "text": "3. For example, angles p. 154, 2: from here too see that the visual rays travel with intervals, and understand these intervals as the very smallest possible; as they approach the angles at the eye [they are small, but] farther from the eye they always become greater. For since the eye is understood as a centre, the visual rays must travel in the shape of a cone and, as they advance, split further from one another; and this is clearly the cause of every magnitude having some distance from which it is not seen. For so long as, being nearer, it is greater than the interval between the visual rays, it is seen; but when, having become farther off, it meets an interval of the visual rays greater than itself, it is no longer seen, since the visual rays no longer touch it at all, because it has fallen into the interval between them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.3.2",
+   "text": "On the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.4.1",
+   "text": "4. Things seen under a greater angle appear greater: not greater than themselves, but clearly greater than if they were seen under an acute angle. For example, let there be two equal triangles ΒΓΔ, ΒΚΛ, and let the angle at Β of triangle ΒΓΔ be greater than that of ΒΚΛ at the same point. I say that triangle ΒΓΔ, seen under a greater angle than ΚΒΛ, appears greater than ΚΒΛ, because angle ΓΒΔ is greater than angle ΚΒΛ. Or else \"greater\" here, the comparative, stands for the simple form, so that \"appear greater\" stands for \"appear large\", just as, conversely, things viewed under a smaller angle appear small, and those under an equal angle equal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.5.1",
+   "text": "5. He calls rays simply \"elevated\" when they are long and high, and \"more elevated\" than these again those that are longer and higher. For example, let there be three magnitudes ΒΓ, ΔΖ, ΚΛ, a considerable distance from one another, and let the visual rays ΒΝ, ΔΝ, ΚΝ fall on them. I say that, these magnitudes being assumed equal and the rays falling from point Ν, where the eye is, ray ΒΝ is more elevated than ΔΝ, and ΔΝ than ΚΝ; and this would hold likewise even if there were more others besides them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.6.1",
+   "text": "6. That is, when the same thing is seen through more angles; for then the rays from the eyes, resting on them, would be said to see the thing seen through more [angles]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.6.2",
+   "text": "On prop. I."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.7.1",
+   "text": "7. For the thing seen must have some distance from the eye; for thus it will be seen, so that, if it has no distance, it will not be seen."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.7.2",
+   "text": "On propp. II."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.8.1",
+   "text": "8. For we would not say p. 156, 17: for if they pass through Γ, Δ, a triangle results having two subtending lines, of which the outer subtending line becomes greater than the inner; but it was assumed equal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.9.1",
+   "text": "9. Let this not trouble us, that triangle ΒΓΔ is opened out more in breadth, while ΒΚΛ is narrower. For first, since the author of the Elements seeks to conceive the things appearing as equal and parallel: if triangle ΒΚΛ fitted triangle ΒΓΔ in every respect, they would not be two, but would appear as one, nor yet parallel. But as it is, when they are placed as they are, it turns out that the setting-out fits them; for the triangles are parallel, and triangle ΒΚΛ exceeds in the length of the lines ΒΚ, ΒΛ, and for these reasons the one is equal [to the other]"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.10.1",
+   "text": "10. Since, however many rays fall on ΓΔ, they will be outside ΚΛ, not falling on it; so that ΓΔ is seen by more."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.11.1",
+   "text": "11. But clearly, having come as far as the ends Κ, Λ, they will stop and be reflected back on themselves, resting [there]; but since triangle ΒΓΔ is nearer, more visual rays too will fall on it, and consequently it will be seen more precisely, that is, it will be seen better than the other."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.12.1",
+   "text": "12. Of more visual rays p. 156, 23: and if by more visual rays, then also under more angles."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.12.2",
+   "text": "On prop. III."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.13.1",
+   "text": "13. Perhaps someone might say that, since not only the rays ΒΓ, ΒΔ fall on the magnitude ΓΔ, but also very many others between Γ and Δ, when the magnitude ΓΔ moves away and the rays ΒΓ, ΒΔ no longer fall [on it], the rays falling between, toward the middle, will fall on it. We say, then, to one who raises this difficulty, that even if, when the magnitude ΓΔ has moved away a little, the rays ΒΓ, ΒΔ will not strike it, but those between toward the middle will, yet when such a magnitude has moved away very far not even those toward the middle will fall on it, because the interval between such visual rays widens as the magnitude moves away, every magnitude being determinate."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.14.1",
+   "text": "14. For as the intervals, or rather the distances, advance, there will be an interval between, which the rays, because they have split apart from one another, will not touch."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.14.2",
+   "text": "On prop. IV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.15.1",
+   "text": "15. Let there be a right-angled triangle ΚΒΖ, having the angle at Β right, and let ΒΓ, ΓΔ, ΔΖ be equal, and let ΓΚ, ΔΚ be joined. I say then that Μ is greater than Ν, and Ν than Ξ. For let ΓΛ be drawn from Γ parallel to ΔΚ. Then as ΔΓ is to ΓΒ, so is ΚΛ to ΛΒ. But ΔΓ is equal to ΓΒ; therefore ΚΛ is also equal to ΛΒ. And since the angle at Β is right, ΓΛ is greater than ΛΒ, that is, than ΛΚ; so that angle Μ too is greater than Ο. But Ο is equal to Ν, for they are alternate; therefore Ν too is less than Μ. Again, let ΔΠ be drawn from Δ parallel to ΖΚ; it is then clear that Ρ is greater than a right angle. So that again we shall show likewise that ΠΔ is greater than ΠΚ; so that angle Ν too [is greater] than Σ. But Σ is equal to Ξ; therefore Ν too is greater than Ξ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.16.1",
+   "text": "16. Let there be equal intervals ΑΒ, ΒΓ, ΓΔ on one straight line, and let ΑΕ be drawn up at right angles to ΑΔ, and on it let the eye Ε be placed. I say that ΑΒ will appear greater than ΒΓ, and ΒΓ than ΓΔ. For let the rays ΕΒ, ΕΓ, ΕΔ fall, and let ΒΖ be drawn through point Β parallel to the straight line ΓΕ, by the second [proposition] of the sixth [book]. Then ΑΖ will be equal to ΖΕ. But ΒΖ is greater than ΖΑ because it subtends a greater angle; therefore it is also greater than ΖΕ. Therefore angle Θ too is greater than Κ. But Λ is equal to Κ, because they are alternate; therefore [Θ] is also greater than Λ. Therefore ΑΒ will be seen as greater than ΒΓ. Likewise, when ΓΗ is drawn through Γ parallel to ΔΕ, it will be shown that ΒΓ will appear greater than ΓΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.17.1",
+   "text": "17. Because ΛΓ subtends Μ, which is greater, and [is greater] than ΛΚ, which subtends Ο; and the greater side subtends the greater angle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.17.2",
+   "text": "And a straight line falling on parallel straight lines makes the alternate angles equal to one another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.17.3",
+   "text": "On prop. VI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.18.1",
+   "text": "18. Therefore it is perpendicular p. 162, 3–4: how ΚΜ is perpendicular to ΜΛ we shall show thus. Since ΚΑ has been drawn from Κ perpendicular to the underlying plane, ΚΑ will therefore make right angles with all the straight lines that touch it and are in the underlying plane. Since then ΑΜ has been drawn perpendicular to ΖΛ, ΚΑ will also make a right angle with ΑΜ. Let ΑΛ be joined from Α to Λ; then ΑΚ will also make a right angle with ΑΛ. Since then ΚΑΛ is a right-angled triangle having angle ΚΑΛ right, the square on ΚΛ, which subtends the right angle, is equal to the squares on ΚΑ, ΑΛ. Again, since ΑΜΛ is a right-angled triangle having angle ΑΜΛ right, the square on ΑΛ is equal to the squares on ΑΜ, ΜΛ. Therefore the square on ΚΛ is equal to the squares on ΚΑ, ΑΜ, ΜΛ. But the square on ΚΜ is equal to the squares on ΚΑ, ΑΜ; for ΚΑΜ is a right-angled triangle having angle ΚΑΜ right. Therefore the square on ΚΛ is equal to the squares on ΚΜ, ΜΛ, and by the 48th of the first [book] of the Elements angle ΚΜΛ is right; which was to be shown."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.19.1",
+   "text": "19. \"Therefore angle MKL is also greater\" etc. p. 162, 9: that angle MKL is greater than angle XKN we shall show in this way. Since KAM is a right-angled triangle having angle KAM right, angle KMA is acute; so angle KMX is obtuse. Then in the obtuse-angled triangle KXM, KX subtends the obtuse angle at M; therefore KX is greater than KM. Since then KXN, KML are right-angled triangles having the angles at X, M right, the square on KN is equal to the squares on KX, XN, and likewise the square on KL is equal to the squares on KM, ML. And the squares on KX, XN are greater than the squares on KM, ML; for XN is equal to ML, being opposite [it] in the parallelogram MN, and KX is greater than KM. Therefore the square on KN is also greater than the square on KL; so KN is also greater than KL. And KX was shown to be greater than KM, and XN is equal to ML; therefore if we fit ML onto XN, the triangle KML will fall inside the triangle KXN, and by the 21st of the first [book] of the Elements angle MKL will be greater than angle XKN; which was to be shown."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.19.2",
+   "text": "On prop. VII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.20.1",
+   "text": "20. For let a circle be drawn about the triangle, and let KD, KG be produced in a straight line to N, X. And since angle ZDN is shown to be obtuse as being exterior, the line drawn from D at right angles to ZD will be like DA. Again, since [the angle at] G is shown to be obtuse as being exterior, the line drawn from G at right angles will be like GM. This being so, the arc ZLN will be shown to be greater than the arc XB from the accompanying lemma in the 4th theorem of the 3rd book of the Spherics; for the perpendiculars cut off equal arcs. So angle S is also greater than F. So ZD will also appear greater than GB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.21.1",
+   "text": "21. The same theorem is found in some of the copies thus: equal magnitudes lying on the same straight line and not placed next to one another, standing at unequal distance from the eye, appear unequal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.21.2",
+   "text": "Let there be two magnitudes AB, GD on the same straight line AD, not next to one another and standing at unequal distance from the eye E, and let rays EA, ED fall [on them], and let EA be greater than ED, and let the angle at DA be right. I say that GD will appear greater than AB. Let rays EB, EG fall, and let the circle AED be described about AED, and let the straight lines EB, EG be produced further to Z, H, and let BT, GK be set up from the points B, G at right angles to AB, GD. Since then AB, GD are equal, and also BT, GK, as we shall show, and angle ABT is equal to angle DGK, the base from A to T is also equal to that from D to K; so the arc AZT is also equal to the arc KD. Therefore the arc KD is greater than AZ. Therefore HKD is much greater than AZ. But angle AEZ stands on AZ, and angle HED stands on the arc HKD; therefore angle HED is greater than angle AEZ. But the straight line AB is seen by angle AEZ, and GD by angle HED; therefore GD is seen greater than AB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.21.3",
+   "text": "That BT is equal to GK we shall show thus: since AB is equal to GD, and TB, GK are perpendiculars on AD, the straight lines BT, GK are parallel; when produced further they will be parallel. Let them be produced further, and let them be TO, KP, and let the centre of the circle be taken, and let it be R, and from R let RN, RX be drawn perpendicular to TO, KP, and RS at right angles to AD; therefore RS will bisect AD at S. But AB is also assumed equal to GD; therefore the remainder BS is also equal to SG. But BS is also equal to NR, and SG is equal to RX. And they are at right angles to TO, KP; therefore TO, KP are equally distant from R, and for this reason they are also equal. So their halves TN, KX are also equal, of which BN, GX are equal; therefore the remainders TB, KG are also equal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.21.4",
+   "text": "On prop. VIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.22.1",
+   "text": "22. In the 11th theorem of the 3rd book of the Spherics you will find a scholium in the margin, which will help you towards the present proof."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.23.1",
+   "text": "23. And DZ is equal to BG; therefore as BG is to TZ, so is angle DKZ to angle BKG. And as BG is to TZ, so is KG to KZ, because TZ has been drawn parallel to one of the sides of the triangle KBG and the triangles are equiangular."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.24.1",
+   "text": "24. \"It will pass beyond KZ\" p. 164, 12: as being described with a greater distance, which is TK; for this is greater than KZ; so it will pass beyond KZ as [being] less than KT."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.25.1",
+   "text": "25. \"So is GK\" p. 164, 25]: because BGK is equiangular with TZK and has its sides proportional, as BG to GK, so TZ to ZK. So also alternately, as BG to TZ, so GK to ZK. But as BG is to TZ, so also is DZ to TZ; for DZ is equal to BG. Therefore as DZ is to TZ, so is GK to KZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.26.1",
+   "text": "26. For as the angles through which the things seen are seen stand to one another, so the things seen through the angles appear to stand to one another. Therefore, finally, as angle SR stands to angle R, so DZ appears to stand to BG. But angle SR has to angle R a smaller ratio than the distance KG to KZ. Therefore DZ also appears smaller in relation to BG than KG in relation to KZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.26.2",
+   "text": "On prop. X."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.27.1",
+   "text": "27. For let HE be drawn through the point H parallel to BK. Since then the visual rays fall on HE at the points H, L, M before [they fall] on KG, and H is more elevated than L, and L than M, and the ray BHG travels through the point H, BLZ through L, and BMD through M, BG is more elevated than BZ, and BZ than BD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.28.1",
+   "text": "28. The 10th [theorem] in another [copy] thus: for let B be an eye lying above the plane GK, and from this eye let rays BG, BD, BZ, BK fall, of which let BK be perpendicular to the underlying plane. I say that GD appears more elevated than DZ, and DZ than ZK. For let any point E be taken on ZK, and let EH be drawn at right angles to ZK. And since the visual rays fall on HE before [they fall] on EG, let BG fall on HE at the point H, BD at L, and BZ at M. Since then H is more elevated than L, and L than M, but where H is, there is G, where L is, there is D, and where M is, there is Z, and DG is seen through BG, BD, ZD through BD, BZ, and KZ through BZ, BK, then GD appears more elevated than DZ, and DZ than ZK; for things seen by more elevated rays appear more elevated. Therefore of things lying below the eye, etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.28.2",
+   "text": "On prop. XI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.29.1",
+   "text": "29. Again, if you draw a parallel straight line through G, it will be evident from the points."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.29.2",
+   "text": "On prop. XII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.30.1",
+   "text": "30. This becomes clearer as [following] from the 6th."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.30.2",
+   "text": "On prop. XIV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.31.1",
+   "text": "31. Converse: for there the magnitudes were placed below the eye, but now above the eye."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.31.2",
+   "text": "On prop. XVI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.32.1",
+   "text": "32. Converse, as if the figure were conceived as transposed upside down."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.32.2",
+   "text": "On prop. XIX."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.33.1",
+   "text": "33. To the end B p. 176, 16: that is, with either the mirror or the viewer being moved; for at the first casting of the sight, perhaps, the top of the height will not be seen by the sight as a reflection in the mirror."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.34.1",
+   "text": "34. For in this way we look into the mirror, until we see the top of the given magnitude in it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.35.1",
+   "text": "35. In the Catoptrics p. 176, 18: for there Euclid says thus: from plane, convex and concave mirrors the visual rays are reflected at equal angles. What is said in the definitions of the Catoptrics also fits it: when a mirror is placed in a plane, etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.35.2",
+   "text": "On prop. XXI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.36.1",
+   "text": "36. For I fit a magnitude into the middle interval between the rays, continually fitting [it], until through its ends I see the ends of the given magnitude."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.36.2",
+   "text": "On prop. XXII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.37.1",
+   "text": "37. For it does not see the whole at once, so as to perceive the object seen as curved."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.38.1",
+   "text": "38. If the circumference of a circle is placed in the same plane in which the eye also is, the circumference of the circle appears a straight line."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.38.2",
+   "text": "Let GB be the circumference of a circle lying in the same plane in which the eye A also is, and from this eye let the rays AB, AD, AE, AZ, AH, ATh, AG fall. I say that the circumference BG of the circle appears straight. Let the centre of the circumference be placed, and let it be K, and let the straight lines KB, KD, KE, KZ, KH, KTh, KG be joined. Since then the straight line KB is seen by the angle KAB, KD by the angle KAD, and KE by the angle KAE, therefore KB will appear greater than KD, and KD than KE. Likewise on the other side too KG will appear greater than KTh, and KTh than KH. Since then the same thing happens which would also happen if the circumference BG were supposed straight, namely that equal [lines] appear unequal, and the farther straight line greater than the next one, for this reason the circumference BZG is imagined as straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.38.3",
+   "text": "This can also be shown for the concave circumference. For if K is supposed to be the eye, and any point A outside the circumference of the circle, then from A to the convex circumference of the circle the straight lines AB, AD, AE, AZ, AH, ATh, AG [are drawn], and rays from the eye K to the points B, D, E, Z, H, Th, G, then of the straight lines falling on the convex circumference the least, in appearance as also in truth, will be seen to be the one between the point and the diameter, and of the others the one nearer the least is always seen as less than the one farther off; and this is seen to happen also if the circumference BZG were supposed straight and AZ perpendicular to it. Hence for this reason the circumference will also give off the appearance of a straight line, and especially if it is seen from a greater distance, so that we do not perceive its convexity."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.38.4",
+   "text": "For this reason too ropes that are not fully stretched seem to have a sag when seen from the side, but to be straight [when seen] from below; and the shadows of rings lying in the same plane in which the eye also is appear straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.38.5",
+   "text": "On prop. XXIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.39.1",
+   "text": "39. It will then make p. 180, 22: on account of the first [proposition] of the Spherics."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.40.1",
+   "text": "40. BL, BZ will touch p. 182, 2: being the outermost rays of those that see the sphere."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.41.1",
+   "text": "41. And since each etc. p. 182, 5: others perhaps will infer in other ways that each of the angles at Th is right, but I in this way. Since each of KZB, KLB is a semicircle, the arc KZB is equal to the arc KLB, of which KZ is equal to KL; for the equal straight lines KZ, KL, being radii of the circle ZGD, subtend them; therefore the remaining arc ZB is equal to the arc LB. So the straight line ZB too is equal to BL. Since then there are two triangles KZB, KLB having the two sides ZK, KB equal to the two sides LK, KB, and the base ZB equal to the base LB, they will also have the angle ZKB equal to the angle LKB. Again, since the two triangles ZKTh, LKTh have the two sides ZK, KTh equal to the two sides LK, KTh, and the angle [equal] to the angle, they will also have the base ZTh equal to the base ThL. And since a straight line KB through the centre bisects a straight line ZL not through the centre, it will also cut it at right angles."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.42.1",
+   "text": "42. Because of the parallel p. 182, 6: parallel by the 28th of the 1st [book] of the Elements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.43.1",
+   "text": "43. What happens of natural necessity in things seen, the geometer, wishing to confirm these also by demonstrations, brings in support for the theorems from lines, describing circles in the rays sent out from the eyes, producing planes through the visual rays, and doing other such things; not because, if these are done, such-and-such a proposition of his will be true, and the visual rays will view such-and-such a figure in the way he himself says, but if they are not done, [it will be] false. For surely, if this were so, the discovery of these things would lie only in the persuasiveness of the demonstrations, and not in the nature of the things seen, and when the circles were drawn or the planes produced the object seen would be seen as Euclid says, but when these were not done it would not be viewed as such, so that it would be so rather because of the demonstration than because of nature. But this is not so; rather, what of natural necessity happens to the visual rays as they meet such-and-such a figure, for example cylindrical or conical or spherical, as they withdraw farther or approach it, this is what the geometer, wishing to demonstrate, supports the demonstration by means of planes and circles and some such things, so that he may make it in every respect consistent with the elements in geometry, and may prepare the listener to engage with the theorems with as much pleasure as possible, just as indeed one can see him doing in arithmetic too, and in geometry and the other mathematical sciences. For that between two square numbers there is one mean proportional number is true, but one must not know this only from perception itself, so to speak, but also have the knowledge of it more secure through demonstration. Likewise this too is true, that if two straight lines cut one another, they will make the vertical angles equal to one another, and it is evident from perception; but for knowledge it is not enough to know it only in this way, but [one must] have it agreed from certain prior and better-known things; and this is demonstration. The same reasoning therefore holds in these matters too: sight naturally sees the things seen in the way Euclid says, but so that we may also have knowledge of them, for a more exact grasp circles and planes and other such things are taken up in their demonstrations."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.43.2",
+   "text": "One must know that the circles and planes, when we see the bodies themselves, such as a sphere or a cylinder, must be described or produced in thought, but when [they are] in a plane, perceptibly, as here."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.43.3",
+   "text": "On prop. XXIV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.44.1",
+   "text": "44. RZ, RS touch at one point p. 184, 5: they touch, then, because of the corollary in the 16th of the 3rd [book] of the Elements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.44.2",
+   "text": "On prop. XXVI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.45.1",
+   "text": "45. The interval between the eyes BG p. 186, 7: one must understand that the distance between the eyes is parallel to the diameter of the circle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.46.1",
+   "text": "46. That is, when straight lines have been joined from K to the points B, G."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.47.1",
+   "text": "47. It would be less p. 186, 16: for if the eye were placed at Th, by the 23rd [proposition] of the Optics less than a hemisphere will be seen by the one eye."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.48.1",
+   "text": "48. ZND p. 186, 16: that is, the [part] marked off by the circle about DNZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.48.2",
+   "text": "On prop. XXVIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.49.1",
+   "text": "49. In the way he demonstrated in the 23rd and 24th, so too in these two, the 28th and 29th, except that there [it was] for a sphere, and here for a cylinder."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.49.2",
+   "text": "On prop. XXX."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.50.1",
+   "text": "50. Having a circle as its base p. 192, 2: he does not say this because there is some cone that does not have a circle as its base, but because he wishes to set forth the nature of the cone."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.51.1",
+   "text": "51. In this one and the one after it, too, the proof is similar, except [that it is] for a cone."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.51.2",
+   "text": "On prop. XXXII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.52.1",
+   "text": "52. To the plane laid down before p. 194, 19: that is, to the base of the cone."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.53.1",
+   "text": "53. It will therefore meet p. 196, 2: since they are joined at the same extremity, above at B and below at K."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.53.2",
+   "text": "On prop. XXXIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.54.1",
+   "text": "54. Appears less p. 196, 22: it is written: the part of the cone that is seen will be greater, but appears less; and of the lower [eye] it will be less, but will seem to appear greater."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.55.1",
+   "text": "55. That is, so that the eye is on some straight line which is parallel to the straight line drawn from the vertex of the cone to its circumference."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.56.1",
+   "text": "56. And the [part] at N equal etc. p. 198, 9: for if, as was said in the 31st theorem, rays fall from the eye N on the circumference of the cone, as NT, NPh, and straight lines are joined from T, Ph to the vertex D, as TD, PhD, the plane through NT, TD and the plane through NPh, PhD will have as common section DN; and if the eye is placed on this, as at N and at Th, the part of the cone that is seen will always be seen equal, by the 31st theorem; similarly also on LS."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.56.2",
+   "text": "On prop. XXXV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.57.1",
+   "text": "57. It would be right p. 200, 23: for since the angle KDB is equal to KBD, and KZB to ZBK, the two BDK, DZB are therefore equal to the two ZBK, KBD. So the four BZK, ZDB, DBK, KBZ are double the two DBK, KBZ, that is, of DBZ. But the four are equal to two right angles; for they are in the triangle DZB. So the angle DBZ is right."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.58.1",
+   "text": "58. For since the three DK, KZ, KB are equal, the circle described with centre K and radius KD will also pass through B, Z. So the [angle] DBZ is right; for [it is] in a semicircle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.59.1",
+   "text": "59. For they are four, as [though] the [angle] DBZ were divided, whereas as in a triangle they are three. For this reason they are also equal to two right angles; so the [angle] DBZ is right, because four appeared in the triangle, and this, being taken as it were twice, is right."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.60.1",
+   "text": "60. The diameters equal p. 202, 5: it is clear that not all the diameters will appear equal to all, but one to one, as DB to EG; for this alone can contain with AZ angles equal to those contained by AZ and EG; and this because ZA is not at right angles to the underlying plane."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.60.2",
+   "text": "On prop. XXXVI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.61.1",
+   "text": "61. For let it be drawn through p. 204, 17: not being, clearly, at right angles to GA."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.62.1",
+   "text": "62. GZ p. 204, 19: being, clearly, [a line] of the circle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.63.1",
+   "text": "63. Lemma."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.63.2",
+   "text": "How must one draw, in the plane of the circle, one straight line at right angles to the straight line inclined to the plane? For it is not possible [to draw] another also. For let the figure be supposed, and from B let the perpendicular BL be drawn to the plane, and let AL be joined. It is evident that AL is in the plane of the circle. Then let AM be drawn from A at right angles to AL; it will then lie in the same plane as AL, that is, in the circle. Since then BL is at right angles to the plane of the circle, all the planes through BL are also at right angles to the circle. And one of the planes through BL is the triangle BAL; so the triangle BLA is also at right angles to the plane of the circle. And AM has been drawn in the plane of the circle at right angles to the common [section] of the planes; so AM is at right angles to the plane BAL. So MA is also at right angles to all the [lines] that touch it and are in the plane BAL; so it is also at right angles to AB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.64.1",
+   "text": "64. And this is the demonstration if ED is not drawn at right angles to GA; for then we can draw from G the perpendicular GZ to the straight line DE, and so the demonstration proceeds. But if ED is drawn perpendicular to GA, the angle BAG will again be shown less than BAE in this way: since BG is at right angles to the underlying plane, all the planes through it will also be at right angles to the same plane. So the triangle BGA will also be at right angles to the circle ED. Since then the triangle GAB is at right angles to the circle, and EA [is at right angles] to their common section in one of the planes, EA will therefore also be at right angles to the triangle ABG; and so it will make right angles with all the straight lines that touch it and are in the underlying plane ABG. And BA also touches it; so it will make a right angle with BA too. So the [angle] BAE is right, and BAG acute. So BAG is less than BAE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.65.1",
+   "text": "65. Inversely, then p. 206, 26: since he said: 'inversely, then, ZA has a lesser ratio to AB than GA has to AB', one should know this, that with sameness of ratios everything holds: alternation, composition, separation, conversion and inversion; for example: as this is to this, so is this to this; alternately, as this is to this, so is this to this; again, as this is to this, so is this to this; by composition, as this is to this, so is this to this; and likewise with the others. But with difference of ratios all the others hold, but conversion and inversion no longer; for example, since this has to this a greater ratio than this to this, alternately, then, this has to this a greater ratio than this to this; likewise with composition and separation. But with conversion and inversion no longer; rather the opposite comes about, thus: this has to this a greater ratio than this to this; inversely, then, this has to this a lesser ratio than this to this, as he said here. Heron articulates these matters."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.66.1",
+   "text": "66. For the same [magnitude], ZA, has a greater ratio to the lesser than to the greater, AB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.67.1",
+   "text": "67. But to AB, a chance [line] p. 208, 14: for it cannot make right angles with it too, since, if a straight line is set up at right angles to two straight lines cutting one another at their common section, it is also at right angles to the plane through them; but it is supposed in the 36th not to be at right angles to it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.68.1",
+   "text": "68. And so all etc. p. 208, 17: because of the 4th and the 18th of the Solids of the 1st book."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.69.1",
+   "text": "69. To the common [section], then p. 208, 21: for we have a theorem in the Solids: if a plane is at right angles to a plane, and from some point of them in one of the planes a perpendicular is drawn to the other plane, it will fall on the common section of the planes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.70.1",
+   "text": "70. NX greater p. 210, 4: because it was supposed equal to EZ, which was supposed greater than the radius; and if EZ is greater, this too [is greater], as being equal to it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.71.1",
+   "text": "71. NO p. 210, 11: for NO will fall outside the segment LSM; for NX is greater than NR; for the centre of the circle LS is on NX; for it is greater than LN. For since in the circle LXM a certain straight line NX cuts a certain straight line LM in two and at right angles, the centre of the circle LXM is therefore on NX. And NX is supposed greater than the radius, since EZ is too, and always the [line] nearer the centre is greater than the more remote."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.72.1",
+   "text": "72. Again let there be set, to the [angle] contained by EZK p. 210, 14: for the [angle] contained by EZK was shown to be less than all those of the lines drawn through Z and making angles at AB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.73.1",
+   "text": "73. And the [angle] at O greater p. 212: for it is exterior to the triangle LRP, and so the [angle] at O is greater than the [angle] at P. And the [angle] at O is equal to the [angle] HEΘ, and the [angle] at P equal to the [angle] AEB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.73.2",
+   "text": "On prop. XXXVIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.74.1",
+   "text": "74. When the eye lies at the centre of the circle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.75.1",
+   "text": "75. Likewise, if a straight line is set up at right angles from the centre G, and the eye is placed on it, and the magnitude seen is moved along the circumference of the circle while being parallel to the straight line on which the eye is, what is seen will always be seen equal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.75.2",
+   "text": "On prop. XL."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.75.3",
+   "text": "76. I say that AB etc. p. 220, 2: that is, when DZ has this position in the circle, it will be seen smaller than when it was set up not at right angles."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.77.1",
+   "text": "77. It is clear that one must first show p. 220, 12: for if this is shown, that the angle BEA is less than the angle ZED, what is sought is known as through the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.78.1",
+   "text": "78. But now let there be p. 222, 21: since he said that DZ is either greater than the radius or equal or less, and supposed it greater and showed the magnitude AB less than DZ, now he supposes DZ equal to the radius and again shows the magnitude AB less than the magnitude DZ, and in the next he supposes DZ less than the radius and again shows the magnitude AB less than the magnitude DZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.79.1",
+   "text": "79. From ΘN p. 224, 20: for since [ZD] was supposed less than the radius, and ΘN is a radius, it must be greater than ZD, the lesser."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.79.2",
+   "text": "On prop. XLI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.80.1",
+   "text": "80. As in the case of the stars."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.81.1",
+   "text": "81. The same will happen also if the eye remains at the centre of the circle and the thing seen moves along the circumference."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.82.1",
+   "text": "82. There is a place such that, when the eye shifts while the things seen remain equal and at right angles to the underlying plane, they appear sometimes equal, sometimes unequal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.82.2",
+   "text": "Let AB, GD be equal magnitudes at right angles to the underlying plane. I say that there is a place such that, when the eye shifts while the thing seen stays put, AB, GD appear sometimes equal, sometimes unequal. Let BD be joined and bisected at E, and let EZ be drawn at right angles to it. I say that if the eye is placed on EZ, AB, GD appear equal. For let it lie at Z, and let rays BZ, ZA, ZG, ZD fall. Then BZ is equal to ZD. But AB is also supposed equal to GD; so the two AB, BZ are equal to the two GD, DZ; and they contain right angles; therefore the base AZ is equal to the base ZG. So the angle BZA is also equal to the angle DZG. So AB, GD will be seen equal. Now let the eye be moved, and let it be H. I say that they will be seen unequal. Let rays HB, HA, HG, HD fall. Then BH is greater than HD. So let BΘ, equal to HD, be cut off from HB, and let AΘ be joined. Then the angle BΘA is equal to the angle GHD. But the angle BΘA is greater than the angle AHΘ, for it is exterior; and so the angle GHD is greater than the angle BHA. So GD too will appear greater than AB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.82.3",
+   "text": "On prop. XLIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.83.1",
+   "text": "83. It will then touch p. 228, 24: for if three straight lines are proportional, the [rectangle] contained by the extremes is equal to the [square] on the mean, and for this reason, by the 34th of the 3rd of the Plane [geometry], it touches."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.84.1",
+   "text": "84. Otherwise, the 50th."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.84.2",
+   "text": "Let KD be a magnitude seen, and let BG be an oblique straight line, and let KG be produced in a straight line with DK and meet BG at G, and let GZ be taken as mean proportional between DG and GK, and let the eye be Z, and let the eye Z be moved and be B on the same straight line. I say that what is seen from Z and B will appear unequal. Let the straight lines KZ, ZD, KB, BD be joined, and let a segment of a circle KZD be described about the triangle KZD, and let the angle GKH be set equal to the angle GBD, and let HD be joined. Then DKHB is in a circle. Since, then, the angle KZD is greater than the angle KHD (for this is evident when OK is joined), and the angle KHD is equal to the angle KBD, since they are in the same segment, the angle KZD is therefore also greater than the angle KBD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.84.3",
+   "text": "For we have [it]: of quadrilaterals in circles the opposite angles are equal to two right angles; so also the converse: if the opposite [angles] of a quadrilateral are equal to two right angles, the quadrilateral is in a circle, as we shall show. Since, then, the angle GKH is equal to the angle GBD, let the angle HKD be added in common; then the angles GKH, HKD are equal to the angles HKD, HBD. But the angles GKH, HKD are equal to two right angles; and so the angles HKD, HBD are equal to two right angles. So also the remaining ones. That, if the opposite [angles] of a quadrilateral are equal to two right angles, the quadrilateral is in a circle, has been shown in the commentary."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.84.4",
+   "text": "On prop. XLV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.84.5",
+   "text": "85. The same as the 52nd."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.84.6",
+   "text": "There is a common place, in which, when the eye is placed, equal magnitudes appear unequal. Let AB, BG be equal magnitudes. And let BD be drawn from B at right angles and produced. I say that, at whatever part of BD the eye is placed, AB, BG appear equal. And this is immediately clear. Now let the eye be moved, and let it be E. I say that from E they appear unequal. For let rays AE, EB, EG fall. And let a circle be described about the triangle AGE, and let EB be produced to H. Since, then, AB is equal to BG, and GE greater than AE, the angle contained by AE, EB is therefore also greater than that contained by BE, EG. Therefore AB will appear greater than BG. In the same way, if [the eye] is placed on BZ, they appear equal, but if on BH, unequal. And likewise, if the eye is placed at the other parts of the circle apart from the [line] at right angles, they appear unequal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.86.1",
+   "text": "86. That it is possible for the semicircle to be cut by the greater segment, and where, will be clear thus: let AB, BG be equal, and let a semicircle AΘB be described about AB, and let an acute angle GBD be constructed on BG at the point B, and at G an [angle] G equal to B. And let them meet at D, and from D to the centre of AΘB, which is E, let DE be joined, and let the arc ZΘ be set equal to the arc BZ, and let DΘ, ΘE be joined. Since, then, ΘE is equal to EB, and ED is common, and they contain equal angles, since the arc ΘZ is also equal to ZB, ΘD is therefore equal to DB. And DB [is equal] to DG; so the circle described with centre D and radius DΘ will cut the semicircle and will pass through B."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.86.2",
+   "text": "On Proposition 49."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.87.1",
+   "text": "87. From the theorem it becomes clearer by their coinciding."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.88.1",
+   "text": "88. When [things] are moving, for example horses, from the left to the right."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.88.2",
+   "text": "On Proposition 50."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.89.1",
+   "text": "89. For example, of ships."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.89.2",
+   "text": "On Proposition 51."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.90.1",
+   "text": "90. As in the case of walls."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.90.2",
+   "text": "On Proposition 53."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.91.1",
+   "text": "91. Of things moving with equal speed, those far off seem to move more slowly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.91.2",
+   "text": "For let two points A, B move uniformly on parallel straight lines AD, BE; they will therefore traverse equal [lines] in equal time. Let, then, AD, BE be equal, and let rays ZA, ZD, ZE fall from the eye Z. Since, then, the angle AZD is less than the angle BZE, the distance AD will therefore appear less than BE. So A will seem to move more slowly than B."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.91.3",
+   "text": "On Proposition 54."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg004.1st1K-grc1.92.1",
+   "text": "92. Let A, G be seen, being on parallel straight lines AB, GD. I say that the farther one, A, will seem to be left behind. For let E be the eye, from which let rays EG, EA, ED, EB fall. Since, then, the angle GED is greater than the angle AEB, GD will therefore also appear greater than AB. A therefore falls behind; for it seems to move more slowly."
+  }
+ ]
+}

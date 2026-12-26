@@ -1,0 +1,467 @@
+{
+ "work_urn": "urn:cts:latinLit:stoa0263b.stoa003",
+ "edition_urn": "urn:cts:latinLit:stoa0263b.stoa003.ai-claude",
+ "source_edition": "stoa0263b.stoa003.opp-lat1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Epistolae Ed Decreta: AI translation (Claude)",
+  "author": "SS Sixtus III",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's stoa0263b.stoa003.opp-lat1, from Open Greek and Latin's Patrologia Latina (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: letters to Cyril of Alexandria and John of Antioch, and one from John, in John McEnerney, Cyril of Alexandria: Letters 1-50 and Letters 51-110 (both 1987).",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's Patrologia Latina and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.head": "The editor's notice reads a series of scanning errors evidently: 'præssenio' for 'præ senio' (old age), '..naiD' for 'unam' (one judgement), 'adeo'tue aano' for 'adeoque anno'. Stray letters (a, b, d, e, g, o) are footnote marks and are omitted. In 4, 'Sciant enim ... curam fore, si non ipsi sibi consuluerint' is grammatically odd ('if they do not'); the sense requires the condition that they take counsel and agree, and it is so rendered; the Latin may be corrupt or a loose rendering of the Greek. The reference to 2 Cor. 12:9 is the edition's.",
+  "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.10": "Line 13: the text after 'donatum fuisse' appears defective (a stray 'III' and a missing clause); the sense of the end is uncertain, and a gap is marked with [...]. Line 12: 'Ubi' read as 'tibi'. Line 16 (notice §1): the printed '453' is read as 433, as the rest of the argument requires; '28 Pharmuthi' corresponds to 23 April, though the text prints '25'. In the heading of the notice's quotation from Cyril, 'Xystus of great Rome and Maximian, bishops of the holy Church of Constantinople' follows the Latin's compressed wording.",
+  "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.21": "Line 25: 'omni credulitate' is odd; rendered as 'beyond all belief' (perhaps for 'contra omnem credulitatem'). Line 30: 'g ordinabatur' after 'damnabatur' must mean deposition (perhaps for 'exordinabatur'/'deordinabatur'), given 'Ordinabantur pro talibus alteri' that follows; rendered 'deposed'. Line 32: 'Unde alterum cor accipietis ignoramus' read as 'acceperit'; 'ominibus' as 'omnibus'; 'repellemis' as 'repellentis'. 'Aristolam' (line 21) taken as Aristolaus per the glossary.",
+  "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.33": "Line 33: 'quæ ab orthodoxis sumere ... minime permittuntur' read as referring to the sacraments the faithful are not allowed to receive from orthodox (deposed) clergy. Line 40: 'Lætamur e medio nostrum qui hoc opus fecit ablatum' echoes 1 Cor. 5:2; the following sentence is obscure in the text and rendered literally. Line 43: 'exsuli vestro' is odd, probably 'exsuli nostro' or a reference to the exiled Nestorius; rendered as the text stands. 'Euphralesia' read as Euphratensis. Psalm reference 'exi, 4' is a scanning error for cxx (Vulgate 120:4). Consular date: 'xm' read as XIV (Theodosius XIV and Maximus, AD 433).",
+  "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab19": "Ep. VI §1: 'tua fuit sanitas pœnitudo' is obscure; rendered literally. §3: text breaks off after 'me prande...' (likely 'praesidentem' or similar, with the rest of the clause lost); rendered as a gap. §6 'regum' rendered 'rulers' (the emperors). §7 'ægritudines morbum' read as 'ægritudinis morbum'; 'dicenda... tenendi' read as 'tenenda'. Ep. VII: 'Martianinum' read as Martinianus; 'n l tale' read as 'nil tale'. Ep. VIII: 'patellas' read as 'potestas'; 'resultare' taken as 'resist'; 'sine se' may be corrupt (perhaps 'vice sua', 'in his stead'); Zech. 1:3 (text cites I, 5). 'singularum' supplied with [province].",
+  "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.60": "Line .60: 'nostris praesentibus' taken as 'with our [representatives] present'. Line .62: the clause 'alios fratribus suis debita minime inquietare vel temerare' lacks a governing verb (presumably 'sinat' or 'permittat' is understood); 'MODERATIOREM HONORIFICENTIAM' is printed in capitals in the edition, perhaps marking a doubtful reading. Line .63: 'Reverendae vestrae in conimune praestatur' and 'quae fieri a nolumus ut legimus' are corrupt; both are translated tentatively ('nolumus' read as 'volumus'). Line .64: 'Aelio' read as 'Aetio' (Aetius, consul for the second time in 437); 'Idduae' taken as the bishop Idduas. Line .66: 'Maximianum' read as 'Maximum' (Maximus of Antioch, the recipient of Leo's letter); 'Leo epist. 1 10' read as letter 110. Line .68: 'Anatlio/Anatilium' read as Anatolius; the printed reference 'epist. 97. II. 6' is unclear and is given as 106, ch. 5, the usual numbering of this letter of Leo to Anatolius; check against the edition. Line .69: 'synodivis vestris ... factus' read as 'synodicis vestris ... factis', as the following note (§8) confirms. Line .70: 'anno 457' read as 437, which the argument requires; 'au la esve' read as 'aucta esse'. The OCR in the editorial notice is heavily garbled throughout, and the evident readings have been translated.",
+  "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.71": "Line 71: 'hiscorum' and 'Hioscori' read as Dioscorum/Dioscori. Line 72: 'Pyrrhnorum/Pyrrhenorum' taken as Perrhe (Perrhenorum); the text cites action 14 and later act 15 of Chalcedon for the same letters, as printed. 'Acts IV, 52' in the text corrected to 4:32 in the English since 52 is evidently a misprint. Line 75: 'et sedis' assumed; 'consentientibus' rendered 'with our consent'. The date corresponds to 18 December 437."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.head",
+   "text": "THE LETTERS AND DECREES OF POPE XYSTUS III, with some [documents] relating to the same pontiff woven in among them."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab1",
+   "text": "(From P. Coustant's edition of the Letters of the Roman Pontiffs, in Galland's Library of the Ancient Fathers, vol. IX.)"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab2",
+   "text": "NOTICE ON THE TWO FOLLOWING LETTERS."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.2",
+   "text": "1. These letters were first brought to light by Jean-Baptiste Cotelier from a Greek copy in the Royal Library, rendered into Latin, and published in volume I of the Monumenta Graeca. Stephen Baluze afterwards had the same reprinted in his New Collection of the Councils, p. 638. Both were without doubt written in Latin, after the custom of the Roman prelates, although only their Greek translation has come down to us. It is clear that both were composed immediately after Xystus' ordination, and so in the year 432, either around the beginning of May, if the common opinion about the day of this pope's ordination is not false, or around the end of July, if Pagi's opinion is to be preferred. In both, Xystus undertakes to answer the letters which Cyril and other Eastern bishops had sent through legates to his predecessor Celestine for settling the peace of the East. Perhaps for that reason the first is headed not simply with the name of Xystus but with that of Xystus successor of Celestine, Celestine being mentioned contrary to custom. Yet this may have happened solely through the care of a copyist, so that our Xystus might be distinguished from other Xystuses."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.3",
+   "text": "2. The first was written not to Cyril alone, but also, in identical terms, to the other bishops of the East by whom the legates had been sent, and to whom the legates themselves had asked that letters be written, although it bears Cyril's name alone; no doubt because only the copy inscribed to him by name has reached us. Hence no one should be troubled by the praises of Cyril, which Xystus would have had either to omit or to express otherwise, had this letter not concerned others as well. We think that the same was sent to Acacius, bishop of Beroea, and that no other is meant by him in the Synodicon, which Baluze reprinted after Christian Lupus in the New Collection of the Councils, ch. 55, p. 757, where he speaks thus: The bishop who is at Rome wrote one letter to me. And indeed among those who stood with John, or opposed Cyril, that Acacius was the foremost. Hence John himself too, with his synod, in the same Baluze, ch. 17, p. 711, writes thus to the emperor Theodosius: These (the chapters of Cyril), as your Majesty has recognised, and as our most God-beloved and most holy father and bishop Acacius has informed the holy synod by letter, agree with the impiety of Apollinaris. And this man knows these things clearly, who has completed a hundred and ten years of life, has spent his whole life toiling in the contests of the Gospel, and has taken part in many synods. Xystus had, besides, another reason for writing to Acacius: namely that he, when summoned to Ephesus and unable to attend because of old age, sent in his stead to Theodosius the letter just mentioned by John, to be communicated to the synod, which that emperor in fact had conveyed to Ephesus (Labbe, Councils vol. III, p. 722). Theodosius himself mentions this letter of Acacius in the sacred [letter] which he wrote to the synod after the deposition of Nestorius, Cyril and Memnon. Since therefore Xystus observed that Acacius had so much influence not only with John and his associates but also with the emperor, he judged it of the greatest importance that he above all should be brought, on suitable terms being proposed, to the settling of peace. Finally, Gennadius seems to have meant to note this first letter of Xystus in his book On Illustrious Men, where he says: Xystus, the successor of Celestine, addressed judgements on the same matter both to Nestorius himself and to the bishops of the East, for cutting down his error. If that is so, he was badly mistaken in saying the letter was addressed to Nestorius himself, since in it Xystus pronounces expressly against him (no. 4): Let him alone, then, be the shipwrecked one, whom, seeing nothing in such great darkness of his own doctrines, the wave of impiety has dashed on the rock of deposition."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab3",
+   "text": "LETTER I"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab4",
+   "text": "OF XYSTUS III, MOST BLESSED POPE OF ROME, SUCCESSOR OF CELESTINE, TO CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab5",
+   "text": "He announces to the bishops of the East that his ordination took place by unanimous consent, and rejoices that they too were present at it in their legates. Cyril's devout petition on behalf of the followers of Nestorius is praised and confirmed."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.4",
+   "text": "1. Giving thanks to the kindness of our God towards us, because at the time when he deigned to call us to the highest summit of the priesthood he granted us, according to his goodness, the presence of our holy brothers and fellow bishops Hermogenes and Lampetius, we have of necessity given this letter through them to your fraternity, [they being] witnesses of our ordination. For in them we believed that all of you by whom they were sent stood by, since those whom spiritual grace joins are in no way separated by distance. And when your holiness has learned, both from our letter and from the brothers' report, with what concord of all, through the dispensation of divine Providence, this ordination of ours was made, you will surely give thanks on our behalf to the Lord who bestows grace, most beloved brother, that as guardian of his own gift he may deign to preserve the peace of the Church. Our God, who so orders all things that pertain to him that he does not allow even one to fail, has given me a benefit in the occasion of [our] brotherhood. For it seemed good to send this letter to your piety through our holy fellow priests Hermogenes and Lampetius, who were present at our ordination, such as we also sent to the holy synod, concerning those led astray by Nestorius."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.6",
+   "text": "2. We have, then, I confess, greatly rejoiced, because it fell to us at one and the same opportunity to communicate both what pertains to the faith and what pertains to ourselves. For our ordination had all the brothers present. For who did not seem to be present, when the East was there through its legates, who indeed beheld the one heart of all, and recognised one soul in all, and the harmonious voice of the divine multitude? So the Roman Church kept a single vote in the appointment of a preacher of the faith, as in the very preaching of the faith it has always kept one judgement."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.7",
+   "text": "3. Since, then, it suffices to have indicated my ordination in a few words, it remains for us to speak of the things which our holy brother Cyril, unmindful of his own injuries and labours, requests. For what has already been written by my predecessor of blessed memory about the faith is sufficient, for which we rejoice in triumph through the help of Christ our God, concerning whom the question had been raised. Yet since one should not be reluctant to repeat often what has been soundly defined, I have thought it necessary, writing now to your fraternity through our holy brothers and fellow bishops Hermogenes and Lampetius, to set out briefly these things which the judgement of the apostolic see long ago defined in many words; so that the hearer may not grow weary, but may even hear gladly, because it has prevailed. For if Nestorius, the master of impious disputations, published books preaching what ought to be overthrown, how much more ought we to show ourselves guardians of the fathers' faith, utterly removing what has been overthrown?"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.8",
+   "text": "4. Our holy brother and fellow bishop, the prelate of the Church of the Alexandrians, showing how and how great a care he has for the faith, and despising the injuries which he has gloriously suffered according to the Apostle (2 Cor. 12:9), desires rather that the Churches be set in order than that he be avenged. And at once he asks that a harbour be opened to those struggling in shipwreck, content with the death of that one man who, while he seemed to be a teacher in his ignorance, claimed for himself the helm of the Lord's rudder; but he who did not know how to teach could not remain in the see. Let him alone, then, be the shipwrecked one, whom, seeing nothing in such great darkness of his own doctrines, the wave of impiety has dashed on the rock of deposition. One storm indeed held them all; but now that he who devised these things has been sunk, he wishes the rest to be healed. And so the same judgement is in us too. For it is better to act with mercy towards those who have ceased to behave impiously towards God. Therefore let those be received who wish to return to the right way. About them there is no need to say much, since these few words suffice. For let them know that they will have charge of the churches they have occupied [only] if they take counsel for themselves and are willing to think the very same as we do."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.9",
+   "text": "5. Concerning John of Antioch, we have determined that what was prescribed in the letter sent earlier must be observed: that he should know he will be one of the catholics if, overturning everything overturned by the synod, he shows himself a catholic priest. Hold fast, then, most beloved brother, both to what has been defined by the synod and to what has been defined by us. For our brother forgives the injuries which are profitable to him before our common Lord. For an injury of this kind is a victory. Hence he bore with an even mind the wounds of all the stings; nor did those things grieve him over which he now rejoices, mindful that he fought for a crown. For he knows what rewards await those who have overcome such things. Let everyone who has returned, and has agreed in mind to the same judgement, exult in fellowship of such a triumph."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.10",
+   "text": "6. I want these things to be sent through your piety to the notice of the neighbouring brothers, so that they may learn that in so great a matter, even though everything was long ago most fully defined, the apostolic see nevertheless does not cease or grow slack; for the care of all the Churches does not allow us to rest from such concerns."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab6",
+   "text": "LETTER II."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab7",
+   "text": "OF POPE XYSTUS III TO CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab8",
+   "text": "He sends him a letter as witness of his ordination, at which he rejoiced that Cyril had been present in his legates. He indicates what has been decreed about John of Antioch and the other associates of Nestorius."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.12",
+   "text": "1. I rejoiced at what your holiness indicated to me by letter about my holy fellow bishops, whom brief acquaintance and meeting showed to be such men, and so great. And perhaps we would have believed less the letter you wrote about them, had not the presence of the men, bearing witness to itself, surpassed its testimony. We truly saw priests of the Lord; we saw men full of spiritual grace, which is granted above all by God himself. But God's judgement concerning us made them still more welcome to us. For our ordination had them present. And, adorned with all that makes a priest complete, they showed us the very presence of your holiness, which, not without great merit, we embrace with brotherly affection. For the Church of the world owes you as much as all are indebted to you, who have indeed overcome all everywhere."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.13",
+   "text": "2. So, at the urging of our son Themison the archdeacon, who soundly suggested everything, we have given a suitable letter to our brothers and fellow bishops, to whom our aforesaid fellow priests had asked [it to be sent]. Indeed those letters were sufficient which I sent, full of everything necessary, first through clerics of the Church of Constantinople and afterwards through the deacons of your holiness; but now, complying both with the expectation of your holiness and with our own custom, I have not failed to do what was soundly suggested to me: being grateful, and counting it among benefits, that I am persuaded it was granted to me from heaven [...] that we should exchange the same words about my ordination and faith with your unanimity."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.14",
+   "text": "3. Concerning the Antiochene, and the rest who chose with him to become followers of Nestorius, and all who set up Churches outside ecclesiastical discipline, we have already before defined that this is to be kept: that if they come to their senses, and with their leader reject all whatever the holy synod, with our confirmation, rejected, they may return to the assembly of priests. For just as, persisting in their former views, they could not be in our communion, so we wish them, for the sake of the unity and peace of the Churches, to be received when they make satisfaction, as we have said. But they will be found to have pronounced a just sentence on themselves if, remaining outside with him who has been cast down and expelled, they show themselves companions and sharers of so great an impiety."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab9",
+   "text": "NOTICE ON THE FOLLOWING LETTER."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.16",
+   "text": "1. This letter, which we bring here from Part III of the Council of Ephesus, chapter 27, is assigned by Baronius and others to the year 432, but is put off by Tillemont to March of the year 433. It certainly preceded the sermon which Cyril delivered to his people on the 28th day of the month Pharmuthi, that is 23 April, when peace had already been confirmed. Nor do the comings and goings by which this peace was reached allow us to think that it happened earlier in the year 433. But so as not to be ignorant of how that peace was entered upon and concluded, it will help to go back a little further."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.17",
+   "text": "2. Maximian, bishop of the imperial city, encouraged by these words of Celestine (Letter 24), 'Exercise the glory of a vigilant shepherd and a kindly priest, and pour in the savour of Christian health, so that it may be clear that you have been able to do more in repairing than he (Nestorius) could in harming', for the sake of securing peace called together the bishops he found to be at Constantinople, together with the whole clergy; and with their consent he resolved first of all that the emperor, at their request, should send a letter to John, bishop of Antioch, promising that every matter of dispute would be removed if he subscribed to the deposition of Nestorius and anathematised his doctrine (Council of Ephesus, Part III, ch. 24). Theodosius, agreeing to this, set out the aforesaid conditions of peace in a letter to John sent through the tribune Archelaus, while he still believed Celestine to be alive (ibid.). John, moved by this, did not however yield at once, but for some time, as we learn from Cyril's letter to Donatus (ibid., ch. 38), where the whole sequence of events is narrated, he hedged. For first some who were with him were themselves the authors [of the plan] that Acacius, bishop of Beroea, should write to Cyril and ask that all his writings against Nestorius be suppressed and treated as void. This was done; but Cyril then refused assent to the absurd petition, and replied that it was far fairer that John himself with his followers should anathematise the blasphemies of Nestorius, subscribe to his deposition, and approve the ordination of Maximian. Then John and his associates sent Paul, bishop of Emesa, to Alexandria, to deliver to Cyril a letter (it survives in Baluze's Synodicon, ch. 80) indicating communion indeed, but which Cyril, because of certain complaints renewed against himself, judged should not be accepted until Paul had sworn that it was written in pure simplicity of mind. Finally the same Paul, in the name of those who had sent him, offered Cyril a statement (found in Council of Ephesus, Part III, ch. 28), in which he fulfils whatever was demanded concerning the agreed conditions of peace. Still not content with this, Cyril sent two of his clerics, namely Cassius and Ammonius, with the tribune Aristolaus to Antioch, who demanded of John that he confirm the same conditions with his signature. When John and the more distinguished of those with him had satisfied these demands, they at once sent Cyril the letter which was awaited for the completion of the peace, and which can be seen in Part III of the Council of Ephesus, ch. 30. 'And they sent', says Cyril (ibid., ch. 38), 'that same letter which they wrote to me also to the most pious and most holy Xystus of great Rome and Maximian, bishops of the holy Church of Constantinople.'"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.18",
+   "text": "3. From what Cyril narrates, both in the aforesaid letter to Donatus and in another to Acacius of Melitene, it follows that John, after receiving the emperor's sacred letter from Archelaus, held a council, and from there sent [someone] to Beroea to induce Acacius to write to Cyril; that Acacius then sent a letter to Alexandria, but when it had been rejected by Cyril, Paul, bishop of Emesa, delegated by John and his associates as mediator of peace, hastened to Alexandria, presented to Cyril a new letter of John and also a statement in the name of John and his associates, and that only then were Cyril's clerics sent as envoys from Alexandria to Constantinople, to whom our letter was entrusted. Nor is there lacking the conjecture that those two homilies of Paul of Emesa to the people of Alexandria, one dated 25 December and the other 1 January, were delivered during the delay while the return of the envoys just mentioned was awaited (Council of Ephesus, Part III, ch. 31 and 32). If this is so, it must be granted that this letter, which they brought back, was written about the beginning of the year 433. Indeed the sequence of events from the start of the peace negotiation does not allow it to be believed written earlier. With these things, then, the opinion of Baronius cannot stand, either when he thinks this letter was written from the council which John assembled at Antioch after receiving Theodosius' sacred letter, or when he denies that it was given to Cyril. For its heading declares that it was addressed to him no less than to Xystus and Maximian, and Cyril's own words quoted above expressly confirm this. Another letter belonging to the same time is indeed found in Part III of the Council of Ephesus, ch. 30, addressed to Cyril alone; but in matters of this kind nothing prevents us from admitting that two letters were written at the same time to one and the same bishop, one shared with others, the other private. Nor need examples be sought far off, since the two preceding letters of Xystus, sent together to the same Cyril, are witnesses of this."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab10",
+   "text": "LETTER III."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab11",
+   "text": "OF JOHN, BISHOP OF ANTIOCH, AND THE OTHERS WHO WERE WITH HIM, TO XYSTUS, BISHOP OF ROME, CYRIL OF ALEXANDRIA AND MAXIMIAN OF CONSTANTINOPLE."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab12",
+   "text": "They declare that they approve the sentence of deposition pronounced by the holy synod against Nestorius, and also anathematise his blasphemous doctrines, and assent to the ordination of Maximian."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.19",
+   "text": "To the most holy and most beloved of God brothers and fellow priests, XYSTUS, CYRIL and MAXIMIAN, JOHN and all the others who are with me, greeting in the Lord."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.20",
+   "text": "1. For all who have obtained the priesthood, and to whom the divine ministry of the episcopate has been entrusted by Christ, the Saviour of us all, the aim and goal ought to be this: to excel in the right faith and to teach it to the peoples subject to them. Since, then, the matter stands so, last year, by decree of the most religious and Christ-loving emperors, on account of the doctrine of Nestorius, the holy synod of most God-beloved bishops met in the metropolis of the Ephesians; they, having held a session with the legates sent by Celestine of blessed memory, formerly bishop of the city of Rome, and having pronounced sentence of deposition, cast out the said Nestorius, as one who used profane doctrine, was a scandal to many, and did not walk rightly in the faith. But when we too had hurried there, finding the matter concluded, we took it ill. For this reason, since a controversy had arisen between us and the holy synod, and much had been said and done on both sides, we returned to our Churches and cities; and during that time we did not agree with the holy synod so far as to subscribe to the sentence of deposition pronounced against Nestorius."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.21",
+   "text": "2. When the Churches had fallen into grave discords, at a time when it behoved everyone to take the greatest care over how, with all dissension of minds removed, they might be brought to concord, and the most religious and most God-loving sovereigns had ordered that this be done, and for that purpose had sent the *spectabilis* [an honorific rank] tribune and notary Aristolaus, we ourselves too, so that all contention might be removed from our midst and peace restored to the Churches of God, decided to assent to the sentence of the holy synod pronounced against Nestorius, to hold him as deposed, and to anathematise his blasphemous doctrines, because our Churches, just like your holiness, have always held the right and sincere faith, and have always kept it and handed it on to the peoples. We assent also to the ordination of Maximian, most holy and most religious bishop of the holy Church of Constantinople, and we are in communion with all the most religious bishops of the whole world, whoever hold and keep the orthodox and unstained faith."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab13",
+   "text": "LETTER IV,"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab14",
+   "text": "OF THE MOST GOD-BELOVED EUTHERIUS, BISHOP OF TYANA, AND HELLADIUS OF TARSUS, WRITTEN TO XYSTUS, BISHOP OF ROME OF GREAT NAME."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab15",
+   "text": "Astonished at the change of John of Antioch, they ask Xystus in the name of several provinces not to delay in coming to the aid of the world, both in that part which errs and in that which suffers tyranny."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.22",
+   "text": "1. The Lord Christ, exercising great providence over the human race in every age, has prepared at one time one light, at another time another, for the guidance of those who are of good will, and for the refutation of opponents, the destruction of falsehood and the confirmation of truth. Just as under that bitter Pharaoh [he raised up] blessed Moses against Jannes and Jambres (2 Tim. 3:8), and as against Simon Magus [he raised up] Peter, who conquered him well, so also against the enemies who have now risen up he has brought forward your holiness, through whom we too are of good hope that the world will be freed from the Egyptian error; for you, being a new Moses, will strike down every Egyptian heretic, and will save every orthodox Israelite. Since, then, many thousands of things have been done against the truth, and the most pure pearl of orthodoxy is meeting with many hostilities, and as many as no history ever records, from those who devised the novelty of these expressions against the ancestral apostolic faith, it is for us, who suffer threefold and manifold storms and have almost fallen among pirates, to cry out to the one whom God has brought forward as helmsman, and to inform him as fully as possible out of love for the truth; but it belongs to your grace and wisdom not to despise or idly pass over a question of this kind and so great a cause, but both to examine it with loving labour and to impose correction with all constancy and God-beloved confidence."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.23",
+   "text": "2. For indeed in the past, many times already, when heretical tares of this kind sprang up from Alexandria, your apostolic see sufficed through all that time to refute falsehood, to repress impiety, to correct what was necessary, and to fortify the world for the glory of Christ, both under that thrice-blessed bishop Damasus, to be counted among the saints, and under many other glorious and admirable [bishops]. For this reason we too presume to offer these supplications: that you help the world, both in that part which errs and in that which suffers tyranny and is assailed to make it give assent to things that are not fitting, because it neither wishes nor judges it expedient to accept the various novelties of expression of the Egyptian chapters."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.24",
+   "text": "3. For Cyril of Alexandria, writing in twice six chapters a blasphemous novelty of expressions contrary to the whole divinely inspired Scripture, and anathematising the lawful and ancient traditions of the holy Fathers, and especially of those who ascribe the lofty things to the divinity of Christ and the lowly things to his humanity, without ever cutting apart his union, put it to Nestorius, who then governed the holy see of the city of great name, and who from the beginning was approved and known in respect of faith, of life, of the doctrine of the Word and of all things, that either he should agree with his chapters and subscribe to them and remain bishop, or else be endangered in his rank and be driven from the holy Church. But he, setting the fear of God before the wicked proposal, chose rather to give himself up to many thousands of dangers unjustly brought upon him than to offer consent to heretical deceits and confirm the error of the whole world."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.25",
+   "text": "4. Upon this the synod met at Ephesus, and he, convicted in nothing and not asked to give an account, before all those who were awaited had assembled, was made to suffer punishment because he had opposed the blasphemy of those chapters, and beyond all belief was subjected to the so-called condemnation and to some other things, although Cyril certainly did not have the authority of a judge but the position of one who is to be judged, since they had raised charges against each other. And the accused was presiding and leader of the sentence, he who was expected to be subjected to many sentences."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.26",
+   "text": "5. When these things had been done, to some all that was done seemed worthy of tears, to others ridiculous, so that he too who held the Church of God at Antioch, coming after these events, subjected Cyril and Memnon to condemnation by the common decree of the most God-beloved and most holy bishops, up to twenty-two metropolitans and the others who were present together, who judged them leaders of heresy and sedition and enemies of the ecclesiastical ordinances; and the others who had been their accomplices in all the unfitting things they put out of communion. But those excellent men, granting themselves indulgence against both truth and the rules, immediately and irreverently presumed to take communion of the awesome mysteries, and made others perilously communicate with them, so that all lie under the decree of the divine rule, which utterly condemns those who govern thus."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.27",
+   "text": "6. Learning these things, the most God-beloved and good, victorious emperor at once determined that the things so disorderly and inconsistently done against the man who had been convicted in nothing, but had been abruptly and furiously condemned, were void; and that the question about the dogma should be raised anew with love of the truth, by question and answer and demonstration, such as would persuade everyone, not such as would command by tyrannical authority."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.28",
+   "text": "7. But they added this too to their undoing of the canons, that they did not obey even this pious letter. And refusing any longer to say or hear anything about the faith, they all betook themselves to obstinacy alone. They began to secure consent to the unjust judgement, from some by fraud, from others by violence, from others by rewards."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.29",
+   "text": "8. Astounded at these things, we for a long time asked, implored and with all confidence challenged that nothing should be done or held unreasonably, but that on the question of the dogmas and on Cyril's chapters a common discussion and council should be held, and that what pleased all should be confirmed by one verdict; and that concerning the man who had so openly suffered tyranny a true and lawful judgement should take place, so that, if convicted of corrupting the truth, he should undergo condemnation in agreement from all; but if proved wholly innocent, he should renounce in writing together with us whatever unfitting things certain people had thrown out, either in his person or in the name of others, from suspicion or accusation."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.30",
+   "text": "9. But these things displeased those who wished to win by authority alone, and not either to persuade or be persuaded. They ordered everyone abruptly to anathematise and subscribe to the condemnation. And whoever kept himself for a sounder deliberation was condemned, deposed by them, subjected to calumnies, called [a man] of bad doctrine. Others were ordained in place of such men, because they would not consent to praise chapters worthy of condemnation and to condemn the man who, as far as we know, said nothing other than what has been manifestly handed down through the Holy Spirit by the holy prophets, evangelists and apostles."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.31",
+   "text": "10. For they wished to accuse the apostles too, while they needlessly condemn the man who preached what is theirs. For they conducted the proceedings of the so-called acts in such a way as to bring forward inconsistent and uncertain things against that man, and for the most part to censure things beyond reproach: 'Why,' they say, 'did Nestorius say that the passion touched not the deity but the humanity of Christ?' At other times they wrote falsehoods, stating that he had spoken words which no unbeliever, indeed not even the wild demons, would have presumed to say, that is, that Christ was 'the Lord's anointed' like Saul, like David, like the unbelieving Cyrus. In these matters it is easy for anyone who wishes to expose the calumny."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.32",
+   "text": "11. But what was done regarding John of Antioch we would wish, if it were possible, to pass over in silence. So unreasonable did his changeableness appear to us, and so manifest his transgression and his betrayal of the truth, which was accomplished or carried out unexpectedly. For he, because before we came to Ephesus he discovered the heretical deceit of the chapters, made it known to very many by letters; throughout First and Second Cappadocia and in various places he warned them to guard themselves against them, as agreeing with Eunomius, Arius and Apollinaris; and he leapt sharply and fervently to the condemnation of Cyril, and urged everyone to it. Indeed he went to the imperial city itself to resist this impiety; and he also wrote to us while we were still at Ephesus, first saying: 'Learning that he, that is Nestorius, had been dismissed from Ephesus, our souls grieved greatly, because the things done without judgement and unjustly seem meanwhile to be strengthened'; then: 'Even if Cyril rejects those blasphemous chapters, we have promised on oath not to receive him even then, because he himself has become the leader of a wicked heresy.' Whence he received another heart we do not know; he has opposed all his own impulses, and become a communicant of Cyril, who does not reject what he had wrongly written, he who had sworn never to receive him even if he refuted them in writing; and he alone loosed the bond which, together with so many, he had consistently imposed on Cyril and Memnon as guilty. And providing no security for those who had been injured for the sake of piety, he himself was reconciled to the man whom he had earlier branded so bitterly, but allowed the Churches to be thrown into turmoil, and some bishops to remain expelled, and others still to be harried in many ways. Moreover he wrote a remarkable letter, in which he says that he holds Nestorius condemned and anathematises whatever he impiously said or thought. Thus he failed in both accusation and demonstration, so that he did not say, 'I anathematise this or that or the other opinion', but says, 'Whatever was impiously said by him', when he certainly ought to have spoken openly, so that each person might be made more cautious of that sense; just as we clearly abhor the chapters of Cyril, and beg everyone to guard themselves against the malignity implanted in them, refuting beforehand the blasphemies that are in them and clearly publishing them to all."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.33",
+   "text": "12. We have written down these few things out of many, with much abridgement, knowing that the excess of these evils is not only worthy of the lamentations of Jeremiah, but has even surpassed every tragedy. We ask, and we throw ourselves at the holy feet of your religiousness, that you stretch out a saving hand and take away the shipwreck of the world, and order an inquiry to be made into all these things, and a heavenly correction to be applied to these unlawful acts, so that the holy shepherds who have been unjustly driven from their sheep may be recalled, and order and the ancient concord be restored to the flocks, and that lamentations and groans may no longer be offered in place of prayers and psalms, while many are scattered; and that no one may be endangered in what matters most, while they avoid receiving either the bath of regeneration or the mystical communion from heretics, since they are not at all permitted to receive them from the orthodox for salvation."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.34",
+   "text": "13. Seeing these things in part, and hearing them in part, we who are from various regions, that is, from Euphratensis, from both Cilicias, Second Cappadocia, Bithynia, Thessaly and Moesia, would long ago have hastened to your holiness, both to pour out fountains of tears and to bewail publicly the strange and unaccustomed evils of this life, had not the terror of wolves held us back, lying in wait for the flocks for plunder, for error and every adversity. Hence we have been compelled to send in our stead most religious clergy and monks, to fill our place."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.35",
+   "text": "14. We beg therefore that you rise up without delay, and with fervent zeal raise a great trophy of victory against the ranks of the rivals, having before your eyes the diligence and at the same time the zeal of the good Shepherd for the sheep that had strayed (Luke 15:4). And you will not be reckoned free of danger if anything is handled disdainfully concerning so many shepherds and sheep, while the sheep wander and the shepherds endure tyrannical violence. Imitate rather the great herald of piety, Paul, the eye of the world, whom we believe we have as a pledge of our familiarity with your holiness. For, being our fellow citizen, once the error of the whole world was extinguished, he became the ornament of that apostolic see, and received from blessed Peter the right hand of fellowship (Gal. 2:9), so that it might be seen that an equal precision of doctrines was guarded by both."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.36",
+   "text": "15. We also beg that we, whom so many evils surround, may not be disregarded by you. For we are not contending over money or glory or any other temporal thing, but for the common possession of piety, for the ancestral treasure of the faith, for the common hope of the faithful, for the good confession of the apostles, for the immortal contest of the martyrs, and above all for the coming and the mercy of the Lord; invoking his invincible power, we cry without ceasing: 'Spare, Lord, your people, and do not give your inheritance over to reproach' (Joel 2:17)."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.37",
+   "text": "I, Eutherius, bishop of the metropolis of the Tyanians, have subscribed, and I ask that you pray for my safety, most God-beloved and most holy father."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.38",
+   "text": "I, Helladius, bishop of the metropolis of Tarsus, have subscribed; and I ask that you pray for my safety, most God-beloved and most holy father."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab16",
+   "text": "LETTER V,"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab17",
+   "text": "OF ST XYSTUS, POPE, TO CYRIL OF ALEXANDRIA, AFTER THE PEACE MADE BETWEEN CYRIL HIMSELF AND JOHN."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab18",
+   "text": "That he has made Cyril's report known in an assembly of bishops. How great the joy of the Church at this. That the outcome of Cyril's labours has been happy, and that they are approved in all respects by him and his council."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.39",
+   "text": "XYSTUS, bishop, to CYRIL, bishop of Alexandria."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.40",
+   "text": "1. We have been filled with great joy and eagerness, since, as we have heard, the Dayspring from on high has visited us (Luke 1:78). For behold, while we were anxious, because we wish no one to perish, your holiness has made known by your letters that the body of the Church is made whole again. Now that its joints are returning to their own members, we see no one any longer straying outside, because one faith testifies that all are placed within. We rejoice that he who did this work has been removed from our midst: he now understands that what he thought harmed only himself, who did not believe, he who strove against the One whom we profess has benefited all."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.41",
+   "text": "2. But it is fitting for us to pass from sad things to joyful ones, because he about whom the question had been raised, having taken away grief from the universal Church, has granted us a time of rejoicing. Christ our God, in short, has shown how truly the cause is his own, when he deigned so to govern affairs that he kept the hearing of so great and such a matter for the assembly of his priests. Gathered together, the apostles often treated of the faith; gathering together now, the apostolic men rejoice at its victory. O report worthy of its sender, worthy of the assembly! The announcement of heavenly joy ought to have had such hearers. And because the matter and the cause demand it, it is fitting that the place too should not be passed over in silence."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.42",
+   "text": "3. The whole brotherhood assembled at the blessed apostle Peter's: behold a hearing-place suited to the hearers, fitting for what was to be heard. Our fellow bishops had him as witness of their congratulation, whom we have as the origin of our honour; for over the holy and venerable synod which my birthday, by the Lord's favour, had gathered, he himself presided, since so it must be believed, inasmuch as he is shown to have been absent neither in spirit nor in body. He was present at the victory, who was not absent from the contest; he aided the wishes of our hearts, who sees the creed first handed down among the Apostles being disparaged: he did not allow that wicked head to rejoice in consolations, nor did he let the purity of that clear spring be long troubled by a muddy torrent. The brothers have returned to us, to us, I say, who, pursuing the disease with common zeal, have cared for the health of souls."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.43",
+   "text": "4. Our holy brother John had not joined himself to your exile, nor was he deceived by his blasphemous preaching; for, as far as the outcome of things shows, he suspended his judgement, he did not deny it. For what else could he judge regarding the inventor of evils, than what he himself, whose cause was being treated, is shown to think through his own priests? He had evidently decided this concerning the deserter of our camp, that his perfidy urged that he be judged by the leaders of the faith. He would never have separated himself from our number, to which he could also return."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.44",
+   "text": "5. Exult, dearest brother, and with the brothers gathered back to us, exult as victor. The Church was seeking those whom she has received back. For if we wish none of the little ones to perish, how much more must we rejoice at the health of the rulers? We read how much joy one sheep brought back afforded (Luke 15:6); and therefore it must be understood what praise it carries to have recalled such great shepherds. Flocks are seen in each one; nor is the cause of one man treated here, whenever it concerns the health of many. We rejoice here that we did nothing premature, since we rejoice in the fruit of our judgement. We bore with the brothers, sure that they would produce not thorns but grapes (Matt. 7:17). Evident is the vintage of our joys, which has filled the holy synod with a bounty of rejoicing. That keeper has cared for his vineyard, who, as David the prophet testifies, neither slumbers nor sleeps in keeping the house of Israel (Ps. 121:4). The barren branch, bearing no fruit for our Christ, the flame has received (John 15:6). But as we see this befits the condemned man, so it is fitting to say of the brothers returned to us that the planting which the Father had planted could not be uprooted by the devil (Matt. 15:13). Thus eternal fire has claimed the one for itself, the vineyard of the eternal owner these others, so much so that we rejoice that the priest of the Church of Antioch is even now called by your holiness a venerable man and *domnus* [lord]. And rightly is he called *domnus* who has acknowledged the common Lord, who confesses with us in a catholic voice the mystery of his incarnation."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.45",
+   "text": "6. Your fraternity has well narrated to us briefly what was done in this same business; but we were not surprised that we read of the injury of deposition contrived against you by those who dissented (Matt. 5:11). We know that truth is frequently exposed to calumnies, yet can never be overcome by falsehood. Troubles are always welcome to one who preaches the faith. For an abundant reward with blessedness is prepared in heaven (ibid. 12) for those who are bidden to endure curses, persecutions and every evil for the sake of righteousness. You suffered falsehood so as to make truth victorious; and therefore now one must exult over falsehood, because no one could be lost to the truth."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.46",
+   "text": "7. We therefore await the clergy of our aforesaid brother John, and we wish them to come: we know [how] to give an answer both for your honour and your labour. You are not, as we have often already written to our brother and fellow bishop Maximian, yourself difficult in opening the door to those returning: so that truly no one may be lost except the son of perdition (John 17:12), and that he may have the greater cause for mourning, that he alone deserved to be shut out. The holy brotherhood writes this with me to your veneration, approving and confirming your labours in all things: which, however, could not be heavy or bitter, because they were spent for him whose light burden and sweet yoke we carry (Matt. 11:30). Given on the 15th day before the Kalends of October, in the consulship of Theodosius for the fourteenth time and Maximus."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab19",
+   "text": "EPISTLE VI,"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab20",
+   "text": "I. OF POPE XYSTUS III TO JOHN OF ANTIOCH."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab21",
+   "text": "The Church's joy at John's return. The justice of the sentence passed against Nestorius. The constancy of the Roman Church in keeping the faith, and the zeal of the emperors in the cause of that same faith. How fit Maximian is to heal the evils brought in by Nestorius."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.48",
+   "text": "XYSTUS, bishop, to JOHN, bishop of Antioch."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.49",
+   "text": "1. If your love deigns to consider the glory of the Church's body, if [it deigns to consider] its integrity, it will surely not seek an interpreter of our joy. For the facts themselves speak most plainly, that our grief has been turned into joy by the sudden word of the holy brother Cyril. It delights us, therefore, that we have escaped this great anxiety of ours, since your soundness has been a [cause of] repentance to the one guilty against our faith."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.50",
+   "text": "2. Now truly he feels himself an exile, now [he feels himself] cast out. Thorns abound for him in the desert (Matt. 7:16), because the grape is lacking for him to gather. He has these fruits, who refused to practise cultivation on the vineyard of our Lord. I believe the course and order of events has reached your love, how we wished to help him by our admonition. We held back one rushing headlong, who was to be sunk into the deep by the weight of his blasphemies. If we weigh the nature of the business in a just balance, Nestorius will seem to everyone to have been condemned late. Let that discussion be owed to the past. Let us now enjoy present goods, and not linger long in sad things, when the Lord has granted us to rejoice."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.51",
+   "text": "3. The whole brotherhood, which had gathered for the day of my anniversary, heard how [you wrote] of me, for the good of the human race, [as one] presiding over the apostolic see.... Although these things exceed my merit and I know that they are outside me, yet I gratefully accept the opening of your discourse, because there is no controversy to be borne with you, who confess Christ our Lord, for the good of the human race, just as he was born. Next you add [that the] Church [is] light-bearing and shining everywhere. But we too now confess you, indeed all of us who bear the sign of that light on our forehead, as light-bearers. Let all the priests of the Lord, then, who preach the faith be light-bearers and shining everywhere."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.52",
+   "text": "4. Let there also be that Nestorius, the light-bearer of whom it is written: The light-bearer has fallen, who rose in the morning (Isa. 14:12). He fell, but fell in his pride; he fell, but dashed down when he planned to ascend into heaven, and to set his seat above the stars of heaven, and promised he would be like the Most High. That one fitted himself to the likeness of the Most High; this one called the Most High into his own likeness. For he preached him as only a man born, taking away the mystery of the incarnation, and emptying it, indeed attacking it, on which, according to the creed, both our faith and our salvation rest. It is no longer the time for fighting, the enemy laid low: we must pass on from the things that stirred up wars; it is unseasonable, in the time of victory, still to argue about battles."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.53",
+   "text": "5. What clearer proof of things, what greater reason can there be here than the palm [of victory]? Let us enjoy, with the Lord as author, what is good and pleasant, because we brothers have begun again to dwell in unity (Ps. 133:1). We wish your holiness to proclaim these things which you write. You have learned by the outcome of the present business what it is to think with us. The blessed apostle Peter has handed down in his successors what he received. Who would wish to separate himself from the teaching of him whom the Master himself taught first among the apostles? Not something heard through another, not a speech read, instructed him: he was taught with the others by the mouth of the Teacher. He did not undergo questioning over scripture or over writers; he received a faith absolute and simple, and one that would have no controversy, which we surely ought always to meditate on and in which we ought to remain, so that, following the apostles with pure understanding, we may deserve to be among the apostolic. No small burden, no small labour lies upon us, that the Church of the Lord may be without spot and wrinkle (Eph. 5:27)."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.54",
+   "text": "6. How we ought always to be anxious about this, the care of the most clement and most Christian rulers bears witness. See, dearest brother, how watchfully they have devoted themselves to the heavenly business. They knew no holiday from their thoughts; nor did they deign to attend to earthly things unless they had first obeyed heavenly ones. How often has their word stirred the apostolic see, how often various brothers? They devoted themselves to the business of him who has never refused himself to their rule. They know that they lend their care at interest to him who repays it with great usury. In this we ought to glory, because we see that the heavenly King has the kings of the earth as his allies. They understand, as David says, and they are instructed, who judge the earth (Ps. 2:10), when, as he says elsewhere, they themselves and all peoples praise the name of the Lord (Ps. 148:11–13)."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.55",
+   "text": "7. Therefore since, as the Apostle says, the faith is one (Eph. 4:5), which has also prevailed victoriously, let us believe what must be said, and say what must be held. Let nothing further be allowed to novelty, because nothing should be added to antiquity. Let the clear and transparent belief of our forebears be troubled by no admixture of mud. We have as a proven man our brother and fellow bishop Maximian, priest of the Church of Constantinople, consecrated there by divine judgement, so that the sweetness of simplicity, coming after, may overcome the disease of sickness which the poisons of cunning alone had poured in; who will be able to preach there nothing other than what we believe, except what, when he was placed with us, he often heard from my predecessors. Given on the 15th day before the Kalends of October, in the consulship of Theodosius for the fourteenth time and Maximus."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab22",
+   "text": "EPISTLE VII,"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab23",
+   "text": "OF POPE XYSTUS III TO PERIGENES, BISHOP OF THE CORINTHIANS."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab24",
+   "text": "That he should revere the dignity of vicar of the apostolic see granted by him, according to ancient custom, to Anastasius, bishop of Thessalonica, and should not try to withdraw himself from his authority."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab25",
+   "text": "XYSTUS to his most beloved brother PERIGENES."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.56",
+   "text": "1. We ought rather to rejoice than to complain of your fraternity's acts, since the authority of the apostolic see stood by you at the very beginnings of your ordination, which you ought always to remember. But as it is ours not to rehearse these things, so it befits your faith to keep them [in mind]. We have learned that you have now wished to stir up certain things: but these we pass over, since the matters have been settled through the presence of our [men], whom we sent in our stead to those parts for these causes. For you may believe that our holy brothers, Martinianus the presbyter and likewise Lollianus the deacon, did what would accord both with your interests and with the authority of the apostolic see: and therefore we have now written nothing such to your fraternity as would cause you sadness, because we prefer that what had been attempted be done away with by peaceful correction."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.57",
+   "text": "2. Now therefore, dearest brother, admonished by our letters through our brother and fellow bishop Luke, who has come to you prompted only by the grace of charity, keep towards our holy brother and fellow bishop Anastasius, bishop of the city of Thessalonica, that reverence which the other bishops too established throughout Illyricum do not refuse to keep towards the dignity of the aforesaid; since we know that nothing new has been granted him by us, but [only] what our predecessors had conferred on his predecessors, established with regard for ecclesiastical discipline. For it is the more in your interest that the utmost deference be paid to this Church, which conferred so much honour on you that it fought for you against those who were then your rivals."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab26",
+   "text": "EPISTLE VIII,"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab27",
+   "text": "OF POPE XYSTUS III TO THE SYNOD TO BE ASSEMBLED AT THESSALONICA."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab28",
+   "text": "That he has, according to custom, granted the dignity of vicar throughout Illyricum to Anastasius, bishop of Thessalonica. What his power is, what his duties. That Perigenes, bishop of the Corinthians, be subject to him."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab29",
+   "text": "XYSTUS to his most beloved brothers, all the bishops to be assembled in synod at Thessalonica."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.58",
+   "text": "1. If we rendered as much obedience to divine laws and eternal commands as is given in service to the laws and constitutions of princes, which are temporal and change, and are very often abolished, we would surely be possessed of the highest blessedness, and would escape the troubles of worldly vexation, with that ruler or guardian who, wishing to help at once, cries with daily voice: Turn to me, and I will turn to you (Zech. 1:3)... (Among other things, and at the place) We grant to our brother and fellow bishop Anastasius as much as was granted to his predecessors by our predecessors. We follow the judgement of those before us, establishing these things which we know were established by them: because we judge him too to be of the same merit as those who merited such things. Let no one oppose salutary constitutions, let no one resist these precepts. Let the metropolitans of each [province] have their honour, saving the privilege of this man, whom those honoured ought to honour the more. In their own province let them have the right of ordaining; but without the knowledge or against the will of this man, whom we wish to be consulted on all ordinations, let no one dare to ordain. Let the greater causes be referred to the bishop of Thessalonica. A greater care will regard him, of examining and testing more carefully those who are called to the episcopate. Let him choose the best and most skilful from your number, whom he may take to himself as arbiters in business; or let him assign, without himself, those who may settle what is sent for adjudication."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.59",
+   "text": "2. Let the bishop of Corinth know that licence of free power is by no means to be granted him if he should wish to resist this Church, which he knows has been of benefit to him. Him we too must oppose, if he should wish to attempt anything; we who are mindful of the past things that were provided to him through us, and always oppose unlawful usurpations."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.60",
+   "text": "3. As for the other matters, whatever they may be, we wish them to be settled in the presence of our [representatives], since our whole trust in them is such that we believe that what they have approved, we ourselves have both judged and approved. Given on the eighth day before the Ides of July, in the consulship of Theodosius for the fifteenth time and Valentinian for the fourth, Augusti."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab30",
+   "text": "LETTER IX,"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab31",
+   "text": "OF POPE XYSTUS III TO PROCLUS, BISHOP OF CONSTANTINOPLE."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab32",
+   "text": "That he should receive no bishop coming to him from the provinces which belong to the bishop of Thessalonica without that bishop's *formata* [letter of communion]."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab33",
+   "text": "XYSTUS to his most beloved brother PROCLUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.62",
+   "text": "1. We know that your fraternity, trained in the disciplines of the Church, guards with the greatest care all that belongs to the observance of the rules and canons, and we have proved by clear evidence that you neither do anything yourself, nor by your connivance allow other bishops to do anything, that would overturn the ancient constitutions of the Fathers (for this befits the best bishop and the one most worthy of God: that he should guard what belongs to him with what care he can, and should by no means allow others to disturb or violate in any part what is due to his brothers; he will preserve his more moderate honour with greater glory if he allows nothing to those who attempt what is against the custom of the ancients). Even so, this ought to come to your fraternity in particular through our exhortation, by the grace of charity: that your circumspect holiness should give no opening, against the stealthy approaches of certain people, to the unfitting will of those who desire by their own doing to create scandal and discord in the Churches, wishing to grow through the disturbance of the Churches and to make a place for themselves through the dispensation of bishops."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.63",
+   "text": "2. This, therefore, which we also observe, we wish your fraternity to keep, and we know that you will do so in your usual way: that is, if any bishop of those provinces which belong to our brother and fellow bishop, the bishop of the city of Thessalonica, should come [to you] without his knowledge, if he has tried to come without his letters and *formata*, let him be held a despiser of the discipline of the Church and a scorner of the canons, which we do not allow to be violated in any part. It is to the benefit of your Reverence in common, if you reserve for one another what is due to each other's honour, anticipating one another through the grace of charity; which things we wish to be done as we read. Let all the bishops of that province learn that your fraternity is of such strictness that you do not permit to be done what it is not lawful for a bishop to attempt."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.64",
+   "text": "3. We would say more, if we did not know that your fraternity's mind feels greater things on this matter than we can set down in words in these letters which we are sending you. You have the very recent example of the proceedings lately held concerning our brother Idduas, in whose case we decreed that your fraternity's judgement should be kept, not wishing to do injury to your hearing of the case, since you defended his most just plea of innocence. The ignorant must be admonished; but if you should wish to instruct at length one who knows and observes such things, you would seem not so much to admonish as to reproach [him with] ignorance. Let what we have written suffice, therefore, dearest brother, since we are confident that your mind and strictness agree with us in correcting and keeping these things: since we have, as we ought and as we believe, one heart and soul, as Scripture says (Acts 4:32), concerning the observance of religion, the keeping of the canons, and the upholding of the discipline of the Church. Given on the fifteenth day before the Kalends of January, in the consulship of Aetius for the second time and Sigisvult."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab34",
+   "text": "NOTICE ON THE FOLLOWING LETTER."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.65",
+   "text": "1. To grasp the aim of this letter it matters not a little to know what Xystus means by these words in no. 3: Nor should you believe, dearest brothers, that you are bound by those constitutions which the Eastern synod wished to decree beyond our precepts, except indeed what it judged concerning the faith with our agreement. The question is what that Eastern synod is, and what its constitutions, by which the Illyrian Churches are not bound."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.66",
+   "text": "2. Lucas Holstenius, in his notes on this place, thinks that those words allude to the affair of Bishop Juvenal, who at the synod of Ephesus strove to obtain the primacy of the province of Palestine; and on this he advises consulting Leo in the letter to Bishop Maximus, that is, what we read in that letter: It is hard for the greed of wicked men not to strive to seek something beyond measure; as also at the synod of Ephesus Bishop Juvenal believed he could be equal to obtaining the primacy of the province of Palestine, and could confirm his insolent ventures by fabricated writings (Leo, letter 110, ch. 6). But we are persuaded that Xystus by no means has this in view, for these reasons: first, because, with Cyril opposing Juvenal's ambition, his attempts were frustrated, so much so that no decree on the matter, indeed not even a word, survives in the synod of Ephesus; whereas Xystus here is speaking of constitutions which not one bishop but a synod wished to decree. Next, even if Juvenal had obtained what he sought, and had succeeded in having it confirmed by some decree, what did a usurped primacy of Palestine have to do with the bishops of Illyricum? Or what need was there for Xystus to call them to a synod where they would be warned that they were by no means bound by a statute of this kind?"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.67",
+   "text": "3. Tillemont writes (vol. XIV, p. 264) that it is unknown to him where these same words could be referred, unless they mark the decree of the synod of Ephesus, act 7, in which not only is the freedom of the churches of Cyprus asserted, but their rights are also preserved to the other Churches, and it is proclaimed: It has therefore pleased the holy and ecumenical synod that to each province its rights, which it has had from the beginning, be kept pure and inviolate according to ancient custom, and that each metropolitan be free to take copies of the acts for his own security. But at the same time this most modest man admits that that decree was enacted after the legates of the apostolic see had arrived at Ephesus, and yet that nothing is read anywhere from which we might gather that those legates protested against it. Xystus, however, speaks of constitutions which the apostolic see never approved. Besides, who would believe that Xystus either rejected the decrees, or wished to diminish the authority, of a synod which showed the highest reverence to the apostolic see? He would certainly have designated an ecumenical council not by the vague name of an Eastern synod, but at least by the proper name of the synod of Ephesus."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.68",
+   "text": "4. At first sight the words of this pope seem to fit better the synod of Constantinople held in the year 381, inasmuch as the Roman pontiffs received its decrees in matters concerning the faith, but utterly refused to approve its other constitutions even long after the time of Xystus. For this reason, when such decrees were being much vaunted by Anatolius, Leo, writing back to Anatolius himself, contends that they are of no weight, in these words: For in no way at all does it support your claim, that writing made by certain bishops sixty years ago, as you boast, and never brought to the notice of the apostolic see by your predecessors (Leo, letter 106, ch. 5). That what was then defined concerning the faith was sent by that same synod to Damasus may be gathered from that synod's letter to the same pope, letter 13, no. 4, and we do not read that it was afterwards repudiated by any catholic. Certainly the creed of this synod was recited with the applause of all at the Council of Chalcedon, act 2, and in act 5 of the same Council it was inserted whole, together with the Nicene, in the definition. But it is almost certain that Xystus is here moved by certain decrees enacted more recently."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.69",
+   "text": "5. We therefore judge that this pope is marking a synod held in his own time, at which certain things were enacted against the rights of the Churches, and in particular of Thessalonica, at Proclus' instigation, or, as Xystus himself puts it more gently, with his connivance. For this reason Xystus III, in the letter above, rebuking Proclus with the greatest moderation and prudence, is wholly concerned to urge him both to keep the ancient constitutions of the Fathers and to preserve the honour due to the bishop of Thessalonica. Moreover, from Theodoret's letter 86 to Flavian, bishop of Constantinople, we learn that a synod was held under Proclus at which certain things, no doubt in favour of the bishop of Constantinople, were enacted against the rights of other Churches. For thus Theodoret addresses Flavian: Know, my lord, that he (Dioscorus, bishop of Alexandria) has been nursing this pettiness against me ever since we assented to the synodical letters made by you under Proclus of blessed memory, adhering to the rules of the holy Fathers; and that he has rebuked us for this once and again, as though we had betrayed, as he says, the rights both of the Antiochenes and of the Alexandrians. Indeed, in these words of Theodoret there is nothing that does not agree perfectly with what Xystus says of the Eastern synod."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.70",
+   "text": "6. If that is so, it may be affirmed of the Council which Theodoret records as held under Proclus, first, that it was held not later than the year 437, and that at it some things concerning the faith were enacted with the consent of the apostolic see, and others outside the faith and concerning discipline beyond the precepts of that same see. Next, Xystus clearly teaches that by those constitutions, which were issued beyond his precepts, the rights of the bishop of Thessalonica were injured. No less is it clear from Theodoret that by the same [constitutions], at least in Dioscorus' judgement, the privileges of the Alexandrians and the Antiochenes were likewise violated: so much so that Dioscorus regarded Theodoret, because he had approved those decrees by his assent, as a betrayer of the rights of the Alexandrians and Antiochenes, and for that reason thought he was pursuing him with a just hatred. Hence one may rightly conjecture that by those constitutions the privileges which had already been granted to the bishop of the royal city of Constantinople in another [synod] from the year 381 were confirmed or even increased. Also, if Theodoret was not present at the synod under Proclus, but assented to its decrees afterwards, it may be gathered from this that those constitutions were sent through the provinces, so that they might be confirmed by the assent and subscription of the bishops."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.71",
+   "text": "7. Hence Baronius must be corrected, and the editors of the councils who have followed him, who refer that council under Proclus to the year 439, and, relying on Theodoret's words alone, invent many things about it wholly foreign to it. They pretend, namely, that Dioscorus, while still a deacon, when he was acting at Constantinople as *apocrisiarius* [envoy] of the Church of Alexandria, contended with the bishop of Antioch for primacy, and that for that reason a synod was gathered and it was defined that what had formerly been enacted on this matter in the Nicene and other councils should remain valid and firm (Baronius, towards the end of the year 439; Labbe, vol. III, p. 1284), and finally that Theodoret, bishop of Cyrrhus, took up the defence of the bishop of Antioch's side, and therefore incurred the grave hatred of Dioscorus. But in fact Theodoret, in the letter cited, does not say that Dioscorus' hatred was roused against him because he had keenly defended the rights of the bishop of Antioch, but because, by assenting to the constitutions of the synod held under Proclus, he was judged to have betrayed the rights of the bishop of Antioch rather, no less than those of the bishop of Alexandria. Nor were the Nicene decrees confirmed in that synod; rather, as we infer from Xystus, they were derogated from. Of a dispute of the deacon Dioscorus with the bishop of Antioch there appears no trace in Theodoret's words, and it smacks of pure fable."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.72",
+   "text": "8. Not without reason, then, did John Garnier in the Supplement to Theodoret, in his History, ch. 7, no. 7, and, following his example, Antoine Pagi at the year 439, no. 13, depart from Baronius' opinion. But neither do they seem to have grasped Theodoret's meaning much more happily, when they think that this writer refers to the synodical letters which Proclus wrote to Domnus, bishop of Antioch, in favour of Athanasius, bishop of Perrhe, and which are inserted in action 14 of the Council of Chalcedon. To make this more evidently clear, it must be observed that the letter whose explanation we are seeking was written by Theodoret with the purpose of winning for himself Flavian's help and support against Dioscorus' calumnies. For this reason he urges Flavian to be the champion of the decrees sanctioned in the general council of Constantinople, and to beat back the pride of Dioscorus, who will not be contained within the limits fixed for him. Then he relates that he incurred the hatred of this bishop because he had assented to the synodical letters made under Proclus, as though by this assent he had betrayed the rights of the Alexandrians and Antiochenes. Now what agreement is there between the letters of Proclus written in favour of Athanasius and the synodical letters to which Theodoret assented? Beyond doubt, if Theodoret had only subscribed the letters written for the bishop of Perrhe, there would have been no cause from that why he should have been called by Dioscorus a betrayer of the rights of the Antiochenes, much less of the Alexandrians. For, first, these letters are merely commendatory, and in them Proclus claims no right for himself. Indeed, he expressly declares that the rights of the Church of Antioch remain safe and unharmed in this whole business, where he addresses its bishop Domnus thus: Let your religiousness therefore not think that the said most God-loving bishop Athanasius has come here as if to the injury of the see of Antioch, the greatest city, etc. Next, he testifies that he wrote those letters not only in his own name but also in that of Cyril himself, and says: Consoling him (Athanasius) by the present letter, I and the most holy bishop and fellow priest Cyril bade him be confident. Are we to think that Cyril was then ignorant of his own Church's rights or betrayed them? With far better right we would believe that the synodical letters of Proclus which Theodoret mentions in letter 86 to Flavian are wholly different from those which the Council of Chalcedon presents in act 15. But when we compare the letter of Xystus with the aforesaid letter of Theodoret, from the mutual light they shed on one another we discover without difficulty that both speak of one and the same synod and of the same constitutions."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab35",
+   "text": "LETTER X."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab36",
+   "text": "OF POPE XYSTUS III TO THE BISHOPS OF ALL ILLYRICUM."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab37",
+   "text": "He makes known that he has, according to custom, committed his deputyship throughout Illyricum to Anastasius. What his power is. That they should show him reverence."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.ab38",
+   "text": "Xystus to his most beloved brothers, all the bishops residing throughout Illyricum."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.73",
+   "text": "1. The teacher of the Gentiles, the vessel of election, the firmest foundation of our religion, in all the letters which he writes to the Churches of the several cities, bears witness to his rejoicing in the Lord over those whom he sees obeying the precepts of the law and living in the fear of our God. If, then, so great is the gladness of mind of the Apostle, as learned as he is holy, because he addresses so many together in a single letter, which he knows to profit both those to whom he writes and religion, how great a joy do you think it is to us, since it is granted us to address in common the council of your holiness, and to join with your holiness our words, which contain testimonies of our pious affection towards you? For he, as we have said, visits the Churches one by one with his letters; we believe that we address with our letter as many Churches together as there are of you who are gathering for the holy synod. His words are with the untaught and with disciples; our words are with colleagues and learned men. And so that we may not depart from the example of most blessed Paul, whose precepts above all it befits you to obey, let it not be burdensome to you to be admonished, as if present, about the things that come to our notice, so that ecclesiastical discipline may be kept. Therefore, out of our solicitude, we impart to you what we know profits the keeping of the rules and canons, through the mediation of our son Artemius the presbyter, whose effectiveness in action, as well as his moderation and love, has pleased us, so that the path handed down by the fathers may be held to with the firm steps of your love, and the things which have been guarded by us for the peace of the Churches may be preserved."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.74",
+   "text": "2. All the Churches of Illyricum, as we received from our predecessors, and as we too have done, now belong to the care of the bishop of Thessalonica; so that by his solicitude he may decide and determine any cases that arise among the brothers, as they usually do, and that whatever is done by the individual bishops may be referred to him. Let there be a council whenever there are cases, whenever he has decreed it according to the needs that arise: so that the apostolic see, informed by his report, may rightly confirm what has been done. Let none of you, when summoned, disdain to come, nor refuse himself to the holy assembly to which he ought to hasten. Let no excuse be sought out of contumacy: so that, with you meeting together, there may be determined in common what keeps the peace of the Churches and holds the peoples to salvation."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.75",
+   "text": "3. Nor, most dear brothers, should you believe yourselves bound by those constitutions which the Eastern synod chose to decree beyond our precepts, except indeed what it judged concerning the faith with our consent. Let none of you depart from the precepts of the canons, nor stray from those things which the authority of the apostolic see, frequently directed to you, has decreed in accordance with the order of the rules. If perhaps anything has arisen among the brothers, or any action has been brought against some brother by which he is assailed, either let the matter arising be ended there with our brother and fellow bishop Anastasius as judge, who is known by our will to act as vicar of the apostolic see, as did Rufus of blessed memory his predecessor; or, if it cannot be finished there, let the examination come to us, the same [Anastasius] nevertheless pursuing by his letters the whole case under dispute."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0263b.stoa003.opp-lat1.76",
+   "text": "4. There is no body that is not ruled by a head. You are indeed members, holy ones, as we know; but it befits you to look to and honour your head: since the honour of the head profits the hope of the whole holiness; and it guards its body with watchful eyes, that it may be seen to be fit for itself and to agree in worthy services for each thing. But as the whole body is ruled by the head, so the head itself, unless it is sustained by its body, loses its firmness and vigour, and does not keep the dignity it had. Be therefore, as it befits you to be, priests of the Lord, leaders of the Churches, teachers of our religion. Keep for our brother and fellow bishop the reverence that you owe, and guard peace and concord among yourselves. Let there be in you, as we believe there is, one heart and one soul (Acts 4:32). And do not believe that anything is taken from you of the reverence which we wish to be both kept and paid by your love to him to whom both our forefathers and we have willed the Churches of Illyricum to belong according to the custom handed down. Given on the 15th day before the Kalends of January, in the consulship of Aetius for the second time and Sigisvultus."
+  }
+ ]
+}

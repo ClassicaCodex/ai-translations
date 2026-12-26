@@ -1,0 +1,877 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg2959.tlg002",
+ "edition_urn": "urn:cts:greekLit:tlg2959.tlg002.ai-claude",
+ "source_edition": "tlg2959.tlg002.opp-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "De Libero Arbitrio: AI translation (Claude)",
+  "author": "Methodius",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg2959.tlg002.opp-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: most of what survives in Greek, by William R. Clark, Concerning Free-Will (Ante-Nicene Fathers 6, 1886).",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.1.1": "1.3: 'ὑπὸ Μου πνεύματος' is evidently a scanning error for θείου, 'divine'. 1.9: stray 'cb' read as ὦ, 'O'. 2.4: the text is defective and partly restored; '[groans]' supplies a verb lost before δὲ ἐν ἑαυτῷ (likely στένει or similar). 2.9: the bracketed '<τοῖς πολλοῖς>' is an editorial supplement; 'μηδὲν λέγειν' read as 'to say that nothing'. 3.3: lacuna marked '. .' in the edition after ἄνθρωπον. 3.5: 'the brothers' are presumably Eteocles and Polynices.",
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.6.1": "3.8: ἤ τοῦτο τοῦτο, dittography; read once. 4.3.1: stray ] after καί. 6.3: ἑαυτὸν τῇ συνδημιουργεῖν, a word seems lost after τῇ (presumably ὕλῃ, 'together with matter'). 6.1: κωρητόν read as χωρητόν 'contained'. 4.5: ΟΥΑΔ. read as ΟΥΑΛ.",
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.6.6.1": "Speaker labels ΟΥΑΔ., ΟΓΑΛ., ΟΥΔΔ. are scanning errors for ΟΥΑΛ. 7.1.1 has no label but continues the Orthodox speaker. 7.7.1: text corrupt at 'δοῦναι τὴν τὴν τῶν γὰρ'; translated as if 'δοῦναι· τῶν γὰρ'. 8.4.1: Orthodox says the Valentinian presents evils as substances, though he has just called them qualities; the sequence of the dialogue may be disturbed here. 8.13.1: 'ἂν ποιεῖ' read as 'ἃ ποιεῖ'. 8.15.1: 'κακὸς ὑπάρχει κακός' is a dittography.",
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.9.1.1": "The speaker label 'Σ.' at 9.1.1 is unclear (perhaps a scanning error for another speaker's siglum); ΕΤΑΙΡ. ('Companion') is a new interlocutor. Scanning errors read as: ἔστεψεν = ἔτρεψεν (10.2), λέθων = λίθων, δικοσμήσεως = διακοσμήσεως, τὸ Με = τὸ μὴ (11.5), τοῦ Μοῦ = τοῦ θεοῦ and ταῦτ' ἔσονται Μοί = θεοί (11.8); other doubled words and stray 'Μοι' omitted. At 11.8 'περὶ τῆς αὐτῆς αὐτῆς κινδυνεύειν' seems corrupt (perhaps a noun such as 'salvation' is lost). Lacunae marked in 11.5 and 12.4. At 12.3 'ἦν δέ ποτε' is read as 'οὐκ ἦν δέ ποτε' as the argument requires.",
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.5.4": "From 14.1.1 onward the library's text is not Greek but a German version (evidently a translation from the Old Slavonic, the Greek being lost here); these lines are translated from that German, and speaker labels are absent in it. Speakers in 14.3.1–14.5.2 are not marked and are left unassigned. Greek scanning errors read as: περὸς = πρὸς, Οἰκοῦν = Οὐκοῦν, ἔχεινς = ἔχεις, οὐν ἦν = οὐκ ἦν; the stray full stop in 'αὐτὰ ἔσονται. ὕλη' ignored. In 13.1.1 'ὑπάρχει κακία' is read as 'is evil' (perhaps for κακός). German scan errors (gerdet, verweren, gib, emprängt) read as geredet, verwerfen, gibt, empfängt. 14.2.2 'Denn auch nicht in dem...' is elliptical in the German. In 14.4.1 'gut empfängt' / 'gut empfangen' rendered 'receives rightly'; the sense is obscure.",
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.5.3": "Several sections survive here only in the Old Slavonic version and are given in the edition in German translation; these are rendered from the German. Line 15.3.1 opens by repeating the last clause of 15.2.1 (ὁπότε ὁ τρόπος ἔσται σαφής.—ἀλλὰ καὶ τὸν φόνον ὁμοίως ἔχειν), apparently a duplication in the library's text; it is translated in both places. In 16.2.1 'γεγονέναι νέναι' is a dittography. In 16.7.1 'τρέπει ὁ θεὸς παραινεῖ' is ungrammatical; read as 'τρέπειν ὁ θεὸς παραινεῖ'. Dots mark gaps in the edition.",
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.17.1.1": "Several passages survive only in the Old Slavonic version, here given from a German rendering in the edition; these are translated from the German. Scan errors read as intended: gatan/getan, Gobot/Gebot, vielmhr/vielmehr, juner/jener, kung/kund, Exfüllung/Erfüllung, γενονέναι/γεγονέναι, αὕτως/οὕτως, ἂνθρωπος. In 18.4 'sie es' is read as 'sei es'. In 18.6 and 18.7 the German is very obscure and the syntax broken; the rendering is literal and uncertain. In 18.10 the sense of 'nicht gut, scheint mir zu sein' is unclear: the German may mean the opposite (that saying so seems to me not right), but the following sentence supports the reading given. Lacunae in 18.8 are kept as dots. In 17.2 the Greek τοῦ ποιήσαντος αὐτὴν, literally 'the one who made it', is rendered 'the one who did it'.",
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.11.1": "Except for one Greek sentence (19.2), the library's text here is a modern German version (Bonwetsch's, from the Old Slavonic where the Greek is lost); the English translates that German. 18.11 'nicht als ob ich sagte… Accidierenden geschehe' is obscure in the German and rendered literally. 19.5: the quotation is Job 26:13 (LXX δράκοντα ἀποστάτην); the German has 'Schlange' (serpent), rendered 'dragon' for consistency with the glossary. 19.10: the first sentence is incomplete in the German. 20.1: the protasis 'wegen des Erlasses der Sünden' lacks a verb in the German. 19.2 κρίωεσθαί read as κρίνεσθαι.",
+  "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.7.1": "The edition alternates surviving Greek with German renderings (from the Slavonic version) where the Greek is lost; both are translated here. 22.8: the edition marks a lacuna after 'make himself known'. 22.9: the German continuation begins mid-sentence after the Greek. Minor scanning errors (παρεῖναιο, ἐφαίντο, φ΄΄εροντος, τούτοςι, gelhrt) read as παρεῖναι, ἐφαίνετο, φέροντος, τούτοις, gelehrt."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.1.1",
+   "text": "The old man of Ithaca, according to the Greeks' story, wishing to hear the song of the Sirens because of the unrestrained pleasure of their voice, sailed in bonds to Sicily and stopped up the ears of his companions. He did this not because he begrudged them the hearing, nor because he desired to wrap himself in bonds, but because the end of those women's song for those who heard it was death. For such were the songs the Sirens sang, among the Greeks."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.2.1",
+   "text": "But I do not become a hearer of such a song, nor do I desire to hear Sirens singing a funeral dirge for men, whose silence is more useful to men than their voice. Rather, I pray to enjoy a divine voice which, even if I hear it often, I desire to hear again. I do so not from some unrestrained pleasure in the voice, but because I am being taught divine mysteries and await as the end not death, but eternal salvation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.3.1",
+   "text": "For the song is sung not by the death-bringing Sirens of the Greeks, but by a divine chorus of prophets. In their case there is no need to stop up the ears of one's companions, nor for anyone to wrap himself in bonds for fear of the punishment that comes from hearing. For with the Sirens, the hearer ceases to live along with their voice; but whoever hears the prophets more fully will enjoy the better life, led by the hand by the divine Spirit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.4.1",
+   "text": "Let everyone come, let them come and hear the divine song, without any fear. We do not have the Sirens of Sicily here, nor the bonds of Odysseus, nor wax melted into men's ears. Instead there is release from all bonds, and free hearing for each of those who approach. For such a song is worth hearing, and to have such singers, it seems to me, is something to pray for."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.5.1",
+   "text": "And if anyone wishes to hear the chorus of the apostles too, he will find the same harmony of song. For the prophets sang beforehand, in mystery, of the divine dispensation, while the apostles sing, interpreting what was announced by them in mystery. O harmonious concord composed by the divine Spirit! O fair chorus of those who sing the mysteries! I too pray to sing with them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.6.1",
+   "text": "Let us therefore also sing the like song, and send up the hymn to the holy Father, glorifying in the Spirit Jesus who is in his bosom. Do not flee, man, a spiritual hymn, and do not set yourself against hearing it. It holds no death: the song we have is an account of salvation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.7.1",
+   "text": "For my part, then, I think I am already enjoying better things in discoursing on such matters, and most of all when such a meadow of flowers is present to me, that is, your assembly of those who both hear and join in singing the divine mysteries."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.8.1",
+   "text": "From this I take courage also to say that you offer me ears clean of all envy. You do not imitate the jealousy of Cain, nor pursue your brother as Esau did; you are not like the brothers of Joseph, who hated their brother because of what he said. Rather, you stand far off from all these, and so each of you considers that what is said belongs to his neighbour as well. And for this reason there is no wicked jealousy among you, since you have been taught to make up what is lacking to your brother."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.1.9.1",
+   "text": "O fair audience, and solemn banquet, and spiritual foods! I would rightly pray always to be with such people."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.1.1",
+   "text": "<VALENTINIAN.> Yesterday, my friend, walking in the evening along the shore of the sea and gazing at it rather intently, I saw a surpassing display of divine power and the craft of wise knowledge, if indeed one should call such a thing craft. For just as that Homeric line utters:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.1.2",
+   "text": "As two winds stir up the fish-filled sea,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.1.3",
+   "text": "Boreas and Zephyrus, which blow from Thrace,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.1.4",
+   "text": "coming suddenly, and all at once the dark wave"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.1.5",
+   "text": "rears up its crest, and pours much seaweed out along the brine,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.2.1",
+   "text": "so it seemed to me to happen yesterday too. For I saw waves like the peaks of mountains, reaching, so to speak, to heaven itself. From that I expected nothing else than that the whole earth would be flooded, and I was picturing in my mind a place of refuge and picturing the ark of Noah. But it was not as I thought."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.3.1",
+   "text": "Instead, where the sea arched up, it subsided back into itself again, not overstepping its own place, as though, so to say, it feared some divine command."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.4.1",
+   "text": "And just as often one of the servants, compelled by his master to do something against his will, obeys the command out of fear, but what he suffers in doing what he does not wish he does not dare to say, but [groans] within himself, filled with a kind of anger: so somehow the sea too appeared to me, as if angry and shutting up its wrath within itself, and mastering itself, not wishing to make its anger plain to its master."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.5.1",
+   "text": "Considering these things happening so, I began to gaze, and wished to measure out with my mind the heaven and its circuit. I was inquiring where it begins and where it ends, and what kind of motion it has, whether the transitional kind, that is, from place to place, or circular movement, and how it also has a steadfast footing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.6.1",
+   "text": "But it also seemed good to me to inquire about the sun: what the manner of its position in heaven is, what the period of its course is, where it goes shortly after, and that this one too does not pass beyond its own course, but it too, so to speak, keeps some command of a higher power, and shines among us when it is permitted to it, and departs as if summoned."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.7.1",
+   "text": "And so, while making an examination of these things, I saw the sun's brightness ceasing, and the light of day failing too, and darkness coming at once, and the moon succeeding the sun, at first rising smaller, but afterwards, advancing in its course, giving the appearance of something larger. I did not stop inquiring about it too, and I searched out the cause of its waning and waxing, and [considered] that it too keeps the cycle of the days."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.8.1",
+   "text": "And from this it seemed to me that there exists a divine dispensation and a power of higher things which holds the universe together, which we might rightly call God. And thereafter I began to praise the Creator, seeing the earth made fast, and the differences of living creatures, and the varied blossomings of plants."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.2.9.1",
+   "text": "But my mind did not stop at these things alone; rather, I then began to inquire from what these things have their constitution, whether from something always coexisting with God, or from him alone, with nothing existing together with him. For that something has come into being from things that are not did not seem right to me either, since the argument is altogether unconvincing to most people; for things that come into being naturally have their constitution from things that are. And likewise it seemed true to say that nothing else besides himself always coexists with God, but that the things that exist have come into being from him alone. And somehow I was persuaded of this by the good order of the elements and the fair arrangement of nature concerning them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.1.1",
+   "text": "Thinking that I was in this way well settled, I went back to my own house. But on the following day, that is, today, I came and saw two of the same kind (I mean men) both reviling each other, and another again trying to strip his neighbour of his clothes. And some were already beginning to dare even more terrible things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.2.1",
+   "text": "For one robbed a corpse, and showed again to the sun the body already hidden in the earth, and outraged the image like his own, leaving the corpse as food for dogs."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.3.1",
+   "text": "Another bared a sword and went against a man like himself [...]. And the one wished to secure his safety by flight, but the other would not stop pursuing, nor was he willing to master his anger. And what need is there to say more, except that, going at him, he at once struck him with the sword? The man became a suppliant to his neighbour and stretched out his hands in supplication, and was willing to give up his clothing, and asked only to keep his life. But the other did not break off his anger, nor did he pity his kinsman, nor was he willing to see himself in that man through the image, but like a wild beast he began his meal with the sword, and was already even putting his mouth to the body like his own; so great was his anger. And one could see the one already lying [dead], and the other then despoiling him and not even covering with earth the body which he had stripped of its clothing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.4.1",
+   "text": "Besides these there was another, who wished to make sport with his neighbour's wife, plundering another man's marriage and urging her to turn to a lawless bed, not wishing the husband to become a true father."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.5.1",
+   "text": "From this I began to believe even the tragedies, and it seemed to me that the Thyestean banquet truly took place; I believe also in the lawless union of Oedipus, and I do not disbelieve the strife of the brothers by the sword."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.6.1",
+   "text": "Having then become a spectator of so many and such things, I began to inquire whence they come, and what is the beginning of their movement, and who it is that contrived so many evils for men, and whence their invention, and who is their teacher. And I was not able to dare to say that God is the maker of these things, nor indeed that they have their substance from him, nor the constitution of their being. For how was it possible to think these things of God?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.7.1",
+   "text": "For he is good and the maker of the better things, and nothing of the base belongs to him; nor indeed is it his nature to rejoice in such things, but he even forbids their coming into being, and rejects those who rejoice in them, and admits those who flee them. And how would it not be absurd to say that God is the creator of these things, he who repudiates them? For he would not wish them not to exist, if he himself were their first maker; for he wishes those who come to him to become his imitators."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.8.1",
+   "text": "Hence it seemed to me unreasonable to attach these things to him, either as having come into being from him, or (even if one must grant above all that it is possible for something to come into being from things that are not) that he himself also made the evils. For he who made them \"from not being into being\" would not again do away with them from being into no longer being. Or [is one] to say this, that there was once a time when God rejoiced in evils, but now no longer? Which seems to me impossible, to say this about God; for to fit this to him is foreign to his nature."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.9.1",
+   "text": "Therefore it seemed to me that something coexists with him, whose name is matter, out of which he fashioned the things that are, separating and ordering [them] well with wise art; and from which also the evils seem to be. For since it was without quality and without form, and besides was borne about without order, and stood in need of God's art, he did not begrudge [it], so as to leave it to be borne about thus for ever, but he began to fashion, and wished to separate the finest things from its worst, and so indeed he fashioned whatever of it was fitting for God to fashion. But whatever of it happened to be, so to speak, dregs, these, being unsuited for fashioning, he left as they were, as in no way belonging to him; from which it seems to me the evils now flow in among men. Thus it seemed to me good to think."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.3.10.1",
+   "text": "But you, my friend, if anything seems to you not to have been well said by me, refer [to it] and speak; for I very much long to hear about such things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.4.1.1",
+   "text": "ORTHODOX. I welcome your eagerness, my friend, and I praise your zeal for the argument; and that you were so disposed about the things that are, as though God fashioned them out of some underlying substance, I do not much blame. For truly the origin of evils makes most people so disposed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.4.2.1",
+   "text": "For before you and me many capable men made the greatest inquiry about this. And some were disposed as you are, while others again declared God the creator of these things, being afraid to grant [matter] a substance coeval with him; and the former, from fear of calling God the maker of evils, seemed to grant matter as coeval with him. And it happened to both, from fearing God not according to knowledge of the truth, that they did not speak well."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.4.3.1",
+   "text": "But others declined to inquire into such a matter at all, as though such a question had no end."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.4.3.2",
+   "text": "But the common bonds of my friendship with you do not allow me to decline the question; and especially since you declare your purpose, that you are not held by prejudgement (even if things seemed to you to be very much in some such way from what you supposed), but you say you are set in a desire for knowledge of the truth. Hence I too will eagerly turn to the discussion of the inquiry."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.4.4.1",
+   "text": "And I wish this companion also to become a hearer of our discussion; for he too seems somehow in some respect to hold opinions about these things like yours. Therefore I wish to make the discussion common to both; for what I would say to you, who are so minded, these things I will likewise say to him also. If then it truly seems good to you to speak candidly about the better [view], answer each of the things I ask; for from these it will come about both that you learn the truth and that I do not hold the discussion with you in vain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.4.5.1",
+   "text": "VALENTINIAN. I am ready to do just what you said, and therefore ask with all eagerness those things from which you think I can learn the knowledge of the better. For my aim is not to win badly but to learn the truth well; so hold to the rest of the argument."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.5.head",
+   "text": "ON GOD AND MATTER"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.5.1.1",
+   "text": "ORTHODOX. That it is impossible for two unbegotten things to exist together, I do not think even you are unaware, even if you seem above all to have anticipated this and added it to the argument, that one must necessarily say one of two things: either that God is separated from matter, or again that he is undivided from it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.5.2.1",
+   "text": "If, then, someone should wish to say that he is united [with it], he will be saying that the unbegotten is one. For each of these will be a part of the other; and being parts of one another they will not be two unbegotten things, but one composed of different [parts]. For neither do we chop up a man who has different members into many begotten things. But if, as reason requires, we say that man has come into being from God as one begotten thing of many parts, so it is necessary, if God is not separated from matter, to say that [they] are one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.5.3.1",
+   "text": "But if someone will say that [they] are separated, there must be something between both, which also shows their separation. For it is impossible for one thing to be examined as standing apart from another when there is not something else by which the separation of each comes about."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.5.4.1",
+   "text": "And this does not stop at this point alone, but [goes on to] ever so many. For the argument we stated about the two unbegotten things must of necessity proceed likewise, if three unbegotten things should be granted. For about these too I would ask whether they are separated from one another, or again each is united to its neighbour."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.5.5.1",
+   "text": "For if someone should wish to say that they are united, he will hear the same argument as the first. But if again [he says] that they are separated, he will not escape the necessary existence of what separates [them]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.6.1.1",
+   "text": "But if someone should say that there is also a third account fitting to be given about the unbegotten things, that is, that God is neither separated from matter nor again united [with it] as parts, but that God is in matter as in a place, or else matter in God, let him hear that if we call matter the place of God, we must necessarily say that he is contained and circumscribed by matter."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.6.2.1",
+   "text": "But further, he too must be borne about without order like matter, and he must necessarily not stand still or remain by himself, since that in which he is is borne now one way, now another. And besides, it is necessary to say that God was among worse things. For if matter was once disordered, and he ordered it, choosing to turn it to the better, there was a time when God was among disordered things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.6.3.1",
+   "text": "And I might justly ask this too, whether God filled matter or was in some part of it. For if someone should wish to say that God is in some part of matter, he calls him ever so much smaller than matter, if indeed a part of it contained the whole of God. But if he should say that he is in all of it and has pervaded the whole of matter, let him explain how he fashioned it. For it is necessary either to speak of some contraction of God, upon which he fashioned that from which he withdrew, or that he fashioned himself also together with [matter], having no room for withdrawal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.6.4.1",
+   "text": "But if someone will say that matter is in God, one must likewise examine whether [it is] as though he were set apart from himself, and, just as kinds of living creatures exist in the air, he is divided and parted for the reception of the things that come to be in him, or as in a place, that is, as water in earth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.6.5.1",
+   "text": "For if we should say as in air, it is necessary to say that God is divisible; but if as water in earth, and matter was disordered and unordered, and besides had evils too, it is necessary to say that God is the place of disordered things and of evils. Which seems to me not reverent, but rather perilous. For you wish matter to exist, so that you may not call God the maker of evils, and while choosing to flee this you say that he is a receptacle of evils."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.6.6.1",
+   "text": "If, then, you said that from the existing things that have come to be you suspect matter to be unbegotten, I would have made a long argument about it to demonstrate that it is impossible for it to be unbegotten. But since you say that the coming-to-be of evils is the cause of such a suspicion, for this reason I think I should proceed to the examination of these. For once it becomes clear from the argument in what way evils exist, and that it is not possible to call God blameless for evils by supposing matter beneath him, such a suspicion seems to me to be done away with."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.1.1",
+   "text": "You say, then, that matter without qualities coexists with God, from which he fashioned the coming-to-be of the world?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.1.2",
+   "text": "VALENTINIAN. So it seems to me."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.2.1",
+   "text": "ORTHODOX. Then if matter happened to be without qualities, and the world has come to be from God, and in the world there are qualities, God has become the maker of the qualities?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.2.2",
+   "text": "VALENTINIAN. That is so."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.3.1",
+   "text": "ORTHODOX. But since I also heard you saying earlier that it is impossible for anything to come to be from things that are not, answer my question: does it seem to you that the qualities of the world have not come to be from underlying qualities?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.3.2",
+   "text": "VALENTINIAN. It does."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.3.3",
+   "text": "ORTHODOX. And that they are something other than the substances?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.3.4",
+   "text": "VALENTINIAN. That is so."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.4.1",
+   "text": "ORTHODOX. Then if God fashioned the qualities neither from underlying qualities, nor do they exist from the substances, since they are not substances either, it is necessary to say that they have come to be from God out of things that are not. Hence you seemed to me to speak needlessly in saying that it is impossible to hold that anything has come to be from God out of things that are not."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.5.1",
+   "text": "But let the argument about this stand so. For among ourselves too we see men making some things out of things that are not, even if these seem above all to be making [them] in something. For instance, let us take the example of builders: for these too make cities not out of cities, and temples likewise not out of temples."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.6.1",
+   "text": "But if, because substances underlie these, you think that they make these things from things that are, you are mistaken in your reasoning. For it is not the substance that makes the city, or again the temples, but the art applied to the substance; and the art does not come from some art underlying in the substances, but comes to be from [an art] that is not in them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.7.1",
+   "text": "You will, I think, meet the argument thus: that the craftsman makes the art in the substance from the art he has. But to this it seems to me well to say this, that not even in the man does [art] accrue from some underlying art. For it is not possible to grant that it exists by itself; for it belongs to the accidents, and to the things that obtain being only when they come to be in some substance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.8.1",
+   "text": "For the man will exist even without the builder's art; but it will not exist unless there is first a man. Hence it is necessary to say that the arts naturally come to be in men out of things that are not."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.7.9.1",
+   "text": "If, then, we have shown this to be so in the case of men, how is it not fitting to say that God is able to make not only qualities out of things that are not, but also substances? For by its being shown possible for something to come to be out of things that are not, it is shown that substances too are so."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.1.1",
+   "text": "But since you have a desire to inquire about the coming-to-be of evils, I will come to the account of these. And I wish to ask you a few things. — Do evils seem to you to be substances, or qualities of substances?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.1.2",
+   "text": "VALENTINIAN. It seems to me right to say qualities of substances."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.1.3",
+   "text": "ORTHODOX. And matter was without qualities and without form?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.1.4",
+   "text": "VALENTINIAN. So I stated already earlier in the argument."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.2.1",
+   "text": "ORTHODOX. Then if evils are qualities of substances, and matter was without qualities, and you said that God is the maker of the qualities, God will also be the Creator of evils. Since, then, not even so is it possible to call God blameless for evils, it seems to me superfluous to attach matter to him. But if you have anything to say to this, begin your argument. — If our inquiry were arising from love of contention, I would not ask to define evils a second time; but since we are making the examination of the arguments rather for the sake of friendship and of benefit to our neighbour, I ask you to allow me to define these things from the beginning."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.3.1",
+   "text": "VALENTINIAN. My purpose, I think, has long been plain to you, and my earnestness in arguments: that I do not wish to win by speaking a falsehood persuasively, but that the truth be shown with careful examination; and I know clearly that you too are so disposed. Hence whatever method you think you can use to find the truth, use it without any embarrassment. For by using the better [method] you will benefit not only yourself, but surely me too, clearly, about the things of which I am ignorant."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.4.1",
+   "text": "ORTHODOX. You seem to me to be presenting evils too as being certain substances; for I do not see them existing apart from substances. Since, then, my friend, you say that evils too are substances, it is necessary to examine the account of substance. Does it seem to you that substance is a certain bodily composition?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.4.2",
+   "text": "VALENTINIAN. It does."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.5.1",
+   "text": "ORTHODOX. And the bodily composition exists by itself, not needing anything in which it will receive its being by coming to be?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.5.2",
+   "text": "VALENTINIAN. That is so."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.6.1",
+   "text": "ORTHODOX. And do evils seem to you to be activities of someone?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.6.2",
+   "text": "VALENTINIAN. So it appears to me."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.7.1",
+   "text": "ORTHODOX. And activities receive their being only when the one acting is present?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.7.2",
+   "text": "VALENTINIAN. That is so."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.8.1",
+   "text": "ORTHODOX. And if the one acting does not exist, neither will what he does ever exist?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.8.2",
+   "text": "VALENTINIAN. It will not."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.9.1",
+   "text": "ORTHODOX. Then if substance is a certain bodily composition, and the bodily composition does not need anything in which it will receive being by coming to be, and evils are activities of someone, and activities need something in which they receive being by coming to be, evils will not <themselves be> substances."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.10.1",
+   "text": "But if evils are substances, and murder is an evil, murder is a substance; but murder is in fact an activity of someone; therefore murder is not a substance. But if you mean that the one acting is a substance, I too agree. For instance, the murderer is a man: in respect of his being a man, he is a substance; but the murder he commits is not a substance, but a certain work of the substance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.11.1",
+   "text": "We do call a man sometimes bad because he murders, and sometimes again good because he does good. And these names are attached to the substance from its accidents, which are not the substance itself. For the substance is neither murder, nor again adultery, nor any of the like evils. But just as the grammarian is named from grammar, and the orator from rhetoric, and the physician from medicine, though the substance is neither medicine nor rhetoric nor grammar, but takes the designation from its accidents, from which it seems to be so named, while being neither of them, so likewise the substance appears to take on a name from the things thought to be evils, while being neither of them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.12.1",
+   "text": "And consider with me likewise, if you are picturing in your mind some other cause of evils for men, that he too, inasmuch as he acts in them and prompts them to do evils, is himself also evil from what he does. For he too is said to be evil for this reason, that he is the maker of evils. But what someone does is not himself, but his activities, from which he receives the designation of being called evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.13.1",
+   "text": "For if we should say that he is what he does, and he does murders and adulteries and thefts and all things like these, he himself will be these things. But if he is these things, and these things have their subsistence when they come to be, and when not coming to be they also cease to exist, and these things come to be by men, men will be the makers of these and the causes both of his existing and of his no longer existing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.14.1",
+   "text": "But if you say these are his activities, he has his being evil from what he does, not from that by which he is a substance. And we said [something] is called evil from the accidents of the"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.8.15.1",
+   "text": "substance, which are not the substance, as the physician from medicine. But if he is evil from what he does, and what he does receives a beginning of being, he too began to be evil, and these evils also began. And if this is so, he will not be evil without beginning, nor will the evils be unbegotten, since they are said to have come to be by him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.9.1.1",
+   "text": "S. Well, my friend, you seem to me to have dealt adequately with the argument against the companion. For you seemed to draw your conclusions well from what he had granted to the argument at the outset. For truly, if matter happened to be without qualities, and God is the Creator of the qualities, and the evils are qualities, God will be the maker of the evils."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.9.2.1",
+   "text": "Let the argument against him be considered well made. But to me it seems false to say that matter is without qualities. For it is not possible to say of any substance whatever that it is without qualities. Indeed, in the very act of saying that it is without qualities, he indicates its quality, describing what sort of thing matter is, which is a kind of quality. So, if you please, take up the argument with me from the beginning."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.9.3.1",
+   "text": "For to me matter seems to have had qualities without beginning. For in this way I also say that evils come from its outflow, so that God may be blameless for the evils, and matter the cause of all of them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.9.4.1",
+   "text": "ORTHODOX. I welcome your eagerness, my friend, and I praise your seriousness in discussion. For it truly befits each lover of learning not to assent to what is said simply and at random, but to make a careful examination of the arguments. For even if the questioner, by defining something unreasonably, has given the other party an opening to draw whatever conclusions he wishes, this will not thereby persuade the listener for the future; rather, if he thinks something can be said well, he will say it while present. For one of two things will happen: either, having heard [an answer] to the point that seems to trouble him, he will be fully benefited, or he will refute the other party as not speaking the truth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.1.1",
+   "text": "But you do not seem to me to have rightly said that matter had qualities from the beginning. For if this is so, of what will God be the maker? For if we say of substances, we say that these existed beforehand; or if again of qualities, we say that these also exist. So, since both substance and qualities exist, it seems to me superfluous to call God Creator."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.2.1",
+   "text": "But so that I may not seem to be constructing some argument for myself, answer me now as I question you: in what way do you say God is Creator? Is it because he changed the substances so that they no longer existed as what they once were, but others came to be besides them, or because he preserved those substances which existed before this, but changed their qualities?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.3.1",
+   "text": "COMPANION. It does not seem to me that any alteration of substances took place; for it appears to me absurd to say this. But I say that a certain change of the qualities took place, in respect of which I say God is Creator. And just as one might say that a house has come to be from stones, in whose case it is not possible to say that the stones, having become a house, no longer remain [stones] in substance — for"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.4.1",
+   "text": "I say the house has come to be by the quality of the composition, the former quality of the stones having evidently been changed — so it seems to me that God too, while the substance remained, made a certain change of its qualities, in respect of which I say that the coming-to-be of this world took place by God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.5.1",
+   "text": "ORTHODOX. Since, then, you say that a certain change of the qualities took place by God, answer me, as I choose to ask a few brief questions. Tell me then: do you also likewise think that evils are qualities of substances? COMPANION. I do."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.6.1",
+   "text": "ORTHODOX. And were these qualities in matter from the beginning, or did they have a beginning of being?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.6.2",
+   "text": "COMPANION. I say these qualities coexist with matter unbegottenly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.7.1",
+   "text": "ORTHODOX. And do you not say that God made a certain change of the qualities?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.7.2",
+   "text": "COMPANION. That is what I say."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.8.1",
+   "text": "ORTHODOX. Was it, then, for the better or for the worse?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.10.8.2",
+   "text": "COMPANION. I think one must say for the better."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.1.1",
+   "text": "ORTHODOX. Then, if evils are qualities of matter, and God changed its qualities for the better, it is necessary to ask where evils come from. For the qualities did not remain such as they once were in nature."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.2.1",
+   "text": "Or, if the qualities were not evil before, and you say that such qualities first came to be in matter from their being changed by God, God will be the cause of the evils, having changed qualities that were not evil into being evil. Or do you think that God did not change the evil qualities for the better, and do you say that only the remaining ones, as many as happened to be indifferent, were changed by God for the sake of the ordering [of the world]?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.2.2",
+   "text": "COMPANION. That is the view I held from the beginning."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.3.1",
+   "text": "ORTHODOX. How then do you say he left the qualities of the bad things as they were? Was it that he was able to remove those too but did not wish to, or that he did not have the power? For if you say he was able but did not wish to, it is necessary to call him the cause of these, because, being able to make them not exist, he allowed the evils to remain as they were, and especially when he began to fashion matter."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.4.1",
+   "text": "For if he had not cared about matter at all, he would not be the cause of what he allowed to remain; but since he fashions one part of it and leaves another part of it as it is, though able to change that too for the better, he seems to me to deserve to incur blame, having left a part of matter to be wicked, to the ruin of the part that he fashioned."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.5.1",
+   "text": "Moreover, it seems to me that this part has been wronged in the greatest way [...] this part of matter which he fashioned, now perceiving the evils. For if one examines matters precisely, he will find that matter has now suffered worse than in its former disorder. For before it was separated out, it had the condition of not perceiving the evils; but now each of its parts receives perception of the evils."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.6.1",
+   "text": "And take the example, I ask you, in the case of man. For before he is formed into an image and becomes a living being by the Creator's art, he had by nature the condition of perceiving none of the evils. But from the time he becomes a man by God, he also takes on the perception of the evil that approaches. And this, which you say came about by God for the benefit of matter, is found rather to have come upon it for the worse."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.7.1",
+   "text": "But if you say that [evils] have not ceased because God cannot remove the evils, you will be saying that God is powerless. And the powerlessness will be either because he is by nature weak, or because he is overcome, enslaved by fear of something stronger."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.11.8.1",
+   "text": "If, then, you dare to say that God is by nature weak, you seem to me to be in danger concerning this very thing. But if [it is] because he is overcome by fear of something greater, you will be saying that the evils are greater than God, overcoming the impulse of his choice; which seems to me absurd to say about God. For why will these not rather be gods, being able on your argument to overcome God, if indeed we call God that which has authority over all things?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.1.1",
+   "text": "But I also wish to ask you a few brief questions about matter itself; and tell me, please: was matter something simple or composite? For the diversity of the things that have come to be leads me to such an examination of this question. For if matter happened to be something simple and uniform, while the world is composite and has its subsistence from various substances and mixtures, it is impossible to say that it has come to be from matter, since composite things cannot have their subsistence from one simple thing; for the composite indicates a mixture of certain simple things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.2.1",
+   "text": "But if, again, you should wish to say that matter is composite, you will certainly say it was composed of certain simple things. And if it was composed of simple things, the simple things once existed by themselves, from whose composition matter came to be, from which it is also shown to be begotten."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.3.1",
+   "text": "For if matter is composite, and composite things have their subsistence from simple ones, there was once a time when matter did not exist, that is, before the simple things came together. But if there was once a time when matter did not exist, and there was never a time when the unbegotten did not exist, matter will not be unbegotten."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.4.1",
+   "text": "And from this it will follow that the unbegotten things are many. For if God was unbegotten, and the simple things too were unbegotten [...]"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.5.1",
+   "text": "from which matter was composed, the unbegotten things will not be two only. — But do you think that nothing that exists is opposed to itself?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.5.2",
+   "text": "COMPANION. I do."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.5.3",
+   "text": "ORTHODOX. And is water opposed to fire?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.5.4",
+   "text": "COMPANION. It seems to me to be opposed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.5.5",
+   "text": "ORTHODOX. And likewise darkness to light, and hot to cold, and besides these, moist to dry?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.5.6",
+   "text": "COMPANION. That is how it seems to me."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.5.7",
+   "text": "ORTHODOX. Then if nothing that exists is opposed to itself, but these things are opposed to one another, they will not be one matter, nor will they come from one matter. — But again I want to ask you an argument similar to this one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.6.1",
+   "text": "Do you think that parts do not destroy one another?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.6.2",
+   "text": "COMPANION. I do. ORTHODOX. And that fire and water are parts of matter, and likewise the rest?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.6.3",
+   "text": "COMPANION. That is my view."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.6.4",
+   "text": "ORTHODOX. What then? Do you not think that water destroys fire, and light darkness, and all the other things like these?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.6.5",
+   "text": "COMPANION. I do."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.7.1",
+   "text": "ORTHODOX. Then if parts do not destroy one another, but these things do destroy one another, they will not be parts of one another; and if they are not parts of one another, they will not belong to one matter. Nor indeed will they themselves be matter, because nothing that exists destroys itself, by the principle of opposition."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.8.1",
+   "text": "For nothing is opposed to itself: opposites are by nature opposed to other things. White, for example, is not opposed to itself, but is said to be opposed to black; and light likewise is shown not to be opposed to itself, but appears to stand so towards darkness; and so, likewise, with a great many other things. If, then, matter were some one thing, it would not be opposed to itself. Since opposites stand thus, it is shown that matter does not exist."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.12.9.1",
+   "text": "Since I think that you too are ready to make the inquiry about evil, I think I should leave aside the argument about matter. For it seems to me that enough has been said to demonstrate that matter does not exist."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.13.1.1",
+   "text": "We must now come to the examination of evils, and must of necessity inquire into those found among men. Are the evils among men species of evil or parts of it? If you wish to say that they are its species, then evil is not something else existing by itself apart from these, because genera are examined in their species. For example, 'animal' is a genus predicated of a species, that is, of man and the like, and of all that, being animate, have motion by choice; but it is not shown to be such [as to exist by itself]. For we do not say that a genus is something else existing by itself apart from its species; and so too we must speak about evil. For we said that the genus has its subsistence in the species, and is not anything else by itself. If this is so, evil will be begotten; for the species are shown to be begotten, such as murder and adultery and the like. If, again, you would have these to be parts of some evil, and these are begotten, then that too must be begotten. For things whose parts are begotten must likewise of necessity be begotten; for the whole is made up of parts. And the whole will not exist unless the parts exist, but the parts will exist even if the whole is not present. But of nothing that exists is one part begotten and another part, again, unbegotten. And even if I were to grant this to the argument, there was a time when evil was not complete, that is, before God fashioned matter. And it becomes complete when man has been made by God; for man is the maker of the parts of evil. And from this God, by having created, will be the cause of evil's being complete, which it seems to me is not right <to say> of God. If you would say neither of these, but would say that evil is the action of someone, you show that it is begotten; for the action of anyone takes a beginning of its being. Besides this, you cannot say that evil is anything else apart from these. For what other evil action can you point to besides those among men? For I showed earlier in the argument that the one who acts is evil not by the principle of his substance, but by the manner of his choice, choosing to do such things as earn him the name of being called evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.1.1",
+   "text": "For our discussion, then, my friend, enough seems to me to have been said. But I think it has not escaped you either that every man has a way of readily refuting his neighbour. For the investigation of matter, carried to its end, plainly gives the refutation. Therefore, if it pleases you, allow me too a questioning word, since I want to ask a few things. For so it seems to me the truth will be clearly found, if your argument is not destroyed by my questioning. For when the conversation has been conducted equally by each of us two, the truth will show itself as it is; for the truth is often hidden when it is not investigated by a discussion that accords with the truth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.2.1",
+   "text": "Therefore I wish to receive the same return from you. For once the greater has thus been shown, it will surely be clear to everyone what is fitting to choose."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.2.2",
+   "text": "I myself too, my friend, do not wish my argument to go without examination. Nor, then, in what I said above, even if it is contrary to what is being sought."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.2.3",
+   "text": "I say it, and with all willingness I wish this to be questioned. And I beg you with all your might to keep to questioning. For from this I think I shall gain great profit. For if the matter is clearly investigated for me, it will fall to me to hold to the truth not by opinion but by exact (full) investigation. So come, begin the argument now."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.3.1",
+   "text": "Do you say that God is good?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.3.2",
+   "text": "I say that he is good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.3.3",
+   "text": "And is it good to do no evil of any kind, of what we say is evil?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.3.4",
+   "text": "<I say so.>"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.3.5",
+   "text": "What do you ask about with regard to this evil, that is, about murder and fornication and other things like these? Or about that, how much is brought by the judgement of God upon those who have dared to do these things, which, while they are justly punished, seems to be evil to those receiving the judgement for having dared to do evil? If now you have spoken about what was said first, I do not say that God is its creator, for it seems to me unreasonable that it should be brought near to God, since those are evident who have chosen to do such things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.4.1",
+   "text": "But if you are speaking of what happens from God on account of evil deeds, I do not say of it that it is evil, but just. For he (the evildoer), having done evil, must according to justice receive a just judgement. Of what is just no one says that it is evil, except only the one who receives it rightly. For I say that even the present murderers, receiving judgement from the elders, receive rightly. I say they receive good, but in return for evil. For it is the way of every man who does <evil> to hold the just to be unjust."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.4.2",
+   "text": "But we do not say that this is evil. For I myself too say that this is in truth just."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.5.1",
+   "text": "But concerning what you spoke of first, concerning these questions, I <showed> above, my friend, (treating) of matters, that God is not their creator. What, then, does this evil seem to you to be? For on the evil you asked about I have given judgement, distinguishing by the concept."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.5.2",
+   "text": "But what it in any way is, you do not yet say: whether it is like a substance or like an accident of substances. For if you say it is like a substance, you err in the concept; but if like an accident, I say that it is so."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.5.3",
+   "text": "Since, then, you now wish to settle (define) my question, tell me how you say this is an accident, and of what and from where, setting it out for me clearly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.14.6.1",
+   "text": "For how nothing of evil is evil by the concept of substance, I said above in the discussion, and you, I think, remember what I spoke of, when I attached evil to the free choice of each one. But since you now wish me to speak to you from the beginning about evil, as well as I understand it, I will tell you clearly, as far as I am able, what has been investigated, keeping in this way to the argument."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.15.1.1",
+   "text": "First, I say that nothing is bad by nature, but that it is called evil by the manner of its use . . . For the name of adultery signifies the union of a man and a woman; but if someone unites with his wife . . for the sake of begetting children and the succession of the race, the union becomes a good one. But if someone, abandoning lawful union, should outrage the marriages of others . ., he does a [very] evil deed;"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.15.2.1",
+   "text": "and the union is the same, but the manner of its use is not alike . . . And the same argument holds for fornication too . . . Union, then, examined apart from the manner of its use, is not evil; but it becomes so when the manner is made clear.—But I say that murder too is similar"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.15.3.1",
+   "text": "when the manner is made clear.—But I say that murder too is similar. For if someone wishes to kill the man caught in adultery . ., exacting punishment for what he dared, he does no evil. But if someone does away with a man who has done none of the forbidden things, for the sake of no other pretext [reason] but in order to take away his property, that is, either money or possessions, he does a bad thing. And the deed is the same in both cases, but the manner of the deed makes the difference."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.15.4.1",
+   "text": "Besides these, taking someone's money too becomes evil by the manner of the taking. For if someone, sharing . . out of what he has, should give it, the one who takes does nothing bad; but if, on the other hand, he should take it away against [the owner's] will . . or secretly, he does a wicked deed. And taking what belongs to others is present in both cases, but the manner of the taking makes this to be called evil <or good>."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.15.5.1",
+   "text": "Likewise worshipping God too becomes <good or> evil by its manner. For if someone worships <the> true God, he does a good deed; but if, abandoning him, he worships one who does not exist, and wishes to attach the honour due to the higher to pieces of wood or stones, he does evil. And the name of worship is the same, but the manner of its use changes what takes place."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.15.6.1",
+   "text": "But so too making images or statues, although it is not bad by substance (by nature), becomes evil through the manner of its use. For if someone makes a statue that has the form of a man, not for the sake of art, nor wishing to see through the image of his neighbour the likeness of a friend, but for the sake of veneration and to call on it as God, he does an evil deed. And so the manner of the doing and the intention of the one acting make it evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.15.7.1",
+   "text": "And so that I do not seem to spend the time speaking of this alone, I pass on to other things. And look with me at iron, how its use shows it to be now good, now evil. For if someone does not use it rightly, that is, not for what is useful, as for the plough to plough the earth, or again for something else that is useful, whether to be fit for the planting of plants or the sowing of seed, — but for the sword and spear, and whatever has been devised for hostility against man, he does an evil deed.— Of this I say that it is done by men. For we see them themselves as the agents by whom this appears to be done."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.1.1",
+   "text": "COMPANION. Since, then, you have made your argument about evils, wishing to show how evils exist, and that men happen to be their makers, I wish again to ask briefly: do men have the impulse taking it from themselves, that is, having themselves become the inventors of such use, or were they made such by God, or again is there someone else who incites men to such things?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.2.1",
+   "text": "ORTHODOX. That men were made such by God I do not at all think should be said; but I say that the first man was made with power over himself, that is, free, from whom the successors of the race too have inherited the like freedom. I say, therefore, that man was made free, yet serving whom he wishes;"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.3.1",
+   "text": "for I say that this was also the greatest gift granted to him by God. For all the other things serve the divine command by necessity: for if you speak of heaven, it stands bearing its Master, not moving from its appointed place; and if you wish to speak about the sun, it completes its appointed motion, not refusing its course, but serving its Master by a kind of necessity. And likewise you see the earth fixed fast and bearing the command of the one who ordered it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.4.1",
+   "text": "And likewise the other things too serve their Maker by necessity, none of them being able to do anything other than that for which it was made. Therefore we do not praise these for obeying their Master in this way, nor is any better hope laid up for them, since they kept what was commanded unwillingly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.5.1",
+   "text": "But man received the power to obey whom he wishes, bringing himself into service, not held fast by necessity of nature, nor deprived of the capacity; which I say was granted to him for the sake of better things, so that he might receive from the higher something more than what he has, which comes to him from obedience and which he claims as a debt from his Maker."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.6.1",
+   "text": "For I say that man was not made thus for harm, but for the sake of better things. For if he had been made like one of the elements, or of the things that likewise serve God by necessity, he would no longer receive a reward worthy of his choice, but would have been like an instrument of the Creator, . . unreasonably bearing blame for the things he did not do well; for the one using him would have been their cause. Nor would man have known the better, knowing nothing else, but only that for which he was made."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.7.1",
+   "text": "I say, therefore, that God, choosing to honour man in this way and that he should become knowing of better things, gave him the power to be able to do what he wishes, and urges him to <turn> his power to the better, not taking away again his power over himself, but wishing to point out the better. For the ability is present to him even if he receives the commandment, but God urges him to turn the choice of his ability to the better."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.8.1",
+   "text": "For just as a father urges a child, who has the power to learn his lessons and <not to learn>, rather to keep to his lessons, pointing out that this is better, and does not take away the child's power of ability, even if he does not willingly wish to learn, so too God, it seems to me, in urging man to obey his commands, does not take away his power of choice, of being able also not to obey the commands."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.9.1",
+   "text": "And indeed in the first place, urging in this way shows that he did not take away the power. And he commands so that man may be able to enjoy better things; for this follows on obeying God's command. So he wishes to command not in order to take away the power he gave, but in order to bestow something better, as on one worthy to obtain greater things, in return for having obeyed God while also having the power not to obey. . . ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.16.10.1",
+   "text": "For God did not wish to give the gift thus without reason, namely everlasting incorruption. But without reason it would be given unjustly; and it would not be justly given unless he had received the power for both of these, both to obey what God commands, and likewise also if he does not wish to. For what is just is given according to the worth of what someone has done. What difference of action would there then be, if man did not have power over each of the two?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.17.1.1",
+   "text": "And I say that man was made with power over himself, not as though some evil already lay ready beforehand, the power of choosing which, if he wished, man received, but [I mean] the cause of obeying God and not obeying, that alone. For this is what power over himself meant."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.17.2.1",
+   "text": "And once made, man receives a commandment from God, and from there evil now begins; for he does not obey the divine command. And this, and this alone, was evil: disobedience, which began to be. For no one can call it unbegotten, since the one who did it was begotten."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.17.3.1",
+   "text": "But surely you will ask where this disobeying came from. Well, <this> is set down clearly in <a certain> divine scripture. For this reason I do not say that man was made such by God, but I say that he suffered this through someone's teaching; for man had not received such a nature. For if he had been so, this would not have come to him through teaching, his nature itself being so."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.17.4.1",
+   "text": "And a divine voice says that man has learned evil things; so I say that he is taught to disobey God (for this alone is evil, what comes about against God's choice). For man is <surely> not taught evil by himself. The one who teaches evil, then, is the dragon, created by God himself. And it (the serpent) teaches man, seeking to turn him away from the Most High."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.17.5.1",
+   "text": "And if you want to know the cause too, it has envy concerning man. And if you inquire too where the envy came from: because it was not so honoured. For man alone received [the gift] to be after the image and likeness of God. But if for this reason you say that God is the author of evil, you fall away from rational thought."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.17.6.1",
+   "text": "For if he had taken from that one what he had and given it to man, he would in truth be guilty of evil. But if he kept that one as he was, but wished to make man so, the one who envies is guilty. For if someone who has two slaves keeps the one in servitude but adopts the other as a son, and the first, having become envious, kills the one so honoured by the master, will the master perhaps be to blame for that wicked plot, when he took nothing from him and gave nothing of that one's to this one?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.1.1",
+   "text": "But you have also to ask about this (or 'you will ask'): where, if no one was evil, did the serpent, which is called the devil, get the knowledge of evil? In reply this is well said: that the devil recognised as evil this, to be disobedient to God, and therefore he also incited man to it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.2.1",
+   "text": "For if an enemy hides his enmity, wishing secretly to surround [someone] with evil, yet not knowing the way of evil by which he will be able to do what he plots, [and learns it] by asking one skilled in medicine, who has made known to his neighbour — namely the one whom this man (his enemy) wished to harm — the way by which he will be able to be healthy; whether he has fixed a time at which alone to take food, or the avoidance of many foods, or avoiding only this food;"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.3.1",
+   "text": "and the other at once, as soon as he has heard it, having come as if in friendship and slandered the doctor as one who ordered him harmful things, bids him in turn do the opposite of what that one (the physician) ordered, and so, winning his trust, he brought harm on the man, not knowing the way of evil before this, but learning it from the doctor's order."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.4.1",
+   "text": "So understand the devil too, I ask, that first he was jealous, and then further that he did not know the way to do evil. For there was no evil before from which he could have taken the knowledge. But he knew that a law had been given by God to man, which did not permit him to eat food from a certain tree — as it seems to me, not as though the tree contained death, but as [God] having recognised [it] as not useful to man for food —; whether because the plant gave death, and for this reason man was prevented from taking from it, from which man also seemed to die, or again that being disobedient to God [was] the cause of death to man, as one who had done what God forbade."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.5.1",
+   "text": "He persuaded man to transgress God's commandment, not yet knowing what their evil is; but when afterwards he perceived God rebuking man for having transgressed his commandment, and [man] receiving the reward of condemnation, then he recognised what evil is, not from a prior substance, but from God's threat."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.6.1",
+   "text": "So we do not blame a doctor who announced in what way a man could be healthy, even if rather the enemy did not know before in what way it was possible to do that man harm, but learned it from the doctor's warning. For it was not fitting for the one with knowledge to conceal what was suitable (συμφέρον?); for without knowing, the other might perhaps have given even this, which he took from the doctor's instruction, and would be guilty of [the man's] receiving some evil from it, though not then knowing that the other was receiving suffering, so that he will not receive punishment; and the enemy's plot would indeed have succeeded, but he could not have received judgement for irrational enmity, not"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.7.1",
+   "text": "even if the devil had altogether become an enemy of men, he did not yet have knowledge of evil, but recognised [it] from the commandment, when God threatened, making known to man that if he ate from the tree against his will he would have death as punishment. For if he had not made known to man beforehand that he did not yet wish him to eat from the tree, he would perhaps have eaten quite unknowing and would have come to an end of his life too, whether as not yet able to bear the fruit of the tree — just as a child still fed on milk cannot take solid food — or again as having taken from the tree against God's will; and the serpent's plots would indeed have been fulfilled, but it would not seem in fairness to receive judgement for irrational enmity against man, since, having dared no deed at all, it would <not> clearly be worthy of punishment."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.8.1",
+   "text": "I, then, have said that the beginning of evil is envy, and the envy [arose] from man's having been deemed worthy of greater honour by God; and the evil is disobedience, from which man fell under penalty, having transgressed God's commandment. . . . often, even if what happens is not at all bad by nature, yet because God does not wish it to happen . . . clearly . . . <this> is evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.9.1",
+   "text": "For there was <once> a time when God commanded the first people to enter the land of promise, and then they did not obey the divine command nor wish to enjoy the promise; but later again, when God was withholding the entry there, they cared less, having been taught to disobey God, and having gone in against the divine will they were made to pay a just penalty. Likewise <we say> that even if this is altogether not evil in its substance, <it is evil> because God does not wish it to happen, and because men are taught to do it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.10.1",
+   "text": "But now to say that the devil, at once after he came to be, knew from God that evil is disobedience to God, that to be disobedient to God is evil, not good, seems to me to be [right]. For he was not made by God without reason, so as to be unaware that it is not good to do something against God's will."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.11.1",
+   "text": "For this reason, I say, he is justly tormented: because, though created by God with reason and possessing the knowledge that to oppose God's will is evil, he dared to do this. And evil I call disobedience; not as if I said that the devil had knowledge of some element existing beforehand, but as having willed that something of what is accidental should happen."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.18.12.1",
+   "text": "I say, therefore, that man <too> justly receives punishment for what he does, for by his own will he gives himself to learning, and he leaves off learning when he himself wishes. For he has the power to will and not to will. And it follows that he can also do what he wills."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.1.1",
+   "text": "<Question.> And now, my friend, since you say that God is not the creator of evil, but say that it is done, by the working of the devil, by those who obey him and have given themselves over to his will, and that therefore, you say, they are also justly punished, since, though able to reject his will, they do not wish to, I want to ask you about him, the devil himself. Did God create him so, or did he turn himself to evil, not having been so before?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.2.1",
+   "text": "If he was so from God, then it was not fitting that he should receive punishment, since he kept himself in the nature in which God created him. <For> those who do anything against God's choice we say are justly . . . judged, because they did not remain such as God wished <them to be>."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.3.1",
+   "text": "But if someone came to be good from God, yet turned his will to evil, having left the better, then let him justly receive punishment for what he dared to do. For that he did not come to be so from God I said above, having stated in a word that envy was for him the cause of such a choice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.4.1",
+   "text": "<Answer.> And since you ask me again to speak, I begin the discussion. I say that the devil was not by nature an apostate from God, but a certain power serving the better. But since he became envious of man, I say that he became devil by his own choice; for, abandoning obedience to God, he began to be disobedient and began to teach things contrary to God, having abandoned the better and become, so to speak, a deserter from God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.5.1",
+   "text": "And a holy word bears witness to me in speaking so, calling him a deserter and a dragon, when it says: \"by the command he slew the apostate dragon\". For it was in truth the word of God that slew the devil, since he gave earthly men the power to trample him underfoot. For holy Scripture would not have called him an apostate if he had remained such as he was created by God, and had not, leaving what he was, passed over to what he was not. For the name apostate shows that he is not now the same as he was before."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.6.1",
+   "text": "By this it is shown also that he is not uncreated. For if he were uncreated, he would not have fallen away from his nature. But even if I grant that this is possible, one must <still> say, since the devil is now evil, that there was once a time when the devil was not evil; and so also that evil proves to be not substantial. For the same nature (\"substance\"?), while it remains, does not undergo being now evil, now again good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.6.2",
+   "text": "<Question.> But if, then, the devil too was created, yet not created so by God, but he himself turned to the worse from the better, that is, from obedience to disobedience, tell [me]"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.7.1",
+   "text": "whether God did not know that he would become such, and therefore created him, or [created him] having knowledge of what he would become? For if he knew beforehand, what guilt will the devil have? But if he did not know the devil's falling away from the greater, he will be guiltless, but less than pagan soothsayers."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.8.1",
+   "text": "Answer. To say that there is any ignorance in God seems to me unfitting; for this is foreign to the divine nature. But again, that if he created the devil having knowledge of the future he is guilty of evil, this too, I say, is likewise unfitting."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.9.1",
+   "text": "Nevertheless I state the cause for which God, foreknowing the future, created him; I say, then, this: that God, being good in his being, did not wish his right-doing to remain hidden and himself therefore not to become known. Therefore, even foreknowing that the devil would fall away, how he would make men sin and transgress his commandment, God created him, so that rather free will might show itself to man, so that the abundance of his goodness might become known to men, through the bestowal of the \"remission of the first sins\", and not always to hold fast to the evil on account of which they were disobedient to him and obeyed the created servant; therefore I say that God, although he knew very well that he would become such, created the devil, in order to show his goodness to men, so that man might recognise God's grace, so that men might recognise its manifoldness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.19.10.1",
+   "text": "For if there were not the opposite composition, we having knowledge of this alone, not knowing the difference of the better. Besides, free will too would be taken from man, since he would know only to serve with obedience alone; and the end of all men would also be equal, since the choice of each would not be distinguished, and he who today is evil would claim the same gift."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.1.1",
+   "text": "<Question.> But if God, wishing to show the goodness of his being, because of the remission of sins, why did he not, after the devil had shown himself evil and God's goodness had become manifest to men, then kill him, so that very many men should not die?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.2.1",
+   "text": "Answer. Not as if it had been impossible for God to destroy the devil, nor as if he rejoiced in the death of men; <he> undergoes nothing of the kind, I say. But in the first place God would have done nothing great by destroying the devil himself through himself, a small and created creature, capable of being dissolved into non-being."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.3.1",
+   "text": "Secondly, because so God's benefaction would not have become known to the men who came after, if he had killed the devil beforehand. And every man, not having the proof clearly in himself, would call himself good and would have wished as it were to imitate God, as bearing the same as he."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.4.1",
+   "text": "Therefore he did not concern himself with him (the devil), so that all men might receive the knowledge of the better. And they conquer him, having once been conquered by him. For this was wonderful and great, that a man of God conquers the devil, taught the fight by God himself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.5.1",
+   "text": "For it is like a teacher who has exercised every care over his boys and taught them every wrestling hold with which they can throw those who stand against them, [and] lets them out into the palaestra to fight with their opponents, and directs them to learn victory and to wrestle for it, yet bids them not to take care even for their life, only that they <may not carry off> evil disgrace."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.6.1",
+   "text": "Whoever, then, holds constantly to the teacher's command and the proofs of victory conquers the adversary, and joyfully wearing the crown he comes to the teacher, bearing the proof of his labour, the defeat of the opponent. But whoever does not keep the teacher in memory, and has given over to forgetfulness the counter-fight against the adversary too, and does not much concern himself about his victory, soon falls by the adversary; thus utterly conquered and beaten he is justly reproached, since he did not endure the labour of the fight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.7.1",
+   "text": "So I think that God too, having taught his people through his commandments to fight well with the adversary, praises the victor, as one who did not put to shame the instruction of the good teacher. But if someone, having held the commandments of God for nothing, comes to grips with the devil, he will at once crash to the ground, since he no longer possesses the victorious holds. Therefore such a one will rightly also receive condemnation, because he did not exert himself like his neighbour."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.20.8.1",
+   "text": "That is why, I said, he was not concerned while the devil fought in the world, as in a palaestra, with the disciples of God. Conquered by them, he (the devil) falls, and the glory of his old victory too is now destroyed by just such men, who, obeying the good image of his suffering, have been taught to conquer with power. For he is trodden down by our feet and lies dead, conquered by the hope of the better. But here let the discussion about evil come to an end."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.1.1",
+   "text": "<Question.> But I want to return to the [subject] of matter, and I ask you likewise to finish the discussion about it, and show me clearly what is the cause of its existing now, when formerly it did not exist. For if matter was not with God, why did God begin to create the being of the world?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.2.1",
+   "text": "<Answer.> To give the reason for God's will seems to me impossible and superfluous for man, since no one can declare even the mind of our neighbours. But since the Lord of the universe has shown such fruit of love for mankind that he has also sown in some people testimonies of his mind, I will openly confess what I think I know."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.3.1",
+   "text": "I say, then, that God had many grounds on account of which he had to create: first, the knowledge of his art, which ought not to lie idle, as though the ability to make the things he knew how to make were deficient; and second, that he is good by nature, which it did not seem right should remain without benefit. And many other things like these also belonged to God, on account of which he began to bring about the coming-into-being of the world."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.4.1",
+   "text": "For just as, if someone has knowledge of music, or again of medicine or of carpentry, so long as he does not take up the work and does not show his knowledge through it, he seems to have the art in vain, neither enjoying himself what he knows nor giving others knowledge of these works, and from then on he becomes like one who never knew it at all, since the art is not active (for each of the arts receives its demonstration through its activity and, so to speak, the establishment of its being);"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.5.1",
+   "text": "and likewise again, if someone who is good has none whom he ought to benefit, he seems to be good in vain (for the good is by nature among the things directed towards another; and if there are none towards whom it is, it will not be good at all, being hidden in the one who has it and known to him alone, because those who need it are not present at all; but if some are present whom he can benefit, then first his goodness is shown, and then it becomes useful to the one to whom such a nature has fallen, since many are able to enjoy his goodness), —"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.6.1",
+   "text": "in the same way one must consider God also: that, having the knowledge of every art, if he had created nothing, he would have seemed to have the knowledge in vain, since there were none to whom he could show that he was knowledgeable. For this reason I say that he made the work, choosing to display his art in the works themselves; for knowledge alone, without the things in which it had to exist, did not suffice for God. For such a thing would appear useless to him, or rather idle; and power that is not active would not be useful to its possessor, and, being good, he would not enjoy his goodness, having none who needed it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.7.1",
+   "text": "Therefore, being good, he created and made the things that were not, choosing through this first of all to show his goodness (for this belongs to a surpassingly good nature, to grant being to things that once were not); and then also through the promise of better things, which he announced to those who came into being by him; for he granted them not only being but also the enjoyment of better things, choosing thus to display his goodness; for through this it also appears that the good exists, since he has those who need it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.8.1",
+   "text": "Besides this, if God had not brought about the coming-into-being of the world, the very fact that he is God would have been unknown, since there were none able to know <him>; hence, wishing to lead some to knowledge of himself, and wanting to show that he exists, he created, in which to make himself known . . . The rest of the system of the world, then, I say came into being for the sake of man, to serve his needs, <and man for the sake of God himself,> so that he might glorify the Master, <and> so that the goodness of God might be active towards some."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.9.1",
+   "text": "And I say that even before God became Creator of this world he took delight in the things he was going to make; for he was never idle, forming in his reasoning within himself the beauty of his art; and for this reason I say that his knowledge was never useless to him, since he bore its work from the beginning in his power; nor indeed do I say that he was good in vain before —, through thinking of many things already doing good before the creation. But he did not wish that this should be in him only as far as the decision alone, and the decision not become deed. For this, he thought, would not be perfect. Moreover such works of his art would remain hidden. Therefore, wishing to show and make known his art and being and power, he made man, who could also have knowledge of the goodness of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.10.1",
+   "text": "Say, then, O man, that nothing is self-subsistent <together> with God, and do not wish to strip from him the greatest part of his power. He himself granted being to all things, which did not exist before and did not have their subsistence without beginning. Why do you want God to be only a craftsman? Why do you pass over his gift, as though he had granted matter only art, and not also the subsistence of its being?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2959.tlg002.opp-grc1.22.11.1",
+   "text": "Nothing was coeval with God; nor did he take these things from somewhere and create them; nor did he imitate a man earlier than the present one; he himself is greater than human nature; he did not become the maker of shapes only, nor did he blend the <substance> that existed alongside him into substance; <for> he himself is the Creator also of <all> substances. — This is what man must say. Become a narrator of such explanations. Praise God thus, as he himself wills. For I do not wish to be a hearer of ungodly explanations."
+  }
+ ]
+}

@@ -1,0 +1,884 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg0086.tlg048",
+ "edition_urn": "urn:cts:greekLit:tlg0086.tlg048.ai-claude",
+ "source_edition": "tlg0086.tlg048.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Divisiones Aristoteleae: AI translation (Claude)",
+  "author": "Aristotle",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg0086.tlg048.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: the version in Diogenes Laertius 3.80-109, about a third of the text here, by R. D. Hicks, Lives of Eminent Philosophers (Loeb, 1925), and others, and three divisions of the other version, that of the Codex Marcianus, in Hans Joachim Krämer, Plato and the Foundations of Metaphysics, translated by John R. Catan (1990), one of them also by Roberto Granieri (Journal of Hellenic Studies 142, 2022). The rest of that version, but for its opening words, we could not find in English. Sebastian Brock has translated the five divisions that survive in Syriac (2014).",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.1_col1.head": "The Marcianus justice passage (A.4_col2) also ends with a summary sentence repeating the three divisions; it is translated within that line. In A.8_col2 the editor's supplement 〈ἧς〉 is adopted and the bracketed [δὲ] deleted. Line A.5_col2 has ὑγεία for ὑγίεια.",
+  "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.8_col1.head": "The headings εὐγλενεια are scanning errors for εὐγένεια. In the first 'Speech' passage the edition marks a lacuna after the supplements. 'Neilos' (Νείλου) beside Xenophon is unidentified and may be corrupt. In the Laertian 'Virtue' passage the edition brackets ἐξίστασθαι and the following τρεῖν ('tremble') is odd; rendered as 'giving way in fear'.",
+  "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.63_51_col2.2": "\"O ancient Argos\" is the opening of Sophocles' Electra. In A.18_col1.1 the text's \"λβάνει, βάνει\" is a scanning or printing duplication of λαμβάνει (\"receives\"). In A.48_col2.1 the words in square brackets (\"the unexpected being present about something good\") are bracketed by the edition, apparently as an intrusive gloss on \"chance\"; they are translated as they stand. Other square brackets in the English that mark words the editor deleted ([is called defence], [and what fits whom]) also follow the edition's brackets.",
+  "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.22_col1.head": "ἑκτά / μεθεκτά / ὑπαρκτά rendered 'possessable / participable / realisable'. In A.53 col. 2 the bracketed 'of the first and of the second' and in A.36 col. 2 '[of the good to be]' are deleted by the editor and seem corrupt. In A.14 col. 2 the bracketed [μὴ] before πείθεσθαι is deleted by the editor; translated without it. 'μετασχηματικτικαί' read as μετασχηματιστικαί. In A.25 col. 1 the deleted [τῶν] does not affect the sense. In the final passage the subject of ἐμφανίζοντας is unexpressed; the closing clause (ἃ νῦν ἐστιν ὑμῖν καὶ ἀκινδύνως πράττειν) is compressed and the text may be faulty.",
+  "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.30_col1.head": "B.11.1: 'εὐἀπὸ' is a scanning error; read ἀπὸ. B.12.1: ἔμβικες is taken as βέμβικες, 'spinning tops'. B.13.1: στάσις covers 'rest', 'faction' and 'standing in a balance'; the third sense (weighing) is rendered 'by means of the balance'. B.6.1: ἔχθρα ('enmity') among bodily evils is odd and may be corrupt. B.22.1: the edition marks a lacuna after 'unlike in relation to like', whose example is lost. The final division of 'the things that are' at the end of this line repeats the passage that follows in the edition.",
+  "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.25.head": "B.25.1 repeats verbatim the division already given at the end of the preceding passage; translated again as it stands. B.30.1: 'to say \"this is a true statement\"' is obscure Greek (οὗτος ἐστὶν ἀληθὴς λόγος τοῦ ἀληθοῦς); rendered literally. B.37.1: θεωρητικαί might also be 'speculative'. B.38.1 announces three kinds but lists two; the bracketed passages are the editor's deletions. B.40.1: εὐταξία in the multitude is rendered 'good discipline' to distinguish it from the general term 'good order'.",
+  "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.41.head": "B.42: ἀνόμοια ('dissimilar ones') looks corrupt; translated as it stands. The episode is Odysseus set ashore asleep on Ithaca, here by 'companions' (in Homer the Phaeacians). B.54: a lacuna follows 'By law, then, there is purification'. B.56.3: the clause on justice seems defective (perhaps 'cause of the order of the parts'); '[the order of]' supplied for sense. B.43: the τιμωρία/ἀναίρεσις distinction and 'those who revile' under bodily harm are as the text gives them.",
+  "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.57.4": "B.64.1 and B.68.1: lacunae marked by the editor (examples of aquatic animals; examples of neutral contraries) are untranslatable. 'Angels' as examples of immortal animals reflects a late, probably Christian, redaction. B.64.1 γένρς read as γένος; B.64.2 δρκεῖ read as δοκεῖ, with a gap mark after it in the text. B.65.1 'do not do away with each other mutually' renders the transmitted text, which seems to mean non-reciprocal co-destruction. B.65.1: the ταξίαρχος and λοχαγός are military officers, rendered here as taxiarch and company-captain."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.1_col1.head",
+   "text": "Goods."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.1_col1.1",
+   "text": ": And he used to divide, says Aristotle, things too in this way:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.1_col1.2",
+   "text": "Of goods, some are in the soul, some in the body, and some external; for example, justice and wisdom and courage and self-control and the like are in the soul; beauty and good condition and health and strength in the body; friends and the prosperity of one's country and wealth among external things. Therefore there are three kinds of goods: some in the soul, some in the body, and some external."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.5_col2.head",
+   "text": "Goods."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.5_col2.1",
+   "text": "Goods are divided into three. For of them some are in the soul, some in the body, and some external. Those in the soul are wisdom, justice, courage, self-control and the other such things; those in the body strength, beauty, health, good condition and the other such things; the external ones friends, wealth, good repute, the prosperity of one's country. Therefore of goods some are in the soul, some in the body, and some external."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.2_col1.head",
+   "text": "Friendship."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.2_col1.1",
+   "text": "Of friendship there are three kinds: for one kind of it is natural, another between companions, another between guest-friends. Natural, then, we call the friendship that parents have towards their offspring and kinsmen towards one another; and the other animals too have been allotted this. Companionable we call the one that arises from familiarity and has nothing to do with kinship, but such as that of Pylades towards Orestes. Guest-friendship is the one that arises with foreigners from introduction and through letters. Therefore of friendship one kind is natural, another companionable, another between guest-friends; and some add a fourth, erotic."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.58_col2.head",
+   "text": "Friendship."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.58_col2.1",
+   "text": "Friendship is divided into four: for one kind of it is between kin, another between companions, another between guest-friends, another erotic. The kin kind is, for example, a father towards his sons and brothers towards brothers and the other members of the household; the companionable kind is that which those share who become friends through familiarity; the guest kind is that which makes friends through letters and introduction; the erotic kind is that which, through desire, brings about the fellowship of friendship with the beautiful."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.3_col1.head",
+   "text": "The constitution."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.3_col1.1",
+   "text": "Of the constitution there are five kinds: for one of them is democratic, another aristocratic, a third oligarchic, a fourth kingly, a fifth tyrannical. Democratic, then, is [the constitution] in those cities where the multitude rules and chooses both the magistracies and the laws by itself; aristocracy is that in which neither the rich nor the poor nor the eminent rule, but the best men of the city preside. Oligarchy is when the magistracies are chosen on the basis of property assessments; for the rich are fewer than the poor. Of kingship, one kind is according to law, another according to descent. The one at Carthage, then, is according to law; for it is for sale. That in Lacedaemon and Macedonia is according to descent; for they make the kingship come from a certain family. Tyranny is that in which people are ruled by someone, having been deceived or forced. Therefore of constitutions one is democracy, another aristocracy, another oligarchy, another kingship, another tyranny."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.7_col2.head",
+   "text": "The constitution."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.7_col2.1",
+   "text": "The constitution is divided into five. For one of them is democracy, one aristocracy, one oligarchy, one tyranny, one kingship. Democracy is that in which the multitude of the city is sovereign; aristocracy, that in which the best lead, not on account of birth nor on account of wealth but on account of virtue; oligarchy, that in which some, having made the property assessments large, govern on that basis, or, having forced the multitude through a faction, administer the city; tyranny, that in which someone, having deceived or forced the multitude, administers the city; kingship, when a king, either according to law or according to descent, administers the affairs of the city. Therefore of the constitution one is democracy, another aristocracy, another oligarchy, another tyranny, another kingship."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.4_col1.head",
+   "text": "Justice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.4_col1.1",
+   "text": "Of justice there are three kinds: for one concerns the gods, another men, another the departed. For those who sacrifice according to the laws and take care of the sacred things are clearly pious towards the gods; those who repay loans and deposits act justly towards men; those who take care of tombs, clearly [act justly] towards the departed. Therefore of justice one kind is towards the gods, another concerns men, another concerns the departed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.4_col2.head",
+   "text": "Justice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.4_col2.1",
+   "text": "Justice is divided into three: for one of them is towards God, one towards men, one towards the departed. Justice towards God is thanksgiving with piety and fulfilling his commandments; that towards men is good order regarding contracts and regarding the other things customarily held just; justice towards the departed is to bury them and to bring the other [offerings]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.5_col1.head",
+   "text": "Knowledge."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.5_col1.1",
+   "text": "Of knowledge there are three kinds: one is practical, another productive, another theoretical. Housebuilding and shipbuilding are productive; for one can see a finished work of theirs. Statesmanship and pipe-playing and lyre-playing and the like are practical; for one cannot see a finished work of theirs, but they do something: the one plays the pipe or the lyre, the other engages in politics. Geometry and harmonics and astronomy are theoretical; for they neither do nor make anything; but the geometer considers how lines stand towards one another, the harmonist the sounds, the astronomer the stars and the cosmos. Therefore of the kinds of knowledge some are theoretical, some practical, some productive."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.8_col2.head",
+   "text": "Knowledge."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.8_col2.1",
+   "text": "Knowledge is divided into three: for one of it is theoretical, another productive, another practical. The theoretical is that whose chief point is contemplation, such as geometry and arithmetic and harmonics and the like; the productive, that whose chief point is to accomplish a work, such as housebuilding and statue-making and other such; the practical, that whose chief point is action, such as medicine and generalship and statesmanship and other such. Therefore of knowledge one kind is theoretical, another productive, another practical."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.6_col1.head",
+   "text": "Medicine."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.6_col1.1",
+   "text": "Of medicine there are five kinds: one pharmaceutical, another surgical, another dietetic, another diagnostic, another remedial. The pharmaceutical cures illnesses by drugs; the surgical restores health by cutting and cauterising; the dietetic frees from illness by regulating diet; the diagnostic by recognising the ailment; the remedial frees from pain by giving immediate help. Therefore of medicine one kind is pharmaceutical, another surgical, another dietetic, another diagnostic, another remedial."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.61_col2.head",
+   "text": "Medicine."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.61_col2.1",
+   "text": "Medicine is divided into five: for one of it is pharmaceutical, another surgical, another dietetic, another diagnostic, another remedial. And the pharmaceutical cures illnesses by the use of drugs, the surgical by 〈cutting and cauterising restores health, the dietetic by〉 regulating diet frees from illness, the diagnostic by recognising the disease thus cures the sick man, the remedial restores the sick to health by means of remedies."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.7_col1.head",
+   "text": "Law."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.7_col1.1",
+   "text": "Of law there are two divisions: for one is written, the other unwritten. That by which we live as citizens in cities is written; that which arises from customs is called unwritten; for example, not walking naked into the marketplace, nor putting on a woman's garment. For no law forbids these things, but all the same we do not do them, because we are forbidden by unwritten law. Therefore of law one is written, the other unwritten."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.20_col2.head",
+   "text": "Law."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.20_col2.1",
+   "text": "Law is divided into two: for one of it is written, one unwritten. The written is that according to which we enter into contracts, settle our other dealings with one another, and manage all such matters; the unwritten, that according to which customs grow and endure in cities."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.8_col1.head",
+   "text": "Speech."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.8_col1.1",
+   "text": "Speech is divided into five. One of these is that which those engaged in public life deliver in the assemblies, which is called political. Another division of speech is that which the orators write and bring forward both for display and for 〈the law court, for example〉 encomia and invectives and accusations 〈and defences〉 . . . . Such a kind, then, is rhetorical. A third division of speech is that in which private persons converse with one another; this mode, then, is called private. Another division of speech is that in which those who ask in brief questions and answer the questioners converse; this speech is called dialectical. A fifth division of speech is that in which craftsmen converse about their own craft; this, then, is called technical. Therefore of speech one kind is political, another rhetorical, another private, another dialectical, another technical."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.16_col2.head",
+   "text": "Speech."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.16_col2.1",
+   "text": "Speech is divided into five: for one of it is rhetorical, another political, another dialectical, another technical, another private. The rhetorical is display, accusation and defence; the political is deliberative and hortatory; the dialectical is that which, in brief, by questioning brings to light what it intends; the technical, that which craftsmen speak about the matters of the craft of each of them; the private, that which private persons speak to one another, conversing each day."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.9_col1.head",
+   "text": "Music."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.9_col1.1",
+   "text": "Music is divided into three: for one is by the mouth alone, for example song; the second by the mouth and the hands, for example singing to the lyre; the third by the hands alone, for example lyre-playing. Therefore of music one is from the mouth alone, another from the mouth and the hands, another from the hands."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.60_col2.head",
+   "text": "Music."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.60_col2.1",
+   "text": "Music is divided into three: for one of it is the work of the mouth itself, one of hands and mouth, one only 〈of the hands. That, then,〉 of the mouth itself is, for example, songs and humming and such things; of the hands and the mouth, choral pipe-playing and [pipe-playing] and the like; of the hands, lyre-playing and such things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.10_col1.head",
+   "text": "Good birth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.10_col1.1",
+   "text": "Good birth is divided into four kinds. One: if the ancestors are noble and good and just, they say that those born of them are well-born. Another: if the ancestors have held power and been rulers, they say that those born of them are well-born. Another: if the ancestors are famous, for example from generalship, from contests with crowns as prizes; for we also call those born of these well-born. Another kind: if someone is himself noble in soul and great-souled, they say that he too is well-born; and this is the best of good birth. Therefore of good birth one is from worthy ancestors, another from powerful ones, another from renowned ones, another from one's own nobility and goodness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.10_col2.head",
+   "text": "Good birth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.10_col2.1",
+   "text": "Good birth is divided into three: for one of it is to be born from renowned and famous parents, for example from kings and rulers, or from those having some other renown; another, from worthy and just ones, for example from Xenophon and Neilos and such men; another, from the very excellence of the one who has it, for example if he is noble and magnificent and just and the other such things. 〈Therefore〉 of good birth one is to be born from renowned and famous ancestors, one from worthy and just ones, one from the very excellence of the one who has it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.11_col1.head",
+   "text": "Beauty."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.11_col1.1",
+   "text": "Beauty is divided into three: for one of it is praiseworthy, for example comeliness of appearance; another useful, for example an instrument and a house and such things are beautiful with regard to use; and things relating to laws and practices and such things are beautiful with regard to benefit. Therefore of beauty one is with regard to praise, another with regard to use, another with regard to benefit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.62_col2.head",
+   "text": "Beauty."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.62_col2.1",
+   "text": "Beauty is divided into three: for one of it is praiseworthy, for example comeliness of appearance; another useful, for example an instrument and a house and such things are beautiful with regard to use; and others with regard to benefit, for example a good law and practices and such things are beautiful with regard to benefit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.12_col1.head",
+   "text": "The soul."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.12_col1.1",
+   "text": "The soul is divided into three: for one part of it is rational, another appetitive, another spirited. Of these the rational is the cause of deliberating and reasoning and thinking and all such things; the appetitive part of the soul is the cause of desiring to eat and to have intercourse and all such things. The spirited part is the cause of being bold and feeling pleasure and feeling pain and being angry. Therefore of the soul one part is rational, another appetitive, another spirited."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.1_col2.head",
+   "text": "The soul."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.1_col2.1",
+   "text": "The soul is divided into three: for one of it is rational, one spirited, one appetitive. The rational is that by which we reason; the appetitive, that by which we take on desires; the spirited, that by which we are roused and angry and bold and defend ourselves and the other such things. Therefore of the soul one part is rational, another spirited, another appetitive."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.13_col1.head",
+   "text": "Virtue."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.13_col1.1",
+   "text": "Of perfect virtue there are four kinds: one wisdom, one justice, another courage, the fourth temperance. Of these, wisdom is the cause of doing things rightly; justice, of acting justly in partnerships and transactions; courage, of not [giving way] in fear in dangers and fearful things, but standing firm; temperance, of mastering the desires and being enslaved by no pleasure, but living in an orderly way. Therefore of virtue one is wisdom, another justice, the third courage, the fourth temperance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.2_col2.head",
+   "text": "Virtue."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.2_col2.1",
+   "text": "Virtue is divided into four: for one of it is wisdom, one justice, one courage, one temperance. Wisdom is in the rational part; justice comes about in all these parts; courage in the spirited; temperance in the appetitive. Therefore of virtue one is wisdom, one justice, one courage, one temperance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.14_col1.head",
+   "text": "Rule."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.14_col1.1",
+   "text": "Rule is divided into five parts: one into that according to law, one into that according to nature, one into that according to custom, the fourth into that according to birth, the fifth into that according to force. Those who rule in cities, when they are elected by the citizens, rule according to law; those according to nature, for 〈example〉 males, not only among human beings but also among the other animals; for for the most part everywhere males rule females; rule according to custom is such as that by which tutors rule children and teachers their pupils. Rule according to birth is said to be such as that by which the Spartan kings rule; for the kingship comes from a certain family. And in Macedonia too they rule in the same way; for there too the kingship is established by family. Those who rule the citizens against their will, having used force or deception, such rule is said to be according to force. Therefore of rule one is according to law, another according to nature, another according to custom, another according to birth, another according to force."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.63_51_col2.head",
+   "text": "Rule."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.63_51_col2.1",
+   "text": "Rule is divided into five parts: one into that according to law, one into that according to nature, one into that according to custom, one into that according to birth, the fifth into that according to force. Those who rule in cities, when they are elected by the citizens, these rule according to law. Rule according to nature exists not only among human beings but also among the other animals; for for the most part everywhere the males of animals rule the females. Rule according to custom is such as, for example, tutors rule children and teachers their pupils. Rule according to birth is said to be of this sort, when a son succeeds his father the king on his death, and in turn this one's son succeeds him, and so on in the same way. Those who rule the citizens against their will by force, such rule is said to be according to force."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.63_51_col2.2",
+   "text": "Rule is divided into three: for one [kind] of it is according to nature, one according to force, one according to order and position. According to nature, then, the male rules the female and the stronger the weaker, as among cattle the bull, among sheep the ram, and all such cases; 〈according to force〉, as masters rule slaves and tyrants cities, and all such cases; according to order and position, as what is placed first: hence the beginning of the tragedy is \"O ancient Argos\", of the letters alpha, and of number the one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.15_col1.head",
+   "text": "Rhetoric."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.15_col1.1",
+   "text": "There are six kinds of rhetoric. When they urge [people] to make war or to make an alliance with someone, such a kind is called exhortation; when they ask [them] not to make war or an alliance but to keep quiet, such a kind is dissuasion. The third kind of rhetoric is when someone claims to be wronged by someone and shows him to be the cause of many evils; such a kind is named accusation. The fourth kind of rhetoric [is called defence], when someone shows that he himself does no wrong and does nothing else out of place; such [a kind] they call defence. The fifth kind of rhetoric is when someone speaks well [of another] and shows him to be noble and good; such a kind is called encomium. The sixth kind is when someone shows [another] to be base; such a kind is called censure. Therefore of rhetoric one [kind] is encomium, another censure, another exhortation, another dissuasion, another accusation, another defence."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.17_col2.head",
+   "text": "Rhetoric."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.17_col2.1",
+   "text": "Rhetoric is divided into five: for one [kind] of it is accusation, one defence, one counsel, one encomium, one censure."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.16_col1.head",
+   "text": "Speaking rightly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.16_col1.1",
+   "text": "Speaking rightly is divided into four: one, what one should say; one, how much one should say; third, to whom one should speak; fourth, when one should speak. What one should say, then, is what will benefit the speaker and the hearer; how much one should say is neither more nor less than is sufficient. To whom one should speak: if you converse with older people who are in error, the words must be fitting as for older people; and if with younger people, they must be spoken fittingly as for younger people. When to speak is neither too early nor too late; otherwise one will miss the mark and speak badly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.52_col2.head",
+   "text": "Speaking rightly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.52_col2.1",
+   "text": "Speaking rightly is divided into five: for one [part] of it is how much one should say, one where one should speak, one to whom one should speak, one when one should speak, one what one should say. How much one should say is neither more nor less than is sufficient; where one should speak is in a place, such as in the market-place, in the gymnasium, in a school and in the other proper places; to whom one should speak is what fits each person [and what fits whom], as to older 〈or younger people, and〉 to the wicked or the pleasant, and to enemies or friends; when one should, as neither speaking too early nor too late nor in between, out of season, but in season; what one should say, as what is advantageous and beneficial both to oneself and to one's friend."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.17_col1.head",
+   "text": "Benefaction."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.17_col1.1",
+   "text": "Benefaction is divided into four: [it is done] either with money, or with bodies, or with knowledge, or with words. With money, when someone helps a person in need to be provided for in the matter of money; with bodies people do good to others when they come up and help those who are being beaten; those who educate, heal and teach something good, these confer benefits by knowledge; and when they go into a law court, one as helper on behalf of another, and he says some fair word on his behalf, this man confers a benefit by word. Therefore of benefaction one [kind] is through money, another through bodies, another through knowledge, the fourth through words."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.44_col2.head",
+   "text": "Benefaction."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.44_col2.1",
+   "text": "Benefaction is divided into four: for one [kind] of it is to benefit by word, one through knowledge and arts, one in the matter of money, and one through bodies. Through words, then, those confer benefits who plead as advocates, sit with [others] in judgement, give praise, and such people; through knowledge and art those who educate, heal, and make 〈the things〉 useful for life; in the matter of money those who take charge of the need for money; through bodies those confer benefits who defend and help 〈those being beaten and〉 in such mishaps."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.18_col1.head",
+   "text": "The completion of things — the causes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.18_col1.1",
+   "text": "The completion of things is divided into four kinds: in one, things receive completion according to law, when a decree is passed and the law brings it to completion; things receive completion according to nature, 〈as〉 the day, the year and the seasons. Things receive completion according to art, as [in] the builder's art, for it completes a house; and the shipbuilder's art, for [it completes] ships. Completion comes to things by chance, when [a thing] turns out otherwise and not as one supposes. Therefore of the completion of things one [kind] is according to law, another according to nature, another according to art, another according to chance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.48_col2.head",
+   "text": "The completion of things — the causes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.48_col2.1",
+   "text": "Each of the things that exist is brought to completion through four causes: either through [the unexpected being present about something good] chance, or through knowledge, or through nature, or through force and necessity. The things through chance are what is brought about spontaneously and without forethought; those through knowledge are houses, ships and all such things; those through nature, as human beings, trees and all animals; through force and necessity, as the taming of irrational animals, and subjugations, masterships, tyrannies and such things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.19_col1.head",
+   "text": "Power."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.19_col1.1",
+   "text": "Power is divided into four kinds: one, what we are able [to do] with the mind, 〈as〉 to reason and to conjecture; another with the body, as to walk, to give, to take and such things; third, what we are able [to do] by a multitude of soldiers and money, whence a king is called one who has great power; the fourth division of power is to suffer and to act well and badly: as we are able to fall ill, to be educated, to become healthy, and all such things. Therefore of power one [kind] is in the mind, another in the body, another in an army and money, another in acting and suffering."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.33_col2.head",
+   "text": "Power."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.33_col2.1",
+   "text": "Power is divided into five: for one [kind] of it is in the soul, one in the body, one in actions, one in some of the things that are not, one in suffering or acting. In the soul, what we learn and think; in the body, as movements and the other powers by which we are able to do something with the body; in actions, as military forces: for [one] is said to have great power when money and many soldiers have been gathered together. In some of the things that are not, whatever is able to come to be or to be made; in suffering or acting, whatever is able to destroy or to be destroyed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.20_col1.head",
+   "text": "Kindliness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.20_col1.1",
+   "text": "There are three kinds of kindliness: one comes about through greeting, as when some people address everyone they meet and, giving their right hand, bid them good day; another kind, when someone is ready to help everyone in misfortune; another kind of kindliness is that in which some people are fond of giving dinners. Therefore of kindliness one [kind] is through greeting, another through doing good, another through feasting and fondness for company."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.21_col1.head",
+   "text": "Happiness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.21_col1.1",
+   "text": "Happiness is divided into five parts: one part of it is good counsel, another soundness of the senses and health of the body, the third good fortune in actions, the fourth good repute among men, the fifth plenty of money and of things useful for life. Good counsel comes from education and from having become experienced in many things. Soundness of the senses [comes] from the parts of the body: as if someone sees with his eyes, hears with his ears, and perceives with nose and mouth what he ought to perceive; such is soundness of the senses. Good fortune is when someone succeeds in the things he aims at, doing rightly what the good man ought to do; good repute is when someone is well spoken of. Plenty is when someone is so placed with regard to the uses of life that he can both do good to his friends and perform public services generously and amply. He who has all these things is perfectly happy. Therefore of happiness one [part] is good counsel, another soundness of the senses and health of the body, another good fortune, another good repute, another plenty."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.22_col1.head",
+   "text": "Arts — Sciences."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.22_col1.1",
+   "text": "The arts are divided into three: one is first, another second, another third. First, then, are mining and wood-cutting; for they are preparatory. Smithing and carpentry are transformative; for smithing makes weapons out of iron, and carpentry makes pipes and lyres out of wood. The using [art], as horsemanship uses bridles; the art of war uses weapons; music uses the pipes and the lyre. Of art, therefore, there are three kinds: one first, another second, another third."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.53_col2.head",
+   "text": "Arts — Sciences."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.53_col2.1",
+   "text": "The sciences [of the first and of the second] are divided into three: for of them some are first, some second, some third. First, then, are the preparatory, namely mining, wood-cutting and stone-cutting; second are the productive and transformative, as smithing, taking over the iron, transformed it and made bridles and weapons and the like, and carpentry, taking over the timber, transformed it and made pipes and ships and houses and the like, and masonry, taking over the stones, transformed them and made walls and houses and the like. Again the third: horsemanship, taking over the bridle, used it well, and the art of war the weapons, and so in such cases; and again pipe-playing, taking over the pipes, used them well, and the helmsman's art taking over the steering-oars, and so in the other such cases."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.23_col1.head",
+   "text": "The good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.23_col1.1",
+   "text": "The good is divided into four kinds: one of which we say is the man who has virtue, [being] good in his own right; another we say is good is virtue itself and justice; a third, such as suitable foods and exercises and drugs; a fourth we say is good, such as pipe-playing and acting and the like. Of the good, therefore, there are four kinds: one is having virtue, another virtue itself, a third beneficial foods and exercises; the fourth, pipe-playing and acting and poetry, we say is good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.36_col2.head",
+   "text": "The good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.36_col2.1",
+   "text": "The good is divided into four: for one [kind] of it is virtue and justice, one that which has virtue, one the advantageous, one the pleasant and what causes pleasure. Virtue and justice, because each of these is said to be good; one, that which has virtue, as a horse and a man and the like; for each of these too is said to be good if it has virtue. The advantageous, as exercise and medication and all else that serves health and good condition; for each of these too is said to be good for whomever it benefits. The pleasant and what causes pleasure, as an actor and a pipe-player, is said to be good not by benefiting but by delighting [of the good to be.]"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.24_col1.head",
+   "text": "Things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.24_col1.1",
+   "text": "Of things that are, some are bad, some good, some neither. Of these we call bad those which can always do harm, such as incontinence and folly and injustice and the like; the opposites of these are good; and those which can sometimes benefit and sometimes harm, such as walking and sitting and eating, 〈or〉 can neither benefit nor harm at all, these are neither good nor bad. Of things that are, therefore, some are good, some bad, some neither of these."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.55_col2.head",
+   "text": "Things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.55_col2.1",
+   "text": "Each of the things that are is divided into three. For it is either good or bad or neither. The good is when it benefits someone and does not harm; the bad, when it always harms; neither, that which will sometimes harm and sometimes benefit, such as walks and sleep and hellebore and the like, or will neither harm at all nor benefit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.25_col1.head",
+   "text": "Good order of law."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.25_col1.1",
+   "text": "Good order of law is divided into three: one, if the laws are good, we say there is good order of law; another, if the citizens abide by the established laws, this too we call good order of law; a third, if, there being no laws, they conduct their civic life well according to customs and practices, this too we call good order of law. Of good order of law, therefore, one [kind] is the laws being good; another, if they abide by the existing laws; a third, if they conduct civic life by good customs and practices."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.14_col2.head",
+   "text": "Good order of law."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.14_col2.1",
+   "text": "Good order of law is divided into three: for one [kind] of it is to use good laws, one to obey the existing ones, if they are not bad, one to conduct civic life by good customs, if there are no written laws."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.26_col1.head",
+   "text": "Lawlessness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.26_col1.1",
+   "text": "Lawlessness is divided into three: one of which is if the laws are bad both towards foreigners and towards citizens; another, if they do not obey the existing ones; another, if there is no law at all. Of lawlessness, therefore, one [kind] is the laws being bad; another, if they do not obey those that exist; a third, if there is no law."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.15_col2.head",
+   "text": "Lawlessness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.15_col2.1",
+   "text": "Lawlessness is divided into three: for one [kind] of it is to have used bad and middling laws, one not to obey those established, if they are good, one to conduct civic life by bad customs, if there are no laws at all."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.27_col1.head",
+   "text": "Opposites."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.27_col1.1",
+   "text": "Opposites are divided into three. Thus we say goods are opposite to evils, as justice to injustice and wisdom to folly and the like. Evils are opposite to evils, as prodigality to meanness, and being tortured unjustly to being tortured justly; such evils are opposite to evils. Heavy to light, fast to slow, and black to white are opposite as neither to neither. Of opposites, therefore, some are opposite as goods to evils, some as evils to evils, some as neither to neither."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.23_col2.head",
+   "text": "Opposites."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.23_col2.1",
+   "text": "Opposites are divided into three. For some of them are as good to bad, as health to disease and beauty to ugliness and the like; some as neither to neither, as whiteness to blackness and lightness to heaviness and the like; some as thing to be shunned to thing to be shunned, as prodigality to meanness and heat to cold and thinness to fatness and the like."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.28_col1.head",
+   "text": "Goods."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.28_col1.1",
+   "text": "Of goods there are three kinds. Some are possessable, some participable, some realisable. Possessable are those it is possible to have, such as justice and health. Participable are those which it is not possible to have, but in which it is possible to participate: thus the good itself one cannot have, but one can participate in it. Realisable are those in which one can neither participate nor have, but which must be present: thus being good 〈and〉 being just is a good. And these one can neither have nor participate in, but one must actually be good and be just. Of goods, therefore, some are possessable, some participable, some realisable."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.29_col1.head",
+   "text": "Counsel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.29_col1.1",
+   "text": "Counsel is divided into three. For one [kind] of it is drawn from times past, one from the future, one from the present. From the past are examples, such as what the Lacedaemonians suffered through trusting. From the present, such as pointing out that the walls are weak, the men cowardly, the grain scarce. From the future, such as not wronging embassies on suspicion, so that Greece may not fall into disrepute. Of counsel, therefore, some is from the past, some from the present, some from the future."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.18_col2.head",
+   "text": "Counsel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.18_col2.1",
+   "text": "Counsel is divided into three. For one [kind] of it is from the past, one from the present, one from the future. That from the past is as when 〈they set forth〉 examples, that those before us too who disobeyed fell into irremediable evils. That from the present, as when they set forth the present state of affairs, that if our walls are unbuilt and we are unarmed, while the enemy are equipped with all these, let us consider how we shall be able to wage war. That from the future, as when [speakers] set forth what will come about: see to it that, if the enemy sail against you, your land is not lost and many lives destroyed in vain, and you are nonetheless compelled to do these things which you can now do even without danger."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.30_col1.head",
+   "text": "Voice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.30_col1.1",
+   "text": "Voice is divided into two: one [kind] of it is animate, the other inanimate. Animate is the voice of living creatures; inanimate are sounds and noises. Of animate voice, one is articulate, the other inarticulate. Articulate is that of human beings, inarticulate that of animals. Of voice, therefore, one is animate, the other inanimate."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.24_col2.head",
+   "text": "Voice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.24_col2.1",
+   "text": "Voice is divided into four. For one [kind] of it is animate, another inanimate, and one also articulate, another inarticulate. The animate is that of living creatures; the inanimate is such as echoes and noises and the sound of the lyre and of the pipes. And articulate is the voice of human beings and of certain animals, such as nightingales, swallows, sparrows and the like; inarticulate is the unformed [voice], such as smacking of the lips, echoes, noises and the like."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.31_col1.head",
+   "text": "The things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.31_col1.1",
+   "text": "Of the things that are, some are divisible, others indivisible. Of the divisible, some are homoeomerous, others non-homoeomerous. Partless, then, are those which admit no division and are not composed of anything, such as the unit, the point and the musical note. Divisible are those composed of something, such as syllables, concords, living creatures, water and gold. Homoeomerous 〈are〉 those composed of like [parts], where the whole differs in nothing from the part except in quantity, such as water and gold and everything liquid and the like. Non-homoeomerous are those composed of unlike parts, such as a house and the like. Of the things that are, therefore, some are divisible, others partless; and of the divisible, some are homoeomerous, others non-homoeomerous."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.26_col2.head",
+   "text": "The things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.26_col2.1",
+   "text": "Further, of the things that are, some 〈are divisible, others partless, and of the divisible, some〉 are homoeomerous, others non-homoeomerous. Divisible are whatever admit division, such as a house, a cloak, silver, a property and the like; partless are whatever are indivisible, such as the unit, the point, the mark, the musical note and the like. And of the divisible, then, some are homoeomerous, whose parts are also alike, such as water, fire, bronze and the like, 〈others non-homoeomerous, whose parts are unlike, such as a house and the like〉."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.32_col1.head",
+   "text": "The things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.32_col1.1",
+   "text": "Of the things that are, some are [spoken of] in themselves, others are spoken of in relation to something. Those spoken of in themselves are those which need nothing further in their expression; these would be such as man, horse and the other living creatures. For none of these proceeds by way of [further] expression. Of those spoken of in relation to something are those that need some further expression, such as the greater than something and the swifter than something, and the more beautiful and the like; for the greater is greater than a lesser, and the swifter is swifter than something. Of the things that are, therefore, some are in and by themselves, others are spoken of in relation to something."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.32_col1.2",
+   "text": "In this way, according to Aristotle, he also divided the primary things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.67_col2.head",
+   "text": "The things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.A.67_col2.1",
+   "text": "Of the things that are, some are in and by themselves, others relative. In and by themselves are such as man, house, cloak, gold, and all things that are simply, not by necessity through something else being; relative are such as the double and knowledge; for the double is spoken of in relation to the half, and knowledge in relation to something else."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.3.head",
+   "text": "Vice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.3.1",
+   "text": "Vice is divided into four. For one [kind] of it is folly, one injustice, one cowardice, one licentiousness. Folly is in the rational [part], injustice arises in all these parts, cowardice in the spirited, licentiousness in the appetitive. Of vice, therefore, one is folly, one injustice, one cowardice, one licentiousness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.6.head",
+   "text": "Evils."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.6.1",
+   "text": "Evils are divided into three. For some of them are in the soul, some in the body, some external. In the soul are such as folly, injustice, cowardice, licentiousness and the other such; in the body, such as disease, weakness, ugliness, enmity and the other such; external, such as poverty, enemies, disrepute of the city and the other such. Of evils, therefore, some are in the soul, some in the body, some external."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.9.head",
+   "text": "Ignorance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.9.1",
+   "text": "Ignorance is divided into three. For one [kind] of it concerns the theoretical, one the practical, one the productive. That concerning the theoretical is ignorance in matters of contemplation; that concerning the productive, in matters of making; that concerning the practical, in matters of action. Of ignorance, therefore, one concerns the theoretical, one the productive, one the practical."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.11.head",
+   "text": "Low birth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.11.1",
+   "text": "Low birth is divided into three. For one [kind] of it is to be born of obscure and worthless parents, one of unjust and wicked ones, one from the very vice of the one who has it. To be born of obscure and worthless ancestors is as when the ancestors are ignoble by nature or otherwise nameless. Of unjust and depraved ones, as when they are traitors or have some other injustice and depravity. From the very vice of the one who has it, as when he himself is unjust or a mischief-maker, or they hold some other bad opinion of him. Of low birth, therefore, one is to be born of obscure and worthless ancestors, one of unjust and depraved ones, one from the very vice and depravity of the one who has it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.12.head",
+   "text": "Motion."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.12.1",
+   "text": "Motion is divided into three. For one [kind] of it is in place, one by alteration, one is motion itself by itself. Motion in place is to change place for place, as with those running, leaping and sailing, and the other such motions. That by alteration, as with 〈those〉 growing, ageing and wasting, and other such. That which is itself by itself, as with wheels and tops and the cosmos and other such. Of motion, therefore, one is in place, one by alteration, one itself by itself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.13.head",
+   "text": "Rest."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.13.1",
+   "text": "Stasis is divided into three. For one [kind] of it is remaining still, one discord, one the examination of heavy and light. Remaining still is rest itself in itself, as is the condition of the dead and of stones, and other such. Discord is that of citizens or enemies or certain other creatures in enmity or battle. The examination of heavy and light is as the testing of the heavy and 〈the〉 light by means of the balance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.19.head",
+   "text": "Time."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.19.1",
+   "text": "Time is divided into three. For it is either past or present or future, which they also call that which will be present. In the past are memories and remembering; for all remember things gone by. In the present are the sciences, acts of knowing, reasonings, and the actions being done. In the future are expectations, hopes and everything of that kind."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.21.head",
+   "text": "The desire to act."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.21.1",
+   "text": "The desire to act is divided into three. For one [kind] of it is for the pleasant, one for the noble, one for the advantageous. The desire for the pleasant is 〈the〉 serving of the appetites; that for the noble arises for the sake of honour and good repute; that for the advantageous for the sake of gain and benefit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.22.head",
+   "text": "The naming of the things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.22.1",
+   "text": "The division of the naming of the things that are is into five. For of them some are said as one in relation to many, some as many in relation to many and to one, some as unlike in relation to like, some as like in relation to like, some as one in relation to one. As one in relation to many, such as swiftest, greatest, most beautiful and the like. As many in relation to many and to one, such as: these are more than those, these greater than those, these more beautiful than those, and the other such. As unlike in relation to like 〈. . . , as like in relation to like,〉 such as brothers to brothers and friends to friends and the like. As one in relation to one, such as: this one more beautiful than that, this one swifter than that, and the like. The things that are are divided into three. For some of them are by essence, some by accident, some by affection. By essence, such as being a man and each of the things that are being [what it is]; by accident, 〈such as〉 running and sleeping and other such; by affection, such as feeling pleasure and pain, being confident and being afraid, and the like."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.25.head",
+   "text": "The things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.25.1",
+   "text": "The things that are are divided into three. For some of them are by essence, some by accident, some by affection. By essence, such as being a man and each of the things that are being [what it is]; by accident, 〈such as〉 running and sleeping and other such; by affection, such as feeling pleasure and pain, being confident and being afraid, and the like."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.27.head",
+   "text": "Division of the better etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.27.1",
+   "text": "Division of the better and the worse, the more beautiful and the uglier, the whiter and the blacker: each of these is said in three ways; for [it is said] in relation either to its contrary, or to itself, or to the intermediate. For example, in relation to the contrary the good is said to be better than the bad, as wisdom [is better] than knavery and folly; in relation to the intermediate the good is said to be better, for example, than what is neither good nor bad; and it is said to be better than itself in so far as good [is better] than good, if the other is less [good]. Likewise also the beautiful: for it is said to be more beautiful both than the ugly and than what is neither ugly nor beautiful, and it is also said to be more beautiful than the beautiful but less beautiful. Likewise also the whiter is spoken of: for the white is said to be whiter both than the black and than what is neither black nor white, which is the intermediate. And with the other things said in this way, you say it is the same. So better and worse, more beautiful and uglier, whiter and blacker are said in three ways."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.28.head",
+   "text": "The things from which a city is maintained."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.28.1",
+   "text": "The things from which a city is maintained are divided into three. For one of them is from the fighting part of men, one from the part able to deliberate, one from [the part that] works. The fighting part is the valiant; the part able to deliberate is that of the elders; the part that works is that of the craftsmen and farmers and the others of that kind. If any of these is lacking, the city is not easily maintained."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.29.head",
+   "text": "Coming-to-be."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.29.1",
+   "text": "Coming-to-be is divided into four. One [kind] of it is to change from not being into being, such as a son who did not exist coming to be, and a statue that did not exist coming to be, and all such things; one is to change from place to place and to be set in another, such as those who sail and travel and everything of that kind; one is a change of state and disposition, such as becoming educated from uneducated, an old man from a young one, and a friend from an enemy; one is a change of circumstances, such as becoming poor from rich, a ruler from a private person, a private person from a ruler, and other such."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.30.head",
+   "text": "The true."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.30.1",
+   "text": "The true is divided into three. For one [kind] of it is the thing's being true, one the statement's, and one also both together. The thing is true when it is so and not otherwise, such as God's being immortal: for the thing is so and not otherwise. To say 'this is a true statement' is [a statement] of what is true: for the statement is the thing that falls under this statement. To say that men are animate: both the statement is true and the thing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.31.head",
+   "text": "The false."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.31.1",
+   "text": "The false is divided into three. For one [kind] of it is the thing's being false, one the statement's, one both together. The thing is false when it is not as it is said to be but otherwise, such as 〈that〉 the one sitting is standing, or the white one 〈black〉. The statement will be false when someone says that the true statement is false, such as one who says of the statement about God, that God is 〈immortal〉, that it is false: this statement is false; for there is nothing under this statement but the statement. One who says that day is night will speak falsely both of the thing and the statement."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.32.head",
+   "text": "Value."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.32.1",
+   "text": "Value is divided into three. For one [kind] of it is in respect of money, one in respect of praise, one in respect of some service and care. That in respect of money is worth in selling and buying, as we say things are worth the price. That in respect of praise, such as the honours conferred in cities for certain deeds and the gifts given. That in respect of service and care, as we honour God with a certain service and care, and we honour our parents, and likewise the other things done through service."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.34.head",
+   "text": "The judging of the sciences."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.34.1",
+   "text": "The judging of the sciences is divided into three. For one [ground] for them is whether they are of the better or more beautiful, one whether they are of the more advantageous and pressing, one whether they are of the more exact and tending rather towards demonstration. Of the better and more beautiful are, for example, the art of making statues and of making images [of gods], and purple-dyeing, and the like. Of the advantageous and more pressing, for example, the making of utensils and building, and the like. Of the more exact and tending more towards demonstration, the mathematical [sciences] and philosophy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.35.head",
+   "text": "The general."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.35.1",
+   "text": "The general is divided into three. For one is a general either by law, or by some power and control of affairs, or by knowledge. The general by law is, for example, those elected in cities; the one by knowledge is he who has the knowledge of generalship; the one by some power and control of affairs is, for example, he who has been appointed by someone, or has made himself master of money and soldiers."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.37.head",
+   "text": "The methods for problems."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.37.1",
+   "text": "The methods for problems are divided into three. For some of them are critical, some contemplative, some eristic. Critical are those by which we distinguish the better and the worse, such as whether justice or courage is better. Contemplative, those by which we consider something of this sort, such as whether disease is the same as health and fitness or not. Eristic, those by which we demolish definitions, such as [that] fitness of bodies is not the best [state]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.38.head",
+   "text": "Grief."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.38.1",
+   "text": "Grief is divided into three. For one [kind] of it is [grief] at things the wise man should grieve at, one is grieving at [others' goods and evils and] the other things that do not concern one at all. That at which the wise man should grieve is, for example, at his own misfortunes or those of one of his kin or friends or of the whole city, and at other such things. Grieving at [others' goods is a kind of envy and malice and everything of that sort; grieving at all evils and goods and all] the other things that do not concern one at all: at others' evils it is pity, at their goods envy [, at the other things that do not concern one envy and malice]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.39.head",
+   "text": "Pleasure."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.39.1",
+   "text": "Pleasure is divided into four. For one [kind] of it concerns the rational [part], 〈one the spirited,〉 one the appetitive, one the senses. The 〈one〉 [learning] concerning the rational is the pleasure from learning and discovering, and the like. Concerning the spirited, for example, that of mastering and winning and taking revenge, and the like. Those concerning the appetitive are the pleasures arising from food and sexual intercourse, and the like. That [concerning the perceptive] concerning the senses, for example, that through seeing, tasting, smelling, and the like."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.40.head",
+   "text": "Good order."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.40.1",
+   "text": "Good order is divided into four. For one [kind] of it concerns the soul, one the body, one a multitude, one movements. Good order arising in the soul is called orderliness; good order in the body is called beauty; good order in movement is named good rhythm; that in the multitude, for example obedience to rulers, is called good discipline."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.41.head",
+   "text": "Disorder."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.41.1",
+   "text": "Disorder is divided into four. For one [kind] of it is in the soul, one in the body, one in a multitude, one in movement. Disorder arising in the soul is called profligacy or licentiousness; disorder in the body is called ugliness; disorder in the multitude is called indiscipline; that in movement is called lack of rhythm."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.42.head",
+   "text": "The problems in philosophy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.42.1",
+   "text": "The problems in philosophy are divided into five. For one [kind] of them is political, one dialectical, one physical, one ethical, one rhetorical. Political, then, is the one put forward about laws and certain punishments, for example whether one should punish offences committed by foreigners, or those by citizens, or dissimilar ones, and other such things. Dialectical, for example whether there is the same knowledge of contraries or a different one, and other such things. Physical, for example whether there is one world or more, and other such things. Ethical, for example whether one should grant everything to one's friends, or some things and not others, and other such things. Rhetorical, for example when someone accuses or defends [something] on behalf of poets, for example why Odysseus' companions put him ashore on the island while he slept, though he was most prudent, and such things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.43.head",
+   "text": "Punishment."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.43.1",
+   "text": "Punishment is divided into four. For one [kind] of it is death, one is by way of money, one by way of disgrace, one by way of bodily harm. Death, then, is, for example, for incurable offences, which is named retribution. Those by way of money are, for example, the fines with which the laws punish. Those by way of disgrace are, for example, the losses of civic rights that occur in cities, for example that whoever throws away his shield or withholds a deposit is to lose his civic rights, and ⟨the⟩ other losses of civic rights under the laws. Those by way of bodily harm are, for example, those who flog and those who revile, and such."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.45.head",
+   "text": "Error."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.45.1",
+   "text": "Error is divided into three. For one [kind] of it is with injustice, one with ignorance, one with misfortune. To err with injustice is, for example, to be impious towards a god, to treat one's friends badly, and the wrongs done in cities; to err with ignorance is, for example, in grammar and arithmetic and such sciences: for these things happen not with injustice but with ignorance. To err with misfortune is, for example, [as] those who miss the target, and those who miss their way, and those who err involuntarily."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.46.head",
+   "text": "Misfortune."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.46.1",
+   "text": "Misfortune is divided into three. For one [kind] of it is in actions, one in timing, one in occurrences that happen by chance. To be unfortunate in actions, then, is to be harmed and to suffer loss; to be unfortunate in timing is to be too late and too early and to miss the right moment; that in occurrences that happen by chance is, for example, sudden blows and harms that befall unexpectedly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.47.head",
+   "text": "Goods proper and common."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.47.1",
+   "text": "Goods proper and common are divided into five. For some of them are proper to a god, some proper to human beings, some common to a god and human beings, some common to human beings and the other animals except a god, some common to all. Proper to a god, then, is being eternal and such things; proper to a human being is being temperate and just and such things; common ⟨to⟩ a god and human beings is being good: for being good belongs both to the god and to the human being. Proper to a human being is self-control, which turns one away from some evil; but of the god it is not right to say that evil either comes to be or belongs [to him]; and other such things. Common to human beings and the other animals except a god is courage: for this resists some danger and fear; and all such things. Common to all is the beautiful."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.49.head",
+   "text": "Speaking falsely."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.49.1",
+   "text": "Speaking falsely is divided into four. For one [kind] of it is in boastfulness, one is irony, one mockery, one a kind of false speaking with harm. The boaster lies towards the more and the greater: for he is a pretender, wanting to know what he does not know and to have what he does not have. The ironist lies towards the less: for the rich man says he is poor, if he is being ironic, and the wise man that he is not wise. The one who speaks falsely in mockery [does so] with jesting, for example ⟨the one⟩ calling defeat victory, or the bad good, and the uneducated wise; the one with harm, for example the one who bears false witness and denies [things], and other such things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.50.head",
+   "text": "The liar."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.50.1",
+   "text": "The liar is divided into two. For one lies willingly, the other unwillingly. The one who lies willingly deceives some people and produces deception in others; the one who lies unwillingly lies because he is himself deceived, from the deception that is in him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.54.head",
+   "text": "Cleansing and purification."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.54.1",
+   "text": "Cleansing and purification are divided into three. For one [kind] of them is by law, one by nature, one by art and practice. By law, then, there is purification . . . . . . . . . . 〈by nature,〉 for example that of the air, when it is purified, and when 〈the〉 waters are pure, and foods, and all ⟨such things⟩. By art and practice, for example the washing of bronze vessels and of garments, and such things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.56.head",
+   "text": "The likeness of [existing] goods."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.56.1",
+   "text": "This is the likeness of [existing] goods, those concerning the soul, those concerning the body, and the external ones: the first are like the first, the second like the second, the third like the third, the fourth like the fourth. Some are in the soul, some in the body, some external."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.56.2",
+   "text": "For wisdom, being in the soul, is the cause of the soul's being in the best condition; good bodily condition is the cause of the body's being in the best condition; ⟨good repute is the cause of external things' being in the best condition⟩: for the man of good repute does what he wishes. Each of these goods, then, plays the leading part, and ⟨in this way⟩ the first likeness is grasped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.56.3",
+   "text": "And again, justice is in the soul, being also the cause of [the order of] the parts of the soul; comeliness, being in the body, is good order of the parts of the body, cold and hot and dry and wet; good fortune, being external, is a kind of timeliness in the concurrence of affairs. So in this way again the likeness of the goods is grasped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.56.4",
+   "text": "And again, courage, being in the soul, is a kind of strength and vigour against fears and the like; strength, being in the body, is strength against toils and hardships; friends, being external, have this strength for external help: for he who has many friends is stronger in the city. In this way too ⟨the⟩ likeness of these goods is grasped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.56.5",
+   "text": "And again, temperance, being in the soul, orders the soul and makes it live in due measure; beauty, being in the body, orders the body and makes it well-proportioned; wealth, being external, is the provider and adorner of human beings. In this way too the likeness of these goods is grasped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.57.head",
+   "text": "The likeness of evils."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.57.1",
+   "text": "This is the likeness of evils, those concerning the soul, ⟨those concerning⟩ the body, and the external ones."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.57.2",
+   "text": "In the soul there is injustice, putting the soul in the worst condition; in the body disease, putting the body in the worst condition; in external things misfortune, putting external affairs in the worst condition; and in this way the likeness of these evils is grasped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.57.3",
+   "text": "And again, in the soul folly is a kind of weakness and irrationality of the soul; in the body poor condition is weakness; in external things ill repute: for it produces disgrace and weakness and neglect in other respects in external affairs. And in this way again the likeness of these evils is grasped. And again, cowardice, being in the soul, makes souls panic-stricken and overcome by all fears; in the body feebleness makes bodies overcome by all toils; in external things enemies make [a man] weak in external affairs and easily despised: for he who has many enemies has nothing easily available. And cowardice makes [men] easily despised in fear, feebleness makes the body easily despised in toils, and enmity [makes a man so] in the affairs of life."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.57.4",
+   "text": "And again, profligacy and licentiousness make the soul ugly and disordered; ugliness, being in the body, makes the body ugly and disordered; and poverty, being external, makes life ugly. And in this way the likeness of these evils is grasped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.59.head",
+   "text": "The loss of knowledge."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.59.1",
+   "text": "The loss of knowledge is divided into three. For one [kind] of it is if that of which the knowledge is perishes, one if forgetting occurs, and one if he who has the knowledge perishes. If, then, that of which the knowledge is perishes, for example Socrates, there is no longer knowledge [of it]: for it has perished. If forgetting occurs, in this way too we lose the knowledge. And if the man who has the knowledge perishes, it is necessary that it perish together [with him] and be lost."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.64.head",
+   "text": "Animals — genus and species."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.64.1",
+   "text": "We must consider what the difference of animals from one another is. We say, then, that of animals some are mortal, others immortal. Mortal are all those that are by nature such as to perish and to share in blood, for example man and ox and animals of that kind; immortal, for example angels. Of mortal animals some are winged, some aquatic, some land-dwelling. Land-dwelling, then, are for example man, dog, horse and the like ⟨, aquatic . . . . . . . . . and the like⟩ and in general those whose way of life is in water; winged, for example birds and wasps and bees and all others that by their own nature are borne through the air. All such seem to differ from one another both in soul and in body. That 'being an animal' is predicated in common of all of them is clear, but each of them has some difference, as we said: for one of them is land-dwelling, one aquatic, one winged, one immortal. What is predicated in common of them all we say is the genus. Each of these is an animal, and the divisions of animals must be said to be species."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.64.2",
+   "text": "In the same way also with figure and number. For we say that figure is common to the triangle and the rest: for each of these is just what is some figure. It is clear, then, that figure would be the genus of these, and these the species of figure: for we shall divide figure into triangle and square and the rest. Likewise also the odd and the even are species of number. For number is predicated of them in common. And since the genus seems - - to be prior to the species, and 'prior' is not said in a single way, let us speak about it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.65.head",
+   "text": "The prior — the posterior."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.65.1",
+   "text": "The prior is said in five ways. For it will be said either by nature or in time or in power or in position or in order. In position, then, as we are accustomed to say of counters laid out, for example that this one is prior to that one. In order, as the taxiarch [is prior] to the company-captain, and the company-captain to the private soldier, and alpha to beta. In power we say the general is prior to the soldier, and in general the man in power to the private person. In time, as a father to a son, and everything older to the younger. And by nature something is prior, as the unit to the dyad, the part to the whole, and the genus to the species; and in general, of things that do not do away with each other mutually, the one that does away with [the other] along with itself is prior, and the one that is by nature done away with along [with it] is posterior: for example, when the unit is done away with, the dyad is done away with and every number, but when the dyad is done away with nothing prevents there being a unit; so the unit is prior by nature to the dyad. Likewise, when the part is done away with the whole is done away with, but when the whole does not exist nothing prevents the part existing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.65.2",
+   "text": "It is evident that in as many ways as the prior is said, in so many the posterior too will be said: for we shall speak of the posterior either by nature or in time or in position or in order or in power."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.66.head",
+   "text": "The simultaneous."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.66.1",
+   "text": "In as many ways as the prior and the posterior are said, in so many will it also be said of the simultaneous, namely either by nature or in position or in power or in time or in order. In position, then, those things are simultaneous which are level in place, as we say that runners are together, and things standing. In order those are simultaneous such as those lined up in the ranks; in power we call simultaneous those that have no more power than one another; in time we say those are simultaneous that exist at the same time; and by nature those must be said to be simultaneous that do away with one another together and cannot exist apart from one another, as the double and the half: for these are done away with together with one another, and it is impossible for one to exist without the other: for when the double is done away with there will be no half, and when the half is done away with there will be no double, and it is impossible, the double existing, that there be no half."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.66.2",
+   "text": "These things having been thus demonstrated, it follows to speak about the things that are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.68.head",
+   "text": "Contraries."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.68.1",
+   "text": "Contraries are divided thus. Of the things that are, some have a contrary, others not. For to gold and man and a cloak and such things nothing is contrary, but to virtue and good and hot there is ⟨something⟩ contrary: for to good the bad is contrary, to virtue vice, to hot cold. Of contraries themselves, then, some have something in between, others not. For between good and bad there is something in between, but between motion and rest there is nothing in between: for of necessity everything either moves or rests. And between life and death there is nothing in between: for of necessity whatever is receptive of life either lives or has died. Contraries themselves are said in three ways: either as bad is contrary to good, as injustice to justice and licentiousness to temperance and the like, or as neither is contrary to neither ⟨for example . . . . for of these none is either bad or good. And as bad is contrary to bad, excess is contrary to deficiency, and the things said by excess and defect, for example being excessively cold ⟨to being excessively heated⟩: for these are said by excess. And the deficient in heat to the deficient in cold: for these too are contraries by defect."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.69.head",
+   "text": "On affirmation and negation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg0086.tlg048.1st1K-grc1.B.69.1",
+   "text": "After this, then, we must consider how we speak of affirmation. We say, then, that every predication by which we show that something belongs is an affirmation, for example that the man is sitting or that the cloak is white, and all things said in this way. And negation is such as that the man is not sitting and that the cloak is not white, and in general that in which 'not' (μή or οὐ), when added, signifies that something does not belong."
+  }
+ ]
+}

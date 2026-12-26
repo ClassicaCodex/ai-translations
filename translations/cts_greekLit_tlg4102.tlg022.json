@@ -1,0 +1,1143 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg4102.tlg022",
+ "edition_urn": "urn:cts:greekLit:tlg4102.tlg022.ai-claude",
+ "source_edition": "tlg4102.tlg022.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Catena In Epistulam Ad Colossenses (Typus Parisinus) (E Cod. Coislin. 204): AI translation (Claude)",
+  "author": "Catenae (Novum Testamentum)",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg4102.tlg022.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Most of it comes from two works that are in English: Chrysostom's Homilies on Colossians (Nicene and Post-Nicene Fathers, first series, 13) and Theodore of Mopsuestia's commentary (Rowan A. Greer, 2010).",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.hyp.head": "hyp.1: the Philemon/Timothy/Philippians chronology is garbled in the text (\"older\" where the sense seems to require \"later\"); translated as it stands. \"Epaphroditus\" (1.5) appears where Colossians names Epaphras. hyp.2: the bracketed words [πολλὰ τῆς πρὸς Κολοσσαεῖς] are an editorial insertion and do not fit the syntax well. hyp.3 is a fragmentary heading. praef.2/4: τοῦ ἀθετουμένου (\"the one rejected\") and the argument about the Spirit are obscure, perhaps abridged; ἐν ἀγγέλῳ may be a corruption (e.g. for ἐν ἔργῳ/λόγῳ). praef.4 ὑμῶν read as ὑμῖν. 1.3: προστῆναι rendered tentatively (perhaps 'offend' them). toc.8: a negative seems missing; supplied in brackets.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.7": "1.9: ἠκοςυσατε read as ἠκούσατε. 2.2: σπφόᾳ read as σοφίᾳ, τῇ Κυρίου as τοῦ Κυρίου. 2.3: the edition marks an illegible word after 'his' (footnote 'Verbum legi non potest', 'the word cannot be read', printed at the end of 2.4 and omitted there); Γίον read as Υἱόν. 2.5: the lemma quotes 'in the faith of God' where the biblical text has 'knowledge'; περασμῶν read as πειρασμῶν; the clause 'such eagerness as befits the strength of his glory to give' is awkward and may be corrupt. 2.6: ἀγαῷ read as ἀγαθῷ. 2.10: a stray footnote mark 'b' stands after 'office'; the sentence may be defective there. 2.13: ἐκράτεοι read as ἐκράτει. 2.15: the final sentences ('there it is he who transferred, but this one supplied the cause') are terse; 'he' is the Father, 'this one' the Son.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.head": "3.3: the text has a dittography (ἀντικείυἱὸς μένος), read ἀντικείμενος. Severian's line runs \"sons of the love of God\" for τῆς ἀγάπης τοῦ Θεοῦ. 3.7: ἀντικαταστάντι, \"stood against\", leaves its object unexpressed. 3.11: δᾴς is a stray word, perhaps a misreading; omitted. 3.13: the dialogue with the opponents (\"what then do they say?…\") is compressed, and the speaker shifts are uncertain. 3.14: ἐν τῷ περὶ δευτέρῳ λόγῳ seems to have lost a word; probably περὶ Υἱοῦ, Gregory Nazianzen's second theological oration on the Son (Or. 30). I have supplied \"[the Son]\".",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.15": "3.16: \"πρότερον τερον\" is a dittography, read πρότερον; the Hebrews quotation reads τὸ for τῇ. 3.17: \"υῆς\" read γῆς. The sentence \"But the Spirit [is] not with the authorities\" is abrupt and the text there may be defective. 3.23: \"τὰς ἐκείνων αὐτὸς ἐποίει ἐπιτάττων\" lacks a noun (supplied as \"orders\"), and \"ἐν τῇ ὑστέρᾳ\" (\"in the later [creation]\") is uncertain; the sentence on \"the first of creation, as regards the flesh\" is obscure. The lemma at 3.23 reads ἀπαρχή where the earlier lemma has ἀρχή.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.28": "3.28: \"five marvels\" but only four are listed, and the following \"so that you may not think there are five\" is obscure; the text may be corrupt. Scanning errors read as: εἴτι = εἴ τι, ὄνον τε ἢν = οἷόν τε ἦν, διξεῖ = δοκεῖ, παραβαλῶ = παρακαλῶ, τῖς = ταῖς. 3.29: Σολομιτῶν read as Σοδομιτῶν (Sodomites). 4.6: δεομένου (\"in demand\") is uncertain; perhaps corrupt. 5.4: εἶκε read as εἴ γε, uncertain.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.5": "6.3: φιλοστομ γίαν read as φιλοστοργίαν (affection). 5.9: δύνῃ. θῆναι read as δυνηθῆναι. 6.8: Ὁρμᾶς read as Ὁρᾷς (\"Do you see\"). 5.7: διατὶ δὲ οὐκέτι λέγει is elliptical; sense uncertain. 6.6: the text omits \"treasures\" (θησαυρούς), supplied in brackets.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.10": "6.10: 'ι' is a stray footnote mark, omitted. 6.15: the quotation 'βλέπετε μή τις ὑμᾶς' is cut short in the text. 6.19: 'ἡ αἰτία οὐχὶ ὁμοούσιος' is obscure and may be corrupt. 7.11: 'ἔλαβεν' probably stands for 'took away' (cf. ἦρεν); translated so. 7.13: the syntax of the third explanation (ὁ διάβολος) is compressed; '[held]' is supplied from what follows.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.14": "7.16: θ seems to be a misread abbreviation; θάνατον (\"death\") is translated. 8.3: ἔδειἐπήνεγκεν is corrupt (two words run together, something lost); translated as far as it can be read. \"Why is the body not Christ's shadow?\" follows the text as given, which seems garbled (perhaps \"what is the body? Christ's\"). 8.5: the reply turns from \"you\" (plural) to \"you\" (singular), as the Greek does. 8.11: the sentence beginning ἐπεὶ οὐκέτι is obscure; Τίοῦ read as Υἱοῦ.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.17": "8.17: ἣ ... ἣ read as ἤ ... ἤ (\"or\"). 8.20: the construction of βουλομένους ἐπιμελεῖσθαι τοὺς περὶ ταῦτα ἔχοντας is obscure; translation tentative. 8.22: Ἆντι read as ἀντὶ τοῦ. 9.2: the reference to those who go ahead at suppers is 1 Corinthians 11. 9.13 \"the form towards which he is\" (τοῦ εἴδους πρὸς ὅ ἐστιν) is uncertain; the image is meant. 9.16: \"[one]\" supplied; the sense of ἐγένεσθε εἰς Χριστόν is unclear.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.17": "9.17, 9.26: 'Σευητιανός'/'Σευηπιανός' are misprints for Σευηριανός (Severian). 9.19: ἐξευτελίσῃ read for ἐξευτεἰσῃ. 9.23: 'ίνηται· τᾶι·' read as γίνηται, with a garbled fragment (perhaps αὕτη) omitted; ποθεῖν taken as 'feel affection'. 9.26: 'ἐφ᾽ ἐκλήθητε' read as ἐφ᾽ ᾗ. 10.5: 'προσώζεσαν' read as προσώζεσαν (stank); quotations Ps 13:1 and Ps 37:6. 10.9: the opening lemma seems to concern 'in grace' (ἐν χάριτι), missing from the printed lemma; the note is confused. 10.21: 'φίλτρου τροῦ' a dittography. 10.25: 'πη αὐτοῦ' read as παρ᾽ αὐτοῦ; 'ἐνταῦθα πρότερον λόγον' is elliptical, sense uncertain.",
+  "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.26": "Several scanning errors read as intended: ταπεινοφροσύνην (31), λαλῆσαι (32), κατεπείγοντα (43), πειρασμῶν (55), εἶναι (67), Λαοδικέας/Λαοδικείας (68), μάλιστα (70), Λουκᾶ, κατηξιώθησαν (77). 27: πάντων ἐν καθιστᾶν is defective; Chrysostom reads πάντων ἐν ἀφθονίᾳ ('in plenty of everything'), followed here. 29: ῥεμβόμενοι presumably for μὴ ῥεμβόμενοι ('not wandering'). 31: οὐκ εὐκ is a dittography. 56: the lemma omits Χριστοῦ after δοῦλος. 70: the last sentence is obscure. 71: the Greek is garbled ('the ministry of the diaconate'); sense uncertain. 78: 'Theodotus' as printed; probably an error for Theodore (cf. 81). 81: John, bishop of the imperial city, is John Chrysostom."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.hyp.head",
+   "text": "FIRST VOLUME OF EXEGETICAL EXTRACTS ON THE EPISTLE OF PAUL THE APOSTLE TO THE COLOSSIANS"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.hyp.1",
+   "text": "ALL the Epistles of Paul are holy. But those sent while he was in bonds have something more: such is the one to the Ephesians; such the one to Philemon; such the one to Timothy; such the one to the Philippians; such is this present one. For this one too was sent while he was a prisoner, as he said when writing, \"for which I am also bound, that I may make it manifest, as I ought to speak.\" But this one seems to be later than the one to the Romans; for that one he wrote when he had not yet seen the Romans, but this one when he had already seen them, and was near the [end] of his preaching. And this is clear from this: for in the Epistle to Philemon he says, \"being such a one as Paul the aged\"; and he makes a request on behalf of Onesimus; but in this one he sends Onesimus himself, as he says, \"with Onesimus, the faithful and beloved brother,\" calling him faithful and beloved and brother. Therefore he also says confidently in this Epistle, \"from the hope of the Gospel which you heard, which was preached in all creation under heaven\"; for the preaching had already had time. Older than this one, then, I think, is the one to Timothy, and [written] at the very end now; for there he says, \"For I am already being poured out.\" It is older, then, than the one to the Philippians; for he was there at that time, having the fame of his bonds in Rome. And why do I say that these Epistles have something more in this respect, that he writes while in bonds? As though a champion were sending letters in the midst of slaughter and while setting up trophies, so indeed he too was doing; for he himself also knows that this is a great thing; for writing to Philemon he says, \"whom I begot in my bonds.\" And he said this so that we should not be vexed at hardships but rejoice. Philemon was here among these; for writing there too he says, \"and to Archippus our fellow soldier\"; and here [he mentions] Archippus; it seems to me that this man had been entrusted with some [part] of the church. He had not seen these either, nor the Romans, nor the Hebrews, when he wrote to them. And concerning those it is clear from many places; but concerning these, hear him saying, \"and as many as have not seen my face in the flesh\"; and again, \"for though I am absent in the flesh, yet I am with you in the Spirit.\" So well he knew that his presence was a great thing. Everywhere and always he sets himself before them, even when absent; and when he punishes the fornicator, see how he sets himself at the tribunal: \"For I,\" he says, \"as absent in body but present in Spirit, have already judged as though present\"; and again, \"I will come to you and will know not the speech of those who are puffed up, but the power.\" And again, \"not only when I am present with you, but much more in my absence.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.hyp.2",
+   "text": "Of Severian. It is worth stating the subject which we have found from the Epistle; for it is understood differently by most, [much of the Epistle to the Colossians,] because the subject, and the aim of the Apostle, are not well known."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.hyp.3",
+   "text": "Beginning of the"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.hyp.4",
+   "text": "Those who had come to believe from among the Greeks had both those still Greeks wanting to drag them back to the Greek observances, and those of the Jews who had believed, persuading them to keep the law, as though grace were more imperfect without the law. Besides this, both Greeks and Jews were persuading the Colossians to give heed to Angels: the Greeks saying that their gods were Angels, and that God, being uncontainable and great, is not attainable by men, but through these Angels, as through mediators, he supplies his benefits to those who receive them. And the Jews [saying] that God set the bounds \"of the nations according to the number of the angels of God\"; thus \"also Michael, the ruler of the Jews\"; thus also \"the ruler of Persia withstood me\"; and again \"behold, the ruler of the Greeks was coming.\" As also Jacob [says]: \"the Angel who has delivered me from my youth.\" And in the Acts, generally, concerning Peter: \"it is his Angel\"; and the Lord: \"See that you do not despise one of these little ones; for their Angels see the face of my Father who is in heaven.\" For from all these things, some of which they believed and some of which they disbelieved, both Jews and Greeks concluded that the grace through the Lord Jesus Christ was superfluous, since there were angels from eternity bringing near those who obeyed; and that it was imperfect also to disregard the observances, both those among the Greeks and those among the Jews. Against these things Paul's aim is directed, and he corrects these things; for this reason, too, at the outset he says:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.head",
+   "text": "CHAPTERS OF THE EPISTLE TO THE COLOSSIANS."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.1",
+   "text": "1. Thanksgiving for the Colossians, made God's own in hope."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.2",
+   "text": "2. Prayer for them, for practical wisdom, for power, with thanksgiving for their being made his own in purification."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.3",
+   "text": "3. On the creation in Christ and the re-creation according to God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.4",
+   "text": "4. On the bringing near of the nations in the body of Christ and the suffering, by faith."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.5",
+   "text": "5. On the teaching through his labours, restoring [them] to God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.6",
+   "text": "6. On not being led astray by deceitful human wisdom, [for] those who have wisdom in Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.7",
+   "text": "7. That union with God also contains the things of the law, for living together"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.8",
+   "text": "8. That the types of the fleshly law, useful to the fleshly, [are not so] to those who live in the power of Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.9",
+   "text": "9. Exhortation to purification, sanctification, love of mankind, love of learning, psalm-singing, conduct that speaks well toward God, thanksgiving."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.toc.10",
+   "text": "10. The things [said] to members of the household"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.praef.head",
+   "text": "EXPOSITION OF THE EPISTLE TO THE COLOSSIANS."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.praef.1",
+   "text": "Paul, an apostle of Jesus Christ by the will of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.praef.2",
+   "text": "Why not Apostle of God, but of Christ? Either [because he is] the one who is rejected; but see, again he has assigned the [will] to the Father. \"And Timothy,\" he says, \"the brother\"; so he too is an Apostle. It was likely that he too was known to those saints in Colossae. The city was in Phrygia; and this is clear from Laodicea being near. \"And to the faithful brothers in Christ\": from where, he says, have you become holy, tell me? From where are you called faithful? Is it not that you were sanctified through the death? Is it not that you believe in Christ? From where have you become a brother? For not by a work, nor by an angel, nor by an accomplishment did you appear faithful. From where were you entrusted with so much? Tell me, [were] the mysteries not through Christ? For one must note that in a few lines he mentions Christ many times; for he makes continual mention of the one who is rejected, imprinting on their souls longing for him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.praef.3",
+   "text": "Grace to you and peace from God our Father."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.praef.4",
+   "text": "From where is your grace? From where is the peace? From God, he says, our Father; and yet in this [verse] he does not put the name of Christ. But to those who slander the Spirit I will say: from where is God the Father of slaves? Who accomplished these great things? Who made you holy? Who faithful? Who a son of God? He who made you trustworthy; he himself is also the cause of your being entrusted with all things. For we are called faithful not only because we believe, but also because we have been entrusted by God with mysteries which not even the Angels knew before us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.head",
+   "text": "CHAP. 1."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.1",
+   "text": "Thanksgiving for the Colossians, made God's own in hope."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.2",
+   "text": "We give thanks to God and the Father of our Lord Jesus Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.3",
+   "text": "It seems to me that he attributes everything to the Father, so that the word should not at once set them against [him]"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.4",
+   "text": "Praying always for you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.5",
+   "text": "Not only by thanksgiving, but also by continual prayer he shows his love; for those whom he had not seen, these he held continually within himself. \"Having heard,\" he says, \"of your faith in Christ Jesus, and of the love toward all the saints.\" This wins them over. It is Epaphroditus who reports these things. And he sends the letter through Tychicus, having kept that man with himself. \"And the love,\" he says, \"toward all the saints\": therefore toward us too, because of the hope laid up for us in heaven."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.6",
+   "text": "Of Severian. He means the good things to come; and this because of the trials, so that they should not seek relief here. For lest anyone should say, \"And what gain is there from love toward the saints, when they are being cut down?\" we rejoice, he says, that you are procuring great things for them \"in heaven, which you heard of before in the word of the truth\"; here the phrase is one that strikes at them, because having held [it] a long time they shifted away. \"Which you heard of before,\" he says, \"in the word of the truth of the Gospel\"; and he fittingly testifies to truth, because there is no falsehood in it; and he does not say \"of the preaching\" but \"of the Gospel\", continually reminding them of God's benefits."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.7",
+   "text": "Which has come to you, as also in all the world;"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.8",
+   "text": "Already he shows them favour. He said \"which has come\" figuratively: it did not come, he says, and then depart, but it remained and is there. Then, since most people are strengthened in their doctrines above all by having many who share them, for this reason he added, \"as also in all the world\": everywhere it prevails, everywhere it stands firm. And the hope laid up, of the resurrection and of the kingdom, was not achieved by the management of angels, but by the coming of Jesus Christ. And the Gospel which has come to you, he says, is not a falsehood, that it should be disregarded, nor has it reached you alone, but all men; and it did not reach [them] and then go unheeded, but \"it is bearing fruit,\" he says, and growing: growing through the works, by taking in many, by being made more firm, \"as also among you,\" he says."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.9",
+   "text": "Of Chrysostom. He wins the hearer over in advance with praises, so that he should not fall away even against his will. \"From the day you heard\": the wonder is that you came quickly and believed, and at once, from the very start, you displayed fruits. \"From the day you heard and knew the grace of God in truth\": not in word, he says, nor in deceit, but in the works themselves. This, then, is what he calls \"bearing fruit\", namely the signs and the wonders: that as soon as you received, you knew the grace of God. So for what at once displayed its own power to be disbelieved, how is that not grievous?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.10",
+   "text": "As you also learned from Epaphras our beloved fellow servant."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.11",
+   "text": "It is likely that this man had preached there. Then, showing the man's trustworthiness, he says,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.12",
+   "text": "Our fellow servant, who is a faithful minister of Christ on your behalf, who also made known to us your love in the Spirit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.1.13",
+   "text": "That is, true. How [is he] \"a minister on your behalf\"? By having gone to him. And \"who made known,\" he says, \"to us your love in the Spirit,\" that is, the spiritual [love] toward us. If this man is a minister of Christ, how is it said that we are brought near through angels?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.head",
+   "text": "CHAP. 2."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.1",
+   "text": "A prayer for them, for practical wisdom, for strength of endurance, with thanksgiving for the adoption that is in cleansing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.2",
+   "text": "For this reason we too, from the day we heard, do not cease praying for you and asking that you may be filled with the knowledge of his will in all wisdom and spiritual understanding, that you may walk worthily of the Lord to all pleasing, bearing fruit in every good work and growing in the knowledge of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.3",
+   "text": "\"For this reason\": what reason? Since we heard of your faith and your love; since we have good hopes, we are hopeful about asking also for what is to come. And he gently hints at them as not yet having reached the goal. For \"that you may be filled\" was the expression of one indicating this; and \"in all wisdom\" indicates this same thing; and again \"to all pleasing, in every good work\"; and again \"strengthened with all strength\"; and again \"to all endurance and long-suffering.\" For always adding \"all\" is the mark of one who testifies that they achieve something, even if not the whole. In this way the rebuke became inoffensive, and the praise did not let them fall down. And what is \"that you may be filled with the knowledge of his will\"? His [...]: that we are brought near to him through the Son, no longer through angels. That we must be brought near, then, you knew; but what you lack is to learn this, and why he sent the Son."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.4",
+   "text": "\"In all wisdom,\" he says, \"and spiritual understanding\": for since the philosophers were deceiving them, I want you, he says, to be in spiritual wisdom. And here he shows that Paul has been praying from that time on, and has not yet accomplished it, and has not desisted. For \"from the day we heard\" shows this. And from that he brings a reproach against them,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.5",
+   "text": "that even though helped by prayers they did not recover themselves. \"And asking,\" with much earnestness, \"that you may walk worthy of the Lord.\" Here he speaks of life and of works; for he always yokes conduct to faith. \"To all pleasing, bearing fruit in every good work and growing in the faith of God.\" Just as, he says, he revealed himself to you all at once, and just as you received knowledge so great, so also display a conduct worthy of the faith. \"Strengthened in all wisdom and strength\": here, he says, we pray concerning the trials and the persecutions, that you may be filled, being strengthened, so as not to grow weary nor despair; \"according to the might of his glory\": but that you may take up such eagerness as befits the strength of his glory to give. \"To all endurance and long-suffering\" we pray, he says, so that you may have a virtuous life, worthy of your conduct, and may stand firmly, strengthened, as one is likely to be strengthened by God: long-suffering toward one another, endurance toward those outside. For one is long-suffering toward those on whom one could also take revenge, but endures those on whom one cannot take revenge. For this reason endurance is never said of God, but long-suffering in many places."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.6",
+   "text": "\"That you may walk,\" he says, that is, always: not once, but continually. For just as walking is necessary for us, so also is living rightly. And he always calls such a thing a \"walk\", fittingly, showing that this is the life set before us, and not the worldly one. And great is the praise: \"that you too may walk,\" he says, \"worthily of the Lord in every good work,\" so as always to advance and never to stand still. And figuratively, \"bearing fruit and growing in the knowledge of God.\" That you may be strengthened in this way according to the strength of God, as far as is possible for a man, \"through his might\": great consolation. He did not say \"power\" but \"might\", which is greater. \"Through the might,\" he says, \"of his glory\": because everywhere his glory prevails."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.7",
+   "text": "With joy, giving thanks to God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.8",
+   "text": "The sequence is this: we do not cease praying for you and giving thanks for the former things;"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.9",
+   "text": "Who has made us fit for the share of the inheritance of the saints in the light."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.10",
+   "text": "He uttered a great thing. Such, he says, are the things given, that he not only gave, but also made [us] strong to receive. So saying \"who made fit\" showed great weight. For instance, if someone is a king, he is able to give a prefecture to whom he wishes; and he can do only so much as to give the rank, but not also to make him suitable for the office, and the honour makes such a man even ridiculous. If, however, he both gives the rank and makes him suitable for the honour and fit for the administration, then the thing is an honour. This, then, is what he says here too: that he not only gave the honour, but also made [us] strong to receive [it]. And he calls it an \"inheritance\" (literally \"lot\"), showing that just as a lot is rather a matter of good fortune, so it is here too; for no one displays such conduct as to be deemed worthy of a kingdom, but the whole is of his gift. For this reason he says, \"When you have done all things, say: We are unprofitable servants; for what we ought to do we have done.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.11",
+   "text": "\"For the share of the inheritance of the saints in the light\": he speaks both of the future and of the present, that is, of knowledge. It seems to me that he speaks of both the present and the future together. Then he shows what we have been deemed worthy of: for it is not only this, that we are deemed worthy of a kingdom, but one must also add what we were."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.12",
+   "text": "Who delivered us from the power of this darkness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.13",
+   "text": "The whole is his, to give both these things and those; for the achievement is nowhere ours. And by \"darkness\" he means error, the tyranny of the devil; for this is why he also says \"power\": for he held sway over us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.14",
+   "text": "And transferred [us] into the kingdom of the Son of his love."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.2.15",
+   "text": "It is a great thing, then, even to release from darkness; but to lead into a kingdom as well is much greater. \"Who delivered us,\" he says. He did not say \"cast out\", but \"delivered\", showing our great misery and our captivity, and then also the ease of God's power. \"And transferred,\" he says, as if someone were to move soldiers from place to place. And he did not say \"led across\" nor \"moved\", for that would have been wholly the work of the one moving, not of the one going across, but \"transferred\", so that it is both ours and his. \"Into the kingdom of the Son of his love\": he did not simply say \"kingdom of heaven\", but made the statement more solemn by saying \"kingdom of the Son\"; which he says elsewhere too: \"If we endure, we shall also reign with [him].\" He deemed us worthy of the same things as the Son. But there is also the heightening: [the kingdom] of the beloved, [given] to the enemies, to those darkened. And not only this, but also the equality of honour in nature; for what does he say? \"Who is the image of the invisible God.\" But he did not come to this at once, but inserted the benefit toward us. For lest anyone, hearing that the whole was the Father's, should think the Son was outside [it], he gives the whole to the Son and the whole to the Father. For there it is he who transferred, but this one supplied the cause. For what does he say? \"Who delivered us out of the power of darkness.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.head",
+   "text": "CHAPTER 3."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.1",
+   "text": "On the creation in Christ, and the re-creation that comes by union with God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.2",
+   "text": "And it is the same thing: \"in whom we have the redemption, the forgiveness of sins\"; for if we had not been forgiven our sins, we would not have been transferred here. See, here again is the \"in whom\". And he did not say \"ransoming\" but \"redemption\", so that we should no longer fall away, nor become mortal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.3",
+   "text": "(Of Severian.) Another says: both before the flood and after the flood, before the law and under the law, there were angels serving God for our salvation, but they achieved nothing. But now God, through the dispensation of the Lord, has transferred us into the kingdom of him whom he loved. For he loves angels as ministers, but Christ as Son. So he did not lead you into the [kingdom] of the angels, but \"into the kingdom of the Son of his love\". We are under the heir, not under the household servants. So he says \"Son of love\" because he is loved as Son, not because he is [the son] of God's love. For neither are the sons of disobedience sons of it by nature, nor are the sons of Gehenna its children, nor is the devil by nature a son of perdition, nor is the adversary a son of sin. So neither is the Lord the Son of love; but since [the others] are servants who are loved, while the Son is loved as Son, he said \"of the Son of his love\"."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.4",
+   "text": "Or thus: \"He transferred us into the kingdom of the love of his Son\", since the Son, having loved us, suffered for us, so that he might count us worthy of his kingdom. This is why he says, \"He transferred us into the kingdom of his Son\". For since he is exactly like the one who begot him in loving and doing good to sinners, he is the image of the Father."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.5",
+   "text": "But the impious Theodore, speaking against these things, having one aim, to interpret in a Jewish and blasphemous way the divine scriptures that show the divinity of Christ, explained the present passage too in this way. He did not say, he says, \"of the son\", but \"of the son of his love\"; for we do not become sharers in the kingdom of God the Word, but of the man who was assumed, with whom we share the honour because of the likeness of nature, when we show our disposition toward him in our works. Hence he also called him \"son of love\", as not being the Father's son by nature, but deemed worthy of adoption by love. What could be more impious than this, I shall leave to readers to consider."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.6",
+   "text": "In whom we have the redemption through his blood."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.7",
+   "text": "We were not redeemed in an angel, but in the Son, who did not simply give an order but stood against [the enemy] even to blood; so that we owe him our attachment to him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.8",
+   "text": "Who is the image of the invisible God, the firstborn of all creation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.9",
+   "text": "If \"God\" is the name of God's essence, and the Son is the image of God, the Son is the image of the essence. And if they should say that the Son is not of the essence, whose name will they make \"invisible\"? The essence's, or something else's? But \"invisible\" belongs to nothing else than the essence alone, as also elsewhere: \"to the incorruptible, invisible, only God\". And the essence of God is incorruptible; is not then the essence of the Son also invisible? \"And image of the invisible God\": therefore image of the essence. So then he is not image in respect of being firstborn, but image of God, and firstborn of creation. For since he said \"image of God\", showing the Son's exact likeness of essence to the Father, so that he might show you that he is also before all things, he has said that he was also begotten firstborn of all creation; and he shows this further by what follows, saying,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.10",
+   "text": "For in him all things were created."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.11",
+   "text": "If he were not before all things, how were all things created in him? So that \"firstborn\" is not taken in the proper sense, since it is contrary to \"only-begotten\": for by nature the only-begotten is the one who alone [belongs] to the father, while the firstborn is the one who has other brothers, of whom he is first. And it is not possible for both to be taken in the proper sense. And he said that all things were created in him so that, giving up hope in angels, we might have our hopes in Christ; and Paul has this reason for his theology, and also to show him as creator of all creation. And \"in him\" is said instead of \"through him\"."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.12",
+   "text": "Of Chrysostom. Whose image, then, do you want him to be? Surely exactly like whomever you propose. For if [he is image] as of a man, say so, and then I shall shun you as a madman; but if as God and Son of God, an image, it shows exact likeness. Why is an angel nowhere called either image or son, but man both? Why? Because there the elevation of nature would quickly have thrown the many into this impiety; but here the cheapness and lowliness guarantees safety, and does not allow [people], even if they wish, to suspect any such thing and bring the word down low. For this reason, where there was great lowliness, scripture confidently assigns the honour; but where the nature is greater, no longer. For the image of the invisible is itself also invisible, and invisible in like manner; otherwise it would not be an image. For an image, in so far as it is an image, must be exactly alike even among us, as to features and likeness; but here among us this is in no way possible, for it is a human art that fails in many places, or rather everywhere, if you inquire with precision. But where God is, there is no error anywhere, nor any failure. If he is a creature, how is he an image? For a horse is not the image of a man either. If the image does not denote exact likeness to the invisible, what prevents angels too being the image? For they too are invisible. But not to themselves. But the soul is invisible. But if [he is] image merely because invisible, then angels too are images, and not in the way he is."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.13",
+   "text": "\"Firstborn of all creation\": what then do they say? \"See, he has been created.\" And yet he is not called \"first-created\" but \"firstborn\"; it is likely he is called this with reference to the many. For then one must call him a brother in all respects, and take away [his] creative work, and [say] he excels neither in dignity nor in anything else; for \"firstborn\" is an honour not of rank nor of anything else, but of time only. What does \"the firstborn\" signify? \"That he has been created,\" he says. Well: if then this is so, he both has brothers and is of the same essence as those of whom he is firstborn. Then will the Son be firstborn of all things, even of stones? For he said \"of all creation\": then even of stones? And God the Word is my firstborn [brother] too? Otherwise, tell me, [he is] firstborn from the dead; and he did not say that he died first, but that as firstborn he rose from the dead; so that it denotes nothing other than this, that he became the firstfruits of the resurrection. So neither here. Then he next enters upon the doctrine itself. For lest they think him more recent, because of [people] formerly being brought near through angels but now through him, he shows first that those had no power: for they could not lead from darkness to light, as this one [did]. Second, that he is also before them, and he makes their having been created through him the sign that he is before them. (Basil.) And the blessed Basil says in the discourses against Eunomius: an image not lifeless, nor handmade, nor the work of art and invention, but a living image, or rather being life itself; preserving exact likeness not in similarity of shape but in the essence itself. Likewise in the second discourse on the same subject: if the fact that the Lord is called \"firstborn of all creation\" and \"firstborn among many brothers\" trains them in impiety, let them learn from the Gospel that the Lord calls those who are made his own by works of virtue both his mother and his brothers: \"For who is my mother,\" he says, \"and who are my brothers? But those who do the will of my Father who is in heaven.\" So that God is also named our Father, not by misuse nor by metaphor, but properly and primarily and truly. And if God is truly called Father of us who have been deemed worthy of the grace of adoption, what argument will take away from the Son by nature that he is fittingly called his Father?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.14",
+   "text": "(Gregory.) And Gregory the Theologian likewise says in the second discourse on [the Son]: \"image\" as consubstantial, and because he is from there, but the Father is not from him. For this is the nature of an image, to be a copy of the archetype and of that whose [image] it is called, except that [here it is] even more: for there [it is] a motionless [image] of what moves, but here a living [image] of the living, and having more exact likeness than Seth to Adam and anything begotten to its begetter. For such is the nature of simple things: not to resemble in one respect and differ in another, but to be the whole impress of the whole, and the same rather than a likeness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.15",
+   "text": "(Cyril.) And the blessed Cyril says in the [work] entitled Thesaurus: \"firstborn\" not simply nor absolutely, but \"among many brothers\", as it is written. When, then, did he become our brother? Was it not when he put on our flesh? So then [he is] firstborn at the time when he showed many to be sons of God by grace? He is called firstborn of all creation, not as being first of it in time, nor as being of the same essence as the creatures, but because of his condescension towards the creatures and his likeness to us. Yet it is good to observe this too: he is called only-begotten and firstborn. Now when he is named only-begotten, he is called this with no cause attached to it on account of which he is only-begotten, but absolutely: \"the only-begotten God who is in the bosom of the Father.\" But when the divine scriptures call him firstborn, they at once add both of whom he is firstborn and the cause for which he has this title too: \"firstborn among many brothers\"; \"firstborn from the dead.\" For since the Son of God, who has primacy by nature, had not to lose it even when he became man, fittingly, having taken on likeness to us as well, he is set before all creation. For in so far as he became man he will not be less than anyone, as regards the dignity fitting to the divine nature, but even so he will have primacy and will lead all creation together, since he is their maker and Lord."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.16",
+   "text": "And Theodore says: \"firstborn\" is said not only of time, but often also of preference, as in \"He will call upon me, 'You are my father'; and I will make him firstborn.\" God did not say this [meaning] \"I will make each of them earlier in time than the rest\", but \"I will hold [them] in high regard.\" David says these things, he says, recalling God's promises to him, since [God] had promised to make his own those descended from him in succession. And the Apostle says \"to the church of the firstborn enrolled in heaven\", meaning those deemed worthy of very great honour; and \"Israel is my firstborn son\", instead of \"precious to me\". So, he says, here too \"firstborn of all creation\" [means] instead \"honoured above all creation\". For in him all things were created, those in the heavens and those on the earth, whether visible or invisible, whether thrones or dominions or principalities or authorities: all things have been created through him and for him; and he is before all things, and all things hold together in him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.17",
+   "text": "The blessed John says: what do the followers of Paul of Samosata say here, that in him were created all things that are in the heavens? What was disputed he put first; \"and those on the earth\"; then he says \"the visible and the invisible\", such as the soul, and the visible things that came into being in heaven, such as the sun, the firmament. \"Whether thrones\": he leaves aside what is agreed and states what is in doubt. \"Whether thrones,\" he says, \"or dominions, or principalities, or authorities\": the \"whether... or\" is inclusive of everything. It belongs to one who shows the lesser things too from the greater. But the Spirit [is] not with the authorities. All things have been created through him and for him: see, \"in him\" is \"through him\". For having said \"in him\", he added \"through him\". And what is \"for him\"? That is, the existence of all things hangs on him. Not only did he himself bring them from non-being into being, but he himself also holds them together now, so that if they are torn away from his providence, they have perished and are destroyed. But he did not say \"holds together\", which was cruder, but something subtler, that they hang on him: merely inclining towards him is enough to hold them together and bind them fast. So too [he is] firstborn as a foundation; and this denotes not consubstantiality with the creatures, but that all things exist through him and are borne in him. For Paul too, when he says \"I have laid a foundation\", speaks not of essence but of activity. So that you may not think him a servant, he says that he holds them together, which is no less than making [them], indeed with us even greater: for art brings the one about, but not the other any longer, nor does it hold together what is being destroyed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.18",
+   "text": "And he is before all things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.19",
+   "text": "This befits God. Where is Paul of Samosata?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.20",
+   "text": "And all things hold together in him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.21",
+   "text": "That is, they have been created for him. He crowns them continually with the continuity of his words, as if with thick blows tearing up by the root the destructive doctrine. For if, though so much has been said, Paul of Samosata sprang up even after so long a time, how much more if these things had not been said beforehand? \"And all things,\" he says, \"hold together in him.\" How do they hold together in one who does not exist? So that even things done through angels are through him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.22",
+   "text": "And he is the head of the body, the church; he who is the beginning, firstborn from the dead."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.23",
+   "text": "Having spoken above about his dignity, he now speaks also about his love for mankind. \"He is,\" he says, \"the head of the body, the church.\" He did not say \"of the fullness\", while meaning that, but wishing to show him as closer to us: that being so high and higher than all, he joined himself to those below. For everywhere he is first: first above; first in the church, for he is the head; first in the resurrection. That is, so that he himself may have primacy, as he is first also in origin. And this above all is what Paul is eager to show. For if this is established, that he was before all the angels, that too is brought in with it, that he himself made their [orders] by command. And what is wonderful, he strove to show him first in the later [creation], although elsewhere he calls Adam first, as indeed he is. But he took the Church in place of the whole human race; for he is first of the Church; and of men, just as the first of creation, as regards the flesh. And for this reason here too he sets him down as firstborn from the dead. What is \"firstborn\" here? The first created? Or the one who rose before all, just as there the one who is before all. And here he has put \"firstfruits\", saying \"who is the firstfruits, firstborn from the dead, so that he himself may have primacy in all things\", showing that the others too are such; but there [he did] not [say] \"firstfruits of creation\"; and there [he said] \"image of the invisible God\", and then \"firstborn\". And he said \"firstfruits\" as of some crop, showing that he sanctified us all and offered [us] as a sacrifice through the firstfruits."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.24",
+   "text": "(Severian.) And Severian says: if he was not before all things, how were all things created in him? And the rest likewise. \"And he is the head of the body, the church\": maker of creation, and maker also of our conversion; so that he himself may have primacy in all things. For if [he is] head of the church, and firstborn from the dead, and first in conduct, and first in sufferings, and first in obedience, and first in baptism, he himself has primacy in all things according to the dispensation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.25",
+   "text": "But Theodore expounds this saying too faultily, asserting: he did not say \"through him\" but \"in him\". For he does not mean the first creation, but the re-creation that took place in him, by which all things, having been dissolved, were brought into one harmony, as he also says elsewhere, \"to sum up all things in Christ.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.26",
+   "text": "That the blessed John says these [views] are Paul of Samosata's, we have already set out. Opposing, as is his custom, all the holy fathers, he adds this too: \"But those who wish to misinterpret the sayings, and who have tried to take 'who is the image of the invisible God, firstborn of all creation' of the divine nature, will in no way be able to slander our interpretation on account of the passing from divine things to human, or from human to divine. For they too must necessarily do the same: taking the higher [words] of the nature above, but 'firstborn from the dead', even if they are shameless in everything, being in no way able to take of the divine nature.\" Clearly, then, in these things too Theodore has been shown to have taken up the fight against all the saints."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.27",
+   "text": "For in him it pleased all the fullness to dwell, and through him to reconcile all things to him, having made peace through the blood of his cross, whether the things on the earth or the things in the heavens."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.28",
+   "text": "(Chrysostom's.) The blessed John says: they mean the fullness of the Godhead, just as John said, \"from his fullness we have all received.\" That is, whatever the Son was, the whole Son dwelt there: not some operation, but [the] essence. And he has no cause to state at all, except the will of God; for this is [the meaning of] \"for in him it pleased\". And \"through him to reconcile all things to him\": so that you may not think that he took the rank of a servant, he says \"to him\". And yet elsewhere he says that he reconciles [us] to God, as he says in the Epistle to the Corinthians. He rightly said \"through him to reconcile\", for they had already been reconciled, but [now] perfectly, so that they would no longer be at enmity with him. How? For not only was the reconciliation granted, but also the manner of the reconciliation: peace through the blood of his cross. Great is it to reconcile; but [to do so] through himself too is greater. And greater than this is \"through the blood\"; not simply blood, but greater than this, \"through his own cross\". So there are five marvels: he reconciled [us] to God, through himself, through his blood, through the cross. For so that you may not think there are five, nor that the cross is something by itself, he says \"through himself\". How does he know this to be great? Because not by speaking words, but by giving himself up for the reconciliation, he thus accomplished everything."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.29",
+   "text": "And what is \"the things in the heavens\"? For \"the things on the earth\" [he says] fittingly, for it was filled with enmity and divided into many [parts], and each of us was at strife with himself and with the many. But how did he make peace for the things in the heavens? Or was there war and battle there too? And how then do we pray, saying, \"Let your will be done, as in heaven, also on the earth\"? What then is it? The earth had been split off from heaven; the angels had become hostile to men, seeing their own Master insulted. So he changed the things in the heavens in this way: he brought man there to them, the enemy, the hated one. He did not make [them] be at peace with him while he remained on the earth; he brought up to them the enemy and foe himself. This is profound peace. Angels appeared on earth thereafter, since a man too appeared in heaven. And it seems to me that Paul's being caught up took place for this reason, and to show that the Son too was taken up there. And formerly angels appeared on earth sent for punishment, among the Israelites, in David's time, among the Sodomites, at the valley of weeping. But now, on the contrary, they sang on earth, rejoicing greatly; and he brought these down to them, and brought men up there. And observe for me the wonder: he brought these down here first, and then brought man up, since heaven was going to receive the things of earth. For this reason we give thanks, saying, \"Glory to God in the highest, and on earth peace, among men good pleasure,\" that is, reconciliation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.3.30",
+   "text": "And Severian says: in the [Epistle] to the Ephesians he showed that the Church is called the fullness of God. So God was pleased that his fullness, that is, the Church filled by him, should dwell in Christ, as in its own head; that is, should keep in line with him and depend on him, and not on angels. For he was pleased to reconcile all things through him, not through angels; for indeed the achievements on behalf of the world [were wrought] through Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.4.head",
+   "text": "CHAPTER 4."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.4.1",
+   "text": "On the bringing near of the Gentiles in the body and passion of Christ through faith. And you, who were once alienated and enemies in mind in evil works, he has now reconciled in the body of his flesh through death, to present you holy and blameless and irreproachable before him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.4.2",
+   "text": "Here he shows that he reconciled them even though they were unworthy of reconciliation. And so that you may not think, from his saying \"under the authority of darkness\", that it was of necessity, he adds \"alienated\", meaning: not unwilling nor compelled, but willingly and with intent leaping away from him; and though they were unworthy, he freed [them], when they did not even expect to return. Then the alienation was not limited to the choice alone, but what? \"And in evil works.\" You were both enemies, he says, and you did the deeds of enemies. \"But now he has reconciled in the body,\" he says, \"of his flesh.\" Again he sets down the manner of the reconciliation too: that [it was] in the body; not simply struck or scourged, but also dying, and dying by the most shameful death. For this reason again he mentions the cross. \"To present,\" he says, \"you holy and blameless and irreproachable before him.\" For he did not only free [us] from sins, but also placed [us] among those who have won approval. And the great thing is that he gave the holiness that is before him, and irreproachability. Irreproachable is an intensification of blameless: when nothing has been done by us that reaches even to condemnation or charge. But since he has ascribed the whole to him, that he achieved these things through death, for this reason he added:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.4.3",
+   "text": "If indeed you continue in the faith, grounded and steadfast and not moved away from the hope of the gospel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.4.4",
+   "text": "Here he checks their slackness. And he did not simply say \"you continue\", for it is possible to continue while wavering; \"if indeed you continue,\" he says, \"grounded and steadfast and not moved away.\" See, he sets down nothing burdensome for the present, nor strenuous, but faith and hope. That is: if you remain believing that the hope of things to come is true. For in virtue it is not possible not to be shaken even a little, but in faith and hope it is possible; so it is not oppressive. And what is the hope of the gospel but Christ? For he is our peace, and the one who wrought all these things, not angels; so that he who ascribes [them] to others has been moved away. \"Which you heard,\" he says: and again he brings them forward as witnesses, then the whole world. He does not say \"which is being preached\", but which has already been believed and preached; which he did also at the beginning, wishing to steady these too by the testimony of the many."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.4.5",
+   "text": "Of which I, Paul, became a minister."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.4.6",
+   "text": "This too contributed to credibility; for his standing was by now great, as he was in demand everywhere and was teacher of the world."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.4.7",
+   "text": "Theodore says: for this was his work, to preach the Gospel to the Gentiles apart from the observance of the legal [rites]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.head",
+   "text": "CHAPTER 5."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.1",
+   "text": "On the teaching through his labours, which restores [men] for presentation to God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.2",
+   "text": "Now I rejoice in my sufferings for you, and fill up in turn what is lacking of the afflictions of Christ in my flesh for the sake of his body, which is the Church."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.3",
+   "text": "So, he says, I am glad even suffering for you. And since Christ suffered first for your benefit, so as to make you his body through the resurrection, I fill up what remains lacking of his afflictions by those [I suffer] for you. And what was lacking? That you, having learned what things were achieved for you, should receive from him the promise concerning them. And this could in no way come about without labours and afflictions. For these things, then, I suffer, going about and preaching to all the things achieved, so that you, having believed with the disposition of your soul, might receive kinship with him. For of these things I was appointed minister."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.4",
+   "text": "(Chrysostom's.) And the blessed John says: he also says \"minister\", meaning: I contribute nothing of my own, but proclaiming the things of another, I so believe that I both suffer for him and rejoice in suffering, looking to the hope to come; and I suffer not for myself but for you. \"And I fill up in turn,\" he says, \"what is lacking of the afflictions of Christ in my flesh.\" What he uttered seems to be great; but it is not of arrogance, God forbid, but of affection for Christ. For he does not want the sufferings to be his, but His, wishing to make these [people] Christ's own. And what I suffer, he says, I suffer as His; so do not be grateful to me, but to him, for he suffers these things. It is as if someone, sent to someone, should beg him, saying, \"I entreat you on my behalf: go to so-and-so,\" and then the other says, \"I do these things because of so-and-so.\" So he is not ashamed to call these too His sufferings. For not only did he die for you, but even after dying he is ready to be afflicted for your sake. He strove and pressed hard to show himself even now in danger for the Church through his own body. And he aims at this point: that you are not brought near through us but through him, even if we do these things. And it is the same as if a company that had been allotted a general to shield it were standing in the war, and then, when he had departed, the lieutenant-general were to take on his wounds until the war was ended. For this reason too he said \"what is lacking\", to show that he considers that he has not yet suffered the whole for you; for he suffers even after death, if indeed deficiencies still remained. So he says these things not exalting himself but Christ, wishing to show him still even now caring for them. And he shows the saying to be credible by adding \"for the sake of his body.\" See how he joined us to him. Why then do you bring in an angel in between?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.5",
+   "text": "According to the dispensation of God given to me for you, to fulfil the word of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.6",
+   "text": "Either he says this: that [Christ] willed that, when he had departed, we should take over the dispensation in succession, so that you might not be in the condition of people abandoned; for it is he who suffered, he who is the ambassador. Or he says this: that he allowed me, the greatest persecutor of all, to persecute for this reason, so that I might be credible when preaching. Or he says \"dispensation\" because he did not seek works, nor deeds, nor achievements, but faith and baptism; for otherwise you would not have received the word. \"For you,\" he says, \"to fulfil the word of God.\" He speaks about the Gentiles, showing that they are still unsteady, by saying \"to fulfil\". For that rejected Gentiles should be able to receive so great a height of doctrines was not Paul's doing, but the dispensation of God. \"Since I would not have been able,\" he says. Having shown the greater thing, that his sufferings are Christ's, he then adds the clearer one: that this too is God's, to fulfil the word for you. And here he shows, not openly, that this too belongs to the dispensation, that it is now said, because you are able to hear, and not to negligence, but so that you might become receptive. For God does not do everything all at once, but uses condescension because of his great love for humankind. And this is the reason why Christ came now and not long ago. The mystery that has been hidden from the ages and from the generations, but now has been made manifest to his saints, to whom God willed to make known what is the riches of the glory of this mystery among the Gentiles, which is Christ in you, the hope of glory; whom we proclaim, admonishing every man and teaching in all wisdom, so that we may present every man perfect in Christ Jesus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.7",
+   "text": "Having said what we have obtained, and having shown God's love for humankind and the honour [he showed us] by the greatness of the things given, he again introduces a further intensification: that no one before us learned it. He does this also in the [letter] to the Ephesians, saying [that] neither angels, nor archangels, nor principalities, nor any other created power [knew], but only the Son of God knew. And he did not simply say \"concealed\" but \"hidden away\"; and [he says] that even if it has happened now, still it is ancient, and God willed these things from above, and so it had been planned. But why does he no longer say [this]? \"From the ages,\" he says: from the beginning, as one might say. And he fittingly calls it a mystery, which no one knew except God. And where was it concealed? In Christ. \"But now it has been made manifest,\" he says, \"to his saints.\" So it belongs to the dispensation of the God of all things; and still even now it is concealed, if indeed it has been made manifest to the saints alone. So do not let those men deceive you, for they do not know. Why to them alone? \"To whom he willed,\" he says. See how everywhere he stops their questions. And his willing is not without reason; making them rather accountable for grace than letting them think highly of themselves on account of achievement, he said \"to whom he willed to make known what is the riches of the glory of this mystery among the Gentiles.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.8",
+   "text": "He spoke solemnly and added weight, from great feeling seeking intensifications upon intensifications; for this too is intensification, to say indefinitely \"the riches of the glory of this mystery among the Gentiles.\" For it appears especially among the Gentiles, as he says elsewhere too: \"and that the Gentiles might glorify God for his mercy.\" For it appears among others too, but much more among these does the great glory of the mystery [appear]. For to bring all at once men more senseless than stones to the dignity of angels, simply, through bare words and faith alone, without works, is truly glory and riches of a mystery. \"Which is Christ in you\": that he who is above all, and rules over angels and principalities and all the other powers, came down below, and became man, and suffered countless things, and rose and was taken up."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.9",
+   "text": "All these things belonged to the mystery. And he sets it down with praise, saying \"which is Christ in you.\" But if he is in you, why do you seek angels for this mystery? For there is also another mystery; but this is truly a mystery, which no one knows, which is wonderful, which is beyond common expectation, which was hidden: \"which is Christ in you, the hope of glory, whom we proclaim,\" bringing him from above. \"Whom we\" — not angels — [proclaim], teaching, he says, and admonishing: not by command nor with compulsion; for this too belongs to God's love for humankind, that [people] are not brought near tyrannically. Since \"teaching\" was a great thing, he added \"admonishing\", which was more a father's part than a teacher's. \"In all wisdom\": so that all wisdom is needed; that is, saying everything in wisdom. For to be able to learn such things is not for just anyone."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.10",
+   "text": "So that we may present every man perfect in Christ Jesus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.11",
+   "text": "What are you saying, \"every man\"? Yes, he says, this is what we are eager for: \"perfect in Christ Jesus\", not in the law, nor in angels; for that is not perfect. \"In Christ\": that is, in the knowledge of Christ. \"For which I also labour, striving\", with much eagerness, with much wakefulness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.12",
+   "text": "(Severian.) And another says: Christ has been given to us as riches; let us not become poor by turning to the patronage of angels."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.5.13",
+   "text": "(Theodore.) And another likewise: this great wealth is Christ, and believing in him; for he is the hope of the glory to come, he who also granted us the reason for expecting those things. And he calls the grace concerning the Gentiles a mystery, as being unknown to those before this; and [he calls] knowledge of the mystery the participation in it. Then he shows it is divine: \"according to his working,\" he says, \"which works in me in power\", which makes me strong for this, since he plainly wills this."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.head",
+   "text": "Chapter 6."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.1",
+   "text": "On those who have wisdom in Christ not being led astray by human deceit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.2",
+   "text": "For I want you to know how great a struggle I have for you and for those in Laodicea."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.3",
+   "text": "Chrysostom. Here he shows his affection towards them. Then, so that this might not seem to be on account of their weakness, he joined others too, and does not yet condemn them. But why does he say \"and as many as have seen my face in the flesh\"? He shows here, in a divine manner, that they saw him continually in the spirit; he testifies to them of great love."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.4",
+   "text": "That their hearts may be comforted, being knit together in love, and unto all riches of the full assurance of understanding, unto the knowledge of the mystery of God and the Father and of Christ, in whom are hidden all the treasures of wisdom and of knowledge."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.5",
+   "text": "Now at last he is convulsed and in labour to launch into doctrine, neither accusing, nor releasing them from the accusation. I have a struggle, he says, that they may be knit together, that is, that they may stand firm in the faith. But he does not put it so; rather he cuts short the matter of the accusation. This means: that they may be set in with love, not with compulsion. For I do not want the gathering simply to happen, but \"that their hearts may be comforted, being knit together in love, unto all riches of the full assurance of understanding\", that is, so that they may doubt about nothing, so that they may be fully assured about everything. And I spoke of full assurance, the [kind that comes] through faith; for there is a full assurance that comes through reasonings, but that is worth no account. But [he means] that you may be fully assured with understanding, not simply with love. \"Unto the knowledge of the mystery of God the Father and of Christ\": so that this is the mystery of God, to be brought near through Christ. \"In whom are hidden all the treasures of wisdom and of knowledge\": but if they are in him, then he came wisely even now. They are hidden even from angels, not from you only; so one must ask everything from him. He gives wisdom and knowledge. By saying \"treasures\", then, he shows the abundance; by \"all\", that he is ignorant of nothing; by \"hidden\", that he alone knows."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.6",
+   "text": "(Theodore.) And another says: he says that all the [treasures] of wisdom and of knowledge are hidden in Christ, since the things achieved with great understanding through Christ for our benefit are now unknown, but will appear then, whenever he himself also appears."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.7",
+   "text": "And this I say, so that no one may delude you with persuasive speech."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.8",
+   "text": "Chrysostom. Do you see that he says, I said these things for this reason, so that you might not seek from men? \"May delude,\" he says, \"with persuasive speech.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.9",
+   "text": "For even if I am absent in the flesh, yet in the spirit I am with you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.10",
+   "text": "The natural sequel was to say: for even if I am absent in the flesh, yet I know the deceivers; but instead he has ended in praise."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.11",
+   "text": "Rejoicing and seeing your order, and the firmness of your faith in Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.12",
+   "text": "By \"order\" he means good order, and what follows is rather [a matter] of praise: he said \"firmness\", as if to soldiers standing in good order and steadfastly; the firm man neither deceit nor temptation shakes. Not only, he says, have you not fallen, but no one has even thrown your order into confusion; for order is kept in this way, by firmness. And this is the work of love: for those who are each by themselves, when it closely glues and joins them together, it makes firm. And faith again does the same thing, when it does not let reasonings come in; for just as reasonings divide and unsettle, so faith makes firm and causes [one] to be fixed. Since God has done us benefits greater than human reasoning [can grasp], he fittingly brought in faith. As therefore you received Christ Jesus the Lord, walk in him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.13",
+   "text": "Again he forestalls them with their own testimony, saying: \"As therefore you received.\" We are bringing in nothing strange, he says; and do you walk in him, for he himself is the way that leads to the Father; not in the angels: that way does not lead there. \"Rooted\": that is, fixed; not sometimes in this [way], sometimes in that; and being built up in mind; reaching to him and being made firm in him, he says; that is, holding him as on a foundation. He shows that they had fallen down; for that is what \"things being built\" means. For faith is truly a building, and there is need both of a strong foundation and of a secure building. \"As you were taught.\" Again the \"as\". \"Abounding,\" he says, \"in thanksgiving.\" I do not say simply give thanks, but with great abundance, more than you learned."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.14",
+   "text": "See that there be no one who carries you off as spoil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.15",
+   "text": "See how he showed him to be a thief and a stranger, and one who creeps in quietly: just as someone digging under a mound from below gives no sense of it, but it subsides; so you too, see. For this is their work, to give no sense of it. \"See that no one [...] you\"; and he shows the way too. By this way: \"through philosophy,\" he says. Then, since the name of Philosophy seems to be august, he added \"and empty deceit, according to the tradition of men, according to the elements of the world, and not according to Christ.\" Meanwhile he touches on the refutation of the observance of days, calling sun and moon elements of the world. Just as in the [epistle] to the Galatians too he said: \"How do you turn back again to the weak and beggarly elements?\" And he did not say observances of days, but [spoke] by way of the whole present world, so as to show their cheapness; for if the present world is nothing, much more so are the elements. And \"not according to Christ,\" he says. For above all, even if it were so by halves, so that one could serve both this and that, not even so ought it [to be]. But as it is, it does not allow you to be according to Christ. Having first shaken the Greek observances, he then also does away with the Jewish ones. Both Greeks and Jews kept observances, but the one from philosophy, the other from the law. So he first addresses these, where the charge is greater. How?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.16",
+   "text": "Not according to Christ: for in him dwells all the fullness of the Godhead bodily; and you are filled in him, who is the head of all rule and authority."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.17",
+   "text": "That is, if anything exists, God dwells in him. But so that you may not think him shut in as in a body, he says \"all the fullness of the Godhead bodily. And you are filled in him.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.18",
+   "text": "(Severian.) Another says that he means the Church [filled] by his Godhead, as he says elsewhere: \"of him who fills all things in all.\" And \"bodily\" here [means] as a body in a head. How then did he not add, \"which is the Church\"?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.6.19",
+   "text": "(Cyril.) Or some say [it is] about the Father, and that he says the fullness of the Godhead dwells in him. First, because \"dwelling\" is not properly said of God. Second, because the fullness is not that which receives: \"For the earth is the Lord's and its fullness.\" And again the Apostle: \"until the fullness of the Gentiles comes in.\" The whole is called fullness. Then what did \"bodily\" intend? As in a head. And why again does he say the same thing: \"and you are filled in him\"? What then is it? That you have nothing less than he; as [it] dwelt in him, so also in you. For Paul strains to make us near to Christ, as when he says \"he raised us up together and seated us together,\" and \"if we endure, we shall also reign with him,\" and \"how will he not also with him freely give us all things?\" and calling [us] joint heirs. Then about [his] dignity: \"and he himself is,\" he says, \"the head of all rule and authority\": he who is above all. Is the cause not consubstantial with all rule and authority? Then he wonderfully brought in the matters of the benefaction:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.head",
+   "text": "CHAP. 7."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.1",
+   "text": "That union with God also contains the things of the law spiritually, toward living together with Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.2",
+   "text": "In whom you were also circumcised with a circumcision not made by hands, in the stripping off of the body of the sins of the flesh, in the circumcision of Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.3",
+   "text": "See how he comes close to the matter? \"In the stripping off,\" he says; he did not say \"putting off of the body of sins\"; the old"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.4",
+   "text": "life, he means. He keeps turning these things over and in different ways. No longer with a knife, he says, is the circumcision, but in Christ himself; for no hand brings on this circumcision, as there, but the Spirit. It circumcises not a part but the whole man; not flesh, but sins. Where and when?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.5",
+   "text": "Buried with him in baptism, in which you were also raised with him through faith in the working of God, who raised him from the dead."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.6",
+   "text": "But it is not a burial only; for see what he says: \"in which you were also raised with him through faith in the working of God who raised him from the dead.\" He did well to say \"faith\", for the whole is of faith: you believed that God is able to raise, and so you were raised. Then also the trustworthiness: \"who raised him,\" he says, \"from the dead.\" He already shows the resurrection."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.7",
+   "text": "And us, being dead in trespasses and in the uncircumcision of our flesh, he made alive together with him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.8",
+   "text": "For you lay under the sentence; you had to die, and you died a useful death. See how again he shows what they deserved, by what he brought in:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.9",
+   "text": "Having forgiven us all our trespasses, having blotted out the handwriting against us, which was opposed to us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.10",
+   "text": "Theodore. By \"uncircumcision\" here he does not mean that of the body; but just as he called the removal of mortality circumcision, so [he calls] uncircumcision the still being clothed about with mortality. This then is what he says: that us, made dead by sins through the mortality that lay about us, he raised together with Christ, having accomplished in him the common resurrection, by which every kind of your sin will be done away."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.11",
+   "text": "Severian. How did he blot out the handwriting against us? When the law was given which curses transgressors, all the people of Israel cried out, accepting and agreeing. So the consent became like a handwritten bond. This handwriting, then, he took away by the decrees. Which? Those that release from conduct according to the law and provide the conduct in grace."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.12",
+   "text": "And he took it out of the way, nailing it to the cross; having stripped off the rulers and the authorities, he made a show of them openly, triumphing over them in it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.13",
+   "text": "Chrysostom. \"Having forgiven us all our trespasses,\" which caused deadness. And did he then let [the bond] remain? No, but he even blotted it out so that it should not appear. What handwriting? Either what they said to Moses: \"All that God has said we will do and hear\"; or, if not this, that we owe God obedience; or, if not this, that, he says, the devil [held]: God made a handwriting with Adam, \"In whatever day you eat of the tree, you shall die.\" So the devil held the handwriting. He did not give it to us, but he himself tore it up, which is the act of one who forgives with joy. \"Having stripped off,\" he says, \"the rulers and the authorities\": here he means the diabolical powers. Since human nature had put them on; or since they had as it were a hold, having become man he stripped off the hold."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.14",
+   "text": "What \"he made a show\" means, he put well. Never was the devil so disgraced. For expecting to have him, he lost even those he had. There, when the body was nailed up, even the dead rose. There death received the blow, taking a mortal one from a dead body. And just as an athlete, thinking he has thrown his opponent, is caught in a mortal hold, so too he shows that to die openly is the devil's disgrace. For since all the time after was proof of the resurrection, but of the death, if that [proof] had not happened, no other would have; for this reason he died publicly with all looking on, but did not rise publicly, knowing that the time afterwards would bear witness to the truth. For that, with the world looking on, the serpent was slaughtered up on the tree, this is marvellous."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.15",
+   "text": "And what did the devil not do so that he should die unnoticed? Hear Pilate saying, \"Take him yourselves and crucify [him], for I find no fault in him,\" and opposing in countless ways. And again the Jews said to him, \"If you are the Son of God, come down from the cross.\" So then, since he had received a mortal [blow], he came down. For this reason he was also given over to burial; since he could have risen at once, but [he did not,] so that the matter might be believed. And the soldier did not break his legs as [he did] those of the others, so that it might be made plain that he had died. And those who buried the body are known; for this reason the Jews themselves seal [the tomb] together with the soldiers. For since the angels have suffered nothing of this kind, through this he does everything on this account, showing that death achieved a great thing. It was like a single combat: death struck Christ; but Christ, having been struck, afterwards destroyed it. By a dead body was destroyed the one who seemed to be death."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.16",
+   "text": "(Severian.) Another says: since, undoing the disobedience on our behalf and removing [death], he was offered, and bore our sins; and destroying these, he brought down the diabolical power. Instead of saying \"having stripped the rulers and the authorities,\" [he says] \"he made a show, having stripped off.\" And through this stripping [he was] triumphing over and making an example of the opposing powers. So in himself he stripped them off, and triumphed over them, through the things he suffered and accomplished."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.7.17",
+   "text": "Another says thus: the opposing powers would never have had any strength, had we not been liable to sin. So by putting off, he says, the mortality which he took away for the common benefit, he stripped off also their authority, which they had used against us, having won the greatest and indisputable victory over them, so that they too were put to shame, having displayed so much toil against us in vain; from which nothing was owed to them, since we had come into a better state, so as no longer even to be liable to sin."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.head",
+   "text": "CHAPTER 8."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.1",
+   "text": "That the types of the fleshly law are useful to the fleshly, not to the spiritual who live in the power of Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.2",
+   "text": "Therefore let no one judge you in food or in drink, or in respect of a feast or a new moon or sabbaths."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.3",
+   "text": "Chrysostom. Having first said in riddling fashion, \"See that there be no one who carries you off as spoil according to the tradition of men,\" and again higher up, \"This I say, so that no one may deceive you with persuasive speech\"; and having first taken hold of the soul and made it anxious, then having inserted the benefits, and done this more greatly, then he brings on the refutation and says, \"Therefore let no one judge you in food or in drink.\" See how he pulls these things down. If you have obtained such things, he says, why did you make yourselves answerable to small things? And he belittles [them], saying, \"or in respect of a feast\"; for they did not keep all the former [observances]. Therefore he did not say \"in Tabernacles and Unleavened Bread and Pentecost,\" but \"in respect of a feast,\" showing that the greater part has been abolished; for even if they kept the sabbath, yet not exactly. And he did not say \"so do not keep [them],\" but \"let no one judge you.\" [...] he brought them in as transgressing and abolishing; but the charge [he turns] on others: do not tolerate those who judge, he says, \"which are a shadow of things to come; but the body is Christ's.\" When these things came about, he says, they were a shadow of things to come; and the shadow runs ahead of the body. Since then the legal observances are the shadow, why is the body not Christ's shadow? So when the body has come, the shadow is superfluous. Some, then, inquire something in this way; but others [take it as] the body of Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.4",
+   "text": "Let no one rob you of your prize."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.5",
+   "text": "That is, let him not abuse [you]. Or to be robbed of the prize is when the victory is with one and the prize with another. When he abuses you, you who have conquered and stand above the devil and sin, why do you again subject yourself to sin? For this reason he said, \"He is a debtor to fulfil the whole law,\" and again, \"Christ was found a minister of sin.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.6",
+   "text": "Wishing [to do so] in humility and worship of the angels, intruding into things he has not seen, vainly puffed up by the mind of his flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.7",
+   "text": "Either how in humility, or how puffed up? He shows the whole to be vainglory. But what in general is being said? There are some who say: one must not be brought near through Christ, but through the angels; that is greater than [what befits] us. For this reason he turns over and over the things done by Christ, \"through the blood of his cross.\" For this reason he says that he suffered for us, that he loved us. And this very thing they attempted again. And he did not say \"approach\" but \"worship.\" \"Intruding into things he has not seen\": for he has not seen angels, and yet is disposed as though he had seen. For this reason he says, \"puffed up vainly by the mind of his flesh\": not over any true matter; he is puffed up over the doctrine, and puts forward a show of humility; by a fleshly understanding, not a spiritual one; the reasoning is human."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.8",
+   "text": "(Severian.) Another says: since they said that God is, he is incomprehensible, he is invisible, and we do not reach there; for this reason, since we cannot contain what is great, we are brought near through the angels; and this he calls humility."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.9",
+   "text": "Theodore. Or since the law was said to have been given through angels, as though they had ministered to its giving, as the blessed Paul too says, \"For if the word spoken through angels proved firm,\" those who were persuading them to keep the law put forward the angels, as though they too would be angry if the law were not kept. Then they also displayed a certain moderation, forsooth, as not departing from the keeping of the law, in that the angels would not overlook contempt of the law. Do not then, he says, pay heed to those who display this moderation and wish to put forward the angels; for they speak from conceit of mind things they do not know."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.10",
+   "text": "And not holding fast the head, from which the whole body."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.11",
+   "text": "The whole body has from there its being and its well-being. Why, leaving the head, do you hold on to the members? If you fall away from there, you are lost, whoever you are; not living only, but also being joined together comes to it from there. The whole Church grows as long as it holds the head. Since [this is] no longer the passion of folly and vainglory, [but] the invention of human thought. See: \"from which\" [is said] of the Son."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.12",
+   "text": "Being supplied and knit together through the joints and ligaments, it grows with the growth of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.13",
+   "text": "He means that according to God, that of the best conduct."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.14",
+   "text": "(Severian.) Another explained thus: from here he showed the aim which we speak of, that he was moved [to write] because some were urging that one be brought near through angels. One must, he says, hold to the head; for the head of all is God the Word. Why then, leaving the head, do you hold the body? For even if the power of the angels has the function of a joint connecting two members or more, yet the benefit comes from the head to all: to angels as angels, to archangels as archangels, to visible things as visible. Suppose for me that heaven is in place of a head to the world, the sun and moon in place of eyes; and so, arranging each part of the world in the order of members, you will find one body of the whole. And just as the soul is in the body and the body is the soul's, so [are] the invisible powers in the visible things. But more sovereign than all these is the head, from which the benefit comes to the whole body, being supplied, that is, from the head."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.15",
+   "text": "If then you died with Christ from the elements of the world, why, as though living in the world, do you submit to decrees?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.16",
+   "text": "Chrysostom. It does not follow on; for he should have said, \"How, living, do you yield to the elements?\" But leaving this, what does he say? \"Do not handle, nor taste, nor touch,\" which all perish with the using, according to the commandments and teachings of men."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.17",
+   "text": "Severian. You are not in the world, he says; how are you subject to the elements? How to the observances of the world? And see how he mocks them: \"Do not touch, nor handle, nor taste,\" as timid people abstaining from some great things. \"Which all,\" he says, \"perish with the using.\" He brought down the conceit of the many, and added: \"according to the commandments and teachings of men.\" What are you saying? Do you now call even the law teachings of men? It is a teaching of men after its time; or because they added to it; or he is hinting at the things of the Greeks: the whole doctrine is human, he says."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.18",
+   "text": "Which things have indeed a show of wisdom, in self-imposed worship and humility and severity to the body, not in any honour, for the satisfying of the flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.19",
+   "text": "\"A show,\" he says, not truth nor power; so that even if it has a show of wisdom, let us turn away from it. For one seems to be devout and moderate and to despise the body, \"not in any honour for the satisfying of the flesh\"; for God gave honour, but they do not use it in honour. They dishonour the flesh, he says, depriving it and taking away its liberty; but God honoured the flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.20",
+   "text": "(Theodore.) Another says: it is obscure, but he means that handing down these things seems to give some of the teachers a display of knowledge, and supposedly of modesty too; he shows them wishing to take care of those concerned with these things, as though sparing not even the body, and not thinking it honourable to fill the flesh with everything, but rather choosing to abstain from most things because of the tradition of the law."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.21",
+   "text": "If then you were raised with Christ, seek the things above, where Christ is, seated at the right hand of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.22",
+   "text": "That is: the zeal for such things is judged low in your case; is it not fitting that those who have already risen with Christ according to the promise, giving little thought to all these things, should picture the things above and imitate the way of life in the heavens?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.23",
+   "text": "For you died, and your life is hidden with Christ in God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.24",
+   "text": "You have already died, he says, to this life; for nature will accept this. But you were also raised; for this too [happened] in the case of Christ, and it is in no way possible to doubt that it will happen in our case too; but for the present this is not manifest, since we do not see Christ himself. So in the power of God, who works this together with Christ himself, the firstfruits of these things, what is to be is for the present unseen."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.8.25",
+   "text": "Chrysostom. Oh! Where has he lifted our discourse? How he has filled them with lofty thought! It was not enough to say \"the things above,\" nor \"where Christ is,\" but what? \"Seated at the right hand of God.\" From there, then, he has prepared them to look at the earth. Set your minds on the things above, he says, not on the things on the earth. \"For you died, and your life is hidden with Christ in God.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.head",
+   "text": "CHAPTER 9."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.1",
+   "text": "An exhortation to purity, holiness, love of humankind, love of God, love of learning, psalm-singing, a manner of life that speaks well of God, thanksgiving."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.2",
+   "text": "When Christ, your life, is revealed, then you too will be revealed with him in glory. This life, he says, is not ours; our life is another. Already he presses to move them away, and strives to show them seated above and being dead, arguing from both that they should not seek the things here. For whether you are dead or whether you are above, you ought not to seek the things here. Christ is not seen, nor is your life in God; it is above. What then? When shall we live? When Christ, your life, is revealed: then seek glory, then life, then luxury. These things are preparatory to drawing [them] away from luxury and ease. Such is his habit, to leap over to other things while arguing; as, for instance, when discussing those who go ahead [of others] at the suppers, he fell suddenly upon the observance of the mysteries; for it carries great conviction when it happens unsuspected. \"It is hidden,\" he says, from you; then you too will be revealed in him. For as I said, he always strives to show them having the same things as Christ; and through all his Epistles this is his discourse, to show them sharing with him in everything. If then we are revealed then, let us not be distressed, since the pearl too is hidden as long as it is in the oyster."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.3",
+   "text": "Put to death, therefore, your members that are on the earth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.4",
+   "text": "What do you say? You said that we were buried with [him], that we were circumcised, that we put off the body of the flesh; how then do you again say \"put to death,\" speaking thus as though they were in us? It is not a contradiction; but just as if someone, having scoured a soiled statue, or rather recast it, and shown it bright from the top, were to say that the rust was swallowed up and destroyed, and yet urged again that one be eager to put away the rust, he would not contradict himself; for he urges putting away not the rust that he scoured off, but what forms afterwards. So he does not speak of the former putting to death, nor of those evil [members], but of those that come afterwards. And for this reason he calls them members, as though bringing on some champion and giving it greater vividness. And he rightly said \"that are on the earth\"; for it remains here, and here much more than the members; so that the body is not so much from earth as sin is earthly. Tell me now: since he said \"put to death your members that are on the earth,\" is the earth also maligned? Or does he call the sins themselves the things on earth? Fornication, uncleanness, he says. He passed over the deeds which it is not even decent to name, and through \"uncleanness\" he indicated them all. Passion, he says, evil desire: see, he has said the whole generically; for all [these] are evil desire."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.5",
+   "text": "And covetousness, which is idolatry; for on account of these things the wrath of God comes upon the sons of disobedience."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.6",
+   "text": "He did not say \"upon you,\" but \"upon the sons of disobedience.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.7",
+   "text": "In which you too once walked, when you lived in them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.8",
+   "text": "Shamingly, he says, \"when you lived in them,\" and with praise too: as though they do not live now, they lived then."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.9",
+   "text": "But now put away all these things, you too."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.10",
+   "text": "He always speaks both generally and specifically. And these things belong to disposition."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.11",
+   "text": "Anger, wrath, malice, blasphemy, out of your mouth. And do not lie to one another,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.12",
+   "text": "having put off the old man with his deeds, and having put on the new, which is being renewed unto knowledge after the image of him who created him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.13",
+   "text": "It is worth asking here why he calls the corrupt life, and again the virtuous one, members and man and body alike. And if the man is the sins, how does he say \"with his deeds\"? For once he has said \"old man,\" he shows that this is not the man, but that is: the choice of the will is more sovereign than the substance, and this is man rather than that. For it is not the substance that casts into Gehenna, nor that brings into the kingdom, but men themselves; and we neither love nor hate anyone as a man, but as such-and-such a man. And what does he mean by \"with his deeds\"? The choice together with its works. He calls him old, wishing to show his shamefulness, ugliness and weakness; and new, meaning, do not expect, he says, that this one too will suffer the same; but the opposite: for the further he advances, he hastens not towards old age but towards a youth greater than the former. For when he receives more knowledge, he is also counted worthy of greater things and flourishes more, not from youth only but also from the form towards which he is [shaped]. See, the best conduct is called a creation after the image of Christ; for this is \"after the image of him who created him.\" Since Christ too did not end in old age, but is so beautiful that it cannot even be told."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.14",
+   "text": "(Severian.) Another says: he calls sin flesh, and lists its members too; and having listed the man composed of these members, he bids them \"put off the old man with his deeds.\" So the old man is the mind of sin, and his members the acts of sins. And just as there is an old man, so there is also a new one, that is, the spiritual mind; and his members are good acts, as he also lists them, saying \"kindness, long-suffering,\" and the rest."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.15",
+   "text": "Where there is not Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave, free, but Christ is all and in all."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.16",
+   "text": "Christ, he says, is everything to you, both rank and race; and he himself is in all of you. Or he says something else: that you all became [one] into Christ, being his body."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.17",
+   "text": "(Severian.) Another says: it is like \"that God may be all in all.\" Surely not heaven in heaven, nor earth in earth; but what he says is this: when you think and do what is his, it is God who acts through you; and he himself is in you, [that is,] your doing what seems good to him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.18",
+   "text": "Put on therefore, as God's elect, holy and beloved,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.19",
+   "text": "Of Chrysostom. He shows the ease of virtue, and [that we should] have it continually, and so use it as the greatest adornment. And the exhortation comes with praise, for then it has most force: for they had been holy, but not elect; but now both elect, holy and beloved. \"A heart,\" he says, \"of compassion.\" He did not say mercy, but [put it] more emphatically by the two [words]; and he did not say as to brothers, but as fathers to children. For do not tell me that he sinned: this is why he said heart, and did not say compassion, so as not to make them cheap, but heart of compassion."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.20",
+   "text": "kindness, humility, meekness, long-suffering, bearing with one another and forgiving each other, if anyone has a complaint against anyone; even as Christ forgave you,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.21",
+   "text": "so also you. For from kindness [comes] humility, and from this long-suffering. \"Bearing with one another,\" he says, that is, letting things pass. And see how he showed it to be nothing, by calling it a \"complaint\"; and by saying \"even as Christ forgave you\": great is the example, which he always uses, urging them on from Christ. And through the example he showed that even if we have great charges to bring, we must forgive; for \"even as Christ\" means this. And not this only, but also that we must love with the whole heart, and that we must even lay down our life for them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.22",
+   "text": "And above all these things [put on] love, which is the bond of perfection."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.23",
+   "text": "Do you see that he says this? For since it is possible to forgive and not love, he also shows the way by which it is possible to forgive. For it is possible for someone to be kind, and meek and humble and long-suffering, and yet not to feel affection. Therefore at the beginning he said heart of compassion, and love and mercy; and above all these, he says, love, \"which is the bond of perfection\"; that is, that [otherwise] there is no benefit. For all those things fall apart, unless they are done with love; it binds all those things together. And whatever good you name, if this is absent, it is nothing, but flows away, just as with a ship: for even if the fittings are great, when there are no undergirding cables, there is no benefit; and with a body, even if the bones are great, if the ligaments are not there, there is no benefit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.24",
+   "text": "And let the peace of God be umpire in your hearts, to which you were also called in one body; and be thankful."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.25",
+   "text": "If two thoughts fight, he says, do not set up anger or spite holding the prize, but peace. For example, let someone have been insulted unjustly: from the insult two thoughts were born, one bidding him retaliate, the other to bear it. And they wrestle with one another. If the peace of God stands in the middle as umpire, it gives the prize to the one bidding him bear it, and puts the other to shame. How? By persuading [him] that God is peace."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.9.26",
+   "text": "(Severian.) Another says: let not those who lead astray but the peace of Christ be umpire in your hearts, that is, by being united to Christ and thinking his thoughts. Then again an exhortation: \"to which you were called,\" he says, that is, for which you were called. He reminded [them] of how many goods peace is the cause: for this he called; for this he called you, so that you might receive the prize worthily. For why did he make one body? Was it not for the sake of peace? \"And be thankful.\" This is what being thankful is: to treat one's fellow servants as God [treats] oneself. For surely the one who confesses gratitude to God for what he suffered will not retaliate against the one who did it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.head",
+   "text": "CHAP. X."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.1",
+   "text": "On relations with one's household, in harmony."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.2",
+   "text": "Let the word of God dwell in you richly,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.3",
+   "text": "That is, the teaching, the sayings, the exhortation, in which he says the present life is nothing, nor its goods. \"Let it dwell,\" he says, \"in you richly\": not simply, but with great abundance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.4",
+   "text": "in all wisdom teaching and admonishing one another"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.5",
+   "text": "He calls virtue wisdom; both humility and all such things are wisdom, just as their opposites are folly. Hence in many places he calls all sin foolishness: \"He said,\" it says, \"in his heart: there is no God\"; and again, \"My wounds stank, they festered, because of my foolishness.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.6",
+   "text": "with psalms and hymns and spiritual songs,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.7",
+   "text": "The psalms contain everything; the hymns nothing human, as being a more divine thing. For the powers above sing hymns, they do not sing psalms; sinners do not sing hymns: \"for praise is not seemly,\" it says, \"in the mouth of a sinner.\" For this reason hymns [come] after the psalmody, as [leading] to something more perfect."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.8",
+   "text": "singing in your hearts to God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.9",
+   "text": "Either he says this, that God gave us these things by grace; or [he means] with the songs in grace; or admonishing and teaching one another in grace; or that they had these gifts in grace. It is an explanation, he says, from the grace of the Spirit. \"Singing in your hearts to God\": not simply, he says, with the mouth, but with attention; for this is singing to God, and that [other] to the air."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.10",
+   "text": "And whatever you do in word or in deed, [do] all in the name of the Lord Jesus Christ,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.11",
+   "text": "For if we act thus, nothing will be defiled or unclean, wherever Christ is invoked. For if the names of consuls make documents secure, much more the name of Christ. Or he says this: do and say all things according to God; do not bring in the angels."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.12",
+   "text": "Wives, be subject to your husbands, as is fitting in the Lord."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.13",
+   "text": "Instead of: be subject for God's sake."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.14",
+   "text": "Husbands, love your wives, and do not be bitter towards them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.15",
+   "text": "Just as there he lays down fear and love, so also here. For it is possible even when loving to be bitter. So what he says is this: do not quarrel; for quarrels that arise with persons one loves are themselves bitter. So loving belongs to the husbands, yielding to the wives."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.16",
+   "text": "Children, obey your parents in all things; for this is well pleasing in the Lord."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.17",
+   "text": "Again he has put \"in the Lord,\" both laying down laws of obedience and shaming and humbling [them]. See how he wants you to do everything not from nature alone, but before nature from what seems good to God, so that we may also have a reward."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.18",
+   "text": "Fathers, do not provoke your children, lest they lose heart."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.19",
+   "text": "He did not say love your children, for that was superfluous, since nature itself compels it; but he corrected what needed [correcting]: that is, do not make them more contentious; there are times when you ought even to give way."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.20",
+   "text": "Slaves, obey in all things your masters according to the flesh,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.21",
+   "text": "He has come to the third [kind of] authority. Here there is indeed some affection, but no longer natural as above, but of habit, and from the authority itself and from the works. Since then here the element of affection is cut back while that of obedience is intensified, he dwells on this, wishing to give these through obedience what the first have from nature. But so that the slave may not be pained on hearing it, he added \"to your masters according to the flesh.\" The better part of you, the soul, has been set free, he says; the slavery is temporary. So subject that [part], so that the slavery may no longer be of compulsion. \"Not with eye-service as men-pleasers\": make, he says, the slavery that is by law come from the fear of Christ. For if, when he does not see, you do what is needed and what is to your master's honour, clearly you do it because of the sleepless eye."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.22",
+   "text": "in singleness of heart, fearing God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.23",
+   "text": "For that is not singleness but hypocrisy, to hold one thing and do another. But in singleness of heart, not simply, but fearing God. For this is fearing God: when, though no one sees, we do nothing wicked; but if we do it, we fear not God but men."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.24",
+   "text": "Whatever you do, work at it from the soul, as to the Lord and not to men,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.25",
+   "text": "He wants them to be freed not only from hypocrisy but also from idleness. He made them free instead of slaves, when they do not need their masters' supervision. For \"from the soul\" means this: with goodwill, not with slavish compulsion, but with free choice of the will. And what is the reward? \"Knowing,\" he says, \"that from the Lord you will receive the recompense of your inheritance\": for you serve the Lord, and from him you will receive the reward. \"But the wrongdoer,\" he says, \"will receive back the wrong he did\": here [he gives] the former argument; for so that the words may not seem to be flattery, he will receive, he says, the wrong he did; that is, he also pays a penalty. Here he seems to me to be hinting at Greek masters. For what [if] he is a Greek and you a Christian? Not persons but deeds are examined; so that even so one must serve with goodwill and from the soul."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.26",
+   "text": "Masters, grant your slaves what is just and fair."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.27",
+   "text": "What is just? And what is fairness? To set them in [plenty] of everything, and not let them need others, but repay them for their labours. \"And you too with them,\" he says: here [he makes] the slavery common."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.28",
+   "text": "Knowing that you too have a Lord in heaven. Persevere in prayer, keeping watch in it with thanksgiving."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.29",
+   "text": "For since persevering in prayers often produces slackness, for this reason he says \"keeping watch,\" that is, being sober, [not] wandering. For the devil knows, he knows, how great a good prayer is; therefore he presses hard. And Paul too knows how many grow weary. Therefore he says, persevere in prayer, as about something laborious. And let this, he says, be your work: in your prayers to give thanks, both for things seen and for things unseen, both for common benefits and for private ones; and, simply, to give thanks in everything."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.30",
+   "text": "Praying at the same time for us too,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.31",
+   "text": "See the humility: he places himself after them. \"That,\" he says, \"[God] may open to us a door for the word, to speak the mystery of Christ.\" He means entry and boldness of speech. Not \"that we may be freed from our bonds\"; but, being a prisoner, he calls on others in a great matter, that he may receive boldness of speech. \"The mystery of Christ\": he shows that nothing is more longed for by him than this, to speak."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.32",
+   "text": "For which I am also bound, that I may make it manifest as I ought to speak."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.33",
+   "text": "With great boldness of speech, he says, the bonds holding me back in nothing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.34",
+   "text": "Walk in wisdom towards those outside, redeeming the time."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.35",
+   "text": "That is, give them no handle against you. For this is why \"towards those outside\" is added: that we may learn that towards our own members we do not need as much caution as towards those outside."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.36",
+   "text": "Redeeming the time."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.37",
+   "text": "That is, the time is not yours but theirs; so do not try to act as masters, but buy it: make it yours in another way."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.38",
+   "text": "Let your speech always be with grace, seasoned with salt,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.39",
+   "text": "That is, so that the graciousness does not fall into carelessness; for it is possible to be gracious too, with fitting decorum."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.40",
+   "text": "Knowing how you ought to answer each one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.41",
+   "text": "So one must not converse with all alike: I mean with Greeks and with brothers."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.42",
+   "text": "Tychicus, the beloved brother and faithful minister and fellow slave in the Lord, will make known to you all my affairs."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.43",
+   "text": "Ah, how great is Paul's wisdom! How he does not put everything into his letters, but only what is necessary and urgent: first, not wishing to stretch them to length; second, making the one who goes more respected, so that he too has something to relate; third, showing how he is disposed towards him; for he would not have entrusted him with saying these things, which ought not to be made known by letter. \"The beloved,\" he says, \"brother.\" If beloved, he knows everything, and he hid nothing [from him]. \"And faithful minister and fellow slave in the Lord.\" Faithful, he will tell no lie; if a fellow slave, he has shared in the trials; so that he has gathered trustworthiness from every side. \"Whom I have sent,\" he says, \"to you for this very purpose\": here he shows his great love, if indeed he sent him for this; and he shows that they too are in trials, by saying,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.44",
+   "text": "That he may comfort your hearts, with Onesimus, the faithful and beloved brother, who is one of you. They will make known to you everything here."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.45",
+   "text": "This is the Onesimus about whom he said, writing to Philemon, \"I wished to keep him with me, so that on your behalf he might serve me in the bonds of the gospel; but without your consent I wished to do nothing.\" And he adds also the praise of the city, so that they may take pride in it: \"who is,\" he says, \"one of you.\" \"They will make known to you everything here.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.46",
+   "text": "Aristarchus my fellow prisoner greets you,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.47",
+   "text": "No praise is greater than this. This is the one who was taken up from Jerusalem with him. He said something greater than the prophets; for they call themselves strangers and sojourners, but he [calls him] even a captive. Like a captive, so he was led and carried about, and lay exposed to all to suffer ill."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.48",
+   "text": "And Mark, the cousin of Barnabas,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.49",
+   "text": "This one too he praised from his kinship; for Barnabas was a great man."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.50",
+   "text": "About whom you received instructions: if he comes to you, receive him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.51",
+   "text": "What then, would they not have received him? But [receive him] with great zeal. He shows this man too to be great. From where they received the instructions he does not say; but perhaps they received the instructions from Barnabas."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.52",
+   "text": "And Jesus who is called Justus,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.53",
+   "text": "Perhaps this man was a Corinthian."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.54",
+   "text": "Who are of the circumcision; these alone are fellow workers for the kingdom of God, who have been a comfort to me."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.55",
+   "text": "Since he said \"fellow prisoner,\" so as not to cast down the souls of the hearers, see how he puts this, and raises them up: \"fellow workers,\" he says, \"for the kingdom of God.\" So that sharing in the trials, they share in the kingdom. He shows them also to be great, if indeed they became a comfort to Paul; and [shows] himself as being in trials."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.56",
+   "text": "Epaphras, who is one of you, a slave [of Christ], greets you, always striving for you in his prayers,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.57",
+   "text": "He commends him, opening a door for his word; for the teacher's being respected is the benefit of the disciples. And again, saying \"who is one of you,\" so that they may also take pride in the man, as bearing such men. \"Always,\" he says, \"striving for you in his prayers,\" that is, trembling and fearing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.58",
+   "text": "That you may stand perfect and fulfilled in all the will of God. For I bear him witness that he has much zeal for you,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.59",
+   "text": "One who is fulfilled leaves no other will in himself, since [otherwise] he is not fulfilled. And the witness is trustworthy, \"that he has much zeal for you,\" that is, that he loves you exceedingly and burns with affection for you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.60",
+   "text": "And for those in Laodicea and those in Hierapolis."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.61",
+   "text": "He commends him to them too. But how were they to know this? Clearly, when the letter was read; \"for see to it,\" [he says,] \"that it is read in the church of the Laodiceans too.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.62",
+   "text": "Luke the beloved physician greets you, and Demas."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.63",
+   "text": "This is the evangelist."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.64",
+   "text": "Greet the brothers in Laodicea, and Nymphas, and the church in their house."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.65",
+   "text": "See how he binds and joins them to himself, not only by greeting them, but also by handing on the letters. And he does not grant this favour idly, addressing each one individually, but [does it] to lead the others to the same zeal. See, then, how he shows the man to be great, if indeed his house was a church."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.66",
+   "text": "And when the letter has been read among you, see to it that it is read in the church of the Laodiceans too,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.67",
+   "text": "It seems to me that there were some things written there which these too ought to hear; for the benefit was greater when, while others were being accused, they recognised their own sins. And that you too read the one from Laodicea."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.68",
+   "text": "Some say [it means] not the letter sent by Paul to them, but the one from them to Paul. For he did not say \"the one to the Laodiceans,\" but \"the one from Laodicea,\" he says, written [from there]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.69",
+   "text": "And say to Archippus, \"See to the ministry which you received in the Lord, that you fulfil it.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.70",
+   "text": "For what reason does he not write to him? Perhaps he did not need it, but only a bare reminder, so as to be more zealous. And by this especially he subjects them to him; for they could no longer accuse him when he rebuked them. Since there is no reason to speak to the disciples about the teacher, [he does it] rather to stop their mouths that he writes this."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.71",
+   "text": "(Theodore.) Another says that, as one may guess from the words, [he was] at Laodicea and had been entrusted with the ministry of the diaconate."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.72",
+   "text": "The greeting by my own hand, Paul's."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.73",
+   "text": "This is a token of genuineness and of friendship: to see the very handwriting, and to be moved by it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.74",
+   "text": "Remember my bonds."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.75",
+   "text": "Ah, how great an exhortation! For this was enough to urge them on to everything, and to make them braver for the contests. For he all but says: like me, do not shrink from suffering for the truth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.76",
+   "text": "Grace be with you. Amen."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.77",
+   "text": "He dispelled the fear. For if the teacher is in bonds, yet grace frees him; and this too is of grace, that it allows him to be bound. For hear Luke saying that \"the apostles returned from the presence of the council rejoicing that they had been counted worthy to be dishonoured for the name of Christ.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.78",
+   "text": "Theodotus. He puts \"grace to you\" in the same way as we are accustomed [to put] \"greeting\" in the headings of letters; having put \"in God the Father,\" as we too write \"in the Lord.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.79",
+   "text": "First volume of the exegetical selections on the Letter to the Colossians."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.80",
+   "text": "* Trinity * Unity * have mercy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg022.1st1K-grc1.10.81",
+   "text": "* The selections of the interpretation of the present letter are from the extended commentary of the wise and ecumenical teacher John, bishop of the imperial city, and of Severian of Gabala, and of Theodore of Mopsuestia; it also has one citation of the blessed Cyril."
+  }
+ ]
+}

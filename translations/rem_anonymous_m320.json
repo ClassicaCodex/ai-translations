@@ -1,0 +1,5326 @@
+{
+ "work_urn": "urn:rem:anonymous:m320",
+ "edition_urn": "urn:rem:anonymous:m320.ai-claude",
+ "source_edition": "urn:rem:anonymous:m320:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Mühlhäuser Rechtsbuch (N) (Nordhausen, Stadtarchiv, Ms. II, Na 6): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m320:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of the library's whole text of this work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1r.1": "1v.27–2r.1: the scribe repeats 'dâ en sal' at the page turn ('da ín ſal in'); translated once. 'die tôte hant' (the dead hand) is the corpse or the victim's hand brought into court as evidence of a killing. 2v.7 'einwürte' is taken as the penalty fixed by the town's own statute (willekür), as the word is used later in this book (16v.14, 16v.23, 18r.17); 'unanimously', of the witnesses, is another possible reading. 3r.16 'eder daz hê vergiltet eder daz hê verdienet' is a pair of relative clauses on 'hûs': a house he pays rent for or holds in return for service. 2v.12 'der tôten hant rihten' taken as proceeding as in a homicide case.",
+  "3r.27": "3v.4 'demmen' read as 'deme man' (the man whom [he] charges). 'gevratet' (5v.25 ff.) is rendered 'marked'; it denotes a person legally defamed by previous conviction, as the following section explains. 4r.10 'êwe' taken as marriage (lawful wedlock). 4v.10 'enke' is a farmhand; 'ruote' a goad. 5r.23 'diz' read as 'des'. 5v.12 'getrain' read as 'getragen'. 5r.11, 3v.26, 5v.17 and 6r.5 end with rubric headings.",
+  "6r.6": "6r.9 obleie (properly an offering or oblation) is taken here as a payment, possibly a bribe. 7r.16 'wîchbilede' here means real property held under town law; parties who have none must give security instead. 7r.24 'hæt hê den man gewert' is unclear: either he has produced the man as warrantor or the man is now bound to warrant him. 7v.9 'bruch' rendered 'default'; the sense of the clause (the possessor fails to obtain a warrantor) is inferred.",
+  "8v.5": "*Scherf* (driu scherpf): a small coin (half-penny), kept in the original form. 9r.6–7 'beide eineme hêrren guot gelten': read as 'both (i.e. together) pay dues to one lord'; uncertain. 9v.3 'entrain' read as 'entragen' (carried off). 9v.22 'en habenez' read as 'unde habenez' / conditional; sense 'if they have not challenged it'. 9v.27–10r.1 'mit sînes eines hant': swearing alone, without oath-helpers. 10r.19 'geindem' read as 'gein deme'. 10r.22 'suletî' read as 'sult ir'.",
+  "11r.7": "11r.8: 'disich' read as 'di sich' ('he who'), a rubric. 11r.14 'die saliz' (masculine, = 'der') as in text. 11r.18 'alse ein anderem' appears dittographic. 11v.26–12r.1 'sîn gerihte umbe borgen' taken as giving surety for his lawful oath of denial. 12r.12–22: grammar of guardianship clauses is compressed; 'die' rendered as the father/kinsman. 12v.5 contains an inserted rubric ('ein man ein ander wîp nemen wil'). 12v.12 'wil hê iz sînen kinden zuo leide tuon' rendered literally; perhaps 'even if'. 12v.27 'der muoter iz gedinget was' syntax unclear. 13r.11 'gemuotschart' (scanning damage) read as 'gemuotschaft' (paid out/settled). 13r.20–21 'siu enwolten in mite twingen' taken as adversative ('but meant to').",
+  "13v.1": "13v.2 'mit anderen wîben' ('with other women') makes little sense; possibly corrupt for 'mit anderen dingen' ('in other matters'). 13v.5–6 a rubric-like phrase 'If the child dies without marriage that has been given its share' stands before the paragraph. 14r.15 'ire ire' is a dittography. 14v.9 'minnereniz' read as 'minnern iz' (diminish it). 14v.4 switches from 'die andere' to masculine 'hê'. 15v.11 'vierenden' read as 'vier enden' (four ends/corners). 16r.3 'ap hê mac enmac' read as 'if he can. If he cannot'. 16r.13 'wî' read as 'wir' (we). St Walburga's mass is probably 1 May; St Michael's 29 September. 'vluorschützen' rendered field-wardens.",
+  "16r.18": "16v.14 and passim: *einwürte* rendered 'fine' (a penalty payment). 17r.2 *herezeichen*: literally 'army signal', taken as the old war-cry or alarm. 17r.11 'demeêrsten' and 17r.24 'hêin' read as 'deme êrsten' and 'hê in'. 18r.1 *gibet* read as 'gibet [schult]', i.e. makes his charge. 18v.12 'alse alſí' is a dittography, read as 'alse'. 18v.13: the passage from '¶ap der diube' to 'geinwertic is' is a rubric heading. 18v.13 'is hê ein gast' may restrict the judgment to strangers; the sense is uncertain.",
+  "19r.4": "19r.6–7: 'bin des dâinne' unclear; taken as 'within [the house]'. 'diepkamere' literally 'thief's chamber', i.e. receiver of stolen goods. 19r.23–24: 'vôtman' uncertain, perhaps a dependant under a Vogt. 20r.22: 'ap her in niht erlâzen enwil' means 'if he (the schultheize) will not remit them'. 20v.5: 'ab he' appears to be a dittography. 20v.9–10: the rubric is repeated as the text; the repetition begins in 20v.10, after the ¶. 20v.15 'über di werenten naht' is taken as 'within the next night'; the sense is uncertain. 21r.22: 'enwil men siu is danne niht verheben' is unclear; taken as 'if she is not excused'. 21r.26–21v.1: 'über drî vierzênnahte' is taken as 'within'. 21v.9: 'marketdinge' is taken as the market court.",
+  "21v.10": "21v.14 and 21v.18: the conditions about the *schultheize*'s summons are repeated in the manuscript; translated as they stand. 22r.15 'sîn gerihte borget' = grants him a respite from his court action. 22r.23 'die gelten di dâ beklaget is': presumably 'he who is accused shall pay it'. 22v.12 'ensal in niht vorderen' unclear in reference. 23r.13–16 syntax confused; 'jene man... tuot iz' presumably the threatener carrying out the arson. 23r.20–23r.26 the roles appear reversed in the text (the threatener seeking amends, the threatened refusing); translated as written. 'sîn eines hant' = his own oath alone.",
+  "24r.9": "24r.9–11: the opening sentence continues from the preceding stretch; the sense of the threatened man's liability is somewhat obscure. 24v.6: *gemuotschart* read as *gemuotschaft* (separate allotment/emancipation); sense uncertain. 24v.7: *kneht* here probably means the boy/youth. 25r.11: *der êrsten* read with the following as 'of the first [children]'. 25r.21: *noezere* uncertain, taken as a variant of *vienôz* (beast, breeding animal). *bêr* is a boar."
+ },
+ "nodes": [
+  {
+   "ref": "1r.1",
+   "text": "Here begins the book of law according to the law of the Empire."
+  },
+  {
+   "ref": "1r.2",
+   "text": "If it happens that one person kills another within this *wîchbilde* [town jurisdiction]"
+  },
+  {
+   "ref": "1r.3",
+   "text": "here at Mühlhausen, [and] he is seized in the very"
+  },
+  {
+   "ref": "1r.4",
+   "text": "act, with that with which he killed him, and"
+  },
+  {
+   "ref": "1r.5",
+   "text": "he is brought before the court with hue and cry, he has forfeited his neck. But if it happens that God helps that person"
+  },
+  {
+   "ref": "1r.6",
+   "text": "so that he gets away into his own house"
+  },
+  {
+   "ref": "1r.7",
+   "text": "or into his neighbour's, for we call all those neighbours"
+  },
+  {
+   "ref": "1r.8",
+   "text": "who are here in this town of Mühlhausen,"
+  },
+  {
+   "ref": "1r.9",
+   "text": "then no one shall besiege him in the house or in the yard"
+  },
+  {
+   "ref": "1r.10",
+   "text": "by day or by night,"
+  },
+  {
+   "ref": "1r.11",
+   "text": "neither the *schultheize* [town magistrate] nor anyone else. But if"
+  },
+  {
+   "ref": "1r.12",
+   "text": "anyone takes up the matter of the man who has been killed,"
+  },
+  {
+   "ref": "1r.13",
+   "text": "the one who by right ought to take it up shall"
+  },
+  {
+   "ref": "1r.14",
+   "text": "cry out against the man before the court, and shall accuse him"
+  },
+  {
+   "ref": "1r.15",
+   "text": "as is right, with hue and cry, the man whom"
+  },
+  {
+   "ref": "1r.16",
+   "text": "he charges with it. Then the"
+  },
+  {
+   "ref": "1r.17",
+   "text": "man shall be summoned. If he will then come forward and"
+  },
+  {
+   "ref": "1r.18",
+   "text": "clear himself, the magistrate shall give him safe-conduct to"
+  },
+  {
+   "ref": "1r.19",
+   "text": "come forward to [plead] his right, if he asks for it. If then"
+  },
+  {
+   "ref": "1r.20",
+   "text": "the man came forward [and] anyone then attacked him with"
+  },
+  {
+   "ref": "1r.21",
+   "text": "any unlawful violence, so that he could prove [it]"
+  },
+  {
+   "ref": "1r.22",
+   "text": "with two others who had kept their good faith and their honour,"
+  },
+  {
+   "ref": "1r.23",
+   "text": "then it would cost the neck of the one"
+  },
+  {
+   "ref": "1r.24",
+   "text": "who had attacked him. If the man then comes"
+  },
+  {
+   "ref": "1r.25",
+   "text": "before the court [and] then denies the matter with which"
+  },
+  {
+   "ref": "1r.26",
+   "text": "he is charged concerning the dead man, he may well"
+  },
+  {
+   "ref": "1r.27",
+   "text": "swear against it with his own single hand on the relics,"
+  },
+  {
+   "ref": "1r.28",
+   "text": "since it touches his life, so that no one"
+  },
+  {
+   "ref": "1v.1",
+   "text": "can prove it against him. But if it is so that the dead man had any"
+  },
+  {
+   "ref": "1v.2",
+   "text": "kinsman who would pull his hand away from the"
+  },
+  {
+   "ref": "1v.3",
+   "text": "relics, that he might"
+  },
+  {
+   "ref": "1v.4",
+   "text": "do if he wished to take it up, and then he would have to face him"
+  },
+  {
+   "ref": "1v.5",
+   "text": "in judicial combat; then the man could not"
+  },
+  {
+   "ref": "1v.6",
+   "text": "swear his way out of it. But the dead hand must be present there."
+  },
+  {
+   "ref": "1v.7",
+   "text": "When the two men have then offered themselves for the combat"
+  },
+  {
+   "ref": "1v.8",
+   "text": "[and] the magistrate then requires sureties of them,"
+  },
+  {
+   "ref": "1v.9",
+   "text": "whichever of them can then show as much lawful"
+  },
+  {
+   "ref": "1v.10",
+   "text": "property within this jurisdiction as is worth five marks"
+  },
+  {
+   "ref": "1v.11",
+   "text": "shall not by right, nor need he, appoint any"
+  },
+  {
+   "ref": "1v.12",
+   "text": "surety. If he then cannot show [property] in this jurisdiction,"
+  },
+  {
+   "ref": "1v.13",
+   "text": "then he must be his own surety or"
+  },
+  {
+   "ref": "1v.14",
+   "text": "must appoint one, if the magistrate will not excuse him from it,"
+  },
+  {
+   "ref": "1v.15",
+   "text": "nor the plaintiff. If the man then"
+  },
+  {
+   "ref": "1v.16",
+   "text": "absconds, the five marks for which he gave himself as pledge"
+  },
+  {
+   "ref": "1v.17",
+   "text": "the magistrate shall take possession of, and shall put the"
+  },
+  {
+   "ref": "1v.18",
+   "text": "man under outlawry. But if he has any other goods,"
+  },
+  {
+   "ref": "1v.19",
+   "text": "they shall be left to his heirs, and no one shall do them any"
+  },
+  {
+   "ref": "1v.20",
+   "text": "harm on that account, neither the magistrate nor anyone"
+  },
+  {
+   "ref": "1v.21",
+   "text": "else. But the man who has appointed the surety,"
+  },
+  {
+   "ref": "1v.22",
+   "text": "if he absconds so that he does not"
+  },
+  {
+   "ref": "1v.23",
+   "text": "redeem his surety, then the surety shall pay the magistrate as much"
+  },
+  {
+   "ref": "1v.24",
+   "text": "as he has pledged, if he will not forgo it. But if"
+  },
+  {
+   "ref": "1v.25",
+   "text": "it is so that the man who kills the other will not come"
+  },
+  {
+   "ref": "1v.26",
+   "text": "forward, then he shall be put under outlawry without objection."
+  },
+  {
+   "ref": "1v.27",
+   "text": "Whatever of his goods he then leaves behind him, in that shall"
+  },
+  {
+   "ref": "2r.1",
+   "text": "no one hinder them, neither the magistrate nor"
+  },
+  {
+   "ref": "2r.2",
+   "text": "anyone else. But if it is so that the man who has been put under outlawry"
+  },
+  {
+   "ref": "2r.3",
+   "text": "cannot or will not make amends,"
+  },
+  {
+   "ref": "2r.4",
+   "text": "then his wife and his heirs may sell his property,"
+  },
+  {
+   "ref": "2r.5",
+   "text": "and the magistrate shall escort them one mile"
+  },
+  {
+   "ref": "2r.6",
+   "text": "from the town, by whichever gate they wish to go out, if they"
+  },
+  {
+   "ref": "2r.7",
+   "text": "ask for it. If he has no wife, then his other heirs may"
+  },
+  {
+   "ref": "2r.8",
+   "text": "do it. Here one finds [the case] where one man wounds another."
+  },
+  {
+   "ref": "2r.9",
+   "text": "If one man wounds"
+  },
+  {
+   "ref": "2r.10",
+   "text": "another with such a wound that outlawry by right"
+  },
+  {
+   "ref": "2r.11",
+   "text": "ought to follow, [and] he is seized, and in his hand that with"
+  },
+  {
+   "ref": "2r.12",
+   "text": "which he dealt the wound, then"
+  },
+  {
+   "ref": "2r.13",
+   "text": "his hand shall by right be struck off. But if"
+  },
+  {
+   "ref": "2r.14",
+   "text": "people intervene before it is brought to complaint and"
+  },
+  {
+   "ref": "2r.15",
+   "text": "settle it, then the judge has no right in it. But if"
+  },
+  {
+   "ref": "2r.16",
+   "text": "it is so that the man is so weak that he is"
+  },
+  {
+   "ref": "2r.17",
+   "text": "restrained against his will and is not allowed to bring complaint,"
+  },
+  {
+   "ref": "2r.18",
+   "text": "[and] the magistrate learns of it, he may"
+  },
+  {
+   "ref": "2r.19",
+   "text": "well pursue the proceedings. But the people whom one"
+  },
+  {
+   "ref": "2r.20",
+   "text": "charges with it, if they wish to deny it, may well"
+  },
+  {
+   "ref": "2r.21",
+   "text": "clear themselves by their oath on the relics,"
+  },
+  {
+   "ref": "2r.22",
+   "text": "and no one can bear witness against them. But the people"
+  },
+  {
+   "ref": "2r.23",
+   "text": "who are charged with the wound, if they were"
+  },
+  {
+   "ref": "2r.24",
+   "text": "so weak that they did not dare come forward"
+  },
+  {
+   "ref": "2r.25",
+   "text": "for fear of other people, [and] if they asked for it, the magistrate"
+  },
+  {
+   "ref": "2r.26",
+   "text": "shall bring them forward to [plead] their right. Whoever then"
+  },
+  {
+   "ref": "2v.1",
+   "text": "knowingly broke the peace of the people whom the magistrate"
+  },
+  {
+   "ref": "2v.2",
+   "text": "had brought forward, it would cost him his neck. But if a man wounded"
+  },
+  {
+   "ref": "2v.3",
+   "text": "another in the sight of the judge and of the burghers,"
+  },
+  {
+   "ref": "2v.4",
+   "text": "and if he put away out of his hand that with which he had"
+  },
+  {
+   "ref": "2v.5",
+   "text": "dealt the wound, he may well clear himself by his"
+  },
+  {
+   "ref": "2v.6",
+   "text": "oath on the relics, and no one can"
+  },
+  {
+   "ref": "2v.7",
+   "text": "bear witness against him; but by the *willekür* [town statute] the *einwürte* [fixed penalty] is proved by witnesses"
+  },
+  {
+   "ref": "2v.8",
+   "text": "against him. But if the wound remains overnight"
+  },
+  {
+   "ref": "2v.9",
+   "text": "without complaint, and the wounded man could well"
+  },
+  {
+   "ref": "2v.10",
+   "text": "have reached the judge, then the one who dealt the wound"
+  },
+  {
+   "ref": "2v.11",
+   "text": "shall be summoned for three fortnights, if the wounded man"
+  },
+  {
+   "ref": "2v.12",
+   "text": "recovers. But if he dies, then judgement shall be given on the dead hand,"
+  },
+  {
+   "ref": "2v.13",
+   "text": "unless it is so that the man wishes to come"
+  },
+  {
+   "ref": "2v.14",
+   "text": "forward and clear himself and swear against it; that"
+  },
+  {
+   "ref": "2v.15",
+   "text": "he may well do. But if he has any kinsman who"
+  },
+  {
+   "ref": "2v.16",
+   "text": "will pull his hand away from the relics, then"
+  },
+  {
+   "ref": "2v.17",
+   "text": "no denial avails there; he must face him in combat."
+  },
+  {
+   "ref": "2v.18",
+   "text": "But the dead hand must be present there, for"
+  },
+  {
+   "ref": "2v.19",
+   "text": "no man at Mühlhausen may challenge another"
+  },
+  {
+   "ref": "2v.20",
+   "text": "to combat except over the dead hand. This they have"
+  },
+  {
+   "ref": "2v.21",
+   "text": "from their free right. Also, if it happens that one man"
+  },
+  {
+   "ref": "2v.22",
+   "text": "wounds another, and they both come with complaint before the"
+  },
+  {
+   "ref": "2v.23",
+   "text": "judge, [and] the wounded man allows that the man"
+  },
+  {
+   "ref": "2v.24",
+   "text": "whom he charges should swear against it, [if] the wounded"
+  },
+  {
+   "ref": "2v.25",
+   "text": "man dies afterwards, none of his kinsmen can have any further claim"
+  },
+  {
+   "ref": "2v.26",
+   "text": "against him afterwards, because of the proceedings. Whatever"
+  },
+  {
+   "ref": "2v.27",
+   "text": "man does such a deed that outlawry by right"
+  },
+  {
+   "ref": "3r.1",
+   "text": "ought to follow, [and] will not come forward, and gets"
+  },
+  {
+   "ref": "3r.2",
+   "text": "away into his own house or yard or into that of any"
+  },
+  {
+   "ref": "3r.3",
+   "text": "of his neighbours, for we call all those neighbours who"
+  },
+  {
+   "ref": "3r.4",
+   "text": "are in this town here at Mühlhausen, there no one shall"
+  },
+  {
+   "ref": "3r.5",
+   "text": "besiege him, by day or by night, neither"
+  },
+  {
+   "ref": "3r.6",
+   "text": "judge nor anyone. If he then gets away, his"
+  },
+  {
+   "ref": "3r.7",
+   "text": "heirs shall be left to remain with his property, so that"
+  },
+  {
+   "ref": "3r.8",
+   "text": "no one shall hinder them in what he has left behind him."
+  },
+  {
+   "ref": "3r.9",
+   "text": "If he then gets away and is afterwards"
+  },
+  {
+   "ref": "3r.10",
+   "text": "seized when outlawry has been passed on him, then"
+  },
+  {
+   "ref": "3r.11",
+   "text": "his hand shall be struck off for the wound, and"
+  },
+  {
+   "ref": "3r.12",
+   "text": "[his] neck for the dead hand. Here every man shall have peace in his house."
+  },
+  {
+   "ref": "3r.13",
+   "text": "Hereafter it is written that"
+  },
+  {
+   "ref": "3r.14",
+   "text": "every man here at Mühlhausen, in the Empire's"
+  },
+  {
+   "ref": "3r.15",
+   "text": "town, shall have peace in his house, or in one that he"
+  },
+  {
+   "ref": "3r.16",
+   "text": "pays rent for or that he holds in return for service. Whatever man"
+  },
+  {
+   "ref": "3r.17",
+   "text": "attacks him at home, be it night or day, with"
+  },
+  {
+   "ref": "3r.18",
+   "text": "unlawful violence, with such things by which a"
+  },
+  {
+   "ref": "3r.19",
+   "text": "person intends to take from another"
+  },
+  {
+   "ref": "3r.20",
+   "text": "life and honour, but [if] the man gets up and"
+  },
+  {
+   "ref": "3r.21",
+   "text": "cries out against the man so that his neighbours hear it,"
+  },
+  {
+   "ref": "3r.22",
+   "text": "for we call all those neighbours who are in this town,"
+  },
+  {
+   "ref": "3r.23",
+   "text": "then he shall send for the judge or for his"
+  },
+  {
+   "ref": "3r.24",
+   "text": "officer, and shall keep the man bound and"
+  },
+  {
+   "ref": "3r.25",
+   "text": "captive, and shall bring him, bound and captive thus,"
+  },
+  {
+   "ref": "3r.26",
+   "text": "forward, and with hue and cry, before the judge."
+  },
+  {
+   "ref": "3r.27",
+   "text": "If the man then wishes to deny the housebreaking,"
+  },
+  {
+   "ref": "3r.28",
+   "text": "and [the householder] can prove it with the people who came to his"
+  },
+  {
+   "ref": "3v.1",
+   "text": "hue and cry, who have kept their good faith and their honour,"
+  },
+  {
+   "ref": "3v.2",
+   "text": "himself the third, then it goes to his neck. But if"
+  },
+  {
+   "ref": "3v.3",
+   "text": "he cannot prove the matter against him in the way"
+  },
+  {
+   "ref": "3v.4",
+   "text": "written here, then the man whom [he] charges with the housebreaking"
+  },
+  {
+   "ref": "3v.5",
+   "text": "may well clear himself of it by his oath"
+  },
+  {
+   "ref": "3v.6",
+   "text": "on the relics, since it goes to his life"
+  },
+  {
+   "ref": "3v.7",
+   "text": "and his honour and his land-right. Nor can one prove any"
+  },
+  {
+   "ref": "3v.8",
+   "text": "other kind of matter against anyone by witnesses that goes to his"
+  },
+  {
+   "ref": "3v.9",
+   "text": "life or his honour or his land-right, except housebreaking"
+  },
+  {
+   "ref": "3v.10",
+   "text": "and rape alone. But if the"
+  },
+  {
+   "ref": "3v.11",
+   "text": "man who has done the housebreaking is helped by God"
+  },
+  {
+   "ref": "3v.12",
+   "text": "so that he gets away from there, whether with wounds or without wounds,"
+  },
+  {
+   "ref": "3v.13",
+   "text": "then afterwards no one can prove it against him by witnesses; he may"
+  },
+  {
+   "ref": "3v.14",
+   "text": "well clear himself of it by his oath on the relics,"
+  },
+  {
+   "ref": "3v.15",
+   "text": "if he has kept his good faith and his honour and his land-right."
+  },
+  {
+   "ref": "3v.16",
+   "text": "But if the householder seizes the man"
+  },
+  {
+   "ref": "3v.17",
+   "text": "and strikes dead or kills [him] who has broken into his house,"
+  },
+  {
+   "ref": "3v.18",
+   "text": "then he shall bring him thus dead before the court and"
+  },
+  {
+   "ref": "3v.19",
+   "text": "shall strike off his head, if he can prove it with the neighbours,"
+  },
+  {
+   "ref": "3v.20",
+   "text": "as is right, that he broke into his"
+  },
+  {
+   "ref": "3v.21",
+   "text": "house. But if the people and the neighbours who"
+  },
+  {
+   "ref": "3v.22",
+   "text": "had heard the housebreaking were such that they"
+  },
+  {
+   "ref": "3v.23",
+   "text": "would not acknowledge it, for whatever kind of favour to friends"
+  },
+  {
+   "ref": "3v.24",
+   "text": "it might be, then the judge shall summon them and shall compel them"
+  },
+  {
+   "ref": "3v.25",
+   "text": "by oath to acknowledge the truth as they have seen"
+  },
+  {
+   "ref": "3v.26",
+   "text": "and heard. Here one finds [the law on] rape."
+  },
+  {
+   "ref": "3v.27",
+   "text": "If a man lies with a woman without her consent"
+  },
+  {
+   "ref": "3v.28",
+   "text": "and against her will, and if it grieves her, then she shall"
+  },
+  {
+   "ref": "4r.1",
+   "text": "defend herself with a cry, and shall make it known immediately afterwards"
+  },
+  {
+   "ref": "4r.2",
+   "text": "with torn clothing and with wringing hands and"
+  },
+  {
+   "ref": "4r.3",
+   "text": "with weeping eyes and with dishevelled hair."
+  },
+  {
+   "ref": "4r.4",
+   "text": "With these four things all the hue and cry shall follow"
+  },
+  {
+   "ref": "4r.5",
+   "text": "to the judge, wherever she finds him. But if the man is"
+  },
+  {
+   "ref": "4r.6",
+   "text": "caught in the very act, and the lady can then"
+  },
+  {
+   "ref": "4r.7",
+   "text": "prove it, herself the third, with her fellow criers, whether women"
+  },
+  {
+   "ref": "4r.8",
+   "text": "or men, who have kept their good faith and honour, then it goes"
+  },
+  {
+   "ref": "4r.9",
+   "text": "to his neck. No woman can prove more by witnesses"
+  },
+  {
+   "ref": "4r.10",
+   "text": "than rape and marriage. But if her witnesses fail her,"
+  },
+  {
+   "ref": "4r.11",
+   "text": "then he may well clear himself of it by his oath,"
+  },
+  {
+   "ref": "4r.12",
+   "text": "since it goes to his life and his honour and"
+  },
+  {
+   "ref": "4r.13",
+   "text": "his land-right. But if it is proved against him as is written here,"
+  },
+  {
+   "ref": "4r.14",
+   "text": "then one shall sentence him to the sword upon his neck."
+  },
+  {
+   "ref": "4r.15",
+   "text": "But if the people who had heard her cry would not"
+  },
+  {
+   "ref": "4r.16",
+   "text": "acknowledge it, for whatever kind of favour to friends"
+  },
+  {
+   "ref": "4r.17",
+   "text": "it might be that they refrained from it, nor would"
+  },
+  {
+   "ref": "4r.18",
+   "text": "help prove the lady's violation, then the judge shall"
+  },
+  {
+   "ref": "4r.19",
+   "text": "summon them and shall compel them to acknowledge on their"
+  },
+  {
+   "ref": "4r.20",
+   "text": "oath what they have seen and heard. If it happens"
+  },
+  {
+   "ref": "4r.21",
+   "text": "on a homestead and there are people on it, and"
+  },
+  {
+   "ref": "4r.22",
+   "text": "they idly ignore the lady's violation, so that they will not help her make it known"
+  },
+  {
+   "ref": "4r.23",
+   "text": "nor complain of it as is right, if they are convicted of it"
+  },
+  {
+   "ref": "4r.24",
+   "text": "by three of their neighbours, whether men or"
+  },
+  {
+   "ref": "4r.25",
+   "text": "women, who have kept their good faith and their honour,"
+  },
+  {
+   "ref": "4r.26",
+   "text": "one shall pour boiling lead into their ears."
+  },
+  {
+   "ref": "4r.27",
+   "text": "And moreover the homestead on which it happened, the buildings"
+  },
+  {
+   "ref": "4r.28",
+   "text": "on it shall be cut down, and shall never again"
+  },
+  {
+   "ref": "4v.1",
+   "text": "be built on, if the homestead is his. And whatever is found on the homestead"
+  },
+  {
+   "ref": "4v.2",
+   "text": "that belongs to him shall be forfeited with the homestead,"
+  },
+  {
+   "ref": "4v.3",
+   "text": "so that it may never again be of use to anyone, neither"
+  },
+  {
+   "ref": "4v.4",
+   "text": "judge nor anyone else. But if there are people on it who"
+  },
+  {
+   "ref": "4v.5",
+   "text": "belong to him, they shall not be forfeited. But if it happens"
+  },
+  {
+   "ref": "4v.6",
+   "text": "outside the town, on a field or in a"
+  },
+  {
+   "ref": "4v.7",
+   "text": "garden, it shall by right never again bear fruit,"
+  },
+  {
+   "ref": "4v.8",
+   "text": "if it is his. If the lady then cries out, all who see and hear it"
+  },
+  {
+   "ref": "4v.9",
+   "text": "shall by right follow her:"
+  },
+  {
+   "ref": "4v.10",
+   "text": "the ploughman with the goad, the farmhand with the whip,"
+  },
+  {
+   "ref": "4v.11",
+   "text": "and they shall leave plough and horse standing. The herdsman"
+  },
+  {
+   "ref": "4v.12",
+   "text": "shall also follow with his club and with his crooked"
+  },
+  {
+   "ref": "4v.13",
+   "text": "staff, and shall leave the cattle standing. If they did not do so,"
+  },
+  {
+   "ref": "4v.14",
+   "text": "and were convicted of it by the lady, herself the third,"
+  },
+  {
+   "ref": "4v.15",
+   "text": "whether men or women, who"
+  },
+  {
+   "ref": "4v.16",
+   "text": "had kept their good faith and their honour, one should do to them the"
+  },
+  {
+   "ref": "4v.17",
+   "text": "same law that is written for those who idly ignored it in"
+  },
+  {
+   "ref": "4v.18",
+   "text": "the house. But if the lady does not cry out"
+  },
+  {
+   "ref": "4v.19",
+   "text": "at once, on the spot, whether by night or by day,"
+  },
+  {
+   "ref": "4v.20",
+   "text": "[about] what has happened to her, [and go] to the judge if she can"
+  },
+  {
+   "ref": "4v.21",
+   "text": "find him, then she cannot bring it to any"
+  },
+  {
+   "ref": "4v.22",
+   "text": "[charge of] rape, neither she nor anyone"
+  },
+  {
+   "ref": "4v.23",
+   "text": "else, unless it were the case that she was kept"
+  },
+  {
+   "ref": "4v.24",
+   "text": "against her will and without her consent. But if"
+  },
+  {
+   "ref": "4v.25",
+   "text": "she is set free and it grieves her, then she may"
+  },
+  {
+   "ref": "4v.26",
+   "text": "well make it known with hue and cry and complain of it, as"
+  },
+  {
+   "ref": "4v.27",
+   "text": "at first when it happened to her. And of that same detention"
+  },
+  {
+   "ref": "4v.28",
+   "text": "she shall have proof with three honourable people"
+  },
+  {
+   "ref": "5r.1",
+   "text": "who have kept their good faith and their honour, whether men or"
+  },
+  {
+   "ref": "5r.2",
+   "text": "women. But if a man lies with a woman, which has happened"
+  },
+  {
+   "ref": "5r.3",
+   "text": "and may yet happen with her will, and which is nevertheless not"
+  },
+  {
+   "ref": "5r.4",
+   "text": "lawful wedlock, and she then wishes to give it up for sin or"
+  },
+  {
+   "ref": "5r.5",
+   "text": "for shame or for whatever reason it may be, then she shall"
+  },
+  {
+   "ref": "5r.6",
+   "text": "take good people with her so that she is herself the third, and shall then"
+  },
+  {
+   "ref": "5r.7",
+   "text": "ask him to give up such things henceforth, because sin and"
+  },
+  {
+   "ref": "5r.8",
+   "text": "shame and grief are in it. If he then would not give it up, [but]"
+  },
+  {
+   "ref": "5r.9",
+   "text": "did it in spite of that, then he would have committed a true rape"
+  },
+  {
+   "ref": "5r.10",
+   "text": "upon her, if she complains of it with hue and cry and as"
+  },
+  {
+   "ref": "5r.11",
+   "text": "is written above, as is right. Here one finds [the law] of the thief."
+  },
+  {
+   "ref": "5r.12",
+   "text": "If a theft happens while"
+  },
+  {
+   "ref": "5r.13",
+   "text": "people are asleep, or however it happens that people"
+  },
+  {
+   "ref": "5r.14",
+   "text": "do not see it, [and] the thief is caught with the stolen goods,"
+  },
+  {
+   "ref": "5r.15",
+   "text": "then whoever catches him shall make the theft known with"
+  },
+  {
+   "ref": "5r.16",
+   "text": "hue and cry, and shall then bind his hands behind"
+  },
+  {
+   "ref": "5r.17",
+   "text": "his back, and the stolen goods on it, and shall then bring him thus"
+  },
+  {
+   "ref": "5r.18",
+   "text": "bound and captive and with hue and cry before"
+  },
+  {
+   "ref": "5r.19",
+   "text": "the judge, and shall demand judgement on him."
+  },
+  {
+   "ref": "5r.20",
+   "text": "But by right one shall give the thief no"
+  },
+  {
+   "ref": "5r.21",
+   "text": "spokesman, when he is brought forward thus bound and captive."
+  },
+  {
+   "ref": "5r.22",
+   "text": "But if the thief says that"
+  },
+  {
+   "ref": "5r.23",
+   "text": "he is being wronged, and demands the hot iron,"
+  },
+  {
+   "ref": "5r.24",
+   "text": "then by right one shall unbind his hands"
+  },
+  {
+   "ref": "5r.25",
+   "text": "and shall heat an iron for him, and shall lay the iron"
+  },
+  {
+   "ref": "5r.26",
+   "text": "before him on two stones, and he shall carry it three"
+  },
+  {
+   "ref": "5r.27",
+   "text": "paces, and shall then throw it into a wooden vessel. Then"
+  },
+  {
+   "ref": "5r.28",
+   "text": "he shall by right show his hand to the judge and"
+  },
+  {
+   "ref": "5v.1",
+   "text": "shall raise it up. If he has scalded himself, one shall hang him. But if"
+  },
+  {
+   "ref": "5v.2",
+   "text": "his hand is clean, one shall seal it with"
+  },
+  {
+   "ref": "5v.3",
+   "text": "wax and with cloths, and shall then keep him three"
+  },
+  {
+   "ref": "5v.4",
+   "text": "days and three nights, and the same people who"
+  },
+  {
+   "ref": "5v.5",
+   "text": "have accused him shall do this. On the third day they shall"
+  },
+  {
+   "ref": "5v.6",
+   "text": "bring him before the judge and shall examine his hand."
+  },
+  {
+   "ref": "5v.7",
+   "text": "If God has then shown him innocent, so that he has not burnt"
+  },
+  {
+   "ref": "5v.8",
+   "text": "himself, one shall make amends to him according to the counsel of the"
+  },
+  {
+   "ref": "5v.9",
+   "text": "judge and also of the burghers and of other"
+  },
+  {
+   "ref": "5v.10",
+   "text": "good people. And the people who have accused the"
+  },
+  {
+   "ref": "5v.11",
+   "text": "man shall do this, and the man who has carried the iron"
+  },
+  {
+   "ref": "5v.12",
+   "text": "shall accept it. Then one shall give the man back his"
+  },
+  {
+   "ref": "5v.13",
+   "text": "land-right, and the judge shall proclaim the peace for him"
+  },
+  {
+   "ref": "5v.14",
+   "text": "for his person and his goods, [the peace] of the empire and"
+  },
+  {
+   "ref": "5v.15",
+   "text": "of the burghers. And then they shall give four ban-pennies"
+  },
+  {
+   "ref": "5v.16",
+   "text": "to the judge, and the people who have made amends to the man"
+  },
+  {
+   "ref": "5v.17",
+   "text": "shall do this. Of a burgher."
+  },
+  {
+   "ref": "5v.18",
+   "text": "But if it happens that one of our burghers is brought"
+  },
+  {
+   "ref": "5v.19",
+   "text": "before the judge with stolen goods, whether woman"
+  },
+  {
+   "ref": "5v.20",
+   "text": "or man, [and] he has kept his good faith and his"
+  },
+  {
+   "ref": "5v.21",
+   "text": "honour, and he says that he has a good warrantor for the stolen goods,"
+  },
+  {
+   "ref": "5v.22",
+   "text": "one shall let him"
+  },
+  {
+   "ref": "5v.23",
+   "text": "seek his warrantor for three fortnights. But if the one who accuses him"
+  },
+  {
+   "ref": "5v.24",
+   "text": "says that he has not kept his good faith and his honour"
+  },
+  {
+   "ref": "5v.25",
+   "text": "and that he is a marked man, then by right"
+  },
+  {
+   "ref": "5v.26",
+   "text": "one shall not let him seek any warrantor, nor"
+  },
+  {
+   "ref": "5v.27",
+   "text": "can he clear himself by oath. But of the marking"
+  },
+  {
+   "ref": "5v.28",
+   "text": "he shall first have witnesses against him,"
+  },
+  {
+   "ref": "6r.1",
+   "text": "that he is marked, so that he is himself the third with credible"
+  },
+  {
+   "ref": "6r.2",
+   "text": "burghers of ours. If he is then unbound, one shall"
+  },
+  {
+   "ref": "6r.3",
+   "text": "bind his hands behind his back, and the stolen goods"
+  },
+  {
+   "ref": "6r.4",
+   "text": "on it, and shall raise the cry against him. Then one shall judge him"
+  },
+  {
+   "ref": "6r.5",
+   "text": "as a thief who is convicted with the stolen goods. Who is marked."
+  },
+  {
+   "ref": "6r.6",
+   "text": "Now you shall hear by what a person is marked. That"
+  },
+  {
+   "ref": "6r.7",
+   "text": "is this: if a person is bound and taken with"
+  },
+  {
+   "ref": "6r.8",
+   "text": "stolen goods or with plunder [and] brought before the judge, and is"
+  },
+  {
+   "ref": "6r.9",
+   "text": "there let go free through a payment or through entreaty, so that he"
+  },
+  {
+   "ref": "6r.10",
+   "text": "does not clear himself of it by oath, whoever this happens to, he"
+  },
+  {
+   "ref": "6r.11",
+   "text": "is marked. Also, if a man knowingly gives back stolen goods"
+  },
+  {
+   "ref": "6r.12",
+   "text": "or pays for them before the judge, which he himself"
+  },
+  {
+   "ref": "6r.13",
+   "text": "has stolen, he too is marked. Whoever also commits murderous arson against another"
+  },
+  {
+   "ref": "6r.14",
+   "text": "and is caught with it, so that he"
+  },
+  {
+   "ref": "6r.15",
+   "text": "cannot deny it, [if] he comes before the court and"
+  },
+  {
+   "ref": "6r.16",
+   "text": "is begged off there or bought back with money"
+  },
+  {
+   "ref": "6r.17",
+   "text": "or with whatever it may be, he too is marked. Whoever with"
+  },
+  {
+   "ref": "6r.18",
+   "text": "false pennies or with false silver or"
+  },
+  {
+   "ref": "6r.19",
+   "text": "with false gold is caught, and is"
+  },
+  {
+   "ref": "6r.20",
+   "text": "accused before the judge and the burghers, the false [coin]"
+  },
+  {
+   "ref": "6r.21",
+   "text": "shall be bound into his hand, and he shall be thus"
+  },
+  {
+   "ref": "6r.22",
+   "text": "brought before the judge. If he then claims"
+  },
+  {
+   "ref": "6r.23",
+   "text": "a warrantor, he shall be allowed to seek him for three fortnights. But if he does not bring"
+  },
+  {
+   "ref": "6r.24",
+   "text": "the warrantor, then judgement shall be passed on"
+  },
+  {
+   "ref": "6r.25",
+   "text": "his hand. But if he redeemed his hand from the judge"
+  },
+  {
+   "ref": "6r.26",
+   "text": "and the plaintiffs, then he too is marked. But if"
+  },
+  {
+   "ref": "6r.27",
+   "text": "his hand is struck off for the matter, he too is"
+  },
+  {
+   "ref": "6r.28",
+   "text": "marked. Of a stranger. Whatever stranger here"
+  },
+  {
+   "ref": "6v.1",
+   "text": "comes into this town and makes a charge against another stranger"
+  },
+  {
+   "ref": "6v.2",
+   "text": "before the judge and the burghers that may go"
+  },
+  {
+   "ref": "6v.3",
+   "text": "to his life and his honour and his land-right, and"
+  },
+  {
+   "ref": "6v.4",
+   "text": "does not catch anything of his own on him, he may well"
+  },
+  {
+   "ref": "6v.5",
+   "text": "answer for it with his own hand alone on the relics. But if it is"
+  },
+  {
+   "ref": "6v.6",
+   "text": "[so] that he is marked as is written above, [and] that"
+  },
+  {
+   "ref": "6v.7",
+   "text": "is proven against him, then he cannot swear his way out of it."
+  },
+  {
+   "ref": "6v.8",
+   "text": "How that proof shall be when they are both strangers, you shall"
+  },
+  {
+   "ref": "6v.9",
+   "text": "hear: it shall be he himself and his *heimbürge* (village headman) or"
+  },
+  {
+   "ref": "6v.10",
+   "text": "his *schultheize*, and his sexton and his herdsman and"
+  },
+  {
+   "ref": "6v.11",
+   "text": "besides nine men of good repute, so that he is himself the thirteenth."
+  },
+  {
+   "ref": "6v.12",
+   "text": "And they shall then swear it on their relics; these they"
+  },
+  {
+   "ref": "6v.13",
+   "text": "shall bring here with them. When that is done, they shall"
+  },
+  {
+   "ref": "6v.14",
+   "text": "take him away with them and shall give the judge assurance"
+  },
+  {
+   "ref": "6v.15",
+   "text": "that they will do justice on him, such justice"
+  },
+  {
+   "ref": "6v.16",
+   "text": "as he has deserved by it. Of goods that are stolen"
+  },
+  {
+   "ref": "6v.17",
+   "text": "But if a stranger finds his goods"
+  },
+  {
+   "ref": "6v.18",
+   "text": "on another stranger, which were stolen from him, he"
+  },
+  {
+   "ref": "6v.19",
+   "text": "shall go to the judge or to his empowered messenger."
+  },
+  {
+   "ref": "6v.20",
+   "text": "They shall then go to that man and shall"
+  },
+  {
+   "ref": "6v.21",
+   "text": "ask him where he got it. If the stranger then says"
+  },
+  {
+   "ref": "6v.22",
+   "text": "that he bought the goods rightly and lawfully"
+  },
+  {
+   "ref": "6v.23",
+   "text": "in fair daylight and in shining sun,"
+  },
+  {
+   "ref": "6v.24",
+   "text": "then the judge shall ask him whether he has any warrantor,"
+  },
+  {
+   "ref": "6v.25",
+   "text": "and shall take burghers to it who see and"
+  },
+  {
+   "ref": "6v.26",
+   "text": "hear it. If he then says no, he shall clear himself of the"
+  },
+  {
+   "ref": "6v.27",
+   "text": "theft by oath and shall give the goods back to the man."
+  },
+  {
+   "ref": "6v.28",
+   "text": "But if he says yes, he has a good warrantor, then they shall"
+  },
+  {
+   "ref": "6v.29",
+   "text": "both give the judge security, the one for his"
+  },
+  {
+   "ref": "7r.1",
+   "text": "claim and the other for his answer. Then he shall seek his"
+  },
+  {
+   "ref": "7r.2",
+   "text": "warrantor for three fortnights, unless he"
+  },
+  {
+   "ref": "7r.3",
+   "text": "wishes to shorten it himself. But if the warrantor fails him,"
+  },
+  {
+   "ref": "7r.4",
+   "text": "judgement shall be passed on him in the same way as on a thief"
+  },
+  {
+   "ref": "7r.5",
+   "text": "who is convicted with the stolen goods. But if it is so"
+  },
+  {
+   "ref": "7r.6",
+   "text": "that he is marked as is written here, and"
+  },
+  {
+   "ref": "7r.7",
+   "text": "it is also proven against him as is written here, then his"
+  },
+  {
+   "ref": "7r.8",
+   "text": "warrantor cannot help [him]. Where one finds his goods. Whatever"
+  },
+  {
+   "ref": "7r.9",
+   "text": "of his goods a man finds on another or in his"
+  },
+  {
+   "ref": "7r.10",
+   "text": "possession, he shall summon the *schultheize* to it or his"
+  },
+  {
+   "ref": "7r.11",
+   "text": "empowered messenger, if he wants to claim it. Then he shall give"
+  },
+  {
+   "ref": "7r.12",
+   "text": "his lawful *anevanc* (attachment fee), that is a shilling of Mühlhausen pennies."
+  },
+  {
+   "ref": "7r.13",
+   "text": "Then the *schultheize* shall order the man that he"
+  },
+  {
+   "ref": "7r.14",
+   "text": "bring the goods before him and the burghers to lawful court sessions,"
+  },
+  {
+   "ref": "7r.15",
+   "text": "and the plaintiff that he carry through his claim and"
+  },
+  {
+   "ref": "7r.16",
+   "text": "pursue it to the end. If they have no property in the town, they shall give security"
+  },
+  {
+   "ref": "7r.17",
+   "text": "to the judge, the one for his claim and the"
+  },
+  {
+   "ref": "7r.18",
+   "text": "other for his answer. If he then for the property"
+  },
+  {
+   "ref": "7r.19",
+   "text": "wishes to claim a warrantor, he shall be allowed to seek his warrantor"
+  },
+  {
+   "ref": "7r.20",
+   "text": "for three fortnights, unless he wishes to shorten it himself to"
+  },
+  {
+   "ref": "7r.21",
+   "text": "a named day. When he then brings the man forward"
+  },
+  {
+   "ref": "7r.22",
+   "text": "and takes a spokesman, he shall swear on"
+  },
+  {
+   "ref": "7r.23",
+   "text": "the relics that he has brought his rightful warrantor."
+  },
+  {
+   "ref": "7r.24",
+   "text": "When he does that, he has vouched the man [as warrantor]."
+  },
+  {
+   "ref": "7r.25",
+   "text": "If the man then wants to claim the goods a second time, then"
+  },
+  {
+   "ref": "7r.26",
+   "text": "he shall give his attachment fee again as at first, and"
+  },
+  {
+   "ref": "7r.27",
+   "text": "shall then make his charge against the other as against the first."
+  },
+  {
+   "ref": "7r.28",
+   "text": "And the claim shall last until"
+  },
+  {
+   "ref": "7r.29",
+   "text": "one comes to the end of the warranty. And each man shall"
+  },
+  {
+   "ref": "7v.1",
+   "text": "swear that he has brought his rightful warrantor, if"
+  },
+  {
+   "ref": "7v.2",
+   "text": "the judge will not excuse them from it, nor the plaintiff. When the"
+  },
+  {
+   "ref": "7v.3",
+   "text": "warrantor then comes forward, he shall give the man security"
+  },
+  {
+   "ref": "7v.4",
+   "text": "for the goods for which he has warranted him, before the court as"
+  },
+  {
+   "ref": "7v.5",
+   "text": "is right. Good people shall then value the goods at what they are worth,"
+  },
+  {
+   "ref": "7v.6",
+   "text": "and the man shall then keep them in his hands until"
+  },
+  {
+   "ref": "7v.7",
+   "text": "he either loses them by law"
+  },
+  {
+   "ref": "7v.8",
+   "text": "or keeps them. Where the warranty comes to an end, [and] there falls"
+  },
+  {
+   "ref": "7v.9",
+   "text": "a default on the man who has the goods in his power and possession,"
+  },
+  {
+   "ref": "7v.10",
+   "text": "if he is an honest man, so that he his good faith"
+  },
+  {
+   "ref": "7v.11",
+   "text": "and his honour has kept, [and] wishes to keep his land-right,"
+  },
+  {
+   "ref": "7v.12",
+   "text": "he shall swear on the relics with his own"
+  },
+  {
+   "ref": "7v.13",
+   "text": "hand alone that he bought the goods in fair"
+  },
+  {
+   "ref": "7v.14",
+   "text": "daylight and in shining sun, and shall then give the"
+  },
+  {
+   "ref": "7v.15",
+   "text": "man his goods back, who has made the claim for them."
+  },
+  {
+   "ref": "7v.16",
+   "text": "Whatever man brings his rightful warrantor, [if] he loses"
+  },
+  {
+   "ref": "7v.17",
+   "text": "the goods, that shall be made good to him by the man who"
+  },
+  {
+   "ref": "7v.18",
+   "text": "should rightly warrant him, either with the same"
+  },
+  {
+   "ref": "7v.19",
+   "text": "goods, if he can have them, or as dear as good"
+  },
+  {
+   "ref": "7v.20",
+   "text": "people say that they are worth. With this is bound up"
+  },
+  {
+   "ref": "7v.21",
+   "text": "every kind of thing that is attached"
+  },
+  {
+   "ref": "7v.22",
+   "text": "by the court. If one sees on the street"
+  },
+  {
+   "ref": "7v.23",
+   "text": "his goods with someone. If a man sees on the"
+  },
+  {
+   "ref": "7v.24",
+   "text": "street with another man, in his possession,"
+  },
+  {
+   "ref": "7v.25",
+   "text": "goods that were stolen from him or taken by robbery"
+  },
+  {
+   "ref": "7v.26",
+   "text": "or however they went from him wrongfully,"
+  },
+  {
+   "ref": "7v.27",
+   "text": "then he shall address the man and shall tell"
+  },
+  {
+   "ref": "7v.28",
+   "text": "or ask him to go with him to the judge;"
+  },
+  {
+   "ref": "7v.29",
+   "text": "he wishes to proceed for the goods as is lawful."
+  },
+  {
+   "ref": "7v.30",
+   "text": "If he will not do it, if anyone is then so"
+  },
+  {
+   "ref": "8r.1",
+   "text": "near him, him he shall ask to help him hold the man"
+  },
+  {
+   "ref": "8r.2",
+   "text": "until he sends for the judge"
+  },
+  {
+   "ref": "8r.3",
+   "text": "or for his messenger. But if he has nobody"
+  },
+  {
+   "ref": "8r.4",
+   "text": "to help him, and the man then wanted to go away"
+  },
+  {
+   "ref": "8r.5",
+   "text": "and would not follow him, he shall seize him"
+  },
+  {
+   "ref": "8r.6",
+   "text": "and shall raise the cry over his neck. If he then wants to defend himself,"
+  },
+  {
+   "ref": "8r.7",
+   "text": "be it with sword or with knife, or with whatever"
+  },
+  {
+   "ref": "8r.8",
+   "text": "kind of weapon it be with which one man can take another's"
+  },
+  {
+   "ref": "8r.9",
+   "text": "life, then he shall make the people"
+  },
+  {
+   "ref": "8r.10",
+   "text": "who are present his witnesses, and shall defend himself"
+  },
+  {
+   "ref": "8r.11",
+   "text": "against the man if he can, and shall neither to the *schultheize*"
+  },
+  {
+   "ref": "8r.12",
+   "text": "nor to anyone else give any fine for it"
+  },
+  {
+   "ref": "8r.13",
+   "text": "if he does him any harm, since he would not"
+  },
+  {
+   "ref": "8r.14",
+   "text": "come with him to the judge. If he sees"
+  },
+  {
+   "ref": "8r.15",
+   "text": "it in a house. But if he sees him in"
+  },
+  {
+   "ref": "8r.16",
+   "text": "a house or in a courtyard where he cannot have the judge"
+  },
+  {
+   "ref": "8r.17",
+   "text": "nor his messenger, if the"
+  },
+  {
+   "ref": "8r.18",
+   "text": "householder is inside, he shall ask him that he"
+  },
+  {
+   "ref": "8r.19",
+   "text": "would keep the man inside for him until he"
+  },
+  {
+   "ref": "8r.20",
+   "text": "sends for the judge. But if the householder is"
+  },
+  {
+   "ref": "8r.21",
+   "text": "not inside, he shall wait for him and stay inside"
+  },
+  {
+   "ref": "8r.22",
+   "text": "until he comes in, if he is at"
+  },
+  {
+   "ref": "8r.23",
+   "text": "home. But if the householder were not at home, he shall"
+  },
+  {
+   "ref": "8r.24",
+   "text": "ask the neighbours, if he can get them, that"
+  },
+  {
+   "ref": "8r.25",
+   "text": "they hold the man for him until"
+  },
+  {
+   "ref": "8r.26",
+   "text": "he goes for the judge or for his messenger."
+  },
+  {
+   "ref": "8r.27",
+   "text": "If the man then wanted to escape him, he shall"
+  },
+  {
+   "ref": "8r.28",
+   "text": "seize him with the hue and cry and shall ask the neighbours"
+  },
+  {
+   "ref": "8v.1",
+   "text": "to be his witnesses, if he can get them. But if he"
+  },
+  {
+   "ref": "8v.2",
+   "text": "could not get the neighbours, and the man wanted to"
+  },
+  {
+   "ref": "8v.3",
+   "text": "defend himself as is written above, the same right"
+  },
+  {
+   "ref": "8v.4",
+   "text": "this has as that which is written above."
+  },
+  {
+   "ref": "8v.5",
+   "text": "If he did these two things without the judge and"
+  },
+  {
+   "ref": "8v.6",
+   "text": "without the neighbours, then he has forfeited three *scherf* and"
+  },
+  {
+   "ref": "8v.7",
+   "text": "one pound. ¶If someone from the country is to pay here."
+  },
+  {
+   "ref": "8v.8",
+   "text": "If anyone from the country is to pay one of our burghers"
+  },
+  {
+   "ref": "8v.9",
+   "text": "here, [and] he finds him here, and the day has passed,"
+  },
+  {
+   "ref": "8v.10",
+   "text": "he may well detain the debtor with the"
+  },
+  {
+   "ref": "8v.11",
+   "text": "judge or with his officer. But if he can get neither,"
+  },
+  {
+   "ref": "8v.12",
+   "text": "then he shall detain him with one of his neighbours,"
+  },
+  {
+   "ref": "8v.13",
+   "text": "if he can get no more, until such time as"
+  },
+  {
+   "ref": "8v.14",
+   "text": "he can send for the judge or for"
+  },
+  {
+   "ref": "8v.15",
+   "text": "his officer, and he shall not take him either into his house or into his yard or into anyone else's, unless"
+  },
+  {
+   "ref": "8v.16",
+   "text": "it be the case that he finds him in another man's"
+  },
+  {
+   "ref": "8v.17",
+   "text": "house or in his yard. There he shall then"
+  },
+  {
+   "ref": "8v.18",
+   "text": "challenge him with the court. But if he would"
+  },
+  {
+   "ref": "8v.19",
+   "text": "not wait for this, [but] wanted to go away by force,"
+  },
+  {
+   "ref": "8v.20",
+   "text": "then he shall seize him with the same right"
+  },
+  {
+   "ref": "8v.21",
+   "text": "as this first detaining has, as is written above."
+  },
+  {
+   "ref": "8v.22",
+   "text": "But if he will go with him amicably without the court, then"
+  },
+  {
+   "ref": "8v.23",
+   "text": "he shall take his neighbours with him, so that he be himself the third,"
+  },
+  {
+   "ref": "8v.24",
+   "text": "in case he should want to deny it to him, so that he has witnesses to it."
+  },
+  {
+   "ref": "8v.25",
+   "text": "In that case neither need give anything to the judge"
+  },
+  {
+   "ref": "8v.26",
+   "text": "nor to anyone else. But if he seized him"
+  },
+  {
+   "ref": "8v.27",
+   "text": "without the judge and without the neighbours, then"
+  },
+  {
+   "ref": "8v.28",
+   "text": "he has forfeited to the judge three *scherf* and"
+  },
+  {
+   "ref": "9r.1",
+   "text": "one pound. But if the debtor does not come here"
+  },
+  {
+   "ref": "9r.2",
+   "text": "into [the town], and he has sued him outside as is right, before"
+  },
+  {
+   "ref": "9r.3",
+   "text": "the one who is set as judge over him, and"
+  },
+  {
+   "ref": "9r.4",
+   "text": "he then acknowledges it to him; if then any [person] comes"
+  },
+  {
+   "ref": "9r.5",
+   "text": "here who by right must suffer distraint for him, these"
+  },
+  {
+   "ref": "9r.6",
+   "text": "are all those who use and enjoy water and pasture with him"
+  },
+  {
+   "ref": "9r.7",
+   "text": "and who both pay rent to one lord."
+  },
+  {
+   "ref": "9r.8",
+   "text": "Those people he may detain with the same"
+  },
+  {
+   "ref": "9r.9",
+   "text": "right as the debtor, as is written above."
+  },
+  {
+   "ref": "9r.10",
+   "text": "¶Of the tavern. Here after is written."
+  },
+  {
+   "ref": "9r.11",
+   "text": "If a man consumes another's goods in his tavern,"
+  },
+  {
+   "ref": "9r.12",
+   "text": "whatever kind of expense it be, if he does not"
+  },
+  {
+   "ref": "9r.13",
+   "text": "settle with him for it and goes away without his leave"
+  },
+  {
+   "ref": "9r.14",
+   "text": "over and above that, he may well pursue the man that"
+  },
+  {
+   "ref": "9r.15",
+   "text": "day and that night without the court, if he will. If"
+  },
+  {
+   "ref": "9r.16",
+   "text": "he then catches him within the day and within the night,"
+  },
+  {
+   "ref": "9r.17",
+   "text": "he may well bring him back into his house, if he"
+  },
+  {
+   "ref": "9r.18",
+   "text": "will, unbeaten and unpushed, unless he should want"
+  },
+  {
+   "ref": "9r.19",
+   "text": "to resist. If he can then have help from anyone so that"
+  },
+  {
+   "ref": "9r.20",
+   "text": "he brings him back in against his will and against"
+  },
+  {
+   "ref": "9r.21",
+   "text": "his wishes, he need not make amends for it either to the judge"
+  },
+  {
+   "ref": "9r.22",
+   "text": "or to anyone else; but for this he shall have witness"
+  },
+  {
+   "ref": "9r.23",
+   "text": "in his guests or in his neighbours,"
+  },
+  {
+   "ref": "9r.24",
+   "text": "himself the third, whichever he can get. But if it goes"
+  },
+  {
+   "ref": "9r.25",
+   "text": "over a night, then he must at once have the judge"
+  },
+  {
+   "ref": "9r.26",
+   "text": "with him, or his officer. But if it is so that he comes"
+  },
+  {
+   "ref": "9r.27",
+   "text": "into another man's house or yard within the"
+  },
+  {
+   "ref": "9v.1",
+   "text": "day and within the night, whether it be a tavern or not, then he shall"
+  },
+  {
+   "ref": "9v.2",
+   "text": "ask the man to hand over to him the man who"
+  },
+  {
+   "ref": "9v.3",
+   "text": "has made away with his goods, or to pay for him."
+  },
+  {
+   "ref": "9v.4",
+   "text": "If the man then denies it to him, if he will take his oath for it,"
+  },
+  {
+   "ref": "9v.5",
+   "text": "he may do so. If that man too will swear to it,"
+  },
+  {
+   "ref": "9v.6",
+   "text": "he may do so, unless it be the case that he can have"
+  },
+  {
+   "ref": "9v.7",
+   "text": "witness to it in his guests or his neighbours, so that he"
+  },
+  {
+   "ref": "9v.8",
+   "text": "be himself the third. Then he may not swear to it. When"
+  },
+  {
+   "ref": "9v.9",
+   "text": "he does that, the host shall hand the man over to him"
+  },
+  {
+   "ref": "9v.10",
+   "text": "or shall pay him his goods for that man, which he"
+  },
+  {
+   "ref": "9v.11",
+   "text": "has proved against him. When the man has then been handed over"
+  },
+  {
+   "ref": "9v.12",
+   "text": "to him, he shall then take him home with him and"
+  },
+  {
+   "ref": "9v.13",
+   "text": "shall keep him securely until he pays him his"
+  },
+  {
+   "ref": "9v.14",
+   "text": "goods. When the day and the night"
+  },
+  {
+   "ref": "9v.15",
+   "text": "have passed, if he then seizes him without the court or without"
+  },
+  {
+   "ref": "9v.16",
+   "text": "neighbours, then he has forfeited to the judge"
+  },
+  {
+   "ref": "9v.17",
+   "text": "three *scherf* and one pound. ¶Whatever man has"
+  },
+  {
+   "ref": "9v.18",
+   "text": "true property. ¶Here after is written: whatever man"
+  },
+  {
+   "ref": "9v.19",
+   "text": "has true property in this town of Nordhausen, and"
+  },
+  {
+   "ref": "9v.20",
+   "text": "[has held] it in his power and possession a year and a day unchallenged,"
+  },
+  {
+   "ref": "9v.21",
+   "text": "be it house or homestead, against the people"
+  },
+  {
+   "ref": "9v.22",
+   "text": "who are within the land, [if] they have not challenged it"
+  },
+  {
+   "ref": "9v.23",
+   "text": "within a year and a day, then they"
+  },
+  {
+   "ref": "9v.24",
+   "text": "have lost their claim, and the man shall"
+  },
+  {
+   "ref": "9v.25",
+   "text": "then defend that same property himself thenceforth. This"
+  },
+  {
+   "ref": "9v.26",
+   "text": "same right applies to property lying in the fields that belongs"
+  },
+  {
+   "ref": "9v.27",
+   "text": "to this jurisdiction. And he shall then retain it with his"
+  },
+  {
+   "ref": "10r.1",
+   "text": "own single hand upon the relics. But if it is so that the"
+  },
+  {
+   "ref": "10r.2",
+   "text": "people despite this want to sue over it, then they shall attach"
+  },
+  {
+   "ref": "10r.3",
+   "text": "the property, and shall afterwards give a proper security with as"
+  },
+  {
+   "ref": "10r.4",
+   "text": "good property as that is over which he is litigating. If then"
+  },
+  {
+   "ref": "10r.5",
+   "text": "the man retains the property which was sued over, the property that"
+  },
+  {
+   "ref": "10r.6",
+   "text": "was set against it as a proper security, that security"
+  },
+  {
+   "ref": "10r.7",
+   "text": "shall stand a year and a day and shall then be free. It may"
+  },
+  {
+   "ref": "10r.8",
+   "text": "not be sold or pledged without the consent of the man"
+  },
+  {
+   "ref": "10r.9",
+   "text": "to whom it is set as security. But if there were people"
+  },
+  {
+   "ref": "10r.10",
+   "text": "outside the land, and they came home, they shall"
+  },
+  {
+   "ref": "10r.11",
+   "text": "be answered by right in the matter. If they wish to claim it within the"
+  },
+  {
+   "ref": "10r.12",
+   "text": "year and within the day after they have come home, then"
+  },
+  {
+   "ref": "10r.13",
+   "text": "they shall do as is right with the attachment and"
+  },
+  {
+   "ref": "10r.14",
+   "text": "with the security. But if they wished to wait a year and a day"
+  },
+  {
+   "ref": "10r.15",
+   "text": "after they came home without claiming the thing, then they would have"
+  },
+  {
+   "ref": "10r.16",
+   "text": "forfeited their claim. But if they"
+  },
+  {
+   "ref": "10r.17",
+   "text": "sue within the year and within the day, [and] if they retain"
+  },
+  {
+   "ref": "10r.18",
+   "text": "the property they are suing and litigating over, then their"
+  },
+  {
+   "ref": "10r.19",
+   "text": "security which they have set against the property is free."
+  },
+  {
+   "ref": "10r.20",
+   "text": "Here one challenges another's property."
+  },
+  {
+   "ref": "10r.21",
+   "text": "Where one man is to challenge another's property,"
+  },
+  {
+   "ref": "10r.22",
+   "text": "hear this. He shall take the judge or"
+  },
+  {
+   "ref": "10r.23",
+   "text": "his empowered officer, and shall go before"
+  },
+  {
+   "ref": "10r.24",
+   "text": "his door, and shall take with him his neighbours, whether"
+  },
+  {
+   "ref": "10r.25",
+   "text": "he wants few or many, so that he be himself the third,"
+  },
+  {
+   "ref": "10r.26",
+   "text": "and shall challenge the property to him and shall at once"
+  },
+  {
+   "ref": "10r.27",
+   "text": "litigate over it. But if it were that he would not"
+  },
+  {
+   "ref": "10v.1",
+   "text": "conduct proper litigation about the property according to the"
+  },
+  {
+   "ref": "10v.2",
+   "text": "right that seemed right to the burghers concerning the property, then"
+  },
+  {
+   "ref": "10v.3",
+   "text": "it would by right be a challenged property, and no one could"
+  },
+  {
+   "ref": "10v.4",
+   "text": "ever by right give warranty of the property, since it had become"
+  },
+  {
+   "ref": "10v.5",
+   "text": "subject to claim. ¶Here one finds the law concerning"
+  },
+  {
+   "ref": "10v.6",
+   "text": "marriage. If a man and a woman have come together in lawful"
+  },
+  {
+   "ref": "10v.7",
+   "text": "marriage, and have property together, and also children,"
+  },
+  {
+   "ref": "10v.8",
+   "text": "if God commands over them and they die,"
+  },
+  {
+   "ref": "10v.9",
+   "text": "then their property passes equally to their children whom they both"
+  },
+  {
+   "ref": "10v.10",
+   "text": "have left, and the one child has as good"
+  },
+  {
+   "ref": "10v.11",
+   "text": "a right in the property as the other, be it female"
+  },
+  {
+   "ref": "10v.12",
+   "text": "or male, both in property and in inheritance"
+  },
+  {
+   "ref": "10v.13",
+   "text": "and also in movable goods, and besides that in the fief, as"
+  },
+  {
+   "ref": "10v.14",
+   "text": "is here explained. If then the males"
+  },
+  {
+   "ref": "10v.15",
+   "text": "want to deal rightly with their sisters and share,"
+  },
+  {
+   "ref": "10v.16",
+   "text": "then they shall ask their lords to grant the fief to their sisters"
+  },
+  {
+   "ref": "10v.17",
+   "text": "and to their guardians, if they have them, and"
+  },
+  {
+   "ref": "10v.18",
+   "text": "to themselves. If the lords then will grant it to no one"
+  },
+  {
+   "ref": "10v.19",
+   "text": "but the young men and the sons, then they shall"
+  },
+  {
+   "ref": "10v.20",
+   "text": "receive it, and shall then compensate their sisters for it"
+  },
+  {
+   "ref": "10v.21",
+   "text": "with other property, as seems to good people that it"
+  },
+  {
+   "ref": "10v.22",
+   "text": "is reasonable. If the males and"
+  },
+  {
+   "ref": "10v.23",
+   "text": "the sons have then requested their fief within a year and"
+  },
+  {
+   "ref": "10v.24",
+   "text": "within a day after their father's death, if"
+  },
+  {
+   "ref": "10v.25",
+   "text": "the lord will grant it to them, well and good. If he will not"
+  },
+  {
+   "ref": "10v.26",
+   "text": "grant it to them, then they shall take two of their lord's men for it,"
+  },
+  {
+   "ref": "10v.27",
+   "text": "if they can get them; but if they cannot get them, then"
+  },
+  {
+   "ref": "11r.1",
+   "text": "they shall take as many other honourable people for it that"
+  },
+  {
+   "ref": "11r.2",
+   "text": "they are themselves the third, so that they can prove against him"
+  },
+  {
+   "ref": "11r.3",
+   "text": "that they have requested it, if he should want to deny it to them. And"
+  },
+  {
+   "ref": "11r.4",
+   "text": "they shall request it thus from year to year, and shall keep their fief"
+  },
+  {
+   "ref": "11r.5",
+   "text": "securely, for none of their lords can"
+  },
+  {
+   "ref": "11r.6",
+   "text": "then take it from them by right, if the lord is within the land."
+  },
+  {
+   "ref": "11r.7",
+   "text": "If, however, he is not within the land, they shall request it from him"
+  },
+  {
+   "ref": "11r.8",
+   "text": "when he comes into the land. ¶Of one who takes possession of more"
+  },
+  {
+   "ref": "11r.9",
+   "text": "than he should. ¶If, however, among the children"
+  },
+  {
+   "ref": "11r.10",
+   "text": "there were any who wished to take possession of more of the property"
+  },
+  {
+   "ref": "11r.11",
+   "text": "than was due to him by right, whether it lies"
+  },
+  {
+   "ref": "11r.12",
+   "text": "in own-land or in inheritance or wherever it may be, that is undivided,"
+  },
+  {
+   "ref": "11r.13",
+   "text": "whichever of the other children then wishes to make a claim"
+  },
+  {
+   "ref": "11r.14",
+   "text": "upon it, he shall then prove it to him, and shall not"
+  },
+  {
+   "ref": "11r.15",
+   "text": "give him any warranty. If, however, they have divided"
+  },
+  {
+   "ref": "11r.16",
+   "text": "such an inheritance-share as has come to them by inheritance from father and"
+  },
+  {
+   "ref": "11r.17",
+   "text": "from mother, then by right they shall give warranty to one"
+  },
+  {
+   "ref": "11r.18",
+   "text": "another as one to another, as a stranger to another."
+  },
+  {
+   "ref": "11r.19",
+   "text": "If, however, it concerns movable goods, where one accuses the other"
+  },
+  {
+   "ref": "11r.20",
+   "text": "that he has not dealt rightly with him"
+  },
+  {
+   "ref": "11r.21",
+   "text": "nor divided, he shall either admit it to him"
+  },
+  {
+   "ref": "11r.22",
+   "text": "or deny it, and shall then clear himself towards him amicably"
+  },
+  {
+   "ref": "11r.23",
+   "text": "or by law. ¶What is sold from own-land."
+  },
+  {
+   "ref": "11r.24",
+   "text": "¶Whatever a man sells outside the town as"
+  },
+  {
+   "ref": "11r.25",
+   "text": "true own-land in fields, he shall by right warrant"
+  },
+  {
+   "ref": "11r.26",
+   "text": "to him unchallenged for a year and a day."
+  },
+  {
+   "ref": "11r.27",
+   "text": "After that the buyer shall be his own warrantor, if it is unchallenged."
+  },
+  {
+   "ref": "11v.1",
+   "text": "¶Of outlawry. ¶Whatever man is put in outlawry and"
+  },
+  {
+   "ref": "11v.2",
+   "text": "wishes to clear himself of the outlawry may well do so, if he has"
+  },
+  {
+   "ref": "11v.3",
+   "text": "two honourable burghers for it, so that he is himself the third, who"
+  },
+  {
+   "ref": "11v.4",
+   "text": "help him prove on oath that he was wrongly"
+  },
+  {
+   "ref": "11v.5",
+   "text": "put in outlawry, for whatever cause he was put in"
+  },
+  {
+   "ref": "11v.6",
+   "text": "outlawry. Then he shall be released again from the outlawry,"
+  },
+  {
+   "ref": "11v.7",
+   "text": "and he shall not give anything to anyone for it, neither"
+  },
+  {
+   "ref": "11v.8",
+   "text": "the judge nor anyone else. ¶Of summoning."
+  },
+  {
+   "ref": "11v.9",
+   "text": "¶Where there are settled burghers in this town, none"
+  },
+  {
+   "ref": "11v.10",
+   "text": "shall have another summoned whom he wishes to sue"
+  },
+  {
+   "ref": "11v.11",
+   "text": "unless he has sued him at two court sessions;"
+  },
+  {
+   "ref": "11v.12",
+   "text": "and he shall then have him summoned to the third"
+  },
+  {
+   "ref": "11v.13",
+   "text": "session. If then the one who has been sued is at home"
+  },
+  {
+   "ref": "11v.14",
+   "text": "and does not come forward, then he has"
+  },
+  {
+   "ref": "11v.15",
+   "text": "lost the suit for which he was summoned."
+  },
+  {
+   "ref": "11v.16",
+   "text": "If, however, the one who was summoned comes forward"
+  },
+  {
+   "ref": "11v.17",
+   "text": "and not the one who had him summoned,"
+  },
+  {
+   "ref": "11v.18",
+   "text": "then he has thereby lost his suit. If he then wishes"
+  },
+  {
+   "ref": "11v.19",
+   "text": "to claim against him again, he must do so in three fortnights"
+  },
+  {
+   "ref": "11v.20",
+   "text": "as at first. Whoever then comes forward, whether it is the plaintiff"
+  },
+  {
+   "ref": "11v.21",
+   "text": "or the one who was sued, shall present himself to the judge,"
+  },
+  {
+   "ref": "11v.22",
+   "text": "and shall wait as long as the session"
+  },
+  {
+   "ref": "11v.23",
+   "text": "lasts, in case his opponent does not come. If"
+  },
+  {
+   "ref": "11v.24",
+   "text": "he then comes and wishes to have an end of it, he shall"
+  },
+  {
+   "ref": "11v.25",
+   "text": "sue him for his goods or for his debt."
+  },
+  {
+   "ref": "11v.26",
+   "text": "If he then wishes to deny it to him, he shall give surety"
+  },
+  {
+   "ref": "12r.1",
+   "text": "for his lawful oath of denial, and shall do it there at once or after"
+  },
+  {
+   "ref": "12r.2",
+   "text": "a fortnight, whichever he wishes. If, however, he has witnesses"
+  },
+  {
+   "ref": "12r.3",
+   "text": "to the goods, so that he is himself the third, then he cannot"
+  },
+  {
+   "ref": "12r.4",
+   "text": "swear against it. If he cannot have burghers at all,"
+  },
+  {
+   "ref": "12r.5",
+   "text": "he may well take a stranger for it"
+  },
+  {
+   "ref": "12r.6",
+   "text": "who helps to testify for him. If, however, he says that he"
+  },
+  {
+   "ref": "12r.7",
+   "text": "has paid him, if he can then prove it himself the third,"
+  },
+  {
+   "ref": "12r.8",
+   "text": "his testimony prevails; but he shall declare it there at once"
+  },
+  {
+   "ref": "12r.9",
+   "text": "before the judge and shall at once name his witnesses."
+  },
+  {
+   "ref": "12r.10",
+   "text": "¶Of marriage that is contracted. ¶Wherever two come together"
+  },
+  {
+   "ref": "12r.11",
+   "text": "in lawful marriage, if the woman"
+  },
+  {
+   "ref": "12r.12",
+   "text": "has a father, he shall by right give up the guardianship"
+  },
+  {
+   "ref": "12r.13",
+   "text": "when her husband has slept with her"
+  },
+  {
+   "ref": "12r.14",
+   "text": "one night. If she has no father, then"
+  },
+  {
+   "ref": "12r.15",
+   "text": "her nearest paternal kinsman who has come of age shall give it up."
+  },
+  {
+   "ref": "12r.16",
+   "text": "If then the woman's lawful husband dies,"
+  },
+  {
+   "ref": "12r.17",
+   "text": "she shall have her husband's nearest paternal kinsman as"
+  },
+  {
+   "ref": "12r.18",
+   "text": "guardian. If the woman wishes to take another husband,"
+  },
+  {
+   "ref": "12r.19",
+   "text": "she may well do so in lawful marriage; but he"
+  },
+  {
+   "ref": "12r.20",
+   "text": "cannot be her guardian unless the guardian"
+  },
+  {
+   "ref": "12r.21",
+   "text": "to whom she has come from her husband gives her up;"
+  },
+  {
+   "ref": "12r.22",
+   "text": "she shall then ask him to give her up,"
+  },
+  {
+   "ref": "12r.23",
+   "text": "and shall take people for it, so that she may have witnesses"
+  },
+  {
+   "ref": "12r.24",
+   "text": "herself the third among our burghers, in case he"
+  },
+  {
+   "ref": "12r.25",
+   "text": "should deny that she had asked him. If"
+  },
+  {
+   "ref": "12r.26",
+   "text": "he then would not do it at her request, then"
+  },
+  {
+   "ref": "12r.27",
+   "text": "her lawful husband may well be her guardian. ¶Of"
+  },
+  {
+   "ref": "12v.1",
+   "text": "guardians. ¶When a woman's lawful husband"
+  },
+  {
+   "ref": "12v.2",
+   "text": "dies, she must have a guardian. If, however,"
+  },
+  {
+   "ref": "12v.3",
+   "text": "the guardian deals wrongly with her, so that she could convict him of it"
+  },
+  {
+   "ref": "12v.4",
+   "text": "with people or prove it, then"
+  },
+  {
+   "ref": "12v.5",
+   "text": "she may well choose another if she wishes. [When] a man wishes to take another wife. ¶If a"
+  },
+  {
+   "ref": "12v.6",
+   "text": "man and a woman come together in lawful"
+  },
+  {
+   "ref": "12v.7",
+   "text": "marriage, and the woman dies, the man need have no"
+  },
+  {
+   "ref": "12v.8",
+   "text": "guardian. If the woman leaves landed"
+  },
+  {
+   "ref": "12v.9",
+   "text": "property and movable goods, among which his children"
+  },
+  {
+   "ref": "12v.10",
+   "text": "also are, if the man then wishes to take another wife,"
+  },
+  {
+   "ref": "12v.11",
+   "text": "he may do so. But he may neither settle nor give the landed property to any woman unless he does it with the"
+  },
+  {
+   "ref": "12v.12",
+   "text": "children's leave, if they have come of age, or with the heirs' leave; but the movable goods which they both had he may well give to another woman, if he wishes to do it to his children's harm. But if it were so that they had no landed property, but only movable goods, if he then wishes to"
+  },
+  {
+   "ref": "12v.13",
+   "text": "take another wife, he shall take his children's nearest"
+  },
+  {
+   "ref": "12v.14",
+   "text": "kinsmen and shall make a settlement with his"
+  },
+  {
+   "ref": "12v.15",
+   "text": "children, so that each child gets as much"
+  },
+  {
+   "ref": "12v.16",
+   "text": "as he does, wherever he has also put it. When he"
+  },
+  {
+   "ref": "12v.17",
+   "text": "has then done that, he may then do with his share"
+  },
+  {
+   "ref": "12v.18",
+   "text": "whatever he wishes. If, however, he then has no"
+  },
+  {
+   "ref": "12v.19",
+   "text": "landed property and wishes to make a settlement, he shall give to each"
+  },
+  {
+   "ref": "12v.20",
+   "text": "of his children his share in the same way"
+  },
+  {
+   "ref": "12v.21",
+   "text": "as other movable goods. Whatever then falls to him as his"
+  },
+  {
+   "ref": "12v.22",
+   "text": "share, he may do with it whatever he"
+  },
+  {
+   "ref": "12v.23",
+   "text": "wishes. But if he would not do that, but wished"
+  },
+  {
+   "ref": "12v.24",
+   "text": "to take a wife and would not make a settlement"
+  },
+  {
+   "ref": "12v.25",
+   "text": "with his children, then he may neither"
+  },
+  {
+   "ref": "12v.26",
+   "text": "give away nor pledge nor sell the property without his children's"
+  },
+  {
+   "ref": "12v.27",
+   "text": "consent, [property that] was settled on the mother rightly"
+  },
+  {
+   "ref": "13r.1",
+   "text": "and duly. ¶Where a man shall raise his children after"
+  },
+  {
+   "ref": "13r.2",
+   "text": "their mother's death. ¶Every man whose wife"
+  },
+  {
+   "ref": "13r.3",
+   "text": "dies and leaves him children who in lawful"
+  },
+  {
+   "ref": "13r.4",
+   "text": "marriage are his children shall raise his children with the"
+  },
+  {
+   "ref": "13r.5",
+   "text": "property that his wife has left him"
+  },
+  {
+   "ref": "13r.6",
+   "text": "and that he has earned with her, until they come"
+  },
+  {
+   "ref": "13r.7",
+   "text": "of age and can manage for themselves. Whichever"
+  },
+  {
+   "ref": "13r.8",
+   "text": "then asks for it, whether male or female,"
+  },
+  {
+   "ref": "13r.9",
+   "text": "to him he shall give his inheritance-share, with witnesses, that"
+  },
+  {
+   "ref": "13r.10",
+   "text": "is due to him. When he has thus settled all his children"
+  },
+  {
+   "ref": "13r.11",
+   "text": "from himself, if the man then wishes to remain so that"
+  },
+  {
+   "ref": "13r.12",
+   "text": "he will take no wife in marriage, then he may"
+  },
+  {
+   "ref": "13r.13",
+   "text": "support himself from the property that falls to him as his share"
+  },
+  {
+   "ref": "13r.14",
+   "text": "until his end. If he also needs it for his body's"
+  },
+  {
+   "ref": "13r.15",
+   "text": "necessity, he may well sell it and pledge it,"
+  },
+  {
+   "ref": "13r.16",
+   "text": "so that by right none of his heirs can challenge"
+  },
+  {
+   "ref": "13r.17",
+   "text": "or contest it. But he shall first of all"
+  },
+  {
+   "ref": "13r.18",
+   "text": "offer it to the rightful heirs. If they then would not"
+  },
+  {
+   "ref": "13r.19",
+   "text": "buy it as it was worth in pennies and as"
+  },
+  {
+   "ref": "13r.20",
+   "text": "a stranger would give for it, but meant"
+  },
+  {
+   "ref": "13r.21",
+   "text": "to coerce him thereby, then he shall announce it to the people"
+  },
+  {
+   "ref": "13r.22",
+   "text": "and shall then sell it to whoever gives him the most"
+  },
+  {
+   "ref": "13r.23",
+   "text": "for it. Whatever has come from the heirs' hand,"
+  },
+  {
+   "ref": "13r.24",
+   "text": "a man shall offer it first to the heirs if"
+  },
+  {
+   "ref": "13r.25",
+   "text": "he wishes to sell it, if they will buy it as dear as strangers."
+  },
+  {
+   "ref": "13r.26",
+   "text": "¶That women have the same right as men."
+  },
+  {
+   "ref": "13v.1",
+   "text": "¶All the rights that are written for men"
+  },
+  {
+   "ref": "13v.2",
+   "text": "concerning shares of inheritance and with other women, those shall"
+  },
+  {
+   "ref": "13v.3",
+   "text": "women also have, except only that"
+  },
+  {
+   "ref": "13v.4",
+   "text": "women shall have guardians, which men"
+  },
+  {
+   "ref": "13v.5",
+   "text": "do not need. ¶If the child dies without marriage"
+  },
+  {
+   "ref": "13v.6",
+   "text": "that has been given its share. ¶When a man has also"
+  },
+  {
+   "ref": "13v.7",
+   "text": "made a settlement with all his children and given them their shares,"
+  },
+  {
+   "ref": "13v.8",
+   "text": "if any of the children should then die without marriage, so that it"
+  },
+  {
+   "ref": "13v.9",
+   "text": "had not entered into any marriage, without"
+  },
+  {
+   "ref": "13v.10",
+   "text": "heirs, such property as it then leaves behind it,"
+  },
+  {
+   "ref": "13v.11",
+   "text": "be it little or much, that shall"
+  },
+  {
+   "ref": "13v.12",
+   "text": "then be divided among them by its brothers and its sisters. If it leaves"
+  },
+  {
+   "ref": "13v.13",
+   "text": "neither brothers nor sisters, then"
+  },
+  {
+   "ref": "13v.14",
+   "text": "it passes back to the father or to the mother, if they"
+  },
+  {
+   "ref": "13v.15",
+   "text": "are living. If neither father nor mother is living,"
+  },
+  {
+   "ref": "13v.16",
+   "text": "nor sister, then it passes to the nearest heirs."
+  },
+  {
+   "ref": "13v.17",
+   "text": "¶Of landed property without heirs. ¶If a man"
+  },
+  {
+   "ref": "13v.18",
+   "text": "and a woman come together in lawful"
+  },
+  {
+   "ref": "13v.19",
+   "text": "marriage, and they bring landed property to each other,"
+  },
+  {
+   "ref": "13v.20",
+   "text": "whatever landed property comes there from the woman,"
+  },
+  {
+   "ref": "13v.21",
+   "text": "the man shall have that for his lifetime, if"
+  },
+  {
+   "ref": "13v.22",
+   "text": "the woman dies without heirs. But he may not sell it"
+  },
+  {
+   "ref": "13v.23",
+   "text": "or pledge it without the leave of the heirs from"
+  },
+  {
+   "ref": "13v.24",
+   "text": "whom it came there. When the man then is no"
+  },
+  {
+   "ref": "13v.25",
+   "text": "longer [alive], whatever has come there from the woman"
+  },
+  {
+   "ref": "13v.26",
+   "text": "in landed property shall pass to her heirs"
+  },
+  {
+   "ref": "14r.1",
+   "text": "as it came there. Whatever has come there from the man,"
+  },
+  {
+   "ref": "14r.2",
+   "text": "that has the same right as is written"
+  },
+  {
+   "ref": "14r.3",
+   "text": "of women. But if they wish, with"
+  },
+  {
+   "ref": "14r.4",
+   "text": "joined hands, during their lifetime,"
+  },
+  {
+   "ref": "14r.5",
+   "text": "to bequeath it for their souls, or if they wish to bequeath it to their poor"
+  },
+  {
+   "ref": "14r.6",
+   "text": "kinsmen, they may do that. But"
+  },
+  {
+   "ref": "14r.7",
+   "text": "neither may do it without the other, unless"
+  },
+  {
+   "ref": "14r.8",
+   "text": "they both wish to agree to it freely together."
+  },
+  {
+   "ref": "14r.9",
+   "text": "But if they leave movable goods unbequeathed, whatever"
+  },
+  {
+   "ref": "14r.10",
+   "text": "is called movable goods, after the death of them"
+  },
+  {
+   "ref": "14r.11",
+   "text": "both, the nearest heirs of the man"
+  },
+  {
+   "ref": "14r.12",
+   "text": "and of the woman shall divide it among themselves. ¶Of the widow"
+  },
+  {
+   "ref": "14r.13",
+   "text": "who takes a husband. If a widow takes"
+  },
+  {
+   "ref": "14r.14",
+   "text": "a husband in marriage and brings him onto such"
+  },
+  {
+   "ref": "14r.15",
+   "text": "property as dower for life as her first husband settled on her"
+  },
+  {
+   "ref": "14r.16",
+   "text": "and as has also come there from him, she may"
+  },
+  {
+   "ref": "14r.17",
+   "text": "well give him warranty of it during her life, as long as she"
+  },
+  {
+   "ref": "14r.18",
+   "text": "lives. But neither of them may either sell it"
+  },
+  {
+   "ref": "14r.19",
+   "text": "or pledge it, or in any way alienate it from the heirs"
+  },
+  {
+   "ref": "14r.20",
+   "text": "to whom it belongs. But the movable goods they may"
+  },
+  {
+   "ref": "14r.21",
+   "text": "well spend if they wish. If the"
+  },
+  {
+   "ref": "14r.22",
+   "text": "woman then dies, the warranty is at an end, whether she has children by"
+  },
+  {
+   "ref": "14r.23",
+   "text": "the later husband or not. But if he brings property"
+  },
+  {
+   "ref": "14r.24",
+   "text": "to the woman, be it landed or movable goods,"
+  },
+  {
+   "ref": "14r.25",
+   "text": "he may well take possession of it after her"
+  },
+  {
+   "ref": "14r.26",
+   "text": "death, if it is not spent. ¶Where two come together"
+  },
+  {
+   "ref": "14v.1",
+   "text": "in lawful marriage, such that they bring property together"
+  },
+  {
+   "ref": "14v.2",
+   "text": "and have children with each other"
+  },
+  {
+   "ref": "14v.3",
+   "text": "and gain property, if God disposes of one of them,"
+  },
+  {
+   "ref": "14v.4",
+   "text": "if the other wishes to remarry, he shall make a settlement with his children."
+  },
+  {
+   "ref": "14v.5",
+   "text": "Then he may give his share to whomever he wishes, what"
+  },
+  {
+   "ref": "14v.6",
+   "text": "falls to him. If the man takes another wife,"
+  },
+  {
+   "ref": "14v.7",
+   "text": "all such property as falls to him he may"
+  },
+  {
+   "ref": "14v.8",
+   "text": "settle on the woman. If they have children together and"
+  },
+  {
+   "ref": "14v.9",
+   "text": "gain property or diminish it, be it in landed property"
+  },
+  {
+   "ref": "14v.10",
+   "text": "or in movable goods, that shall belong to the later children."
+  },
+  {
+   "ref": "14v.11",
+   "text": "But if the man brings a woman onto his life dower,"
+  },
+  {
+   "ref": "14v.12",
+   "text": "if the man then dies on his life dower, then"
+  },
+  {
+   "ref": "14v.13",
+   "text": "the woman shall drive and carry off such property as"
+  },
+  {
+   "ref": "14v.14",
+   "text": "they have increased and diminished, be it in"
+  },
+  {
+   "ref": "14v.15",
+   "text": "landed property or in movable goods, wherever she"
+  },
+  {
+   "ref": "14v.16",
+   "text": "wishes. But if it happened that they came together without a settlement, and"
+  },
+  {
+   "ref": "14v.17",
+   "text": "the heirs came and objected to it within the year,"
+  },
+  {
+   "ref": "14v.18",
+   "text": "then they should make a settlement within the year with the"
+  },
+  {
+   "ref": "14v.19",
+   "text": "heirs. But if it happened within the year that it was not"
+  },
+  {
+   "ref": "14v.20",
+   "text": "objected to, then they should be secure in it. But if the"
+  },
+  {
+   "ref": "14v.21",
+   "text": "woman resolves with her guardian"
+  },
+  {
+   "ref": "14v.22",
+   "text": "that she obtains such life dower from the heirs amicably,"
+  },
+  {
+   "ref": "14v.23",
+   "text": "then she and her guardian may do with"
+  },
+  {
+   "ref": "14v.24",
+   "text": "the life dower and with the movable goods"
+  },
+  {
+   "ref": "14v.25",
+   "text": "whatever they wish. But if the heirs resolve"
+  },
+  {
+   "ref": "14v.26",
+   "text": "that they, with the woman's consent and"
+  },
+  {
+   "ref": "15r.1",
+   "text": "her guardian's, buy her life dower from her,"
+  },
+  {
+   "ref": "15r.2",
+   "text": "then at the time when they on both sides"
+  },
+  {
+   "ref": "15r.3",
+   "text": "agree, the woman shall drive and carry off her movable goods and her other"
+  },
+  {
+   "ref": "15r.4",
+   "text": "separate property, whatever it is,"
+  },
+  {
+   "ref": "15r.5",
+   "text": "wherever she and her guardian wish. ¶Children have further children."
+  },
+  {
+   "ref": "15r.6",
+   "text": "¶If a woman and a man come together"
+  },
+  {
+   "ref": "15r.7",
+   "text": "in lawful marriage and have children together,"
+  },
+  {
+   "ref": "15r.8",
+   "text": "and the children have further children, before"
+  },
+  {
+   "ref": "15r.9",
+   "text": "the grandfather has divided his property with his children,"
+  },
+  {
+   "ref": "15r.10",
+   "text": "be it little or much, and they have not"
+  },
+  {
+   "ref": "15r.11",
+   "text": "on that account renounced his other property"
+  },
+  {
+   "ref": "15r.12",
+   "text": "that may come to them after his death, what the grandfather"
+  },
+  {
+   "ref": "15r.13",
+   "text": "and the grandmother have in their possession,"
+  },
+  {
+   "ref": "15r.14",
+   "text": "be it landed or movable, that is inherited by"
+  },
+  {
+   "ref": "15r.15",
+   "text": "their children, who are the children of both of them, if they are living."
+  },
+  {
+   "ref": "15r.16",
+   "text": "But if any of the children dies and leaves further"
+  },
+  {
+   "ref": "15r.17",
+   "text": "children, those children shall be given whatever their father"
+  },
+  {
+   "ref": "15r.18",
+   "text": "could have received from their grandfather. If then"
+  },
+  {
+   "ref": "15r.19",
+   "text": "all the grandfather's children died, then the property passes by inheritance"
+  },
+  {
+   "ref": "15r.20",
+   "text": "to the children's children, be they few or many. ¶If"
+  },
+  {
+   "ref": "15r.21",
+   "text": "a man and a woman have a son, and"
+  },
+  {
+   "ref": "15r.22",
+   "text": "he takes a wife in marriage, and"
+  },
+  {
+   "ref": "15r.23",
+   "text": "he then has children by her, be they few or"
+  },
+  {
+   "ref": "15r.24",
+   "text": "many, and then his wife dies, and"
+  },
+  {
+   "ref": "15r.25",
+   "text": "the man then takes another lawful wife,"
+  },
+  {
+   "ref": "15r.26",
+   "text": "and he again has children by that"
+  },
+  {
+   "ref": "15v.1",
+   "text": "woman, be they few or many, and then the"
+  },
+  {
+   "ref": "15v.2",
+   "text": "man dies, and the two sets of children still have a"
+  },
+  {
+   "ref": "15v.3",
+   "text": "grandfather and a grandmother on their father's side,"
+  },
+  {
+   "ref": "15v.4",
+   "text": "and these still have property, be it landed or"
+  },
+  {
+   "ref": "15v.5",
+   "text": "movable goods, then the later children have as good"
+  },
+  {
+   "ref": "15v.6",
+   "text": "a right as the first, and the first as the last. This"
+  },
+  {
+   "ref": "15v.7",
+   "text": "same right women have if their husbands die,"
+  },
+  {
+   "ref": "15v.8",
+   "text": "which is written here for men in this"
+  },
+  {
+   "ref": "15v.9",
+   "text": "book. Here are found four cases of lawful hindrance."
+  },
+  {
+   "ref": "15v.10",
+   "text": "Lawful hindrance: that is such sickness that if"
+  },
+  {
+   "ref": "15v.11",
+   "text": "a man's bed-straw were set alight at its four corners,"
+  },
+  {
+   "ref": "15v.12",
+   "text": "he could not walk out of it unless someone helped him"
+  },
+  {
+   "ref": "15v.13",
+   "text": "out; that is one. The second is distress by water. It"
+  },
+  {
+   "ref": "15v.14",
+   "text": "shall be such that he would gladly be across if he could."
+  },
+  {
+   "ref": "15v.15",
+   "text": "The water shall also be such that it has neither bridge nor"
+  },
+  {
+   "ref": "15v.16",
+   "text": "footbridge nor ford nor boat by which he could"
+  },
+  {
+   "ref": "15v.17",
+   "text": "get across. If he would gladly be across, he shall wade"
+  },
+  {
+   "ref": "15v.18",
+   "text": "into the water up to his neck. That is the second."
+  },
+  {
+   "ref": "15v.19",
+   "text": "¶The third lawful hindrance is imprisonment which"
+  },
+  {
+   "ref": "15v.20",
+   "text": "a man has not deserved by his own doing"
+  },
+  {
+   "ref": "15v.21",
+   "text": "nor incurred by his fault. ¶The fourth lawful hindrance is a lord's"
+  },
+  {
+   "ref": "15v.22",
+   "text": "service. But it shall be such a lordship as"
+  },
+  {
+   "ref": "15v.23",
+   "text": "can command him over his property and over"
+  },
+  {
+   "ref": "15v.24",
+   "text": "his body. If the man then had to answer anyone in anything"
+  },
+  {
+   "ref": "15v.25",
+   "text": "before the court, and wished"
+  },
+  {
+   "ref": "15v.26",
+   "text": "gladly to answer him, he shall ask his lord"
+  },
+  {
+   "ref": "16r.1",
+   "text": "to let him come before the court as he has been"
+  },
+  {
+   "ref": "16r.2",
+   "text": "summoned. If his lord then will not permit it him,"
+  },
+  {
+   "ref": "16r.3",
+   "text": "he shall make it known to the people if he can. If"
+  },
+  {
+   "ref": "16r.4",
+   "text": "he cannot make it known, and they will not"
+  },
+  {
+   "ref": "16r.5",
+   "text": "believe him that the lawful hindrance prevented him,"
+  },
+  {
+   "ref": "16r.6",
+   "text": "and they will not then excuse him for it,"
+  },
+  {
+   "ref": "16r.7",
+   "text": "then he shall swear it on the relics when he comes before the"
+  },
+  {
+   "ref": "16r.8",
+   "text": "judge. A man shall do the same concerning"
+  },
+  {
+   "ref": "16r.9",
+   "text": "the other three lawful hindrances, that he swear on the relics,"
+  },
+  {
+   "ref": "16r.10",
+   "text": "if he cannot prove it, that lawful hindrance"
+  },
+  {
+   "ref": "16r.11",
+   "text": "prevented him. Here the burghers appoint a *heimbürge*."
+  },
+  {
+   "ref": "16r.12",
+   "text": "Hereafter it is written that"
+  },
+  {
+   "ref": "16r.13",
+   "text": "we burghers of Nordhausen shall appoint every year"
+  },
+  {
+   "ref": "16r.14",
+   "text": "a *heimbürge* at St Walburga's mass. He"
+  },
+  {
+   "ref": "16r.15",
+   "text": "shall then by right be *heimbürge* until St Michael's"
+  },
+  {
+   "ref": "16r.16",
+   "text": "mass. When the *heimbürge* has then been appointed,"
+  },
+  {
+   "ref": "16r.17",
+   "text": "he shall, with the burghers' council, appoint two field-wardens."
+  },
+  {
+   "ref": "16r.18",
+   "text": "He shall also sit four times with the burghers"
+  },
+  {
+   "ref": "16r.19",
+   "text": "and with the field-wardens. The *heimbürge*"
+  },
+  {
+   "ref": "16r.20",
+   "text": "shall also summon the burghers, that they come to the"
+  },
+  {
+   "ref": "16r.21",
+   "text": "court sessions. And a bell shall be rung for it. And"
+  },
+  {
+   "ref": "16r.22",
+   "text": "he shall sit four of these sessions within the half year:"
+  },
+  {
+   "ref": "16r.23",
+   "text": "one on St Walburga's day, and one in Whitsun week,"
+  },
+  {
+   "ref": "16r.24",
+   "text": "on the Monday, and one on"
+  },
+  {
+   "ref": "16r.25",
+   "text": "St John's day at midsummer, and one"
+  },
+  {
+   "ref": "16r.26",
+   "text": "on St James's day. And the field-wardens"
+  },
+  {
+   "ref": "16v.1",
+   "text": "shall summon the people to come to"
+  },
+  {
+   "ref": "16v.2",
+   "text": "the session, and the sessions shall by right be held"
+  },
+  {
+   "ref": "16v.3",
+   "text": "under St Kilian's linden. And there shall"
+  },
+  {
+   "ref": "16v.4",
+   "text": "all come who have anything to demand"
+  },
+  {
+   "ref": "16v.5",
+   "text": "and to complain of concerning grain that belongs to this"
+  },
+  {
+   "ref": "16v.6",
+   "text": "field-district. Whatever is then entrusted to the wardens there,"
+  },
+  {
+   "ref": "16v.7",
+   "text": "they shall swear to guard it"
+  },
+  {
+   "ref": "16v.8",
+   "text": "as is of use to the burghers, and"
+  },
+  {
+   "ref": "16v.9",
+   "text": "as they hold their faith and their honour dear."
+  },
+  {
+   "ref": "16v.10",
+   "text": "Whenever the *heimbürge* holds his session,"
+  },
+  {
+   "ref": "16v.11",
+   "text": "whatever he then permits and forbids there with"
+  },
+  {
+   "ref": "16v.12",
+   "text": "the burghers, and the burghers with him, that"
+  },
+  {
+   "ref": "16v.13",
+   "text": "shall be kept firmly. But if anyone breaks it,"
+  },
+  {
+   "ref": "16v.14",
+   "text": "he shall be distrained for such a fine"
+  },
+  {
+   "ref": "16v.15",
+   "text": "as is set there. Our old law concerning"
+  },
+  {
+   "ref": "16v.16",
+   "text": "grain is this: if a man cuts another man's"
+  },
+  {
+   "ref": "16v.17",
+   "text": "grain, and the man whose grain it is catches him at it,"
+  },
+  {
+   "ref": "16v.18",
+   "text": "or the wardens, then they shall"
+  },
+  {
+   "ref": "16v.19",
+   "text": "distrain the man and take the pledge into the *heimbürge*'s"
+  },
+  {
+   "ref": "16v.20",
+   "text": "house. And he shall then hold it so"
+  },
+  {
+   "ref": "16v.21",
+   "text": "long until the man whose grain it is has his damage"
+  },
+  {
+   "ref": "16v.22",
+   "text": "made good. And in addition"
+  },
+  {
+   "ref": "16v.23",
+   "text": "he shall give the burghers such a fine as"
+  },
+  {
+   "ref": "16v.24",
+   "text": "is set for it. But if he is a settled"
+  },
+  {
+   "ref": "16v.25",
+   "text": "man, his pledge shall be given back to him on credit,"
+  },
+  {
+   "ref": "16v.26",
+   "text": "if he asks for it, until the next session."
+  },
+  {
+   "ref": "17r.1",
+   "text": "But if the man will resist the distraint, they shall"
+  },
+  {
+   "ref": "17r.2",
+   "text": "pursue him with the old war-cry."
+  },
+  {
+   "ref": "17r.3",
+   "text": "If they then catch him with it, they shall"
+  },
+  {
+   "ref": "17r.4",
+   "text": "bring him before the *heimbürge*, who shall"
+  },
+  {
+   "ref": "17r.5",
+   "text": "then send for the judge. Then they shall charge him"
+  },
+  {
+   "ref": "17r.6",
+   "text": "with a robbery that he carried off from them by robbery."
+  },
+  {
+   "ref": "17r.7",
+   "text": "If he then confesses it before the judge and"
+  },
+  {
+   "ref": "17r.8",
+   "text": "before the *heimbürge* and the burghers, then"
+  },
+  {
+   "ref": "17r.9",
+   "text": "no further denial avails there, but it goes"
+  },
+  {
+   "ref": "17r.10",
+   "text": "against his neck. But if he denies it"
+  },
+  {
+   "ref": "17r.11",
+   "text": "at the outset, he may well swear himself clear of it with his own hand alone"
+  },
+  {
+   "ref": "17r.12",
+   "text": "on the relics. Hereafter is written"
+  },
+  {
+   "ref": "17r.13",
+   "text": "what law applies to the man who cuts the grain"
+  },
+  {
+   "ref": "17r.14",
+   "text": "and carries it home in a sack: whoever does this"
+  },
+  {
+   "ref": "17r.15",
+   "text": "has committed a theft. And if he is"
+  },
+  {
+   "ref": "17r.16",
+   "text": "caught with it and brought before the court,"
+  },
+  {
+   "ref": "17r.17",
+   "text": "he shall be judged as a thief. Whoever"
+  },
+  {
+   "ref": "17r.18",
+   "text": "also cuts grain and wraps it up and covers"
+  },
+  {
+   "ref": "17r.19",
+   "text": "or hides it with grass or with some other"
+  },
+  {
+   "ref": "17r.20",
+   "text": "thing that does not belong to grain,"
+  },
+  {
+   "ref": "17r.21",
+   "text": "has the same law as the one who carries it"
+  },
+  {
+   "ref": "17r.22",
+   "text": "in the sack. If a man also takes from another"
+  },
+  {
+   "ref": "17r.23",
+   "text": "his grain by night, and the man whose grain it is"
+  },
+  {
+   "ref": "17r.24",
+   "text": "becomes aware of it, he shall ask him"
+  },
+  {
+   "ref": "17r.25",
+   "text": "to leave the grain lying. If he does it at"
+  },
+  {
+   "ref": "17r.26",
+   "text": "his request, that is good. If he will not"
+  },
+  {
+   "ref": "17v.1",
+   "text": "do it, but will carry it off with unlawful force,"
+  },
+  {
+   "ref": "17v.2",
+   "text": "and if he can then overpower him, he shall bring him with the grain"
+  },
+  {
+   "ref": "17v.3",
+   "text": "and all before the court and shall complain against him"
+  },
+  {
+   "ref": "17v.4",
+   "text": "as against a thief. But if he cannot"
+  },
+  {
+   "ref": "17v.5",
+   "text": "overpower him, he shall follow him with hue and cry"
+  },
+  {
+   "ref": "17v.6",
+   "text": "to the place where he carries the grain, and"
+  },
+  {
+   "ref": "17v.7",
+   "text": "shall then send for the judge and ask him"
+  },
+  {
+   "ref": "17v.8",
+   "text": "to give him justice. If he then admits to him"
+  },
+  {
+   "ref": "17v.9",
+   "text": "that he did it, no further"
+  },
+  {
+   "ref": "17v.10",
+   "text": "denial avails, but he shall"
+  },
+  {
+   "ref": "17v.11",
+   "text": "be judged as a thief. But if he denies it,"
+  },
+  {
+   "ref": "17v.12",
+   "text": "he may well clear himself of it with his own hand alone"
+  },
+  {
+   "ref": "17v.13",
+   "text": "on the relics, if he is an unmarked"
+  },
+  {
+   "ref": "17v.14",
+   "text": "man. The same law applies to the one who takes it by day,"
+  },
+  {
+   "ref": "17v.15",
+   "text": "except only that the former is called a"
+  },
+  {
+   "ref": "17v.16",
+   "text": "theft and this a robbery. If a man also cuts over"
+  },
+  {
+   "ref": "17v.17",
+   "text": "into another's at a headland or at the"
+  },
+  {
+   "ref": "17v.18",
+   "text": "furrows alongside, and that man becomes aware"
+  },
+  {
+   "ref": "17v.19",
+   "text": "that it has been done to him, he shall ask him"
+  },
+  {
+   "ref": "17v.20",
+   "text": "not to carry it off until they have first been"
+  },
+  {
+   "ref": "17v.21",
+   "text": "settled about it by the people who are"
+  },
+  {
+   "ref": "17v.22",
+   "text": "neighbours of them both, below and above. If that man then"
+  },
+  {
+   "ref": "17v.23",
+   "text": "carries it away regardless, the man"
+  },
+  {
+   "ref": "17v.24",
+   "text": "who says it was his shall"
+  },
+  {
+   "ref": "17v.25",
+   "text": "complain of him before his *heimbürge*. Then the"
+  },
+  {
+   "ref": "17v.26",
+   "text": "*heimbürge* shall summon the man to come to"
+  },
+  {
+   "ref": "18r.1",
+   "text": "the session. There he shall make his charge against him, and shall"
+  },
+  {
+   "ref": "18r.2",
+   "text": "then conduct proper proceedings with him over"
+  },
+  {
+   "ref": "18r.3",
+   "text": "the charge he makes against him, and shall then"
+  },
+  {
+   "ref": "18r.4",
+   "text": "prove it to him. When he has proved it to him, he shall"
+  },
+  {
+   "ref": "18r.5",
+   "text": "make it good to him amicably, or shall swear himself clear of it to him on the"
+  },
+  {
+   "ref": "18r.6",
+   "text": "relics. But if he can convict him"
+  },
+  {
+   "ref": "18r.7",
+   "text": "with his neighbours or with proper testimony,"
+  },
+  {
+   "ref": "18r.8",
+   "text": "whichever he can have, then he may not"
+  },
+  {
+   "ref": "18r.9",
+   "text": "swear himself clear, but must give him back his grain,"
+  },
+  {
+   "ref": "18r.10",
+   "text": "or pay him for it on a sworn oath. If"
+  },
+  {
+   "ref": "18r.11",
+   "text": "a man's horse goes without his knowledge into a man's"
+  },
+  {
+   "ref": "18r.12",
+   "text": "grain, and the man catches it there, or his messenger, or"
+  },
+  {
+   "ref": "18r.13",
+   "text": "the field-wardens, they shall lead and bring it into the *heimbürge*'s"
+  },
+  {
+   "ref": "18r.14",
+   "text": "house. He shall then hold it so long"
+  },
+  {
+   "ref": "18r.15",
+   "text": "until the man whose grain it is has his damage made good,"
+  },
+  {
+   "ref": "18r.16",
+   "text": "and in addition the horse has forfeited"
+  },
+  {
+   "ref": "18r.17",
+   "text": "by right as a fine as many pennies"
+  },
+  {
+   "ref": "18r.18",
+   "text": "as it has feet. But if it stands unhobbled"
+  },
+  {
+   "ref": "18r.19",
+   "text": "with two feet in front in the grain, then"
+  },
+  {
+   "ref": "18r.20",
+   "text": "it has forfeited two pennies. The same law"
+  },
+  {
+   "ref": "18r.21",
+   "text": "applies to the ox as to the horse, and also the ass"
+  },
+  {
+   "ref": "18r.22",
+   "text": "and the pig. The sheep and the goat and"
+  },
+  {
+   "ref": "18r.23",
+   "text": "the goose and the buck forfeit two pennies"
+  },
+  {
+   "ref": "18r.24",
+   "text": "as a fine. If a man also travels on a road"
+  },
+  {
+   "ref": "18r.25",
+   "text": "with his horses, be they few or many,"
+  },
+  {
+   "ref": "18r.26",
+   "text": "he may well cut some grain if his horses are"
+  },
+  {
+   "ref": "18v.1",
+   "text": "exhausted, and may well give it to them to eat from"
+  },
+  {
+   "ref": "18v.2",
+   "text": "the field on the road. No one may"
+  },
+  {
+   "ref": "18v.3",
+   "text": "by right distrain him for it, nor can he thereby"
+  },
+  {
+   "ref": "18v.4",
+   "text": "incur any penalty. But if he lays it on his wagon or"
+  },
+  {
+   "ref": "18v.5",
+   "text": "on his horse and will carry it away, and the man"
+  },
+  {
+   "ref": "18v.6",
+   "text": "whose grain it is, or his messenger, or the field-wardens come and"
+  },
+  {
+   "ref": "18v.7",
+   "text": "catch him, then he has committed open robbery,"
+  },
+  {
+   "ref": "18v.8",
+   "text": "and if he will resist, he shall be pursued with hue and cry"
+  },
+  {
+   "ref": "18v.9",
+   "text": "as a true highway robber. If"
+  },
+  {
+   "ref": "18v.10",
+   "text": "he is then caught and overpowered with it, the"
+  },
+  {
+   "ref": "18v.11",
+   "text": "grain shall be tied on his back, and he shall be"
+  },
+  {
+   "ref": "18v.12",
+   "text": "brought before the court as a true robber, and"
+  },
+  {
+   "ref": "18v.13",
+   "text": "be judged, if he is a stranger. ¶ If there is more of the stolen goods"
+  },
+  {
+   "ref": "18v.14",
+   "text": "than is present there. ¶ Wherever a thief comes"
+  },
+  {
+   "ref": "18v.15",
+   "text": "before the judge with stolen goods, and there are more of the stolen goods"
+  },
+  {
+   "ref": "18v.16",
+   "text": "than he has present there, the judge shall"
+  },
+  {
+   "ref": "18v.17",
+   "text": "ask him what he has done with them, or where he has left"
+  },
+  {
+   "ref": "18v.18",
+   "text": "them. If the thief then says that he will gladly"
+  },
+  {
+   "ref": "18v.19",
+   "text": "show him where they are, the *schultheize* shall follow him wherever"
+  },
+  {
+   "ref": "18v.20",
+   "text": "he directs him within this jurisdiction. If he then directs"
+  },
+  {
+   "ref": "18v.21",
+   "text": "him into the house of one of our burghers, or into his"
+  },
+  {
+   "ref": "18v.22",
+   "text": "yard, or into anyone's house or yard whatever, he shall"
+  },
+  {
+   "ref": "18v.23",
+   "text": "accuse the man of it. If the man then says,"
+  },
+  {
+   "ref": "18v.24",
+   "text": "'I open my four walls to you, to search therein"
+  },
+  {
+   "ref": "18v.25",
+   "text": "for whatever the thief has brought here. I set myself"
+  },
+  {
+   "ref": "18v.26",
+   "text": "against nothing of it. But if he points to any"
+  },
+  {
+   "ref": "19r.1",
+   "text": "goods other than what he has brought here, I will"
+  },
+  {
+   "ref": "19r.2",
+   "text": "answer for it as I by right should.' If the man has then kept his"
+  },
+  {
+   "ref": "19r.3",
+   "text": "faith and his honour, and he is unmarked,"
+  },
+  {
+   "ref": "19r.4",
+   "text": "then it cannot harm him either in his"
+  },
+  {
+   "ref": "19r.5",
+   "text": "honour or in his land-right. But if he denies"
+  },
+  {
+   "ref": "19r.6",
+   "text": "wantonly, and it is found within [the house],"
+  },
+  {
+   "ref": "19r.7",
+   "text": "so that the judge inspects it inside, then he is a thief's storeroom."
+  },
+  {
+   "ref": "19r.8",
+   "text": "Wherever a thief is caught, and his"
+  },
+  {
+   "ref": "19r.9",
+   "text": "hands are bound behind his back, and"
+  },
+  {
+   "ref": "19r.10",
+   "text": "the stolen goods on it, then he cannot accuse anyone or"
+  },
+  {
+   "ref": "19r.11",
+   "text": "charge anyone in a way that could harm him, if he has kept his faith"
+  },
+  {
+   "ref": "19r.12",
+   "text": "and his honour. How one shall become a burgher."
+  },
+  {
+   "ref": "19r.13",
+   "text": "Hereafter it is written: whatever"
+  },
+  {
+   "ref": "19r.14",
+   "text": "man comes here to Nordhausen, into the Empire's"
+  },
+  {
+   "ref": "19r.15",
+   "text": "town, and settles here, so that he intends here"
+  },
+  {
+   "ref": "19r.16",
+   "text": "to make his living and to become a burgher, he may"
+  },
+  {
+   "ref": "19r.17",
+   "text": "well try himself out here for one new moon and one waning moon;"
+  },
+  {
+   "ref": "19r.18",
+   "text": "that is four weeks. If he then wishes to stay here longer"
+  },
+  {
+   "ref": "19r.19",
+   "text": "such that he will not become a burgher, and wishes"
+  },
+  {
+   "ref": "19r.20",
+   "text": "nevertheless to buy and sell, then he shall by right pay his"
+  },
+  {
+   "ref": "19r.21",
+   "text": "toll like any other stranger. But if he wishes to become a burgher,"
+  },
+  {
+   "ref": "19r.22",
+   "text": "then one shall accept him as a burgher. And"
+  },
+  {
+   "ref": "19r.23",
+   "text": "one shall ask him whether he belongs to anyone, so that he is his bondman"
+  },
+  {
+   "ref": "19r.24",
+   "text": "or his *vôtman* (dependant). If he then says no, and"
+  },
+  {
+   "ref": "19r.25",
+   "text": "stays here thus for a year and a day without being claimed"
+  },
+  {
+   "ref": "19r.26",
+   "text": "by the people who are within the land,"
+  },
+  {
+   "ref": "19v.1",
+   "text": "then one shall hold him as a free burgher. But if"
+  },
+  {
+   "ref": "19v.2",
+   "text": "he says yes, he is a bondman or *vôtman*, then one shall not"
+  },
+  {
+   "ref": "19v.3",
+   "text": "receive him as a burgher, unless his lord permits it to him,"
+  },
+  {
+   "ref": "19v.4",
+   "text": "the one to whom he admits that he belongs. But if anyone wishes to claim him"
+  },
+  {
+   "ref": "19v.5",
+   "text": "within the year, he shall come here into the Empire's town"
+  },
+  {
+   "ref": "19v.6",
+   "text": "before the judge's seat and shall claim him before the *schultheize*"
+  },
+  {
+   "ref": "19v.7",
+   "text": "and the burghers. If he then wishes to answer the"
+  },
+  {
+   "ref": "19v.8",
+   "text": "lord, he has the choice of that. But if he will not do so, then"
+  },
+  {
+   "ref": "19v.9",
+   "text": "one shall let him go away unhindered, just as"
+  },
+  {
+   "ref": "19v.10",
+   "text": "he came here. But if he comes before the judge"
+  },
+  {
+   "ref": "19v.11",
+   "text": "and is willing to answer what is alleged against him, then"
+  },
+  {
+   "ref": "19v.12",
+   "text": "one shall give him a proper warranty, through a man who has as"
+  },
+  {
+   "ref": "19v.13",
+   "text": "good goods and is as rich as the man against whom"
+  },
+  {
+   "ref": "19v.14",
+   "text": "the claim is made. If the man then escapes the lord, then"
+  },
+  {
+   "ref": "19v.15",
+   "text": "that man must evermore be the man's warrantor for whatever"
+  },
+  {
+   "ref": "19v.16",
+   "text": "one has to allege against him in the matter"
+  },
+  {
+   "ref": "19v.17",
+   "text": "about which he was brought to court, on behalf of the lord who"
+  },
+  {
+   "ref": "19v.18",
+   "text": "claims that he belongs to him. If the man then wishes"
+  },
+  {
+   "ref": "19v.19",
+   "text": "to deny it, he may well swear to it on the relics"
+  },
+  {
+   "ref": "19v.20",
+   "text": "with his own single hand on the relics. But if"
+  },
+  {
+   "ref": "19v.21",
+   "text": "the lord can prove against him that he belongs to him in body and"
+  },
+  {
+   "ref": "19v.22",
+   "text": "in goods, then he cannot clear himself by oath. The"
+  },
+  {
+   "ref": "19v.23",
+   "text": "witnesses, however, shall be the nearest kinsmen of the man"
+  },
+  {
+   "ref": "19v.24",
+   "text": "against whom he makes the claim, and they shall be his kinsmen"
+  },
+  {
+   "ref": "19v.25",
+   "text": "on the mother's side, and not on the father's."
+  },
+  {
+   "ref": "19v.26",
+   "text": "If he then wins the man in the way written here,"
+  },
+  {
+   "ref": "20r.1",
+   "text": "then the judge shall hand him over to him, and shall let him"
+  },
+  {
+   "ref": "20r.2",
+   "text": "lead him wherever he wishes. But what it shall cost: on the"
+  },
+  {
+   "ref": "20r.3",
+   "text": "burghers' statute, by which a man shall become a burgher, you shall"
+  },
+  {
+   "ref": "20r.4",
+   "text": "hear what it is: that he shall give the judge a"
+  },
+  {
+   "ref": "20r.5",
+   "text": "half *vierdunc* (quarter-mark), and the council as much. But if they wish"
+  },
+  {
+   "ref": "20r.6",
+   "text": "to show him grace, they may do so. And he shall also give a"
+  },
+  {
+   "ref": "20r.7",
+   "text": "mark to the town, with which they may improve it."
+  },
+  {
+   "ref": "20r.8",
+   "text": "But if they wish to show him grace in anything, they may"
+  },
+  {
+   "ref": "20r.9",
+   "text": "do so. He shall also give the Empire's court officer two pennies,"
+  },
+  {
+   "ref": "20r.10",
+   "text": "and the sexton one penny, and he shall"
+  },
+  {
+   "ref": "20r.11",
+   "text": "then hold for him the relics on which he shall swear to the Empire"
+  },
+  {
+   "ref": "20r.12",
+   "text": "fealty, and to the burghers loyalty and truth: to keep this"
+  },
+  {
+   "ref": "20r.13",
+   "text": "town as best he ever can,"
+  },
+  {
+   "ref": "20r.14",
+   "text": "with his wits and his understanding, against all men,"
+  },
+  {
+   "ref": "20r.15",
+   "text": "except against the Empire alone, so help him God"
+  },
+  {
+   "ref": "20r.16",
+   "text": "and the saints. When he has done this,"
+  },
+  {
+   "ref": "20r.17",
+   "text": "then the *schultheize* shall proclaim peace for him"
+  },
+  {
+   "ref": "20r.18",
+   "text": "for his body and for his goods, so that"
+  },
+  {
+   "ref": "20r.19",
+   "text": "no one does him any harm therein, unless he comes before"
+  },
+  {
+   "ref": "20r.20",
+   "text": "the court and claims him as is right. Then he shall"
+  },
+  {
+   "ref": "20r.21",
+   "text": "give the *schultheize* his ban-pennies, of which there are four,"
+  },
+  {
+   "ref": "20r.22",
+   "text": "if he will not remit them to him. ¶If a burgher lends"
+  },
+  {
+   "ref": "20r.23",
+   "text": "another goods. ¶If a burgher lends a man"
+  },
+  {
+   "ref": "20r.24",
+   "text": "his goods until a set day, he cannot compel him before the"
+  },
+  {
+   "ref": "20r.25",
+   "text": "day either to a pledge or to a surety. But if"
+  },
+  {
+   "ref": "20r.26",
+   "text": "the day comes, and he is not a settled"
+  },
+  {
+   "ref": "20v.1",
+   "text": "man, then he shall have the help of the judge, so that he"
+  },
+  {
+   "ref": "20v.2",
+   "text": "gives him pledge or pennies. If he then denies it to him, then he shall"
+  },
+  {
+   "ref": "20v.3",
+   "text": "swear against it with his own single hand on the relics."
+  },
+  {
+   "ref": "20v.4",
+   "text": "But if he can prove it against him, himself the third, with burghers,"
+  },
+  {
+   "ref": "20v.5",
+   "text": "if he can have them, then he cannot clear himself by oath. But if he cannot have"
+  },
+  {
+   "ref": "20v.6",
+   "text": "both of them, then he may well prove it with one stranger and"
+  },
+  {
+   "ref": "20v.7",
+   "text": "one burgher. The stranger, however, shall swear it"
+  },
+  {
+   "ref": "20v.8",
+   "text": "on the relics, and the burgher shall affirm it"
+  },
+  {
+   "ref": "20v.9",
+   "text": "on his allegiance to the Empire. ¶If a stranger here is"
+  },
+  {
+   "ref": "20v.10",
+   "text": "to bear witness. ¶But if a stranger is to bear witness here, he"
+  },
+  {
+   "ref": "20v.11",
+   "text": "shall have two credible burghers with him, and"
+  },
+  {
+   "ref": "20v.12",
+   "text": "the stranger shall himself swear first on the relics, and"
+  },
+  {
+   "ref": "20v.13",
+   "text": "the burghers shall be admonished on their allegiance to the Empire. Whatever"
+  },
+  {
+   "ref": "20v.14",
+   "text": "debt is proved thus before the judge,"
+  },
+  {
+   "ref": "20v.15",
+   "text": "that shall be paid within the next night. If then"
+  },
+  {
+   "ref": "20v.16",
+   "text": "the debtor is unsettled, he shall give security that"
+  },
+  {
+   "ref": "20v.17",
+   "text": "he will pay within the next night, since it has been won with"
+  },
+  {
+   "ref": "20v.18",
+   "text": "witnesses. That a woman can never forfeit [more] to her husband."
+  },
+  {
+   "ref": "20v.19",
+   "text": "Hereafter it is written that no woman can forfeit"
+  },
+  {
+   "ref": "20v.20",
+   "text": "more of her husband's goods than as"
+  },
+  {
+   "ref": "20v.21",
+   "text": "much as her head-dress may be worth; that shall be worth six"
+  },
+  {
+   "ref": "20v.22",
+   "text": "pennies. Nor can any woman bind herself in anything"
+  },
+  {
+   "ref": "20v.23",
+   "text": "without her guardian so that it has any"
+  },
+  {
+   "ref": "20v.24",
+   "text": "force, beyond her head-dress; that shall also be worth six pennies,"
+  },
+  {
+   "ref": "20v.25",
+   "text": "unless she wishes to take a lawful husband;"
+  },
+  {
+   "ref": "20v.26",
+   "text": "to that she may well bind herself without her"
+  },
+  {
+   "ref": "21r.1",
+   "text": "guardian. ¶Of a child's marriage. ¶Nor can any"
+  },
+  {
+   "ref": "21r.2",
+   "text": "child, whether male or female, promise anyone"
+  },
+  {
+   "ref": "21r.3",
+   "text": "any marriage unless it has come of age. A"
+  },
+  {
+   "ref": "21r.4",
+   "text": "woman may, however, well forfeit her own life"
+  },
+  {
+   "ref": "21r.5",
+   "text": "by theft or by murder or by murderous arson, and"
+  },
+  {
+   "ref": "21r.6",
+   "text": "by such matters for which a person by right shall"
+  },
+  {
+   "ref": "21r.7",
+   "text": "and may lose his life. ¶Of women's claims."
+  },
+  {
+   "ref": "21r.8",
+   "text": "¶Nor can any woman have any further claim"
+  },
+  {
+   "ref": "21r.9",
+   "text": "against anyone without her rightful guardian;"
+  },
+  {
+   "ref": "21r.10",
+   "text": "nor can she give anyone any answer before"
+  },
+  {
+   "ref": "21r.11",
+   "text": "the judge on a complaint without her rightful guardian."
+  },
+  {
+   "ref": "21r.12",
+   "text": "When her guardian is then adjudged to her,"
+  },
+  {
+   "ref": "21r.13",
+   "text": "she shall seek him for three fortnights, if he is within the land,"
+  },
+  {
+   "ref": "21r.14",
+   "text": "unless she herself wishes to shorten it of her own will, whether"
+  },
+  {
+   "ref": "21r.15",
+   "text": "in the complaint or in the reply. When that has happened,"
+  },
+  {
+   "ref": "21r.16",
+   "text": "she shall ask her guardian to go with her"
+  },
+  {
+   "ref": "21r.17",
+   "text": "before the court and to help her to what is"
+  },
+  {
+   "ref": "21r.18",
+   "text": "right. If he will do it at her request, that is good. But if"
+  },
+  {
+   "ref": "21r.19",
+   "text": "he will not do it, then she shall come forward and swear"
+  },
+  {
+   "ref": "21r.20",
+   "text": "before the court that she cannot have him, and"
+  },
+  {
+   "ref": "21r.21",
+   "text": "shall then again seek her guardian for three fortnights."
+  },
+  {
+   "ref": "21r.22",
+   "text": "But if her guardian is outside the land, she shall seek him for a year and a day; if she then cannot have him, [and] if she is not then excused from it, she shall again"
+  },
+  {
+   "ref": "21r.23",
+   "text": "swear on the relics that she cannot have him,"
+  },
+  {
+   "ref": "21r.24",
+   "text": "and shall then choose someone whom she trusts"
+  },
+  {
+   "ref": "21r.25",
+   "text": "to be her faithful guardian. When the"
+  },
+  {
+   "ref": "21r.26",
+   "text": "guardian is adjudged to the woman to be sought within"
+  },
+  {
+   "ref": "21v.1",
+   "text": "three fortnights, if she can then bring the guardian there,"
+  },
+  {
+   "ref": "21v.2",
+   "text": "that is good. If she then cannot have him,"
+  },
+  {
+   "ref": "21v.3",
+   "text": "she shall herself come forward and show herself to the *schultheize*"
+  },
+  {
+   "ref": "21v.4",
+   "text": "and the plaintiffs. If she does not do so,"
+  },
+  {
+   "ref": "21v.5",
+   "text": "she has lost the complaint, unless it is so much"
+  },
+  {
+   "ref": "21v.6",
+   "text": "that lawful hindrance prevents her. But if she"
+  },
+  {
+   "ref": "21v.7",
+   "text": "has then chosen a guardian, she shall bring him before the court"
+  },
+  {
+   "ref": "21v.8",
+   "text": "and shall then answer those who complain against her"
+  },
+  {
+   "ref": "21v.9",
+   "text": "according to law. ¶Here one finds law concerning market court."
+  },
+  {
+   "ref": "21v.10",
+   "text": "¶Where a judge holds a regular court"
+  },
+  {
+   "ref": "21v.11",
+   "text": "in the town here at Nordhausen, and one man sees"
+  },
+  {
+   "ref": "21v.12",
+   "text": "there the other before the court who owes him [money],"
+  },
+  {
+   "ref": "21v.13",
+   "text": "[and] he then accuses him there, then he shall answer him there and then,"
+  },
+  {
+   "ref": "21v.14",
+   "text": "unless it is so that he is not there on the summons of the *schultheize* or of the"
+  },
+  {
+   "ref": "21v.15",
+   "text": "council; then he need not answer at once at the"
+  },
+  {
+   "ref": "21v.16",
+   "text": "court. If he has not been accused as is lawful"
+  },
+  {
+   "ref": "21v.17",
+   "text": "nor has been summoned, [he need not answer],"
+  },
+  {
+   "ref": "21v.18",
+   "text": "unless it be that he were not there on the *schultheize*'s"
+  },
+  {
+   "ref": "21v.19",
+   "text": "summons nor the council's. [If] he is then ordered"
+  },
+  {
+   "ref": "21v.20",
+   "text": "by the judge to answer, he shall do so."
+  },
+  {
+   "ref": "21v.21",
+   "text": "But if he neglects three orders, he shall pay a fine of"
+  },
+  {
+   "ref": "21v.22",
+   "text": "six pennies; that is called a misdeed, unless"
+  },
+  {
+   "ref": "21v.23",
+   "text": "it is so that he can obtain no"
+  },
+  {
+   "ref": "21v.24",
+   "text": "spokesman. But if the *schultheize* orders him"
+  },
+  {
+   "ref": "21v.25",
+   "text": "to give proper answer to the man who"
+  },
+  {
+   "ref": "21v.26",
+   "text": "complains against him, and he goes away meanwhile without leave"
+  },
+  {
+   "ref": "22r.1",
+   "text": "of the judge and the plaintiff, and stays away so long"
+  },
+  {
+   "ref": "22r.2",
+   "text": "until the judge has finished his session and goes"
+  },
+  {
+   "ref": "22r.3",
+   "text": "away, then he has committed a contempt; that is, he has"
+  },
+  {
+   "ref": "22r.4",
+   "text": "forfeited to the judge three *scherf* and one pound,"
+  },
+  {
+   "ref": "22r.5",
+   "text": "if the judge will show him no mercy. If"
+  },
+  {
+   "ref": "22r.6",
+   "text": "two settled burghers in this town [and] one accuses"
+  },
+  {
+   "ref": "22r.7",
+   "text": "the other in another court, as he ought to accuse him"
+  },
+  {
+   "ref": "22r.8",
+   "text": "here by law, and the judge can then convict him of it,"
+  },
+  {
+   "ref": "22r.9",
+   "text": "or the man whom he has accused, so that"
+  },
+  {
+   "ref": "22r.10",
+   "text": "he is himself the third, then he has also committed a contempt;"
+  },
+  {
+   "ref": "22r.11",
+   "text": "that is again three *scherf* and one pound. Whatever"
+  },
+  {
+   "ref": "22r.12",
+   "text": "man also distrains another without the court, if"
+  },
+  {
+   "ref": "22r.13",
+   "text": "the judge can convict him of it himself the third, he shall also"
+  },
+  {
+   "ref": "22r.14",
+   "text": "pay the judge a fine of three *scherf* and one pound. Whatever"
+  },
+  {
+   "ref": "22r.15",
+   "text": "man grants another a respite from his court action over a debt,"
+  },
+  {
+   "ref": "22r.16",
+   "text": "if he does it for him on the day as was agreed, then"
+  },
+  {
+   "ref": "22r.17",
+   "text": "he is quit of the debt. But if he did not do it, then he has"
+  },
+  {
+   "ref": "22r.18",
+   "text": "convicted him and has besides committed a misdeed,"
+  },
+  {
+   "ref": "22r.19",
+   "text": "that is, he pays a fine of six pennies to the judge. But if"
+  },
+  {
+   "ref": "22r.20",
+   "text": "they settle it without the judge, since it concerns a debt,"
+  },
+  {
+   "ref": "22r.21",
+   "text": "then he shall give the judge one penny from each shilling,"
+  },
+  {
+   "ref": "22r.22",
+   "text": "as if he had judged it for him; and"
+  },
+  {
+   "ref": "22r.23",
+   "text": "that shall be paid by him who is accused. Whatever man"
+  },
+  {
+   "ref": "22r.24",
+   "text": "sets the other a pledge with good will, that"
+  },
+  {
+   "ref": "22r.25",
+   "text": "he shall keep for him a fortnight, whatever kind"
+  },
+  {
+   "ref": "22r.26",
+   "text": "of debt it may be, or else according to what their mutual"
+  },
+  {
+   "ref": "22v.1",
+   "text": "agreement stands. If he will not redeem it on the"
+  },
+  {
+   "ref": "22v.2",
+   "text": "day as they agreed, then he shall borrow his money on it"
+  },
+  {
+   "ref": "22v.3",
+   "text": "from the Jews, if their mutual agreement so stands. If"
+  },
+  {
+   "ref": "22v.4",
+   "text": "he cannot borrow on it, then he shall offer it for three"
+  },
+  {
+   "ref": "22v.5",
+   "text": "fortnights, and shall then announce it to him at his house"
+  },
+  {
+   "ref": "22v.6",
+   "text": "and homestead, with the beadle and with the neighbours,"
+  },
+  {
+   "ref": "22v.7",
+   "text": "two below him and above him. If he will"
+  },
+  {
+   "ref": "22v.8",
+   "text": "then redeem it within the day and within the night, then he shall"
+  },
+  {
+   "ref": "22v.9",
+   "text": "give it to him to redeem. But if he does not, then he may"
+  },
+  {
+   "ref": "22v.10",
+   "text": "rightly sell the pledge. If he then gets more"
+  },
+  {
+   "ref": "22v.11",
+   "text": "than his debt amounts to from the pledge, that he shall"
+  },
+  {
+   "ref": "22v.12",
+   "text": "give back to him. If he gets too little, the judge shall give him more pledge, and he shall not demand it of him; and"
+  },
+  {
+   "ref": "22v.13",
+   "text": "he shall also give him more pledge, without being asked,"
+  },
+  {
+   "ref": "22v.14",
+   "text": "for other damage, if he has promised him to"
+  },
+  {
+   "ref": "22v.15",
+   "text": "make it good, which he can prove with people if"
+  },
+  {
+   "ref": "22v.16",
+   "text": "he will deny it to him; then he cannot swear"
+  },
+  {
+   "ref": "22v.17",
+   "text": "against it. But if he cannot prove it, then he swears"
+  },
+  {
+   "ref": "22v.18",
+   "text": "himself clear of the damage with his single hand upon"
+  },
+  {
+   "ref": "22v.19",
+   "text": "the relics. Here one finds [law] concerning murderous arson."
+  },
+  {
+   "ref": "22v.20",
+   "text": "Where a man threatens another with murderous arson"
+  },
+  {
+   "ref": "22v.21",
+   "text": "here at Nordhausen in this town, when the"
+  },
+  {
+   "ref": "22v.22",
+   "text": "man learns that he has been threatened, he"
+  },
+  {
+   "ref": "22v.23",
+   "text": "shall announce it to his neighbours below him and"
+  },
+  {
+   "ref": "22v.24",
+   "text": "above him, and shall then with those same neighbours"
+  },
+  {
+   "ref": "22v.25",
+   "text": "go to the judge and shall make it known to the judge,"
+  },
+  {
+   "ref": "22v.26",
+   "text": "with the neighbours, that he has been threatened with"
+  },
+  {
+   "ref": "23r.1",
+   "text": "murderous arson. If it is then known who has done it, then"
+  },
+  {
+   "ref": "23r.2",
+   "text": "the judge shall summon him here, and the man whom he has threatened,"
+  },
+  {
+   "ref": "23r.3",
+   "text": "and his neighbours, and they shall give him good safe-conduct"
+  },
+  {
+   "ref": "23r.4",
+   "text": "to come here and back. If he then comes here,"
+  },
+  {
+   "ref": "23r.5",
+   "text": "they shall ask him what fault he charges their neighbour"
+  },
+  {
+   "ref": "23r.6",
+   "text": "with. If he then names any right and"
+  },
+  {
+   "ref": "23r.7",
+   "text": "reasonable fault, that he shall make good to him by amicable agreement"
+  },
+  {
+   "ref": "23r.8",
+   "text": "or by law. But if he would not come here on the safe-conduct"
+  },
+  {
+   "ref": "23r.9",
+   "text": "nor on the peace, then the man who has been threatened"
+  },
+  {
+   "ref": "23r.10",
+   "text": "shall go to his parish priest and shall"
+  },
+  {
+   "ref": "23r.11",
+   "text": "tell him, and shall ask him to send for the man,"
+  },
+  {
+   "ref": "23r.12",
+   "text": "whether secretly or openly as he wishes. If the"
+  },
+  {
+   "ref": "23r.13",
+   "text": "priest does that, and he still does not come so"
+  },
+  {
+   "ref": "23r.14",
+   "text": "that he might announce his case to the people, and [though]"
+  },
+  {
+   "ref": "23r.15",
+   "text": "that man would gladly make it good to him by amicable agreement or by"
+  },
+  {
+   "ref": "23r.16",
+   "text": "law, if that man then does it nevertheless, then he does"
+  },
+  {
+   "ref": "23r.17",
+   "text": "wrong. Whatever damage then from the murderous arson"
+  },
+  {
+   "ref": "23r.18",
+   "text": "happened to anyone, the man who has been threatened need not"
+  },
+  {
+   "ref": "23r.19",
+   "text": "make it good, for he has no guilt"
+  },
+  {
+   "ref": "23r.20",
+   "text": "in it. But if it were that the man who had threatened"
+  },
+  {
+   "ref": "23r.21",
+   "text": "murderous arson came here and announced his case"
+  },
+  {
+   "ref": "23r.22",
+   "text": "and would gladly take amends by amicable agreement or"
+  },
+  {
+   "ref": "23r.23",
+   "text": "by law, and could not obtain it, if"
+  },
+  {
+   "ref": "23r.24",
+   "text": "any damage then occurred from the murderous arson to other"
+  },
+  {
+   "ref": "23r.25",
+   "text": "people, the man who has been threatened shall by law"
+  },
+  {
+   "ref": "23r.26",
+   "text": "restore and make it good. But if it were that the man"
+  },
+  {
+   "ref": "23v.1",
+   "text": "burned meanwhile by misfortune, from himself, or"
+  },
+  {
+   "ref": "23v.2",
+   "text": "that another man who bore him a grudge burned him, during"
+  },
+  {
+   "ref": "23v.3",
+   "text": "the same threat as the first man had threatened him,"
+  },
+  {
+   "ref": "23v.4",
+   "text": "and that man did not confess that he had done it"
+  },
+  {
+   "ref": "23v.5",
+   "text": "if he were asked about it, and offered his oath"
+  },
+  {
+   "ref": "23v.6",
+   "text": "for it, and also took it if it were not waived,"
+  },
+  {
+   "ref": "23v.7",
+   "text": "whatever damage then occurred from it, the man"
+  },
+  {
+   "ref": "23v.8",
+   "text": "who had been threatened would not need to make it good. But if"
+  },
+  {
+   "ref": "23v.9",
+   "text": "a man's property burns from himself or from his"
+  },
+  {
+   "ref": "23v.10",
+   "text": "household through negligence, [and] from it anyone"
+  },
+  {
+   "ref": "23v.11",
+   "text": "else suffers any damage, the man need not make it"
+  },
+  {
+   "ref": "23v.12",
+   "text": "good. But if it happened that a brand or"
+  },
+  {
+   "ref": "23v.13",
+   "text": "a letter were hung before a man's door, by which"
+  },
+  {
+   "ref": "23v.14",
+   "text": "murderous arson was announced to him, and the name of the man"
+  },
+  {
+   "ref": "23v.15",
+   "text": "who had announced it to him was not on it,"
+  },
+  {
+   "ref": "23v.16",
+   "text": "[when] the man became aware of it, he should go to his"
+  },
+  {
+   "ref": "23v.17",
+   "text": "parish priest with his neighbours, and they should ask"
+  },
+  {
+   "ref": "23v.18",
+   "text": "that he would announce openly at the church"
+  },
+  {
+   "ref": "23v.19",
+   "text": "whether there were anyone whom he had harmed or angered,"
+  },
+  {
+   "ref": "23v.20",
+   "text": "that he should come to him, whether secretly or"
+  },
+  {
+   "ref": "23v.21",
+   "text": "openly as he wished; he would gladly make amends by amicable agreement"
+  },
+  {
+   "ref": "23v.22",
+   "text": "and by law. If despite that, meanwhile, anyone suffered"
+  },
+  {
+   "ref": "23v.23",
+   "text": "any damage from the burning, the"
+  },
+  {
+   "ref": "23v.24",
+   "text": "man has no guilt in it, and also by law need make good"
+  },
+  {
+   "ref": "23v.25",
+   "text": "no damage to anyone. But if the man"
+  },
+  {
+   "ref": "23v.26",
+   "text": "who had threatened with the brand and the letter"
+  },
+  {
+   "ref": "24r.1",
+   "text": "would gladly accept law and amicable agreement, and the man"
+  },
+  {
+   "ref": "24r.2",
+   "text": "whom he had threatened would not grant him it, if any damage then occurred to anyone"
+  },
+  {
+   "ref": "24r.3",
+   "text": "from it, the man to whom the murderous arson"
+  },
+  {
+   "ref": "24r.4",
+   "text": "had been announced should by law make it good, because"
+  },
+  {
+   "ref": "24r.5",
+   "text": "he would neither follow nor act on the counsel of good people. But if"
+  },
+  {
+   "ref": "24r.6",
+   "text": "the man burned meanwhile by misfortune, from himself"
+  },
+  {
+   "ref": "24r.7",
+   "text": "or from his household, or [if] someone else burned him"
+  },
+  {
+   "ref": "24r.8",
+   "text": "on the same threat, who would not confess it,"
+  },
+  {
+   "ref": "24r.9",
+   "text": "should anyone then suffer any harm meanwhile on account of the man"
+  },
+  {
+   "ref": "24r.10",
+   "text": "who was threatened, that he shall by right"
+  },
+  {
+   "ref": "24r.11",
+   "text": "not make good. How a father shall represent his children."
+  },
+  {
+   "ref": "24r.12",
+   "text": "Every man shall by right represent his legitimate children"
+  },
+  {
+   "ref": "24r.13",
+   "text": "while they are not yet twelve years old. If"
+  },
+  {
+   "ref": "24r.14",
+   "text": "their father then dies, they shall be represented by their rightful guardians,"
+  },
+  {
+   "ref": "24r.15",
+   "text": "that is, the nearest paternal kinsmen of the children. But if"
+  },
+  {
+   "ref": "24r.16",
+   "text": "the children meanwhile wished to do anything that touches their"
+  },
+  {
+   "ref": "24r.17",
+   "text": "life or their honour or their land-right"
+  },
+  {
+   "ref": "24r.18",
+   "text": "without the guardians' counsel and without their bidding, then"
+  },
+  {
+   "ref": "24r.19",
+   "text": "the guardians may well withdraw from the guardianship"
+  },
+  {
+   "ref": "24r.20",
+   "text": "if they wish. Then they shall choose another"
+  },
+  {
+   "ref": "24r.21",
+   "text": "guardian, if they can get one. But if"
+  },
+  {
+   "ref": "24r.22",
+   "text": "they cannot get one, then they shall"
+  },
+  {
+   "ref": "24r.23",
+   "text": "represent themselves, since they have done such things as"
+  },
+  {
+   "ref": "24r.24",
+   "text": "touch their life and their honour and their land-right."
+  },
+  {
+   "ref": "24r.25",
+   "text": "When children who are male come past twelve years,"
+  },
+  {
+   "ref": "24r.26",
+   "text": "whatever they then do that touches"
+  },
+  {
+   "ref": "24v.1",
+   "text": "their life and their honour and their land-right, or any other"
+  },
+  {
+   "ref": "24v.2",
+   "text": "matter that is harmful to them, they do at"
+  },
+  {
+   "ref": "24v.3",
+   "text": "their own risk, unless it be so far that someone, for"
+  },
+  {
+   "ref": "24v.4",
+   "text": "their sake, is willing to take it upon himself. If a man also has a"
+  },
+  {
+   "ref": "24v.5",
+   "text": "child who eats his bread, such that he has not given it"
+  },
+  {
+   "ref": "24v.6",
+   "text": "a separate share, [and] the child goes astray,"
+  },
+  {
+   "ref": "24v.7",
+   "text": "so that it takes to gambling: whatever the servant or"
+  },
+  {
+   "ref": "24v.8",
+   "text": "the child gambles away in that time, for that one shall not"
+  },
+  {
+   "ref": "24v.9",
+   "text": "give judgment against him further, be it in a tavern or wherever it be, than"
+  },
+  {
+   "ref": "24v.10",
+   "text": "as much as his clothes can pay for, which he"
+  },
+  {
+   "ref": "24v.11",
+   "text": "has on at the time. Whoever gives judgment against him beyond that,"
+  },
+  {
+   "ref": "24v.12",
+   "text": "more than is written here, has forfeited what he"
+  },
+  {
+   "ref": "24v.13",
+   "text": "judged against him in excess. Of marriage, if the husband dies."
+  },
+  {
+   "ref": "24v.14",
+   "text": "If a woman has a lawful husband and"
+  },
+  {
+   "ref": "24v.15",
+   "text": "her husband dies, and she has a son by him"
+  },
+  {
+   "ref": "24v.16",
+   "text": "who has come of age, he shall by right be her guardian,"
+  },
+  {
+   "ref": "24v.17",
+   "text": "if he will deal rightly with her. But if"
+  },
+  {
+   "ref": "24v.18",
+   "text": "she takes another lawful husband, he shall by right"
+  },
+  {
+   "ref": "24v.19",
+   "text": "be her guardian, and the son's guardianship"
+  },
+  {
+   "ref": "24v.20",
+   "text": "is ended. But the husband may not, to the children's loss,"
+  },
+  {
+   "ref": "24v.21",
+   "text": "squander or pledge what they have, if she has"
+  },
+  {
+   "ref": "24v.22",
+   "text": "children, unless it be with their will and with"
+  },
+  {
+   "ref": "24v.23",
+   "text": "their consent, that which is landed property, unless it be"
+  },
+  {
+   "ref": "24v.24",
+   "text": "that the woman has made a division with the children."
+  },
+  {
+   "ref": "24v.25",
+   "text": "This same right we prescribe for the man, except"
+  },
+  {
+   "ref": "24v.26",
+   "text": "only that he does not need a guardian. If"
+  },
+  {
+   "ref": "25r.1",
+   "text": "her second husband dies too, and she has children by him"
+  },
+  {
+   "ref": "25r.2",
+   "text": "and they have come of age, they in turn shall be"
+  },
+  {
+   "ref": "25r.3",
+   "text": "their mother's guardian. But if they have not come"
+  },
+  {
+   "ref": "25r.4",
+   "text": "of age, then it shall be her last husband's nearest"
+  },
+  {
+   "ref": "25r.5",
+   "text": "paternal kinsman, [guardian] both of the children and of the woman, unless"
+  },
+  {
+   "ref": "25r.6",
+   "text": "it were so that she had property from her first"
+  },
+  {
+   "ref": "25r.7",
+   "text": "husband which could fall to her first children:"
+  },
+  {
+   "ref": "25r.8",
+   "text": "there the first children shall answer for it, if they"
+  },
+  {
+   "ref": "25r.9",
+   "text": "have come of age. But if they have not come"
+  },
+  {
+   "ref": "25r.10",
+   "text": "of age, then the guardian of the first [children] shall do it,"
+  },
+  {
+   "ref": "25r.11",
+   "text": "if any case arises over it. Here it is written of the burghers' beast that is common."
+  },
+  {
+   "ref": "25r.12",
+   "text": "If the burghers have"
+  },
+  {
+   "ref": "25r.13",
+   "text": "a breeding beast for the common good of the town, which is bought"
+  },
+  {
+   "ref": "25r.14",
+   "text": "with the town's pennies, be it ox or boar or"
+  },
+  {
+   "ref": "25r.15",
+   "text": "ram or he-goat, every man shall keep it, to whose"
+  },
+  {
+   "ref": "25r.16",
+   "text": "house it comes, who has cattle there, and shall also feed it"
+  },
+  {
+   "ref": "25r.17",
+   "text": "with his own cattle, and shall then let it out in the morning."
+  },
+  {
+   "ref": "25r.18",
+   "text": "If the beast then does anyone any harm,"
+  },
+  {
+   "ref": "25r.19",
+   "text": "that no one shall by right have to make good, and the beast"
+  },
+  {
+   "ref": "25r.20",
+   "text": "is called *kürvienôz* (chosen beast). But if anyone wishes to have"
+  },
+  {
+   "ref": "25r.21",
+   "text": "any such breeding beast for his own sole use and profit,"
+  },
+  {
+   "ref": "25r.22",
+   "text": "so that it is not of the commonalty, [and] the beast does"
+  },
+  {
+   "ref": "25r.23",
+   "text": "anyone any harm, that shall by right be made good"
+  },
+  {
+   "ref": "25r.24",
+   "text": "and amended by him whose beast it is. But if"
+  },
+  {
+   "ref": "25r.25",
+   "text": "a man has a cow which has such horns that she"
+  },
+  {
+   "ref": "25r.26",
+   "text": "can harm other cattle with them, and the"
+  },
+  {
+   "ref": "25v.1",
+   "text": "herdsman becomes aware that other cattle may be injured by it,"
+  },
+  {
+   "ref": "25v.2",
+   "text": "he shall announce it to the man whose cow it is, and"
+  },
+  {
+   "ref": "25v.3",
+   "text": "shall take people along so that he may have witnesses."
+  },
+  {
+   "ref": "25v.4",
+   "text": "Then the man shall trim the cow's horns, if"
+  },
+  {
+   "ref": "25v.5",
+   "text": "he will. But if he will not do it, [and] then"
+  },
+  {
+   "ref": "25v.6",
+   "text": "afterwards any harm comes to anyone from it, the herdsman is"
+  },
+  {
+   "ref": "25v.7",
+   "text": "not guilty of it, and the man whose cow did the harm"
+  },
+  {
+   "ref": "25v.8",
+   "text": "shall make it good. The same right holds for every kind of beast,"
+  },
+  {
+   "ref": "25v.9",
+   "text": "be it ox, goat or ram or whatever kind it"
+  },
+  {
+   "ref": "25v.10",
+   "text": "be. Et cetera."
+  }
+ ]
+}

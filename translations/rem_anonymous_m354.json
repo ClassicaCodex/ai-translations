@@ -1,0 +1,7993 @@
+{
+ "work_urn": "urn:rem:anonymous:m354",
+ "edition_urn": "urn:rem:anonymous:m354.ai-claude",
+ "source_edition": "urn:rem:anonymous:m354:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-18",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Die Lilie (Versteil) (Wiesbaden, Landesbibl., Hs. 68): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m354:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. This file holds one part of the text, translated whole; the other part is in rem_anonymous_m327.json. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of one part of the work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "10.7": "10.13, 10.27, 12.27, 13.20: rubrics; 'sprich' taken as 'sprichet'. 10.33 'âne' read as adversative ('only'). 11.6 'vare' obscure, perhaps for 'var' (in appearance); rendered by sense as dust in the sunbeam. 11.8 sense uncertain. 12.4 'vergebnisse' taken as idleness/vain talk (cf. vergebene); uncertain. 12.37 'zalen' (number/measure of words) uncertain; 'ander' read as 'an der'. 13.9 cf. James 3:2. 13.17-19 cf. Ps 38:2; 13.23 cf. Ps 140:3; 13.28 cf. Prov 10:19. 13.35 'bischof' is the high priest. 14.15 'dinclîhtere' read as 'dinc lîhtere' ('no thing easier'); sentence continues into the next line ('for those whose hearts lie in gentleness').",
+  "14.16": "15.36: 'uerdieſcí' is garbled in the scan; read as a form of 'verdienet' (deserves), but uncertain. 16.7 and 18.14 are rubrics. 16.15: 'getrundene' rendered 'puffed-up', sense uncertain. 16.32: the subject of 'hôh' is missing; '[Whoever would be]' supplied from sense (cf. Luke 22:25-27). 16.33: 'ot ôtmüetigheit' is a dittography. 17.37: 'vile nôte' is taken as 'very reluctantly'.",
+  "18.21": "20.34 is a rubric. 22.27 'êlîchegeist' read as 'heilige geist' (Holy Spirit). 21.5–6 sense uncertain. 21.11–12 plural 'scheident' after singular subject, taken as referring to such goods.",
+  "22.32": "22.36-23.3: Revelation 3:20, attributed to John. 23.10 'âne' taken as 'even if/though'. 23.14 'engein' read as 'engein' (no). 24.33: 'beschribe' perhaps for 'bescribe' (mark, stain); sense uncertain. 24.37 'ungeschaffenere erden': 'unformed' earth. 25.4 second 'sîs' probably for 'wîs' (aware). 25.31 'tumber engele' perhaps for 'tumber' = fallen/foolish angels; sense: the places vacated by the fallen angels. 25.30 'dûiht' read as 'dû iht'.",
+  "27.9": "27.22: 'wanne gæbe hê' is obscure; rendered as a rhetorical question (what use would giving all his goods be); it may instead mean 'even if he gave'. 29.14 'sizesprechenne' read as 'si ze sprechenne'. 29.24 'die die' is a dittography; translated once. 29.28 'verzîhen' taken as 'do without'. 30.3–4: Numbers 20:11. 30.5–9: the stone is the adamant (diamond), said in lore to be softened only by goat's blood. 30.11 'zounen' read as 'zougen' (show). 31.5–8: Hosea 11:4 ('in funiculis Adam... in vinculis caritatis'); the text shifts from 'you' singular to 'you' plural. 31.12 'angotes' read as 'an gotes'.",
+  "31.31": "32.29 is a rubric within the verse. 33.15 'sibenvaltige geisele' (sevenfold scourge) is unclear; possibly referring to an earlier enumerated scheme. 33.35–38 paraphrase Lamentations 1:12. 35.28 'aber alsô lanc' uncertain: taken as 'even after so long'.",
+  "36.17": "36.29 zounete: taken as 'showed' (zöugen/zounen). 36.36 ieemzlîche is evidently a garbled form, read as 'each time'; gelâzenen understood as those who have been bled (lâzen 'let blood'). 37.1 vliemenslege: strokes of the vliete/lancet, i.e. the wounds. 37.20 weinen breaks the rhyme with trænen; sense uncertain. 38.21 hêren breaks the rhyme with îserîn. 38.23 inbunden read as 'in bunden' (bound him). 39.19 'the bread that spoke of itself' may be a slip for 'that he spoke of'. 39.21 wertlîche read as wirdeclîche 'worthily'. 39.31 wirtlîche likewise read as 'worthily'. 39.34 vorminnet read as 'loving'. 40.26 schultgemare is unclear; rendered 'debtor'.",
+  "40.28": "41.1: 'alhier ane sprich' read as 'alhier ane [vâhet] sprechen' (here begins); the line seems defective. 41.30: 'zuo geruochenne' is odd; rendered 'come near'. 42.29-30: the rhyme erloesære/gekêret is broken, so the text may be corrupt. 42.35-36: 'umbeveit' is read as umbevæhet (embraces), and 'zeswe' as the right hand. 43.1: 'volgen' may stand for gevolgen; the sense is uncertain. 43.2: 'einlif tûsent sunnen' (eleven thousand suns) probably alludes to the eleven thousand virgins of St Ursula; 'sunnen' may be an error. 43.4: 'obe iebewegete' is read as 'obe ie bewegete' (if ever she moved any), with the empress as the understood subject. 44.5: 'entvein' is taken as entvâhen (receive). 44.11: 'here' might be 'hôher' (higher); the sense is uncertain. 44.40: 'gerungen' is read as gerunge (longings); 'hê' is taken to refer to the fragrance.",
+  "45.3": "45.15: 'the fifth leaf' presumably refers back to an earlier section of the allegory. 45.33–34 are obscure as transmitted; translated literally. 46.14: 'ob' read as 'or else' (oder). 47.23: the heading announces the yellow flowers, but the section treats the white flower (love of God); the yellow flowers follow at 48.32ff. 47.29: Ecclus 24:24.",
+  "49.17": "49.23: cf. Ps. 48(49):11. 50.23 grûz: 'gruit', a herb mixture used in brewing. 50.26 derp: unleavened (Lat. azymus). 52.31 the second 'gelîch' is probably an error for 'offenlich' or similar; rendered 'evident'. 53.13 'daz' read as 'daz der sêlen vrume' (that the soul's profit).",
+  "53.18": "53.27: 'des geist ich grôzer haben' is taken as a relative clause, 'whose spirit I hold greater'. 54.8: 'her nâh' could also mean 'accordingly'. 54.11 'enschônen' read as 'spare'. 54.19 renders 'geleiten' as guide. 55.15 'engeineme' = 'no', i.e. without any distinction. 56.30 'sît' read as 'siht' (sees). 57.3 sense uncertain: perhaps 'as our Lord [loved] Saint John' or 'as our Lord [told] Saint John'. 57.7 lacks a rhyme partner; perhaps a line is lost. 57.19 'ob' taken as 'or'.",
+  "57.22": "Reference 58.9 is absent from the stretch; a line may be missing between 58.8 and 58.10. 58.23 and 59.19-59.20 run rubrics into the verse; 58.23 has the rubric after the verse text. 61.6 'heiligen wec' rendered 'holy way'; possibly for 'heinen' (no). 61.13 'wiraleines' read as 'wir aleine'. 59.29 'aller der êwe' read as 'the whole law'.",
+  "61.30": "62.6: the trailing 'ge' appears to be a dittography of 'geruoche' at the start of 62.7 and is left untranslated. 62.11: 'indir' read as 'in dir'. 62.23: 'unkündiger arbeite' rendered 'unaccustomed labour'; the sense may be 'labour beyond my skill'. 62.33: 'heimelîche vaterlant' rendered 'homeland'; 'heimelîche' may also carry the sense of 'intimate' or 'familiar'."
+ },
+ "nodes": [
+  {
+   "ref": "10.7",
+   "text": "they blind the eyes of the poor sinners,"
+  },
+  {
+   "ref": "10.8",
+   "text": "so that they cannot turn away from their sins,"
+  },
+  {
+   "ref": "10.9",
+   "text": "when they praise wickedness,"
+  },
+  {
+   "ref": "10.10",
+   "text": "which without doubt goes to hell."
+  },
+  {
+   "ref": "10.11",
+   "text": "Therefore they must have twofold torment:"
+  },
+  {
+   "ref": "10.12",
+   "text": "for themselves, and for other people's misdeeds."
+  },
+  {
+   "ref": "10.13",
+   "text": "Here [the book] speaks of the mockers"
+  },
+  {
+   "ref": "10.14",
+   "text": "Now we come to the mockers,"
+  },
+  {
+   "ref": "10.15",
+   "text": "who will not heed anyone's word,"
+  },
+  {
+   "ref": "10.16",
+   "text": "nor will they [admit to] having committed any sin,"
+  },
+  {
+   "ref": "10.17",
+   "text": "whatever wrong they have done with mockery."
+  },
+  {
+   "ref": "10.18",
+   "text": "The mocker I must drive back,"
+  },
+  {
+   "ref": "10.19",
+   "text": "so that he may remain saved;"
+  },
+  {
+   "ref": "10.20",
+   "text": "and to the ill-bred we will give the same teaching,"
+  },
+  {
+   "ref": "10.21",
+   "text": "so that both may have eternal life."
+  },
+  {
+   "ref": "10.22",
+   "text": "Unchaste and mocking words come from foolish minds,"
+  },
+  {
+   "ref": "10.23",
+   "text": "for the wretches do not know or understand themselves."
+  },
+  {
+   "ref": "10.24",
+   "text": "Tell me, foolish man, do you know what you are, where you are, what is to become of you?"
+  },
+  {
+   "ref": "10.25",
+   "text": "I will teach it to you in part."
+  },
+  {
+   "ref": "10.26",
+   "text": "You are a frail vessel full of uncleanness;"
+  },
+  {
+   "ref": "10.27",
+   "text": "of that you can well inform yourself."
+  },
+  {
+   "ref": "10.28",
+   "text": "You are certain of nothing but death,"
+  },
+  {
+   "ref": "10.29",
+   "text": "since you do not know the hour at all."
+  },
+  {
+   "ref": "10.30",
+   "text": "You do not know whether you are living now,"
+  },
+  {
+   "ref": "10.31",
+   "text": "and whether by just judgement you will be cast into eternal hell."
+  },
+  {
+   "ref": "10.32",
+   "text": "There you must become wise in torments,"
+  },
+  {
+   "ref": "10.33",
+   "text": "only here you are foolish in sins."
+  },
+  {
+   "ref": "10.34",
+   "text": "Your life, alas, is fearful,"
+  },
+  {
+   "ref": "10.35",
+   "text": "for your sins and your torments increase."
+  },
+  {
+   "ref": "10.36",
+   "text": "This would not be as good as sudden death,"
+  },
+  {
+   "ref": "10.37",
+   "text": "for then at least your distress would be less."
+  },
+  {
+   "ref": "11.1",
+   "text": "Now mark well where you are;"
+  },
+  {
+   "ref": "11.2",
+   "text": "if you do that, you will become wise."
+  },
+  {
+   "ref": "11.3",
+   "text": "You are in the fearful ditch of tears,"
+  },
+  {
+   "ref": "11.4",
+   "text": "where you shall not expect any security."
+  },
+  {
+   "ref": "11.5",
+   "text": "The snares of temptations are as many, and even more,"
+  },
+  {
+   "ref": "11.6",
+   "text": "than [the specks] of dust in the sunbeam."
+  },
+  {
+   "ref": "11.7",
+   "text": "Open your heart and look upward;"
+  },
+  {
+   "ref": "11.8",
+   "text": "I think your mockery will go backward."
+  },
+  {
+   "ref": "11.9",
+   "text": "There you will find the fearful judge at once."
+  },
+  {
+   "ref": "11.10",
+   "text": "He has the sharp sword in his hand."
+  },
+  {
+   "ref": "11.11",
+   "text": "He leaves no sins unavenged,"
+  },
+  {
+   "ref": "11.12",
+   "text": "be they thought, done, or spoken."
+  },
+  {
+   "ref": "11.13",
+   "text": "You must come forth: step forward,"
+  },
+  {
+   "ref": "11.14",
+   "text": "recount your shameful and mocking words."
+  },
+  {
+   "ref": "11.15",
+   "text": "There you must find an end to your wicked words,"
+  },
+  {
+   "ref": "11.16",
+   "text": "where you can neither give way nor wriggle out."
+  },
+  {
+   "ref": "11.17",
+   "text": "After that, look beneath you and grasp the abyss of hell,"
+  },
+  {
+   "ref": "11.18",
+   "text": "where you shall find the nine kinds of torment."
+  },
+  {
+   "ref": "11.19",
+   "text": "The first is the fire that never cools;"
+  },
+  {
+   "ref": "11.20",
+   "text": "the second is the cold that never grows warm;"
+  },
+  {
+   "ref": "11.21",
+   "text": "after that is the undying worm,"
+  },
+  {
+   "ref": "11.22",
+   "text": "and the stench so unbearable;"
+  },
+  {
+   "ref": "11.23",
+   "text": "after that the darkness that can be touched,"
+  },
+  {
+   "ref": "11.24",
+   "text": "and the hammers that strike without rest;"
+  },
+  {
+   "ref": "11.25",
+   "text": "after that the bonds, heavy and fiery,"
+  },
+  {
+   "ref": "11.26",
+   "text": "and the devil, black and utterly terrible;"
+  },
+  {
+   "ref": "11.27",
+   "text": "after that comes the shame,"
+  },
+  {
+   "ref": "11.28",
+   "text": "for there is neither coat nor shirt;"
+  },
+  {
+   "ref": "11.29",
+   "text": "after that mark a thousand times a thousand miseries"
+  },
+  {
+   "ref": "11.30",
+   "text": "that no tongue can recount."
+  },
+  {
+   "ref": "11.31",
+   "text": "Then turn around and look behind you,"
+  },
+  {
+   "ref": "11.32",
+   "text": "and mark how uselessly you have lived."
+  },
+  {
+   "ref": "11.33",
+   "text": "See all the time you have wasted since childhood;"
+  },
+  {
+   "ref": "11.34",
+   "text": "God knows, the reckoning cannot pass you by."
+  },
+  {
+   "ref": "11.35",
+   "text": "Not one moment will be forgiven you,"
+  },
+  {
+   "ref": "11.36",
+   "text": "as short as [the time] you could lift your eye."
+  },
+  {
+   "ref": "11.37",
+   "text": "After that look before you, and mark with understanding"
+  },
+  {
+   "ref": "11.38",
+   "text": "many hindrances that you must still overcome,"
+  },
+  {
+   "ref": "12.1",
+   "text": "if you are to live here to your profit,"
+  },
+  {
+   "ref": "12.2",
+   "text": "so that you may come to heaven."
+  },
+  {
+   "ref": "12.3",
+   "text": "Your whole life is full of temptations;"
+  },
+  {
+   "ref": "12.4",
+   "text": "therefore restrain the idleness of the tongue."
+  },
+  {
+   "ref": "12.5",
+   "text": "Now turn to the right hand;"
+  },
+  {
+   "ref": "12.6",
+   "text": "there you will find your angel at once,"
+  },
+  {
+   "ref": "12.7",
+   "text": "standing unhappy with an empty book,"
+  },
+  {
+   "ref": "12.8",
+   "text": "for you never had any care for the good works"
+  },
+  {
+   "ref": "12.9",
+   "text": "that should have stood written in the book,"
+  },
+  {
+   "ref": "12.10",
+   "text": "if you had done them as you should have."
+  },
+  {
+   "ref": "12.11",
+   "text": "Look to the left hand, where your enemy stands"
+  },
+  {
+   "ref": "12.12",
+   "text": "with a full book, glad and merry."
+  },
+  {
+   "ref": "12.13",
+   "text": "In that book stand all your sins,"
+  },
+  {
+   "ref": "12.14",
+   "text": "from the time that you began to sin,"
+  },
+  {
+   "ref": "12.15",
+   "text": "written very exactly;"
+  },
+  {
+   "ref": "12.16",
+   "text": "not one at all has been left unrecorded."
+  },
+  {
+   "ref": "12.17",
+   "text": "And if you are not yet roused to fear,"
+  },
+  {
+   "ref": "12.18",
+   "text": "then you are laid out in death."
+  },
+  {
+   "ref": "12.19",
+   "text": "Wake up yet, and let wicked words go,"
+  },
+  {
+   "ref": "12.20",
+   "text": "so that you may escape the fearful word"
+  },
+  {
+   "ref": "12.21",
+   "text": "that God shall speak to the unrighteous:"
+  },
+  {
+   "ref": "12.22",
+   "text": "'Go, accursed ones, into the vale of eternal hell,"
+  },
+  {
+   "ref": "12.23",
+   "text": "into the fire that is prepared for the devil"
+  },
+  {
+   "ref": "12.24",
+   "text": "and for everyone who goes his ways.'"
+  },
+  {
+   "ref": "12.25",
+   "text": "Flee hence and hasten to the chamber"
+  },
+  {
+   "ref": "12.26",
+   "text": "where the lilies bloom with the green leaves."
+  },
+  {
+   "ref": "12.27",
+   "text": "Here [the book] speaks of words"
+  },
+  {
+   "ref": "12.28",
+   "text": "What now do the leaves of the lily signify?"
+  },
+  {
+   "ref": "12.29",
+   "text": "There are more of them below, and they are larger than up above."
+  },
+  {
+   "ref": "12.30",
+   "text": "We have said that the stalk is the good will."
+  },
+  {
+   "ref": "12.31",
+   "text": "So the lowest part of the stalk is the beginning of the will;"
+  },
+  {
+   "ref": "12.32",
+   "text": "so the uppermost part is the end of the good will."
+  },
+  {
+   "ref": "12.33",
+   "text": "From this we shall mark and recognise"
+  },
+  {
+   "ref": "12.34",
+   "text": "that in the beginning of the good will"
+  },
+  {
+   "ref": "12.35",
+   "text": "one still cannot restrain words,"
+  },
+  {
+   "ref": "12.36",
+   "text": "nor speak with such great measure"
+  },
+  {
+   "ref": "12.37",
+   "text": "that one does not fall short both in good conduct and in the right number."
+  },
+  {
+   "ref": "13.1",
+   "text": "Many leaves signify many words,"
+  },
+  {
+   "ref": "13.2",
+   "text": "and unpruned or ill-mannered words"
+  },
+  {
+   "ref": "13.3",
+   "text": "are signified by the large leaves."
+  },
+  {
+   "ref": "13.4",
+   "text": "We become aware of this every day,"
+  },
+  {
+   "ref": "13.5",
+   "text": "that good people cannot guard themselves;"
+  },
+  {
+   "ref": "13.6",
+   "text": "they must at times say something"
+  },
+  {
+   "ref": "13.7",
+   "text": "in which measure or good conduct must fail."
+  },
+  {
+   "ref": "13.8",
+   "text": "But whoever can guard himself well in his words,"
+  },
+  {
+   "ref": "13.9",
+   "text": "he is, as James says, a perfect man."
+  },
+  {
+   "ref": "13.10",
+   "text": "He has come on the stalk to the top, to the flower,"
+  },
+  {
+   "ref": "13.11",
+   "text": "he from whom all people hear what profits them."
+  },
+  {
+   "ref": "13.12",
+   "text": "The words of a man who is perfect in this way"
+  },
+  {
+   "ref": "13.13",
+   "text": "are signified by the leaves at the very top of the stalk:"
+  },
+  {
+   "ref": "13.14",
+   "text": "there are few of them, and they are small besides,"
+  },
+  {
+   "ref": "13.15",
+   "text": "for his words are few, and they are courteous and pure."
+  },
+  {
+   "ref": "13.16",
+   "text": "I think that the prophet had been brought this far"
+  },
+  {
+   "ref": "13.17",
+   "text": "who said: 'I have set a guard on my mouth,"
+  },
+  {
+   "ref": "13.18",
+   "text": "so that I have become like a mute,"
+  },
+  {
+   "ref": "13.19",
+   "text": "so that I may not become busy with words.'"
+  },
+  {
+   "ref": "13.20",
+   "text": "Here [the book] speaks of silence"
+  },
+  {
+   "ref": "13.21",
+   "text": "Here one should mark that the same man asked for this measure"
+  },
+  {
+   "ref": "13.22",
+   "text": "of him who has set measure to all things."
+  },
+  {
+   "ref": "13.23",
+   "text": "He said: 'Lord God, set a guard over my mouth,"
+  },
+  {
+   "ref": "13.24",
+   "text": "so that no one may be wounded by my words.'"
+  },
+  {
+   "ref": "13.25",
+   "text": "This measure our sweet master and our Lord kept,"
+  },
+  {
+   "ref": "13.26",
+   "text": "for he himself acted according to his teaching."
+  },
+  {
+   "ref": "13.27",
+   "text": "He had spoken before through the mouth of the wise man:"
+  },
+  {
+   "ref": "13.28",
+   "text": "'In many words sin cannot be lacking.'"
+  },
+  {
+   "ref": "13.29",
+   "text": "Therefore he was courteous and brief in all his words,"
+  },
+  {
+   "ref": "13.30",
+   "text": "as it befits all holy people to do."
+  },
+  {
+   "ref": "13.31",
+   "text": "This you can mark best of all in his passion,"
+  },
+  {
+   "ref": "13.32",
+   "text": "where the red rose taught the white lilies."
+  },
+  {
+   "ref": "13.33",
+   "text": "If you will listen carefully to what the evangelist says,"
+  },
+  {
+   "ref": "13.34",
+   "text": "I think your heart will break."
+  },
+  {
+   "ref": "13.35",
+   "text": "When sweet Jesus stood before the bishop of the Jews,"
+  },
+  {
+   "ref": "13.36",
+   "text": "he began to question him with many speeches."
+  },
+  {
+   "ref": "13.37",
+   "text": "The sweet bound Jesus gave him no answer,"
+  },
+  {
+   "ref": "13.38",
+   "text": "so that they all marvelled at it."
+  },
+  {
+   "ref": "14.1",
+   "text": "The false witnesses spoke hard against him,"
+  },
+  {
+   "ref": "14.2",
+   "text": "but the sweet lamb stood as if it were deaf."
+  },
+  {
+   "ref": "14.3",
+   "text": "It stood like a mute and was silent,"
+  },
+  {
+   "ref": "14.4",
+   "text": "for my love, pitiful and pale."
+  },
+  {
+   "ref": "14.5",
+   "text": "The eternal Word does not speak."
+  },
+  {
+   "ref": "14.6",
+   "text": "Mark, all you faithful, and see:"
+  },
+  {
+   "ref": "14.7",
+   "text": "he is mute who alone can speak;"
+  },
+  {
+   "ref": "14.8",
+   "text": "he is silent like a guilty and confounded man."
+  },
+  {
+   "ref": "14.9",
+   "text": "At last, when he indeed had to and wished to speak,"
+  },
+  {
+   "ref": "14.10",
+   "text": "with very few words he would break his silence."
+  },
+  {
+   "ref": "14.11",
+   "text": "With few words he spoke the truth."
+  },
+  {
+   "ref": "14.12",
+   "text": "Follow him, his lilies, as he has led you."
+  },
+  {
+   "ref": "14.13",
+   "text": "Set your tongues under such a guard;"
+  },
+  {
+   "ref": "14.14",
+   "text": "overcome with silence the ill temper of the wicked."
+  },
+  {
+   "ref": "14.15",
+   "text": "Nothing is easier than that they keep silent"
+  },
+  {
+   "ref": "14.16",
+   "text": "whose hearts rest in gentleness."
+  },
+  {
+   "ref": "14.17",
+   "text": "There is another silence which comes from great anger,"
+  },
+  {
+   "ref": "14.18",
+   "text": "where wicked hearts lie in the thorns of ill temper."
+  },
+  {
+   "ref": "14.19",
+   "text": "It would be much better for them to speak"
+  },
+  {
+   "ref": "14.20",
+   "text": "than to take such harsh vengeance on themselves."
+  },
+  {
+   "ref": "14.21",
+   "text": "Therefore, whoever is to speak, let him speak courteously;"
+  },
+  {
+   "ref": "14.22",
+   "text": "whoever keeps silent, let him keep silent patiently."
+  },
+  {
+   "ref": "14.23",
+   "text": "If you have good words and a good disposition on both sides,"
+  },
+  {
+   "ref": "14.24",
+   "text": "then you can bear both silence and speech well."
+  },
+  {
+   "ref": "14.25",
+   "text": "I wish, sweet soul, that you would lay Jesus in your heart,"
+  },
+  {
+   "ref": "14.26",
+   "text": "Jesus the sweet, whom you carry so gently,"
+  },
+  {
+   "ref": "14.27",
+   "text": "just as he then kept silent and did not speak,"
+  },
+  {
+   "ref": "14.28",
+   "text": "when like a mute man he submitted to the false testimony."
+  },
+  {
+   "ref": "14.29",
+   "text": "Learn to endure with Jesus. Give him great thanks for it,"
+  },
+  {
+   "ref": "14.30",
+   "text": "that he first drank the false testimony for your sake."
+  },
+  {
+   "ref": "14.31",
+   "text": "If people lie about you for his sake,"
+  },
+  {
+   "ref": "14.32",
+   "text": "rejoice greatly and keep entirely still."
+  },
+  {
+   "ref": "14.33",
+   "text": "Your silence is your enemies' torment,"
+  },
+  {
+   "ref": "14.34",
+   "text": "and you shall bloom from it like the lily."
+  },
+  {
+   "ref": "14.35",
+   "text": "The blessedness has been given to you as your share"
+  },
+  {
+   "ref": "14.36",
+   "text": "which he promised to his own, in words such as these:"
+  },
+  {
+   "ref": "15.1",
+   "text": "\"You shall be blessed when people shall hate you"
+  },
+  {
+   "ref": "15.2",
+   "text": "and shall curse you for my sake."
+  },
+  {
+   "ref": "15.3",
+   "text": "Rejoice, I say, and be glad,"
+  },
+  {
+   "ref": "15.4",
+   "text": "for your reward shall be great and high.\""
+  },
+  {
+   "ref": "15.5",
+   "text": "On this promise you should hang your heart."
+  },
+  {
+   "ref": "15.6",
+   "text": "You should long patiently for the reward."
+  },
+  {
+   "ref": "15.7",
+   "text": "He who promised is truthful;"
+  },
+  {
+   "ref": "15.8",
+   "text": "he is mighty, rich, and willing."
+  },
+  {
+   "ref": "15.9",
+   "text": "Only let your lap be wide and ready:"
+  },
+  {
+   "ref": "15.10",
+   "text": "it shall be filled for you, whoever likes it or not."
+  },
+  {
+   "ref": "15.11",
+   "text": "If your enemies' tongues can make you ready for this,"
+  },
+  {
+   "ref": "15.12",
+   "text": "should you not then be glad and laugh from the heart?"
+  },
+  {
+   "ref": "15.13",
+   "text": "They do not know how much they benefit you."
+  },
+  {
+   "ref": "15.14",
+   "text": "Every word shall come like a gem into your crown."
+  },
+  {
+   "ref": "15.15",
+   "text": "I think that when you come to wear the crown of honour,"
+  },
+  {
+   "ref": "15.16",
+   "text": "you would wish that there had been more of the words."
+  },
+  {
+   "ref": "15.17",
+   "text": "The gold of this crown shall be your silence;"
+  },
+  {
+   "ref": "15.18",
+   "text": "your good words shall provide the silver."
+  },
+  {
+   "ref": "15.19",
+   "text": "Of the gold there shall be much, of the silver there shall be a lack,"
+  },
+  {
+   "ref": "15.20",
+   "text": "for you shall keep silent much more than speak."
+  },
+  {
+   "ref": "15.21",
+   "text": "Now see how many stones you wish to wear in this crown:"
+  },
+  {
+   "ref": "15.22",
+   "text": "so many words of abuse must you endure here."
+  },
+  {
+   "ref": "15.23",
+   "text": "This silver and this gold and these gems,"
+  },
+  {
+   "ref": "15.24",
+   "text": "they are separated very far from one another."
+  },
+  {
+   "ref": "15.25",
+   "text": "If we are to bring them firmly together,"
+  },
+  {
+   "ref": "15.26",
+   "text": "I think the fire of love must kindle the furnace."
+  },
+  {
+   "ref": "15.27",
+   "text": "Your patient heart shall be the furnace;"
+  },
+  {
+   "ref": "15.28",
+   "text": "in it the sweet fire can well endure."
+  },
+  {
+   "ref": "15.29",
+   "text": "The smith of this crown is the Holy Spirit."
+  },
+  {
+   "ref": "15.30",
+   "text": "He forges above all with the hammer of adversity."
+  },
+  {
+   "ref": "15.31",
+   "text": "Do not fear the hammer so greatly,"
+  },
+  {
+   "ref": "15.32",
+   "text": "for he holds the coinage of your sweet Lord."
+  },
+  {
+   "ref": "15.33",
+   "text": "You should understand the bellows as the favour of the Holy Spirit,"
+  },
+  {
+   "ref": "15.34",
+   "text": "which shall give you the strong wind of good devotion."
+  },
+  {
+   "ref": "15.35",
+   "text": "When the wind of good devotion stirs this fire of love,"
+  },
+  {
+   "ref": "15.36",
+   "text": "then it deserves to live rightly."
+  },
+  {
+   "ref": "15.37",
+   "text": "You should not abandon this wise smith because of his hard hammers,"
+  },
+  {
+   "ref": "15.38",
+   "text": "if you wish to live spiritually by the Spirit."
+  },
+  {
+   "ref": "16.1",
+   "text": "Only see that you have the anvil of patience;"
+  },
+  {
+   "ref": "16.2",
+   "text": "then you can receive the hammer in safety."
+  },
+  {
+   "ref": "16.3",
+   "text": "I have stepped far out of my subject matter."
+  },
+  {
+   "ref": "16.4",
+   "text": "Love carried me away; you must forgive me for it,"
+  },
+  {
+   "ref": "16.5",
+   "text": "for when I wished to praise courteous words and silence,"
+  },
+  {
+   "ref": "16.6",
+   "text": "I thought that I ought rightly to follow their reward."
+  },
+  {
+   "ref": "16.7",
+   "text": "Here [the text] speaks of the swellings of pride."
+  },
+  {
+   "ref": "16.8",
+   "text": "Now we wish to turn back to our discourse"
+  },
+  {
+   "ref": "16.9",
+   "text": "and see how the leaves of the lily make great swellings vanish."
+  },
+  {
+   "ref": "16.10",
+   "text": "The swellings are proud dispositions;"
+  },
+  {
+   "ref": "16.11",
+   "text": "in them lurks the pus of vice."
+  },
+  {
+   "ref": "16.12",
+   "text": "Now let us see how they may be broken,"
+  },
+  {
+   "ref": "16.13",
+   "text": "what words one should speak to swollen minds."
+  },
+  {
+   "ref": "16.14",
+   "text": "All proud and all angry people"
+  },
+  {
+   "ref": "16.15",
+   "text": "have swollen and puffed-up minds."
+  },
+  {
+   "ref": "16.16",
+   "text": "From greed, too, the heart is swollen,"
+  },
+  {
+   "ref": "16.17",
+   "text": "which no wealth can fill."
+  },
+  {
+   "ref": "16.18",
+   "text": "See whether these leaves are not very praiseworthy,"
+  },
+  {
+   "ref": "16.19",
+   "text": "which heal these swellings, so deadly."
+  },
+  {
+   "ref": "16.20",
+   "text": "A deadly sickness is pride,"
+  },
+  {
+   "ref": "16.21",
+   "text": "which brings death upon the soul."
+  },
+  {
+   "ref": "16.22",
+   "text": "Now let us see how one can drive it away"
+  },
+  {
+   "ref": "16.23",
+   "text": "from the body of the sick soul."
+  },
+  {
+   "ref": "16.24",
+   "text": "This we see best of all in the master of humility,"
+  },
+  {
+   "ref": "16.25",
+   "text": "if we will follow his good guidance."
+  },
+  {
+   "ref": "16.26",
+   "text": "Hear how he taught his disciples"
+  },
+  {
+   "ref": "16.27",
+   "text": "when the sickness of pride troubled them:"
+  },
+  {
+   "ref": "16.28",
+   "text": "\"It is much the custom in the world"
+  },
+  {
+   "ref": "16.29",
+   "text": "that people pay homage to kings,"
+  },
+  {
+   "ref": "16.30",
+   "text": "and they call those benefactors"
+  },
+  {
+   "ref": "16.31",
+   "text": "who have power over them."
+  },
+  {
+   "ref": "16.32",
+   "text": "It shall not be so among you. [Whoever would be] high, let him be ready to serve you all;"
+  },
+  {
+   "ref": "16.33",
+   "text": "so his humility can exalt him,"
+  },
+  {
+   "ref": "16.34",
+   "text": "as the Son of Man has not come to receive service,"
+  },
+  {
+   "ref": "16.35",
+   "text": "but to give service to other people,"
+  },
+  {
+   "ref": "16.36",
+   "text": "as you yourselves can see"
+  },
+  {
+   "ref": "16.37",
+   "text": "how I exercise myself in service among you.\""
+  },
+  {
+   "ref": "16.38",
+   "text": "These words the sweet teacher gave his disciples,"
+  },
+  {
+   "ref": "16.39",
+   "text": "as one lays the leaves of the lily on a swelling."
+  },
+  {
+   "ref": "17.1",
+   "text": "See what great power these leaves had,"
+  },
+  {
+   "ref": "17.2",
+   "text": "which drove out pride so thoroughly"
+  },
+  {
+   "ref": "17.3",
+   "text": "from the hearts of the good disciples"
+  },
+  {
+   "ref": "17.4",
+   "text": "and led them onto the way which"
+  },
+  {
+   "ref": "17.5",
+   "text": "their sweet master and their lord taught them."
+  },
+  {
+   "ref": "17.6",
+   "text": "The righteous person should have these leaves,"
+  },
+  {
+   "ref": "17.7",
+   "text": "with which he can refresh the sick"
+  },
+  {
+   "ref": "17.8",
+   "text": "and win humility for those"
+  },
+  {
+   "ref": "17.9",
+   "text": "who are afflicted by pride."
+  },
+  {
+   "ref": "17.10",
+   "text": "Of these leaves you can gain many,"
+  },
+  {
+   "ref": "17.11",
+   "text": "if you will understand Holy Scripture with your mind,"
+  },
+  {
+   "ref": "17.12",
+   "text": "namely the Gospel,"
+  },
+  {
+   "ref": "17.13",
+   "text": "where you find the humble Jesus,"
+  },
+  {
+   "ref": "17.14",
+   "text": "who humbled himself even unto death,"
+  },
+  {
+   "ref": "17.15",
+   "text": "so that he might take from you the distress of death."
+  },
+  {
+   "ref": "17.16",
+   "text": "It is very shameful for earth"
+  },
+  {
+   "ref": "17.17",
+   "text": "when it recognises God as so humble."
+  },
+  {
+   "ref": "17.18",
+   "text": "You could not be saved except through God's humility;"
+  },
+  {
+   "ref": "17.19",
+   "text": "where then do you wish to go with your pride?"
+  },
+  {
+   "ref": "17.20",
+   "text": "How will you, proud, come to the kingdom"
+  },
+  {
+   "ref": "17.21",
+   "text": "from which the proud angel had to withdraw?"
+  },
+  {
+   "ref": "17.22",
+   "text": "See how grievous pride is,"
+  },
+  {
+   "ref": "17.23",
+   "text": "which could not be free in the firm heaven."
+  },
+  {
+   "ref": "17.24",
+   "text": "It had to fall through the strong heaven"
+  },
+  {
+   "ref": "17.25",
+   "text": "into the abyss with all its followers."
+  },
+  {
+   "ref": "17.26",
+   "text": "The way which can lead you back there"
+  },
+  {
+   "ref": "17.27",
+   "text": "you cannot keep except with humility."
+  },
+  {
+   "ref": "17.28",
+   "text": "This is a short lesson:"
+  },
+  {
+   "ref": "17.29",
+   "text": "humility climbs into pride's place;"
+  },
+  {
+   "ref": "17.30",
+   "text": "pride shall be brought low"
+  },
+  {
+   "ref": "17.31",
+   "text": "down to the burning depths of the earth."
+  },
+  {
+   "ref": "17.32",
+   "text": "Why do you exalt yourself, earth and ashes?"
+  },
+  {
+   "ref": "17.33",
+   "text": "How have you forgotten your beginning and your end?"
+  },
+  {
+   "ref": "17.34",
+   "text": "Consider what you were and what you shall become,"
+  },
+  {
+   "ref": "17.35",
+   "text": "and then exalt yourself according to your worth."
+  },
+  {
+   "ref": "17.36",
+   "text": "I think that not four days will pass after your death:"
+  },
+  {
+   "ref": "17.37",
+   "text": "those who exalt you now will then see you very reluctantly."
+  },
+  {
+   "ref": "18.1",
+   "text": "Your own judgement will then be concluded upon you."
+  },
+  {
+   "ref": "18.2",
+   "text": "Most wretched person, why did you exalt yourself?"
+  },
+  {
+   "ref": "18.3",
+   "text": "\"Where is my wealth, and where is my inheritance?"
+  },
+  {
+   "ref": "18.4",
+   "text": "Alas, how faithless my heirs are to me!"
+  },
+  {
+   "ref": "18.5",
+   "text": "Where is my flesh that I cared for so well,"
+  },
+  {
+   "ref": "18.6",
+   "text": "to which I caused no discomfort?"
+  },
+  {
+   "ref": "18.7",
+   "text": "Alas, how it has been given to the worms as their share!"
+  },
+  {
+   "ref": "18.8",
+   "text": "Alas for its beauty, that it should end like this!\""
+  },
+  {
+   "ref": "18.9",
+   "text": "This lament, alas, comes far too late."
+  },
+  {
+   "ref": "18.10",
+   "text": "Therefore, while one has the time, let one follow counsel"
+  },
+  {
+   "ref": "18.11",
+   "text": "and take thought and find mercy."
+  },
+  {
+   "ref": "18.12",
+   "text": "Leaves such as these one should spread on swollen hearts,"
+  },
+  {
+   "ref": "18.13",
+   "text": "so that they burst and lose the wind of pride."
+  },
+  {
+   "ref": "18.14",
+   "text": "Here [the text] speaks of anger."
+  },
+  {
+   "ref": "18.15",
+   "text": "Another dreadful swelling is called anger;"
+  },
+  {
+   "ref": "18.16",
+   "text": "it is a painful thorn in the foolish person's heart,"
+  },
+  {
+   "ref": "18.17",
+   "text": "for, as the wise man says,"
+  },
+  {
+   "ref": "18.18",
+   "text": "anger stabs in the heart of the fool."
+  },
+  {
+   "ref": "18.19",
+   "text": "This thorn lets no one have any rest."
+  },
+  {
+   "ref": "18.20",
+   "text": "Blessed is he who could dig it right out."
+  },
+  {
+   "ref": "18.21",
+   "text": "For this too the leaf of the lily is useful,"
+  },
+  {
+   "ref": "18.22",
+   "text": "if it is rightly laid upon the swelling."
+  },
+  {
+   "ref": "18.23",
+   "text": "But let us turn to the mirror of all virtues"
+  },
+  {
+   "ref": "18.24",
+   "text": "and see how he fitted his words to this."
+  },
+  {
+   "ref": "18.25",
+   "text": "Sweet Jesus came once into a town"
+  },
+  {
+   "ref": "18.26",
+   "text": "where he asked for lodging all in vain."
+  },
+  {
+   "ref": "18.27",
+   "text": "Can you hide this in your heart without sorrow,"
+  },
+  {
+   "ref": "18.28",
+   "text": "that poor Jesus could not find lodging?"
+  },
+  {
+   "ref": "18.29",
+   "text": "Have pity still on the poor wayfarer;"
+  },
+  {
+   "ref": "18.30",
+   "text": "then his lodging will yet be joyful."
+  },
+  {
+   "ref": "18.31",
+   "text": "He accepts lodging still more gladly than you [would]."
+  },
+  {
+   "ref": "18.32",
+   "text": "He still seeks where his head may have rest."
+  },
+  {
+   "ref": "18.33",
+   "text": "He wants only to have your heart;"
+  },
+  {
+   "ref": "18.34",
+   "text": "in it you can warm and refresh him."
+  },
+  {
+   "ref": "18.35",
+   "text": "This the wicked people begrudged him,"
+  },
+  {
+   "ref": "18.36",
+   "text": "because they did not find goodness in themselves."
+  },
+  {
+   "ref": "18.37",
+   "text": "At this the disciples were angered"
+  },
+  {
+   "ref": "18.38",
+   "text": "and said to the sweet Lord:"
+  },
+  {
+   "ref": "19.1",
+   "text": "\"Do you wish us to call on the heavenly fire"
+  },
+  {
+   "ref": "19.2",
+   "text": "to consume these wicked peasants?\""
+  },
+  {
+   "ref": "19.3",
+   "text": "These words were a sign of anger,"
+  },
+  {
+   "ref": "19.4",
+   "text": "which the good master wished to soften."
+  },
+  {
+   "ref": "19.5",
+   "text": "He said: \"I do not know what spirit lives in you"
+  },
+  {
+   "ref": "19.6",
+   "text": "that so stirs your minds."
+  },
+  {
+   "ref": "19.7",
+   "text": "You should know that I have come"
+  },
+  {
+   "ref": "19.8",
+   "text": "not for anyone's loss but for gain,"
+  },
+  {
+   "ref": "19.9",
+   "text": "and that I might seek and heal those"
+  },
+  {
+   "ref": "19.10",
+   "text": "who had fallen to the share of the enemy.\""
+  },
+  {
+   "ref": "19.11",
+   "text": "This was a good lily leaf."
+  },
+  {
+   "ref": "19.12",
+   "text": "He laid it on his disciples' anger"
+  },
+  {
+   "ref": "19.13",
+   "text": "and broke the swelling with it,"
+  },
+  {
+   "ref": "19.14",
+   "text": "and set their hearts in gentle peace."
+  },
+  {
+   "ref": "19.15",
+   "text": "I will show you another leaf,"
+  },
+  {
+   "ref": "19.16",
+   "text": "which you must and by right should praise:"
+  },
+  {
+   "ref": "19.17",
+   "text": "what sweet Jesus said when he bore with"
+  },
+  {
+   "ref": "19.18",
+   "text": "the wicked servant who struck him on his cheek."
+  },
+  {
+   "ref": "19.19",
+   "text": "A worthless servant struck the king of heaven!"
+  },
+  {
+   "ref": "19.20",
+   "text": "See what grief could equal this."
+  },
+  {
+   "ref": "19.21",
+   "text": "Had a man of power struck him,"
+  },
+  {
+   "ref": "19.22",
+   "text": "my heart could have borne it the better."
+  },
+  {
+   "ref": "19.23",
+   "text": "But the sweet Lord bore it better than I,"
+  },
+  {
+   "ref": "19.24",
+   "text": "for he was gentle and patient of heart."
+  },
+  {
+   "ref": "19.25",
+   "text": "Perceive that from his answer,"
+  },
+  {
+   "ref": "19.26",
+   "text": "which belonged rightly to his heart."
+  },
+  {
+   "ref": "19.27",
+   "text": "He said: \"If I have spoken ill, bear witness against me;"
+  },
+  {
+   "ref": "19.28",
+   "text": "if I speak well, why have you avenged yourself on me?\""
+  },
+  {
+   "ref": "19.29",
+   "text": "Take pity, all who have ears,"
+  },
+  {
+   "ref": "19.30",
+   "text": "all who bear any love toward Love."
+  },
+  {
+   "ref": "19.31",
+   "text": "Let this word break your anger"
+  },
+  {
+   "ref": "19.32",
+   "text": "whenever you wish to avenge yourselves on anyone."
+  },
+  {
+   "ref": "19.33",
+   "text": "He who could well have avenged himself by right"
+  },
+  {
+   "ref": "19.34",
+   "text": "let himself go unavenged on a wicked servant."
+  },
+  {
+   "ref": "19.35",
+   "text": "Words such as these break the swelling of anger."
+  },
+  {
+   "ref": "19.36",
+   "text": "You can read many of them in sweet Jesus."
+  },
+  {
+   "ref": "19.37",
+   "text": "To one more we will still turn:"
+  },
+  {
+   "ref": "19.38",
+   "text": "what he said on the cross for his crucifiers."
+  },
+  {
+   "ref": "20.1",
+   "text": "Hear, mark and keep what he said"
+  },
+  {
+   "ref": "20.2",
+   "text": "when he suffered that deadly torment,"
+  },
+  {
+   "ref": "20.3",
+   "text": "when the nails bound him painfully"
+  },
+  {
+   "ref": "20.4",
+   "text": "in his four pitiful wounds."
+  },
+  {
+   "ref": "20.5",
+   "text": "He said: \"Father, forgive it to these who torture me,"
+  },
+  {
+   "ref": "20.6",
+   "text": "for they do not know that they are sinning.\""
+  },
+  {
+   "ref": "20.7",
+   "text": "This is a leaf that surpasses all leaves."
+  },
+  {
+   "ref": "20.8",
+   "text": "This leaf bears full holiness."
+  },
+  {
+   "ref": "20.9",
+   "text": "Your heart is all too unprepared"
+  },
+  {
+   "ref": "20.10",
+   "text": "if this word does not enter into it."
+  },
+  {
+   "ref": "20.11",
+   "text": "Against all anger and all ill humour"
+  },
+  {
+   "ref": "20.12",
+   "text": "this leaf can show its goodness."
+  },
+  {
+   "ref": "20.13",
+   "text": "Lay it in your heart and hold it fast:"
+  },
+  {
+   "ref": "20.14",
+   "text": "that sweet Jesus prayed for his crucifiers,"
+  },
+  {
+   "ref": "20.15",
+   "text": "because they themselves did not know"
+  },
+  {
+   "ref": "20.16",
+   "text": "what great sin they were bringing upon themselves."
+  },
+  {
+   "ref": "20.17",
+   "text": "You should know, when anyone does you wrong:"
+  },
+  {
+   "ref": "20.18",
+   "text": "if he knew what torments follow sins,"
+  },
+  {
+   "ref": "20.19",
+   "text": "and had once examined himself,"
+  },
+  {
+   "ref": "20.20",
+   "text": "he would never say or do anything to you but good."
+  },
+  {
+   "ref": "20.21",
+   "text": "For sweet Jesus says this truly:"
+  },
+  {
+   "ref": "20.22",
+   "text": "whoever says \"fool\" to his fellow Christian"
+  },
+  {
+   "ref": "20.23",
+   "text": "is liable to the fire of hell."
+  },
+  {
+   "ref": "20.24",
+   "text": "Let each amend himself by this and let his anger go,"
+  },
+  {
+   "ref": "20.25",
+   "text": "if he wishes to keep his soul safe."
+  },
+  {
+   "ref": "20.26",
+   "text": "Let him also learn to speak such sweet words"
+  },
+  {
+   "ref": "20.27",
+   "text": "that he may break another's anger."
+  },
+  {
+   "ref": "20.28",
+   "text": "Let him pray too for those who have angered him,"
+  },
+  {
+   "ref": "20.29",
+   "text": "if he wishes to follow the teaching of sweet Jesus,"
+  },
+  {
+   "ref": "20.30",
+   "text": "and take it to heart that it comes from folly"
+  },
+  {
+   "ref": "20.31",
+   "text": "in those who do or speak harm to him,"
+  },
+  {
+   "ref": "20.32",
+   "text": "because they do not wish to part from hell,"
+  },
+  {
+   "ref": "20.33",
+   "text": "where anger leads."
+  },
+  {
+   "ref": "20.34",
+   "text": "Here [it] speaks of greed."
+  },
+  {
+   "ref": "20.35",
+   "text": "The third swelling is loathsome greed,"
+  },
+  {
+   "ref": "20.36",
+   "text": "which scarcely any person escapes."
+  },
+  {
+   "ref": "20.37",
+   "text": "It has seized all the earth;"
+  },
+  {
+   "ref": "20.38",
+   "text": "I know nothing that equals it."
+  },
+  {
+   "ref": "21.1",
+   "text": "For there is no one who does not want to be rich,"
+  },
+  {
+   "ref": "21.2",
+   "text": "man and woman, the old and the little children:"
+  },
+  {
+   "ref": "21.3",
+   "text": "all of them want to have possessions,"
+  },
+  {
+   "ref": "21.4",
+   "text": "from the cradle to the grave."
+  },
+  {
+   "ref": "21.5",
+   "text": "And hardly any man set himself the measure"
+  },
+  {
+   "ref": "21.6",
+   "text": "who gained any share of goods."
+  },
+  {
+   "ref": "21.7",
+   "text": "For with goods grows the immoderate mind,"
+  },
+  {
+   "ref": "21.8",
+   "text": "which is always gaping after the wretched goods,"
+  },
+  {
+   "ref": "21.9",
+   "text": "and they do not see that this fortune is misfortune"
+  },
+  {
+   "ref": "21.10",
+   "text": "and this happiness is unhappy,"
+  },
+  {
+   "ref": "21.11",
+   "text": "for they part the soul from true happiness"
+  },
+  {
+   "ref": "21.12",
+   "text": "and from right fortune."
+  },
+  {
+   "ref": "21.13",
+   "text": "For this is the teaching of sweet Jesus:"
+  },
+  {
+   "ref": "21.14",
+   "text": "no one can serve two opposed lords."
+  },
+  {
+   "ref": "21.15",
+   "text": "You cannot serve God and riches,"
+  },
+  {
+   "ref": "21.16",
+   "text": "which have misled so many a soul"
+  },
+  {
+   "ref": "21.17",
+   "text": "that will never be brought to God,"
+  },
+  {
+   "ref": "21.18",
+   "text": "though all the saints did all they could."
+  },
+  {
+   "ref": "21.19",
+   "text": "For from hell there is no return."
+  },
+  {
+   "ref": "21.20",
+   "text": "Woe to him who is once found there,"
+  },
+  {
+   "ref": "21.21",
+   "text": "for he shall be falling forever;"
+  },
+  {
+   "ref": "21.22",
+   "text": "that inheritance shall be his forever."
+  },
+  {
+   "ref": "21.23",
+   "text": "His treasure shall forever weigh him toward the abyss,"
+  },
+  {
+   "ref": "21.24",
+   "text": "so that he can never lie still."
+  },
+  {
+   "ref": "21.25",
+   "text": "This is the fearful swelling"
+  },
+  {
+   "ref": "21.26",
+   "text": "that deceives so many foolish people."
+  },
+  {
+   "ref": "21.27",
+   "text": "This sickness you can well overcome"
+  },
+  {
+   "ref": "21.28",
+   "text": "if you will read sweet Jesus' life with understanding."
+  },
+  {
+   "ref": "21.29",
+   "text": "See how poor he came into this world,"
+  },
+  {
+   "ref": "21.30",
+   "text": "when he took the robe of your flesh upon his Godhead."
+  },
+  {
+   "ref": "21.31",
+   "text": "See how poor his whole life was,"
+  },
+  {
+   "ref": "21.32",
+   "text": "as we can perceive from his words."
+  },
+  {
+   "ref": "21.33",
+   "text": "Those words are full of grief,"
+  },
+  {
+   "ref": "21.34",
+   "text": "for he said: \"The foxes have their holes,"
+  },
+  {
+   "ref": "21.35",
+   "text": "the birds have their appointed nests"
+  },
+  {
+   "ref": "21.36",
+   "text": "in which they can await rest;"
+  },
+  {
+   "ref": "21.37",
+   "text": "the Son of Man has no place"
+  },
+  {
+   "ref": "21.38",
+   "text": "where he might lay his head.\""
+  },
+  {
+   "ref": "21.39",
+   "text": "After that, see the poorest end of all,"
+  },
+  {
+   "ref": "21.40",
+   "text": "where both his feet and his hands were bound,"
+  },
+  {
+   "ref": "22.1",
+   "text": "where he stood wholly naked"
+  },
+  {
+   "ref": "22.2",
+   "text": "amid the mockery and the clamour."
+  },
+  {
+   "ref": "22.3",
+   "text": "Here I want you to exercise your thought"
+  },
+  {
+   "ref": "22.4",
+   "text": "and drive your heart to him without wavering,"
+  },
+  {
+   "ref": "22.5",
+   "text": "and consider thoroughly the shameful poverty"
+  },
+  {
+   "ref": "22.6",
+   "text": "that sweet Jesus suffered only out of his goodness,"
+  },
+  {
+   "ref": "22.7",
+   "text": "and so that you might become rich."
+  },
+  {
+   "ref": "22.8",
+   "text": "See only how you repay him for it."
+  },
+  {
+   "ref": "22.9",
+   "text": "Consider that he feared neither shame nor hardship"
+  },
+  {
+   "ref": "22.10",
+   "text": "but became poor for your comfort."
+  },
+  {
+   "ref": "22.11",
+   "text": "And do not spare your comfort and your honour so much;"
+  },
+  {
+   "ref": "22.12",
+   "text": "repay something to sweet Jesus, your teacher."
+  },
+  {
+   "ref": "22.13",
+   "text": "He does not ask you to suffer as much as he suffered;"
+  },
+  {
+   "ref": "22.14",
+   "text": "his cross would be far too wide for you."
+  },
+  {
+   "ref": "22.15",
+   "text": "He asks that you give your heart to him alone,"
+  },
+  {
+   "ref": "22.16",
+   "text": "and that you do not strive after the world."
+  },
+  {
+   "ref": "22.17",
+   "text": "He cannot be with any companion;"
+  },
+  {
+   "ref": "22.18",
+   "text": "alone he can and will be yours."
+  },
+  {
+   "ref": "22.19",
+   "text": "With him you can and should be well content,"
+  },
+  {
+   "ref": "22.20",
+   "text": "if you will rightly weigh and test the matter."
+  },
+  {
+   "ref": "22.21",
+   "text": "Without him you can never become rich,"
+  },
+  {
+   "ref": "22.22",
+   "text": "even if you possessed heaven and earth."
+  },
+  {
+   "ref": "22.23",
+   "text": "But if you gain him alone,"
+  },
+  {
+   "ref": "22.24",
+   "text": "you need never lament poverty."
+  },
+  {
+   "ref": "22.25",
+   "text": "For he does not come alone,"
+  },
+  {
+   "ref": "22.26",
+   "text": "the sweet and pure king:"
+  },
+  {
+   "ref": "22.27",
+   "text": "his Father comes with him, and the Holy Spirit,"
+  },
+  {
+   "ref": "22.28",
+   "text": "and the host of virtues in greatest number,"
+  },
+  {
+   "ref": "22.29",
+   "text": "which bring countless help."
+  },
+  {
+   "ref": "22.30",
+   "text": "Such a guest it is good and sweet to receive,"
+  },
+  {
+   "ref": "22.31",
+   "text": "and to drive out wicked guests with all one's might."
+  },
+  {
+   "ref": "22.32",
+   "text": "This guest is ready for all those"
+  },
+  {
+   "ref": "22.33",
+   "text": "who have prepared lodging for him."
+  },
+  {
+   "ref": "22.34",
+   "text": "To this he himself gives testimony"
+  },
+  {
+   "ref": "22.35",
+   "text": "through the mouth of his beloved John:"
+  },
+  {
+   "ref": "22.36",
+   "text": "\"I stand,\" he says, \"at the door and knock,"
+  },
+  {
+   "ref": "22.37",
+   "text": "and whoever will open his door to me"
+  },
+  {
+   "ref": "23.1",
+   "text": "when he hears my voice,"
+  },
+  {
+   "ref": "23.2",
+   "text": "I shall go in to him there,"
+  },
+  {
+   "ref": "23.3",
+   "text": "and I shall eat with him and he with me.\""
+  },
+  {
+   "ref": "23.4",
+   "text": "If this guest came to us, how rich we would be!"
+  },
+  {
+   "ref": "23.5",
+   "text": "We would be well fed."
+  },
+  {
+   "ref": "23.6",
+   "text": "Ah, what morsels fall from his table!"
+  },
+  {
+   "ref": "23.7",
+   "text": "Let us see, though, what we can set before him."
+  },
+  {
+   "ref": "23.8",
+   "text": "He is humble; he may easily be content."
+  },
+  {
+   "ref": "23.9",
+   "text": "I think he wants to have your will."
+  },
+  {
+   "ref": "23.10",
+   "text": "Even if he is weak, you can still refresh him with it."
+  },
+  {
+   "ref": "23.11",
+   "text": "In return for this will he shall give you his grace."
+  },
+  {
+   "ref": "23.12",
+   "text": "With it follows eternal life."
+  },
+  {
+   "ref": "23.13",
+   "text": "This is the heavenly wealth"
+  },
+  {
+   "ref": "23.14",
+   "text": "which no other treasure equals."
+  },
+  {
+   "ref": "23.15",
+   "text": "On this you should set your desire;"
+  },
+  {
+   "ref": "23.16",
+   "text": "no other craving should move your heart."
+  },
+  {
+   "ref": "23.17",
+   "text": "Then you can easily be saved from wicked greed"
+  },
+  {
+   "ref": "23.18",
+   "text": "and be sure of God's grace."
+  },
+  {
+   "ref": "23.19",
+   "text": "I think whoever had a real appetite for this food,"
+  },
+  {
+   "ref": "23.20",
+   "text": "in him all fleshly desires would die,"
+  },
+  {
+   "ref": "23.21",
+   "text": "for whenever the heavenly desire alights in the heart,"
+  },
+  {
+   "ref": "23.22",
+   "text": "I think the world would offer its desire all too vainly."
+  },
+  {
+   "ref": "23.23",
+   "text": "Such words should be spread upon the swelling"
+  },
+  {
+   "ref": "23.24",
+   "text": "into which wicked craving has laid its poison."
+  },
+  {
+   "ref": "23.25",
+   "text": "Here [it] speaks of the white flowers, of the first leaf."
+  },
+  {
+   "ref": "23.26",
+   "text": "Sweet Jesus, I turn my eyes to you again,"
+  },
+  {
+   "ref": "23.27",
+   "text": "for this burden weighs on me;"
+  },
+  {
+   "ref": "23.28",
+   "text": "my eyes have grown very dim,"
+  },
+  {
+   "ref": "23.29",
+   "text": "and therefore I want to cling to you,"
+  },
+  {
+   "ref": "23.30",
+   "text": "for you are the true light"
+  },
+  {
+   "ref": "23.31",
+   "text": "that does not lead your followers astray."
+  },
+  {
+   "ref": "23.32",
+   "text": "Guide my senses with your light,"
+  },
+  {
+   "ref": "23.33",
+   "text": "for of myself I am dark."
+  },
+  {
+   "ref": "23.34",
+   "text": "For you are good and richly generous,"
+  },
+  {
+   "ref": "23.35",
+   "text": "but I am poor and in need."
+  },
+  {
+   "ref": "23.36",
+   "text": "Give me, sweet father, your help,"
+  },
+  {
+   "ref": "23.37",
+   "text": "that I may speak of your fire,"
+  },
+  {
+   "ref": "23.38",
+   "text": "that is, of your sweet love;"
+  },
+  {
+   "ref": "23.39",
+   "text": "fill my senses with it."
+  },
+  {
+   "ref": "24.1",
+   "text": "With your help I have come"
+  },
+  {
+   "ref": "24.2",
+   "text": "to the white flowers of the lily,"
+  },
+  {
+   "ref": "24.3",
+   "text": "by which the sixfold cause is signified"
+  },
+  {
+   "ref": "24.4",
+   "text": "why you, sweet Lord, are to be loved."
+  },
+  {
+   "ref": "24.5",
+   "text": "The leaves on the white flower are six"
+  },
+  {
+   "ref": "24.6",
+   "text": "on each lily that is fully grown."
+  },
+  {
+   "ref": "24.7",
+   "text": "By them six causes are signified"
+  },
+  {
+   "ref": "24.8",
+   "text": "which soften us toward the love of sweet Jesus."
+  },
+  {
+   "ref": "24.9",
+   "text": "The first leaf signifies the first cause:"
+  },
+  {
+   "ref": "24.10",
+   "text": "it is that he has made us."
+  },
+  {
+   "ref": "24.11",
+   "text": "In this leaf you read of the great dignity"
+  },
+  {
+   "ref": "24.12",
+   "text": "that the good Godhead has given you."
+  },
+  {
+   "ref": "24.13",
+   "text": "Here you should mark two things:"
+  },
+  {
+   "ref": "24.14",
+   "text": "how and why he has created you."
+  },
+  {
+   "ref": "24.15",
+   "text": "The form of your soul is very glorious,"
+  },
+  {
+   "ref": "24.16",
+   "text": "for it is noble."
+  },
+  {
+   "ref": "24.17",
+   "text": "This I have explained before,"
+  },
+  {
+   "ref": "24.18",
+   "text": "where I spoke of the threefoldness of the soul,"
+  },
+  {
+   "ref": "24.19",
+   "text": "that is, of the threefold power"
+  },
+  {
+   "ref": "24.20",
+   "text": "which it has after the divine Trinity."
+  },
+  {
+   "ref": "24.21",
+   "text": "For just as in the Father and the Son"
+  },
+  {
+   "ref": "24.22",
+   "text": "and the Holy Spirit"
+  },
+  {
+   "ref": "24.23",
+   "text": "there is power and wisdom and goodness,"
+  },
+  {
+   "ref": "24.24",
+   "text": "so a human soul has the same three virtues."
+  },
+  {
+   "ref": "24.25",
+   "text": "For it has wisdom in it,"
+  },
+  {
+   "ref": "24.26",
+   "text": "that is, a discernment of good and evil."
+  },
+  {
+   "ref": "24.27",
+   "text": "It also has goodness,"
+  },
+  {
+   "ref": "24.28",
+   "text": "so that it can love the good."
+  },
+  {
+   "ref": "24.29",
+   "text": "Its power is the third faculty,"
+  },
+  {
+   "ref": "24.30",
+   "text": "with which the soul can drive out evil."
+  },
+  {
+   "ref": "24.31",
+   "text": "Thus the soul is created after God's image."
+  },
+  {
+   "ref": "24.32",
+   "text": "Blessed would she be who kept it well,"
+  },
+  {
+   "ref": "24.33",
+   "text": "who never marked herself with the black sins"
+  },
+  {
+   "ref": "24.34",
+   "text": "by which she would drive out this fair image."
+  },
+  {
+   "ref": "24.35",
+   "text": "Here [it] speaks of the second leaf of the lily."
+  },
+  {
+   "ref": "24.36",
+   "text": "God has also given you the body,"
+  },
+  {
+   "ref": "24.37",
+   "text": "which he created from the unformed earth."
+  },
+  {
+   "ref": "24.38",
+   "text": "Mark what great adornment he has laid on it,"
+  },
+  {
+   "ref": "24.39",
+   "text": "if you examine it limb by limb according to its power,"
+  },
+  {
+   "ref": "25.1",
+   "text": "and know this: that he has put the body"
+  },
+  {
+   "ref": "25.2",
+   "text": "on you out of great love,"
+  },
+  {
+   "ref": "25.3",
+   "text": "so that you may be the more humble"
+  },
+  {
+   "ref": "25.4",
+   "text": "when you are aware of your body's weakness."
+  },
+  {
+   "ref": "25.5",
+   "text": "That the angel could not see"
+  },
+  {
+   "ref": "25.6",
+   "text": "when he looked upon his great splendour."
+  },
+  {
+   "ref": "25.7",
+   "text": "Oh, how well it would have gone with his pride"
+  },
+  {
+   "ref": "25.8",
+   "text": "had he had the humility of the flesh!"
+  },
+  {
+   "ref": "25.9",
+   "text": "Then he would not have dared to desire immoderate honour,"
+  },
+  {
+   "ref": "25.10",
+   "text": "when he had seen how lowly he was."
+  },
+  {
+   "ref": "25.11",
+   "text": "Therefore, since the angel did not stand firm,"
+  },
+  {
+   "ref": "25.12",
+   "text": "who bore nothing in himself"
+  },
+  {
+   "ref": "25.13",
+   "text": "that would make him lowly in his mind,"
+  },
+  {
+   "ref": "25.14",
+   "text": "God made man out of his goodness,"
+  },
+  {
+   "ref": "25.15",
+   "text": "so that with the humility of the flesh"
+  },
+  {
+   "ref": "25.16",
+   "text": "he might overcome the pride of the spirit."
+  },
+  {
+   "ref": "25.17",
+   "text": "For this reason the coat of flesh has been put on you."
+  },
+  {
+   "ref": "25.18",
+   "text": "Love God for it, if you will understand it rightly."
+  },
+  {
+   "ref": "25.19",
+   "text": "This I have said so, in German,"
+  },
+  {
+   "ref": "25.20",
+   "text": "for the sake of certain foolish people"
+  },
+  {
+   "ref": "25.21",
+   "text": "who will not thank God"
+  },
+  {
+   "ref": "25.22",
+   "text": "when they see their body ailing,"
+  },
+  {
+   "ref": "25.23",
+   "text": "and do not see that in the weakness of the flesh"
+  },
+  {
+   "ref": "25.24",
+   "text": "lies the great strength of the spirit."
+  },
+  {
+   "ref": "25.25",
+   "text": "Now see how worthy of great love God is toward you,"
+  },
+  {
+   "ref": "25.26",
+   "text": "who has made you both noble and humble."
+  },
+  {
+   "ref": "25.27",
+   "text": "In your soul lies your nobility,"
+  },
+  {
+   "ref": "25.28",
+   "text": "in the body your humility."
+  },
+  {
+   "ref": "25.29",
+   "text": "You could never have been better created."
+  },
+  {
+   "ref": "25.30",
+   "text": "If you say otherwise, the wrong is yours."
+  },
+  {
+   "ref": "25.31",
+   "text": "To the place of the foolish angels"
+  },
+  {
+   "ref": "25.32",
+   "text": "he has destined you in heaven,"
+  },
+  {
+   "ref": "25.33",
+   "text": "that you may sing his praise there for ever,"
+  },
+  {
+   "ref": "25.34",
+   "text": "if you yourself, living here, strive after it."
+  },
+  {
+   "ref": "25.35",
+   "text": "This is the first cause why you should love God."
+  },
+  {
+   "ref": "25.36",
+   "text": "The second cause too you should mark with all your senses."
+  },
+  {
+   "ref": "25.37",
+   "text": "It did not seem enough to the good God"
+  },
+  {
+   "ref": "25.38",
+   "text": "that he set you before the other creatures;"
+  },
+  {
+   "ref": "26.1",
+   "text": "he wanted to honour you still more,"
+  },
+  {
+   "ref": "26.2",
+   "text": "and set you as a lord over all his creatures."
+  },
+  {
+   "ref": "26.3",
+   "text": "If you want to understand this rightly,"
+  },
+  {
+   "ref": "26.4",
+   "text": "then consider heaven and earth."
+  },
+  {
+   "ref": "26.5",
+   "text": "See that your guardians are the angels"
+  },
+  {
+   "ref": "26.6",
+   "text": "who behold God's face in heaven."
+  },
+  {
+   "ref": "26.7",
+   "text": "The sun, the moon and the stars"
+  },
+  {
+   "ref": "26.8",
+   "text": "cannot withdraw from your service."
+  },
+  {
+   "ref": "26.9",
+   "text": "They are yours with their service,"
+  },
+  {
+   "ref": "26.10",
+   "text": "for they give you their light."
+  },
+  {
+   "ref": "26.11",
+   "text": "The air is given to serve you,"
+  },
+  {
+   "ref": "26.12",
+   "text": "for without it you could not live."
+  },
+  {
+   "ref": "26.13",
+   "text": "How the earth is subject to you,"
+  },
+  {
+   "ref": "26.14",
+   "text": "of that no one can have any doubt."
+  },
+  {
+   "ref": "26.15",
+   "text": "What use you have of water"
+  },
+  {
+   "ref": "26.16",
+   "text": "you know when you wash or refresh yourself."
+  },
+  {
+   "ref": "26.17",
+   "text": "These are the four things on which the world rests;"
+  },
+  {
+   "ref": "26.18",
+   "text": "it serves you with all the things it embraces."
+  },
+  {
+   "ref": "26.19",
+   "text": "Night and day are made for you,"
+  },
+  {
+   "ref": "26.20",
+   "text": "for your benefit and for your comfort."
+  },
+  {
+   "ref": "26.21",
+   "text": "The day gives you light for your work;"
+  },
+  {
+   "ref": "26.22",
+   "text": "the night is ready for your rest."
+  },
+  {
+   "ref": "26.23",
+   "text": "And why should I name all things?"
+  },
+  {
+   "ref": "26.24",
+   "text": "All things are created for your sake,"
+  },
+  {
+   "ref": "26.25",
+   "text": "for the angels had no need of the world,"
+  },
+  {
+   "ref": "26.26",
+   "text": "who at all times behold their lord, the true light."
+  },
+  {
+   "ref": "26.27",
+   "text": "How great a love you owe God for this,"
+  },
+  {
+   "ref": "26.28",
+   "text": "you can judge for yourself, if you are wise."
+  },
+  {
+   "ref": "26.29",
+   "text": "Consider and love the great Lord"
+  },
+  {
+   "ref": "26.30",
+   "text": "who has made you for such great honour."
+  },
+  {
+   "ref": "26.31",
+   "text": "And since he has made you so worthy,"
+  },
+  {
+   "ref": "26.32",
+   "text": "if you serve him, he is well worthy of it."
+  },
+  {
+   "ref": "26.33",
+   "text": "For if you will take the service of his creatures,"
+  },
+  {
+   "ref": "26.34",
+   "text": "then you should fittingly give him your service,"
+  },
+  {
+   "ref": "26.35",
+   "text": "that you be as subject to God"
+  },
+  {
+   "ref": "26.36",
+   "text": "as you want to have his creation under you."
+  },
+  {
+   "ref": "26.37",
+   "text": "See how unfitting it would seem to you"
+  },
+  {
+   "ref": "26.38",
+   "text": "of the fire and of the air"
+  },
+  {
+   "ref": "27.1",
+   "text": "and also of the water and of the earth,"
+  },
+  {
+   "ref": "27.2",
+   "text": "if they turned away from your service."
+  },
+  {
+   "ref": "27.3",
+   "text": "Far more unfitting must it seem to our Creator"
+  },
+  {
+   "ref": "27.4",
+   "text": "that you turn away from him."
+  },
+  {
+   "ref": "27.5",
+   "text": "For you want to have the world for your comfort,"
+  },
+  {
+   "ref": "27.6",
+   "text": "which you in no way made,"
+  },
+  {
+   "ref": "27.7",
+   "text": "and you will not serve your Lord"
+  },
+  {
+   "ref": "27.8",
+   "text": "who created you for his honour."
+  },
+  {
+   "ref": "27.9",
+   "text": "See also that the world, of which you are the lord,"
+  },
+  {
+   "ref": "27.10",
+   "text": "is waiting for no other reward,"
+  },
+  {
+   "ref": "27.11",
+   "text": "but you await a great reward"
+  },
+  {
+   "ref": "27.12",
+   "text": "from your Lord: the eternal crown."
+  },
+  {
+   "ref": "27.13",
+   "text": "If you then want all things to be ready for your service,"
+  },
+  {
+   "ref": "27.14",
+   "text": "which await no other reward,"
+  },
+  {
+   "ref": "27.15",
+   "text": "how greatly should you be ready to serve him"
+  },
+  {
+   "ref": "27.16",
+   "text": "from whom you expect to receive so sweet a reward."
+  },
+  {
+   "ref": "27.17",
+   "text": "Your service shall be, first of all, that you love him"
+  },
+  {
+   "ref": "27.18",
+   "text": "with all your strength and with all your senses."
+  },
+  {
+   "ref": "27.19",
+   "text": "Oh, how sweet in sense is pure love,"
+  },
+  {
+   "ref": "27.20",
+   "text": "which does not rob, but makes the senses rich."
+  },
+  {
+   "ref": "27.21",
+   "text": "Whoever will not give his love to God,"
+  },
+  {
+   "ref": "27.22",
+   "text": "what use were it if he gave all his goods and his life?"
+  },
+  {
+   "ref": "27.23",
+   "text": "Here speak of the third leaf of the lily"
+  },
+  {
+   "ref": "27.24",
+   "text": "The third leaf, that is the third cause of love;"
+  },
+  {
+   "ref": "27.25",
+   "text": "it can overcome your heart still more,"
+  },
+  {
+   "ref": "27.26",
+   "text": "for that leaf signifies the great patience"
+  },
+  {
+   "ref": "27.27",
+   "text": "which God turned towards man's wickedness."
+  },
+  {
+   "ref": "27.28",
+   "text": "For when man had thrown himself into sin,"
+  },
+  {
+   "ref": "27.29",
+   "text": "God could rightly have thrown him into the abyss of hell"
+  },
+  {
+   "ref": "27.30",
+   "text": "and into the eternal fire,"
+  },
+  {
+   "ref": "27.31",
+   "text": "where redemption would have been hard for him to come by."
+  },
+  {
+   "ref": "27.32",
+   "text": "But he did not do that at once,"
+  },
+  {
+   "ref": "27.33",
+   "text": "until he had first of all offered him the hand"
+  },
+  {
+   "ref": "27.34",
+   "text": "of his mercy,"
+  },
+  {
+   "ref": "27.35",
+   "text": "in case he might perhaps turn back to the guidance"
+  },
+  {
+   "ref": "27.36",
+   "text": "of his sweet Creator,"
+  },
+  {
+   "ref": "27.37",
+   "text": "who had created him in the very beginning."
+  },
+  {
+   "ref": "28.1",
+   "text": "For we find it written"
+  },
+  {
+   "ref": "28.2",
+   "text": "that Adam, when he had committed the sin,"
+  },
+  {
+   "ref": "28.3",
+   "text": "hid under the branches of a tree,"
+  },
+  {
+   "ref": "28.4",
+   "text": "as if no one there should point him out to God."
+  },
+  {
+   "ref": "28.5",
+   "text": "He had quickly become a fool"
+  },
+  {
+   "ref": "28.6",
+   "text": "when he became disobedient to God's words,"
+  },
+  {
+   "ref": "28.7",
+   "text": "he who was created in such great wisdom"
+  },
+  {
+   "ref": "28.8",
+   "text": "and fell so quickly into such great folly."
+  },
+  {
+   "ref": "28.9",
+   "text": "Even then God did not abandon him after the fall,"
+  },
+  {
+   "ref": "28.10",
+   "text": "for he deigned to speak with him,"
+  },
+  {
+   "ref": "28.11",
+   "text": "and said: 'Adam, where are you?'"
+  },
+  {
+   "ref": "28.12",
+   "text": "As if he were saying: 'Recognise now"
+  },
+  {
+   "ref": "28.13",
+   "text": "in what great misery you are caught,"
+  },
+  {
+   "ref": "28.14",
+   "text": "because you have transgressed my command."
+  },
+  {
+   "ref": "28.15",
+   "text": "See from what great blessedness"
+  },
+  {
+   "ref": "28.16",
+   "text": "you have fallen into this misery.'"
+  },
+  {
+   "ref": "28.17",
+   "text": "This admonition he still gives to all sinners,"
+  },
+  {
+   "ref": "28.18",
+   "text": "even though they dare to turn away from him."
+  },
+  {
+   "ref": "28.19",
+   "text": "He bears the insult to him so kindly;"
+  },
+  {
+   "ref": "28.20",
+   "text": "he waits, and admonishes you often, like a father,"
+  },
+  {
+   "ref": "28.21",
+   "text": "and does not avenge the wrong done him quickly,"
+  },
+  {
+   "ref": "28.22",
+   "text": "so that he may thus earn your love."
+  },
+  {
+   "ref": "28.23",
+   "text": "Here speak of the fourth leaf of the lily"
+  },
+  {
+   "ref": "28.24",
+   "text": "Learn how well worthy he is of your love,"
+  },
+  {
+   "ref": "28.25",
+   "text": "which he desires in so many ways."
+  },
+  {
+   "ref": "28.26",
+   "text": "For nothing moves us so strongly to love"
+  },
+  {
+   "ref": "28.27",
+   "text": "as when we see that someone begins to love us."
+  },
+  {
+   "ref": "28.28",
+   "text": "That heart has grown very cold"
+  },
+  {
+   "ref": "28.29",
+   "text": "which does not love the one who loves it,"
+  },
+  {
+   "ref": "28.30",
+   "text": "even though he is much weaker"
+  },
+  {
+   "ref": "28.31",
+   "text": "than you, you who are loved there."
+  },
+  {
+   "ref": "28.32",
+   "text": "Love God, who has loved you."
+  },
+  {
+   "ref": "28.33",
+   "text": "Love Love: that is my counsel."
+  },
+  {
+   "ref": "28.34",
+   "text": "Love has brought itself to you;"
+  },
+  {
+   "ref": "28.35",
+   "text": "you shall not refuse it your love."
+  },
+  {
+   "ref": "28.36",
+   "text": "Whoever acknowledges that God has suffered him"
+  },
+  {
+   "ref": "28.37",
+   "text": "and borne with him after his misdeed,"
+  },
+  {
+   "ref": "29.1",
+   "text": "for him God has just cause"
+  },
+  {
+   "ref": "29.2",
+   "text": "that he should make his heart [over] to His love."
+  },
+  {
+   "ref": "29.3",
+   "text": "No one can or should renounce this love"
+  },
+  {
+   "ref": "29.4",
+   "text": "except one who need lament no sin;"
+  },
+  {
+   "ref": "29.5",
+   "text": "and there is no one such, as I think,"
+  },
+  {
+   "ref": "29.6",
+   "text": "except one who did not come into this life."
+  },
+  {
+   "ref": "29.7",
+   "text": "Sweet God, I can never fully give you thanks"
+  },
+  {
+   "ref": "29.8",
+   "text": "that you have borne with me until now."
+  },
+  {
+   "ref": "29.9",
+   "text": "Bear with me until the end of my days,"
+  },
+  {
+   "ref": "29.10",
+   "text": "so that I may fully lament my sins."
+  },
+  {
+   "ref": "29.11",
+   "text": "I have come to the fourth cause of love;"
+  },
+  {
+   "ref": "29.12",
+   "text": "I shall read it on the fourth leaf of the white flower."
+  },
+  {
+   "ref": "29.13",
+   "text": "Grant me, sweet Jesus, that I may see it fully,"
+  },
+  {
+   "ref": "29.14",
+   "text": "and also that I may be fit to speak of it."
+  },
+  {
+   "ref": "29.15",
+   "text": "For all virtues lie here,"
+  },
+  {
+   "ref": "29.16",
+   "text": "if one looks upon this leaf with a pure mind."
+  },
+  {
+   "ref": "29.17",
+   "text": "Here lies the stream of mercy that God wished to bestow on us"
+  },
+  {
+   "ref": "29.18",
+   "text": "and [so] move us to his love."
+  },
+  {
+   "ref": "29.19",
+   "text": "Whoever is not moved here,"
+  },
+  {
+   "ref": "29.20",
+   "text": "his heart has an evil host,"
+  },
+  {
+   "ref": "29.21",
+   "text": "who strengthens it in evil hardness,"
+  },
+  {
+   "ref": "29.22",
+   "text": "so that it does not mark the pain of the cross."
+  },
+  {
+   "ref": "29.23",
+   "text": "If your heart is hard like earth without water,"
+  },
+  {
+   "ref": "29.24",
+   "text": "you can take up the tears of sweet Jesus into it"
+  },
+  {
+   "ref": "29.25",
+   "text": "and water your dry, useless earth,"
+  },
+  {
+   "ref": "29.26",
+   "text": "so that it becomes moist and fruitful."
+  },
+  {
+   "ref": "29.27",
+   "text": "There is yet another remedy,"
+  },
+  {
+   "ref": "29.28",
+   "text": "which you could hardly do without:"
+  },
+  {
+   "ref": "29.29",
+   "text": "how you can come to weeping"
+  },
+  {
+   "ref": "29.30",
+   "text": "if your heart is hard and stony."
+  },
+  {
+   "ref": "29.31",
+   "text": "I will show you a hammer"
+  },
+  {
+   "ref": "29.32",
+   "text": "and three chisels that are of iron;"
+  },
+  {
+   "ref": "29.33",
+   "text": "these you shall drive into your hard heart,"
+  },
+  {
+   "ref": "29.34",
+   "text": "so that the tears may come out of it."
+  },
+  {
+   "ref": "29.35",
+   "text": "Make the holy cross into a hammer;"
+  },
+  {
+   "ref": "29.36",
+   "text": "the chisels shall be the three iron nails"
+  },
+  {
+   "ref": "29.37",
+   "text": "which pierced both the hands and the feet"
+  },
+  {
+   "ref": "29.38",
+   "text": "of the good and the sweet Jesus."
+  },
+  {
+   "ref": "30.1",
+   "text": "If none of these chisels breaks you,"
+  },
+  {
+   "ref": "30.2",
+   "text": "then you are harder than the stone"
+  },
+  {
+   "ref": "30.3",
+   "text": "that gave much water in the wilderness"
+  },
+  {
+   "ref": "30.4",
+   "text": "when Moses struck it twice with a rod."
+  },
+  {
+   "ref": "30.5",
+   "text": "For there is a stone of such a nature"
+  },
+  {
+   "ref": "30.6",
+   "text": "that neither with iron nor with fire"
+  },
+  {
+   "ref": "30.7",
+   "text": "nor with any harder thing"
+  },
+  {
+   "ref": "30.8",
+   "text": "can one break or subdue it,"
+  },
+  {
+   "ref": "30.9",
+   "text": "except with the blood of a kid alone."
+  },
+  {
+   "ref": "30.10",
+   "text": "Now hear and understand what I mean:"
+  },
+  {
+   "ref": "30.11",
+   "text": "I will show you a far stronger blood,"
+  },
+  {
+   "ref": "30.12",
+   "text": "which you yourself cannot deny;"
+  },
+  {
+   "ref": "30.13",
+   "text": "that is the blood of the sweet Lamb,"
+  },
+  {
+   "ref": "30.14",
+   "text": "which flowed from him in a strong flood."
+  },
+  {
+   "ref": "30.15",
+   "text": "In it you shall lay your stony heart;"
+  },
+  {
+   "ref": "30.16",
+   "text": "then you can easily soften and move it,"
+  },
+  {
+   "ref": "30.17",
+   "text": "so that the water of tears flows out of it,"
+  },
+  {
+   "ref": "30.18",
+   "text": "which will profit your soul well."
+  },
+  {
+   "ref": "30.19",
+   "text": "Now let us look, all from the beginning,"
+  },
+  {
+   "ref": "30.19a",
+   "text": "at this fourth leaf of sweet love."
+  },
+  {
+   "ref": "30.20",
+   "text": "This cause of love begins there"
+  },
+  {
+   "ref": "30.21",
+   "text": "when God's Son came so near to us"
+  },
+  {
+   "ref": "30.22",
+   "text": "that he took our humanity upon himself"
+  },
+  {
+   "ref": "30.23",
+   "text": "and came to us into this world."
+  },
+  {
+   "ref": "30.24",
+   "text": "I will pass over in silence that he was willing to remain nine months"
+  },
+  {
+   "ref": "30.25",
+   "text": "enclosed in the body of his pure mother;"
+  },
+  {
+   "ref": "30.26",
+   "text": "that might strongly drive us to love,"
+  },
+  {
+   "ref": "30.27",
+   "text": "that the Wisdom of God was willing for our sake to be silent so long,"
+  },
+  {
+   "ref": "30.28",
+   "text": "and the true Light was willing to lie so long in darkness."
+  },
+  {
+   "ref": "30.29",
+   "text": "You shall recognise the beginning of the cross"
+  },
+  {
+   "ref": "30.30",
+   "text": "in the manger and in the poor swaddling bands."
+  },
+  {
+   "ref": "30.31",
+   "text": "See the King of heaven and of earth"
+  },
+  {
+   "ref": "30.32",
+   "text": "willing to be laid in a poor manger."
+  },
+  {
+   "ref": "30.33",
+   "text": "See how pitifully he lay bound,"
+  },
+  {
+   "ref": "30.34",
+   "text": "he who broke the bonds of our sins."
+  },
+  {
+   "ref": "30.35",
+   "text": "He weeps like a child, and piteously,"
+  },
+  {
+   "ref": "30.36",
+   "text": "he whom the angels hear so joyfully."
+  },
+  {
+   "ref": "30.37",
+   "text": "The joy of heaven became joyless on earth,"
+  },
+  {
+   "ref": "30.38",
+   "text": "so that you might become joyful in heaven."
+  },
+  {
+   "ref": "31.1",
+   "text": "Now listen to me a little further,"
+  },
+  {
+   "ref": "31.2",
+   "text": "and hear a prophet's word,"
+  },
+  {
+   "ref": "31.3",
+   "text": "with whose tongue God from the kingdom of heaven"
+  },
+  {
+   "ref": "31.4",
+   "text": "spoke to man so like a father."
+  },
+  {
+   "ref": "31.5",
+   "text": "He said: 'I shall draw you to your salvation"
+  },
+  {
+   "ref": "31.6",
+   "text": "with the cords of sinful Adam;"
+  },
+  {
+   "ref": "31.7",
+   "text": "I shall win you to myself"
+  },
+  {
+   "ref": "31.8",
+   "text": "with the bonds of strong love.'"
+  },
+  {
+   "ref": "31.9",
+   "text": "Now let us mark this word devoutly,"
+  },
+  {
+   "ref": "31.10",
+   "text": "for I think that scarcely any word is like it"
+  },
+  {
+   "ref": "31.11",
+   "text": "that one might read or sing"
+  },
+  {
+   "ref": "31.12",
+   "text": "that binds us so to God's love."
+  },
+  {
+   "ref": "31.13",
+   "text": "For the cross lies chiefly in this short word,"
+  },
+  {
+   "ref": "31.14",
+   "text": "which belonged to our redemption."
+  },
+  {
+   "ref": "31.15",
+   "text": "Here speak of the cords of Adam"
+  },
+  {
+   "ref": "31.16",
+   "text": "Now let us see which are Adam's cords,"
+  },
+  {
+   "ref": "31.17",
+   "text": "with which God draws us to his portion."
+  },
+  {
+   "ref": "31.18",
+   "text": "We shall also look at the bonds of love"
+  },
+  {
+   "ref": "31.19",
+   "text": "which are to draw us to God."
+  },
+  {
+   "ref": "31.20",
+   "text": "When Adam once forgot himself"
+  },
+  {
+   "ref": "31.21",
+   "text": "and ate the forbidden apple,"
+  },
+  {
+   "ref": "31.22",
+   "text": "because of that disobedience"
+  },
+  {
+   "ref": "31.23",
+   "text": "he was put out of Paradise"
+  },
+  {
+   "ref": "31.24",
+   "text": "and into the prison of this world,"
+  },
+  {
+   "ref": "31.25",
+   "text": "banished from his first honour,"
+  },
+  {
+   "ref": "31.26",
+   "text": "and was bound there with three cords,"
+  },
+  {
+   "ref": "31.27",
+   "text": "which could be loosed by no one"
+  },
+  {
+   "ref": "31.28",
+   "text": "until God came into our humanity"
+  },
+  {
+   "ref": "31.29",
+   "text": "and took those same cords of Adam upon himself."
+  },
+  {
+   "ref": "31.30",
+   "text": "The first bond was the great disgrace"
+  },
+  {
+   "ref": "31.31",
+   "text": "which Adam suffered in this world,"
+  },
+  {
+   "ref": "31.32",
+   "text": "when he dared to turn away"
+  },
+  {
+   "ref": "31.33",
+   "text": "wantonly from the first honour."
+  },
+  {
+   "ref": "31.34",
+   "text": "He who before was subject to God alone"
+  },
+  {
+   "ref": "31.35",
+   "text": "saw after that all things scorn him,"
+  },
+  {
+   "ref": "31.36",
+   "text": "so that he could not defend himself against a single vice."
+  },
+  {
+   "ref": "31.37",
+   "text": "He who before commanded the fish that swims in the sea"
+  },
+  {
+   "ref": "32.1",
+   "text": "had to fear both fire and water,"
+  },
+  {
+   "ref": "32.2",
+   "text": "which he had no need to before,"
+  },
+  {
+   "ref": "32.3",
+   "text": "when he was subject to God"
+  },
+  {
+   "ref": "32.4",
+   "text": "and had not yet transgressed his commandment."
+  },
+  {
+   "ref": "32.5",
+   "text": "The second cord was the great poverty"
+  },
+  {
+   "ref": "32.6",
+   "text": "that he suffered when he turned his mind"
+  },
+  {
+   "ref": "32.7",
+   "text": "away from the heavenly riches"
+  },
+  {
+   "ref": "32.8",
+   "text": "and fell into this manifold suffering,"
+  },
+  {
+   "ref": "32.9",
+   "text": "he who would not do without the fruit of one tree,"
+  },
+  {
+   "ref": "32.10",
+   "text": "who otherwise had whatever he could desire."
+  },
+  {
+   "ref": "32.11",
+   "text": "And very rightly he fell into this poverty,"
+  },
+  {
+   "ref": "32.12",
+   "text": "whom the rich God and [his] goodness did not content."
+  },
+  {
+   "ref": "32.13",
+   "text": "The third cord was the heavy hardship"
+  },
+  {
+   "ref": "32.14",
+   "text": "that he suffered in this prison,"
+  },
+  {
+   "ref": "32.15",
+   "text": "because in that delightful ease"
+  },
+  {
+   "ref": "32.16",
+   "text": "he would not laugh for ever."
+  },
+  {
+   "ref": "32.17",
+   "text": "With these three cords poor Adam was bound"
+  },
+  {
+   "ref": "32.18",
+   "text": "when he was found in disobedience,"
+  },
+  {
+   "ref": "32.19",
+   "text": "that is, with the great disgrace,"
+  },
+  {
+   "ref": "32.20",
+   "text": "poverty, and hardship."
+  },
+  {
+   "ref": "32.21",
+   "text": "Furthermore the hardship is twofold"
+  },
+  {
+   "ref": "32.22",
+   "text": "which still besets Adam and his children:"
+  },
+  {
+   "ref": "32.23",
+   "text": "that is, too hot, too cold, hunger and the need of thirst,"
+  },
+  {
+   "ref": "32.24",
+   "text": "weariness, sickness, and at the last death."
+  },
+  {
+   "ref": "32.25",
+   "text": "These are the strong cords which God, God's Son, took upon himself"
+  },
+  {
+   "ref": "32.26",
+   "text": "when he came to redeem us"
+  },
+  {
+   "ref": "32.27",
+   "text": "and wished to pay our debt for us,"
+  },
+  {
+   "ref": "32.28",
+   "text": "which he need not have done, had he wished."
+  },
+  {
+   "ref": "32.29",
+   "text": "Here [it] speaks of the hardship of Jesus."
+  },
+  {
+   "ref": "32.30",
+   "text": "Now let us take hold of the first cord, that is disgrace,"
+  },
+  {
+   "ref": "32.31",
+   "text": "and see how much of it he suffered:"
+  },
+  {
+   "ref": "32.32",
+   "text": "as much as no other human being ever did"
+  },
+  {
+   "ref": "32.33",
+   "text": "who has been born since or was before."
+  },
+  {
+   "ref": "32.34",
+   "text": "No one offered him any honour,"
+  },
+  {
+   "ref": "32.35",
+   "text": "though he was yet lord of the angels and of men;"
+  },
+  {
+   "ref": "32.36",
+   "text": "but very patiently he bore his disgrace,"
+  },
+  {
+   "ref": "32.37",
+   "text": "so that you might be restored to your honour."
+  },
+  {
+   "ref": "32.38",
+   "text": "How tightly the bond of poverty bound him,"
+  },
+  {
+   "ref": "32.39",
+   "text": "of this the Gospel gives us testimony,"
+  },
+  {
+   "ref": "33.1",
+   "text": "which tells us of his birth:"
+  },
+  {
+   "ref": "33.2",
+   "text": "the little child was laid in a manger"
+  },
+  {
+   "ref": "33.3",
+   "text": "and wrapped in poor little cloths."
+  },
+  {
+   "ref": "33.4",
+   "text": "So it was found by the shepherds."
+  },
+  {
+   "ref": "33.5",
+   "text": "He was no richer when he grew up,"
+  },
+  {
+   "ref": "33.6",
+   "text": "for he had neither food nor house."
+  },
+  {
+   "ref": "33.7",
+   "text": "How poor he was on his cross,"
+  },
+  {
+   "ref": "33.8",
+   "text": "of that you have had a short teaching above:"
+  },
+  {
+   "ref": "33.9",
+   "text": "for he was naked and bare,"
+  },
+  {
+   "ref": "33.10",
+   "text": "where he flowed all over with his blood."
+  },
+  {
+   "ref": "33.11",
+   "text": "This poverty bound him for love of you,"
+  },
+  {
+   "ref": "33.12",
+   "text": "so that you might win the eternal riches."
+  },
+  {
+   "ref": "33.13",
+   "text": "How he was bound with hardship,"
+  },
+  {
+   "ref": "33.14",
+   "text": "of that you have likewise a distinction"
+  },
+  {
+   "ref": "33.15",
+   "text": "when you look at the sevenfold scourge:"
+  },
+  {
+   "ref": "33.16",
+   "text": "they make you wise about his hardship."
+  },
+  {
+   "ref": "33.17",
+   "text": "How often, do you think, it was too hot"
+  },
+  {
+   "ref": "33.18",
+   "text": "for the untiring wayfarer?"
+  },
+  {
+   "ref": "33.19",
+   "text": "I mean Jesus the sweet preacher,"
+  },
+  {
+   "ref": "33.20",
+   "text": "who spread his teaching in many places,"
+  },
+  {
+   "ref": "33.21",
+   "text": "where in that hot land"
+  },
+  {
+   "ref": "33.22",
+   "text": "the heat often scorched him sorely."
+  },
+  {
+   "ref": "33.23",
+   "text": "I think he perhaps also suffered from the frost,"
+  },
+  {
+   "ref": "33.24",
+   "text": "for his clothes were thin."
+  },
+  {
+   "ref": "33.25",
+   "text": "Hunger and thirst were familiar to him,"
+  },
+  {
+   "ref": "33.26",
+   "text": "for he did not wish to be wealthy here,"
+  },
+  {
+   "ref": "33.27",
+   "text": "so that our hunger might be sated"
+  },
+  {
+   "ref": "33.28",
+   "text": "and our thirst refreshed."
+  },
+  {
+   "ref": "33.29",
+   "text": "How often he grew weary from preaching,"
+  },
+  {
+   "ref": "33.30",
+   "text": "from walking and from keeping vigil!"
+  },
+  {
+   "ref": "33.31",
+   "text": "He became so sick and weak for love of us"
+  },
+  {
+   "ref": "33.32",
+   "text": "that no one was like him from the very beginning."
+  },
+  {
+   "ref": "33.33",
+   "text": "Of this we have found much testimony"
+  },
+  {
+   "ref": "33.34",
+   "text": "in the words of the prophets and in his own words."
+  },
+  {
+   "ref": "33.35",
+   "text": "See, says the prophet,"
+  },
+  {
+   "ref": "33.36",
+   "text": "and mark very well,"
+  },
+  {
+   "ref": "33.37",
+   "text": "let each one mark and consider this:"
+  },
+  {
+   "ref": "33.38",
+   "text": "whether anyone is like my sorrow."
+  },
+  {
+   "ref": "34.1",
+   "text": "No, it [is not], sweet Jesus, no, it [is not]."
+  },
+  {
+   "ref": "34.2",
+   "text": "For love of me you suffer this,"
+  },
+  {
+   "ref": "34.3",
+   "text": "which no human being ever suffered,"
+  },
+  {
+   "ref": "34.4",
+   "text": "for you knew joy and sorrow better."
+  },
+  {
+   "ref": "34.5",
+   "text": "O how dearly my soul has cost you,"
+  },
+  {
+   "ref": "34.6",
+   "text": "for you created all things with one word!"
+  },
+  {
+   "ref": "34.7",
+   "text": "How many things have you done and suffered"
+  },
+  {
+   "ref": "34.8",
+   "text": "to bring me into the first peace!"
+  },
+  {
+   "ref": "34.9",
+   "text": "You became so very weak and so low"
+  },
+  {
+   "ref": "34.10",
+   "text": "so that I might come back strong to you,"
+  },
+  {
+   "ref": "34.11",
+   "text": "from where I, poor one, had fallen"
+  },
+  {
+   "ref": "34.12",
+   "text": "into the gall of this bitter world."
+  },
+  {
+   "ref": "34.13",
+   "text": "Now, my soul, rouse yourself"
+  },
+  {
+   "ref": "34.14",
+   "text": "and go joyfully to the cross."
+  },
+  {
+   "ref": "34.15",
+   "text": "Do not let sweet Jesus stand alone."
+  },
+  {
+   "ref": "34.16",
+   "text": "Call out: sweet king, I will go to you."
+  },
+  {
+   "ref": "34.17",
+   "text": "Let me behold your wounds,"
+  },
+  {
+   "ref": "34.18",
+   "text": "how deep they are and how dreadful."
+  },
+  {
+   "ref": "34.19",
+   "text": "Let me sprinkle my heart with your blood,"
+  },
+  {
+   "ref": "34.20",
+   "text": "which I see flowing from your heart."
+  },
+  {
+   "ref": "34.21",
+   "text": "Give yourself with your cross into my arms;"
+  },
+  {
+   "ref": "34.22",
+   "text": "let me grow warm in your embrace."
+  },
+  {
+   "ref": "34.23",
+   "text": "Make me red with your blood."
+  },
+  {
+   "ref": "34.24",
+   "text": "With you may I partake of sweet bread"
+  },
+  {
+   "ref": "34.25",
+   "text": "until my last day, until my death."
+  },
+  {
+   "ref": "34.26",
+   "text": "If you will remain in this mind, my soul,"
+  },
+  {
+   "ref": "34.27",
+   "text": "sweet Jesus is not so unsweet that he would drive you away."
+  },
+  {
+   "ref": "34.28",
+   "text": "For you shall not pass by the cross so quickly;"
+  },
+  {
+   "ref": "34.29",
+   "text": "you shall stand before it at great leisure"
+  },
+  {
+   "ref": "34.30",
+   "text": "and read through from the very beginning"
+  },
+  {
+   "ref": "34.31",
+   "text": "the weakness of the strong love."
+  },
+  {
+   "ref": "34.32",
+   "text": "Let your heart embrace sweet Jesus alone:"
+  },
+  {
+   "ref": "34.33",
+   "text": "he will not have it in common with another."
+  },
+  {
+   "ref": "34.34",
+   "text": "Let the beginning of your sickness be his anguish,"
+  },
+  {
+   "ref": "34.35",
+   "text": "and the piteous words of his sweet tongue:"
+  },
+  {
+   "ref": "34.36",
+   "text": "I am sorrowful, he said, unto death."
+  },
+  {
+   "ref": "34.37",
+   "text": "Now see how he stands, in what distress."
+  },
+  {
+   "ref": "34.38",
+   "text": "He trembles like an aspen leaf."
+  },
+  {
+   "ref": "34.39",
+   "text": "Here lies a costly purchase of your love."
+  },
+  {
+   "ref": "35.1",
+   "text": "After this see the bloody sweat"
+  },
+  {
+   "ref": "35.2",
+   "text": "that broke through his skin all over"
+  },
+  {
+   "ref": "35.3",
+   "text": "and ran into the earth in a great flood,"
+  },
+  {
+   "ref": "35.4",
+   "text": "all in drops like the red blood."
+  },
+  {
+   "ref": "35.5",
+   "text": "See how the wicked disciple"
+  },
+  {
+   "ref": "35.6",
+   "text": "betrays his master and his lord."
+  },
+  {
+   "ref": "35.7",
+   "text": "He kissed him on his sweet mouth"
+  },
+  {
+   "ref": "35.8",
+   "text": "as if he were his faithful friend."
+  },
+  {
+   "ref": "35.9",
+   "text": "After that see the Jewish hands"
+  },
+  {
+   "ref": "35.10",
+   "text": "seize the king in his exile"
+  },
+  {
+   "ref": "35.11",
+   "text": "and drag, like a robber,"
+  },
+  {
+   "ref": "35.12",
+   "text": "the sweet father, the good teacher."
+  },
+  {
+   "ref": "35.13",
+   "text": "See that many a blow is given him,"
+  },
+  {
+   "ref": "35.14",
+   "text": "with hatred, harsh and great."
+  },
+  {
+   "ref": "35.15",
+   "text": "See the judge of all the world stand before the court of the Jews."
+  },
+  {
+   "ref": "35.16",
+   "text": "See the sweet preacher go to Pilate's court."
+  },
+  {
+   "ref": "35.17",
+   "text": "See where he goes piteously alone."
+  },
+  {
+   "ref": "35.18",
+   "text": "His friends had all forsaken him,"
+  },
+  {
+   "ref": "35.19",
+   "text": "who had said they would not forsake him"
+  },
+  {
+   "ref": "35.20",
+   "text": "as long as they might live."
+  },
+  {
+   "ref": "35.21",
+   "text": "There was not a single human being who comforted him,"
+  },
+  {
+   "ref": "35.22",
+   "text": "or who released him from his misery."
+  },
+  {
+   "ref": "35.23",
+   "text": "See where he stands before Pilate"
+  },
+  {
+   "ref": "35.24",
+   "text": "and keeps good conduct and patience."
+  },
+  {
+   "ref": "35.25",
+   "text": "See where they strip off his clothes"
+  },
+  {
+   "ref": "35.26",
+   "text": "and so batter his sweet body with the scourges"
+  },
+  {
+   "ref": "35.27",
+   "text": "that his holy blood spattered the pillar,"
+  },
+  {
+   "ref": "35.28",
+   "text": "where one still traces it, even after so long."
+  },
+  {
+   "ref": "35.29",
+   "text": "See where he becomes a mockery to the heathen,"
+  },
+  {
+   "ref": "35.30",
+   "text": "the sweet king, the good God."
+  },
+  {
+   "ref": "35.31",
+   "text": "See his red coat and his crown of thorns,"
+  },
+  {
+   "ref": "35.32",
+   "text": "and think what you can give him in reward."
+  },
+  {
+   "ref": "35.33",
+   "text": "See, better than I can tell,"
+  },
+  {
+   "ref": "35.34",
+   "text": "how the blood ran over his face,"
+  },
+  {
+   "ref": "35.35",
+   "text": "how he was plucked by his beard,"
+  },
+  {
+   "ref": "35.36",
+   "text": "struck so hard on his cheeks and on his neck."
+  },
+  {
+   "ref": "35.37",
+   "text": "See where he goes to the cross"
+  },
+  {
+   "ref": "35.38",
+   "text": "and carries the cross with great hardship."
+  },
+  {
+   "ref": "36.1",
+   "text": "Run, help him carry his cross;"
+  },
+  {
+   "ref": "36.2",
+   "text": "then he can the better bear with your sins."
+  },
+  {
+   "ref": "36.3",
+   "text": "See where they strip him naked again."
+  },
+  {
+   "ref": "36.4",
+   "text": "If you have slept until now, wake up!"
+  },
+  {
+   "ref": "36.5",
+   "text": "Here begins the utmost distress,"
+  },
+  {
+   "ref": "36.6",
+   "text": "the torment that brings death."
+  },
+  {
+   "ref": "36.7",
+   "text": "See how the merciless heathen"
+  },
+  {
+   "ref": "36.8",
+   "text": "pierce with the strong nails"
+  },
+  {
+   "ref": "36.9",
+   "text": "both hands and feet of the great holy one,"
+  },
+  {
+   "ref": "36.10",
+   "text": "to whom heaven and earth must bow."
+  },
+  {
+   "ref": "36.11",
+   "text": "Alas, how piteous now is your bearing,"
+  },
+  {
+   "ref": "36.12",
+   "text": "great king, sweet father and lord!"
+  },
+  {
+   "ref": "36.13",
+   "text": "Who has brought you into this misery?"
+  },
+  {
+   "ref": "36.14",
+   "text": "Sweet love, none but your mercy"
+  },
+  {
+   "ref": "36.15",
+   "text": "and your love, which has carried you to me."
+  },
+  {
+   "ref": "36.16",
+   "text": "Who could tell the measure of this love?"
+  },
+  {
+   "ref": "36.17",
+   "text": "What can I give you in return for this love?"
+  },
+  {
+   "ref": "36.18",
+   "text": "Sweet love, my heart and my life"
+  },
+  {
+   "ref": "36.19",
+   "text": "are yours, all that I can perform."
+  },
+  {
+   "ref": "36.20",
+   "text": "What then can I give beyond that? Ah, day of my soul!"
+  },
+  {
+   "ref": "36.21",
+   "text": "Now, my soul, behold your Saviour."
+  },
+  {
+   "ref": "36.22",
+   "text": "See what kind of remedy he has applied to you,"
+  },
+  {
+   "ref": "36.23",
+   "text": "which he himself was willing to use so greatly"
+  },
+  {
+   "ref": "36.24",
+   "text": "as a faithful physician."
+  },
+  {
+   "ref": "36.25",
+   "text": "See whether he has left anything undone"
+  },
+  {
+   "ref": "36.26",
+   "text": "that might ease your sickness."
+  },
+  {
+   "ref": "36.27",
+   "text": "He took all of it upon himself"
+  },
+  {
+   "ref": "36.28",
+   "text": "by which he might heal you."
+  },
+  {
+   "ref": "36.29",
+   "text": "He showed his sickness in his trembling."
+  },
+  {
+   "ref": "36.30",
+   "text": "He sweated blood for your conversion."
+  },
+  {
+   "ref": "36.31",
+   "text": "He was scored with the scourges"
+  },
+  {
+   "ref": "36.32",
+   "text": "over all his body with great distress."
+  },
+  {
+   "ref": "36.33",
+   "text": "He let the holy blood from all the veins,"
+  },
+  {
+   "ref": "36.34",
+   "text": "so that your sickness might thus be remedied for you."
+  },
+  {
+   "ref": "36.35",
+   "text": "He made darkness over all the earth,"
+  },
+  {
+   "ref": "36.36",
+   "text": "as those who are bled are accustomed each time [to do]."
+  },
+  {
+   "ref": "36.37",
+   "text": "See that at the last he drank for you"
+  },
+  {
+   "ref": "36.38",
+   "text": "the bitter drink of myrrh, gall and vinegar."
+  },
+  {
+   "ref": "37.1",
+   "text": "Now mark the monstrous lancet-strokes,"
+  },
+  {
+   "ref": "37.2",
+   "text": "into which Thomas could lay his finger and his hand."
+  },
+  {
+   "ref": "37.3",
+   "text": "Now see whether he has passed over anything"
+  },
+  {
+   "ref": "37.4",
+   "text": "with which he might relieve your great sickness."
+  },
+  {
+   "ref": "37.5",
+   "text": "What more could he now say, do, or suffer,"
+  },
+  {
+   "ref": "37.6",
+   "text": "he who for your sake would avoid no pain?"
+  },
+  {
+   "ref": "37.7",
+   "text": "Nothing more belonged to this than death."
+  },
+  {
+   "ref": "37.8",
+   "text": "That came, and came with great distress."
+  },
+  {
+   "ref": "37.9",
+   "text": "No small pain could drive"
+  },
+  {
+   "ref": "37.10",
+   "text": "the sweet soul from the pure body."
+  },
+  {
+   "ref": "37.11",
+   "text": "No creature could bear the death of its Lord,"
+  },
+  {
+   "ref": "37.12",
+   "text": "for they had to mourn him, as they rightly should."
+  },
+  {
+   "ref": "37.13",
+   "text": "That appeared in the moon and in the sun,"
+  },
+  {
+   "ref": "37.14",
+   "text": "which were overcome by the darkness."
+  },
+  {
+   "ref": "37.15",
+   "text": "That was made manifest also in the earthquake"
+  },
+  {
+   "ref": "37.16",
+   "text": "and in the stones that sprang all to pieces."
+  },
+  {
+   "ref": "37.17",
+   "text": "Whatever heart remains whole here is harder than the stones,"
+  },
+  {
+   "ref": "37.18",
+   "text": "which burst as if they would weep for the dead one."
+  },
+  {
+   "ref": "37.19",
+   "text": "Weep, and rejoice in the tears,"
+  },
+  {
+   "ref": "37.20",
+   "text": "for better has befallen you than you could weep for."
+  },
+  {
+   "ref": "37.21",
+   "text": "This death and this lamentation"
+  },
+  {
+   "ref": "37.22",
+   "text": "have brought you back into life and into joy."
+  },
+  {
+   "ref": "37.23",
+   "text": "These are the cords that bound the old Adam,"
+  },
+  {
+   "ref": "37.24",
+   "text": "which the sweet Jesus bore on his holy body,"
+  },
+  {
+   "ref": "37.25",
+   "text": "so that he might draw you with them to his love."
+  },
+  {
+   "ref": "37.26",
+   "text": "If you do not love yet, you are far from your senses,"
+  },
+  {
+   "ref": "37.27",
+   "text": "until you may gain"
+  },
+  {
+   "ref": "37.28",
+   "text": "the true light within your eyes,"
+  },
+  {
+   "ref": "37.29",
+   "text": "so that you may see fully"
+  },
+  {
+   "ref": "37.30",
+   "text": "the sweet Jesus, and lie before his cross"
+  },
+  {
+   "ref": "37.31",
+   "text": "with your warm tears and on your bare knees."
+  },
+  {
+   "ref": "37.32",
+   "text": "Here [it] speaks of the bonds of love."
+  },
+  {
+   "ref": "37.33",
+   "text": "Of the bonds of love we shall speak briefly,"
+  },
+  {
+   "ref": "37.34",
+   "text": "so that my words may not weary you."
+  },
+  {
+   "ref": "37.35",
+   "text": "The first bonds that bound the sweet Jesus"
+  },
+  {
+   "ref": "37.36",
+   "text": "we have found with him in the manger."
+  },
+  {
+   "ref": "38.1",
+   "text": "Your redeemer lets himself be bound"
+  },
+  {
+   "ref": "38.2",
+   "text": "so that you may find freedom."
+  },
+  {
+   "ref": "38.3",
+   "text": "The second bond was laid upon him"
+  },
+  {
+   "ref": "38.4",
+   "text": "when he was brought bound before the court."
+  },
+  {
+   "ref": "38.5",
+   "text": "On the cross you find the third bond,"
+  },
+  {
+   "ref": "38.6",
+   "text": "on both feet and on each hand."
+  },
+  {
+   "ref": "38.7",
+   "text": "The first bond was gentle and full of humility."
+  },
+  {
+   "ref": "38.8",
+   "text": "The second was very grievous and full of lamentation."
+  },
+  {
+   "ref": "38.9",
+   "text": "The free King of the kingdom of heaven"
+  },
+  {
+   "ref": "38.10",
+   "text": "bears the bonds like a thief."
+  },
+  {
+   "ref": "38.11",
+   "text": "He who alone can bind and unbind"
+  },
+  {
+   "ref": "38.12",
+   "text": "suffers in bonds injustice and distress."
+  },
+  {
+   "ref": "38.13",
+   "text": "The third bonds were deadly:"
+  },
+  {
+   "ref": "38.14",
+   "text": "they made the soul part from the body."
+  },
+  {
+   "ref": "38.15",
+   "text": "With the first his mother bound him gently;"
+  },
+  {
+   "ref": "38.16",
+   "text": "with the second bonds the Jews bound him spitefully;"
+  },
+  {
+   "ref": "38.17",
+   "text": "with the last bonds the heathen bound him mortally."
+  },
+  {
+   "ref": "38.18",
+   "text": "The first bonds were of linen, as I have heard;"
+  },
+  {
+   "ref": "38.19",
+   "text": "the second were taken from a rope;"
+  },
+  {
+   "ref": "38.20",
+   "text": "the last were hard iron,"
+  },
+  {
+   "ref": "38.21",
+   "text": "which brought the sweet Lord to death."
+  },
+  {
+   "ref": "38.22",
+   "text": "These are the sweet Jesus' bonds,"
+  },
+  {
+   "ref": "38.23",
+   "text": "which bound him for your sake in this exile."
+  },
+  {
+   "ref": "38.24",
+   "text": "With these bonds he shall rightly see you."
+  },
+  {
+   "ref": "38.25",
+   "text": "Woe to him who will flee the bonds of love!"
+  },
+  {
+   "ref": "38.26",
+   "text": "I fear that he shall fall into evil bonds"
+  },
+  {
+   "ref": "38.27",
+   "text": "and become a mockery to his enemies."
+  },
+  {
+   "ref": "38.28",
+   "text": "Flee into the bonds of love, if you will flee."
+  },
+  {
+   "ref": "38.29",
+   "text": "If you are caught then, nothing better could ever befall you."
+  },
+  {
+   "ref": "38.30",
+   "text": "Without these bonds you can never become free."
+  },
+  {
+   "ref": "38.31",
+   "text": "If you think otherwise, the evil captivity is near you."
+  },
+  {
+   "ref": "38.32",
+   "text": "Here [it] speaks of the fifth leaf of the lily."
+  },
+  {
+   "ref": "38.33",
+   "text": "The fifth leaf of the flower is the fifth cause,"
+  },
+  {
+   "ref": "38.34",
+   "text": "which urges us to wake to the love of the good Jesus."
+  },
+  {
+   "ref": "38.35",
+   "text": "I have far too little understanding"
+  },
+  {
+   "ref": "38.36",
+   "text": "to speak of this cause alone,"
+  },
+  {
+   "ref": "38.37",
+   "text": "for I cannot grasp with my mind"
+  },
+  {
+   "ref": "38.38",
+   "text": "the countless and the fatherly goodness"
+  },
+  {
+   "ref": "39.1",
+   "text": "which the sweet Father would turn toward us"
+  },
+  {
+   "ref": "39.2",
+   "text": "for as long as we are in this exile."
+  },
+  {
+   "ref": "39.3",
+   "text": "It did not satisfy him that he had commanded his angels"
+  },
+  {
+   "ref": "39.4",
+   "text": "to further us toward his commandments"
+  },
+  {
+   "ref": "39.5",
+   "text": "and guard us from all distress"
+  },
+  {
+   "ref": "39.6",
+   "text": "all our days until our death,"
+  },
+  {
+   "ref": "39.7",
+   "text": "who guard us quite silently from many things"
+  },
+  {
+   "ref": "39.8",
+   "text": "that might put us far from our Creator,"
+  },
+  {
+   "ref": "39.9",
+   "text": "and often take from us the evil will"
+  },
+  {
+   "ref": "39.10",
+   "text": "that might make us act against God's will."
+  },
+  {
+   "ref": "39.11",
+   "text": "Beyond all this he gave us his provision,"
+  },
+  {
+   "ref": "39.12",
+   "text": "noble and helpful above all creatures:"
+  },
+  {
+   "ref": "39.13",
+   "text": "that is his holy body and his blood,"
+  },
+  {
+   "ref": "39.14",
+   "text": "so sweet, so pure, so strong and so good."
+  },
+  {
+   "ref": "39.15",
+   "text": "This is the food of which [it] is spoken,"
+  },
+  {
+   "ref": "39.16",
+   "text": "the word at which my heart is opened:"
+  },
+  {
+   "ref": "39.17",
+   "text": "that is, that man has eaten the bread of angels."
+  },
+  {
+   "ref": "39.18",
+   "text": "That bread drives away eternal death."
+  },
+  {
+   "ref": "39.19",
+   "text": "This is the bread that spoke of itself:"
+  },
+  {
+   "ref": "39.20",
+   "text": "\"I am the living bread that came from heaven."
+  },
+  {
+   "ref": "39.21",
+   "text": "Whoever eats this bread worthily"
+  },
+  {
+   "ref": "39.22",
+   "text": "shall live eternally,"
+  },
+  {
+   "ref": "39.23",
+   "text": "for this bread that I give"
+  },
+  {
+   "ref": "39.24",
+   "text": "is my body, for the life of the world.\""
+  },
+  {
+   "ref": "39.25",
+   "text": "Whoever does not partake of this food,"
+  },
+  {
+   "ref": "39.26",
+   "text": "God shall send him at the judgement"
+  },
+  {
+   "ref": "39.27",
+   "text": "to the fire of hell,"
+  },
+  {
+   "ref": "39.28",
+   "text": "where he can expect no help."
+  },
+  {
+   "ref": "39.29",
+   "text": "For whoever wilfully turns from his salvation,"
+  },
+  {
+   "ref": "39.30",
+   "text": "his ruin shall afterwards be increased against his will."
+  },
+  {
+   "ref": "39.31",
+   "text": "For this food will be partaken of worthily."
+  },
+  {
+   "ref": "39.32",
+   "text": "Alas, who is worthy of it on this earth?"
+  },
+  {
+   "ref": "39.33",
+   "text": "That I will show you in brief words:"
+  },
+  {
+   "ref": "39.34",
+   "text": "whoever is loving goes surely to this food."
+  },
+  {
+   "ref": "39.35",
+   "text": "If you have love, then be unafraid,"
+  },
+  {
+   "ref": "39.36",
+   "text": "for his face is turned away from your sins,"
+  },
+  {
+   "ref": "39.37",
+   "text": "he who will there, for your great profit,"
+  },
+  {
+   "ref": "39.38",
+   "text": "come as true God and true man into your soul."
+  },
+  {
+   "ref": "40.1",
+   "text": "What festivity do you think there is"
+  },
+  {
+   "ref": "40.2",
+   "text": "where the heavenly bridegroom comes to his bride,"
+  },
+  {
+   "ref": "40.3",
+   "text": "where he finds himself in the soul's house,"
+  },
+  {
+   "ref": "40.4",
+   "text": "the true love, the sweet Jesus?"
+  },
+  {
+   "ref": "40.5",
+   "text": "This is the greatest honour"
+  },
+  {
+   "ref": "40.6",
+   "text": "that could be prepared for you in this life:"
+  },
+  {
+   "ref": "40.7",
+   "text": "that so great a guest would come into your soul,"
+  },
+  {
+   "ref": "40.8",
+   "text": "from which you would have such great honour and profit."
+  },
+  {
+   "ref": "40.9",
+   "text": "See what more you could rightly desire"
+  },
+  {
+   "ref": "40.10",
+   "text": "that the good Jesus could grant you."
+  },
+  {
+   "ref": "40.11",
+   "text": "Love the sweet one, for he is so lovable."
+  },
+  {
+   "ref": "40.12",
+   "text": "Praise him from the heart, for he is so praiseworthy."
+  },
+  {
+   "ref": "40.13",
+   "text": "Who is more worthy of love and praise"
+  },
+  {
+   "ref": "40.14",
+   "text": "than he who has granted you so many gifts"
+  },
+  {
+   "ref": "40.15",
+   "text": "that you would not have dared to desire?"
+  },
+  {
+   "ref": "40.16",
+   "text": "He gave you to yourself when he made you."
+  },
+  {
+   "ref": "40.17",
+   "text": "Again he gave you to yourself when he remade you,"
+  },
+  {
+   "ref": "40.18",
+   "text": "that is, when he unbound you from your sins"
+  },
+  {
+   "ref": "40.19",
+   "text": "and with his cross freed [you] from the enemy's hand."
+  },
+  {
+   "ref": "40.20",
+   "text": "And because you still could not be safe from relapse,"
+  },
+  {
+   "ref": "40.21",
+   "text": "he gave you as provision for the way himself, entirely."
+  },
+  {
+   "ref": "40.22",
+   "text": "What could he give you so great"
+  },
+  {
+   "ref": "40.23",
+   "text": "as himself, the eternal life?"
+  },
+  {
+   "ref": "40.24",
+   "text": "For your own self you owe yourself"
+  },
+  {
+   "ref": "40.25",
+   "text": "twice over to your maker."
+  },
+  {
+   "ref": "40.26",
+   "text": "So you must remain his debtor,"
+  },
+  {
+   "ref": "40.27",
+   "text": "for you cannot repay yourself twice with one body."
+  },
+  {
+   "ref": "40.28",
+   "text": "What then will you give him for him,"
+  },
+  {
+   "ref": "40.29",
+   "text": "whose worth beyond measure surpasses all understanding?"
+  },
+  {
+   "ref": "40.30",
+   "text": "Repay him as far as you can."
+  },
+  {
+   "ref": "40.31",
+   "text": "Love him with all your heart and with all your might."
+  },
+  {
+   "ref": "40.32",
+   "text": "The good Jesus accepts what is fair from the poor debtor"
+  },
+  {
+   "ref": "40.33",
+   "text": "and lets you go free to the kingdom of heaven."
+  },
+  {
+   "ref": "41.1",
+   "text": "Here begin [the words] of the sixth leaf of the lily."
+  },
+  {
+   "ref": "41.2",
+   "text": "The sixth and the last leaf of the flower:"
+  },
+  {
+   "ref": "41.3",
+   "text": "to speak of this now becomes our task."
+  },
+  {
+   "ref": "41.4",
+   "text": "This leaf is a sign of the sixth cause,"
+  },
+  {
+   "ref": "41.5",
+   "text": "which alone can soften us to full love."
+  },
+  {
+   "ref": "41.6",
+   "text": "The root of this sweet love"
+  },
+  {
+   "ref": "41.7",
+   "text": "we shall find in the joyful word"
+  },
+  {
+   "ref": "41.8",
+   "text": "that the good Jesus spoke"
+  },
+  {
+   "ref": "41.9",
+   "text": "when the day of his torment was near him:"
+  },
+  {
+   "ref": "41.10",
+   "text": "'I am going,' he said, 'to prepare the place for you,"
+  },
+  {
+   "ref": "41.11",
+   "text": "and I shall come to you again, after your waiting,"
+  },
+  {
+   "ref": "41.12",
+   "text": "and shall take you to me, so that I may lead you"
+  },
+  {
+   "ref": "41.13",
+   "text": "to where you will have no fear of parting."
+  },
+  {
+   "ref": "41.14",
+   "text": "There your glad heart shall never grieve from any sorrow.'"
+  },
+  {
+   "ref": "41.15",
+   "text": "Lift yourself up, heavy heart, and hear of your blessedness,"
+  },
+  {
+   "ref": "41.16",
+   "text": "which your lord and your friend has prepared for you."
+  },
+  {
+   "ref": "41.17",
+   "text": "Of this joy I cannot speak,"
+  },
+  {
+   "ref": "41.18",
+   "text": "for no one can tell it fully,"
+  },
+  {
+   "ref": "41.19",
+   "text": "except that we can learn this from the books:"
+  },
+  {
+   "ref": "41.20",
+   "text": "that there we shall be free of all misery."
+  },
+  {
+   "ref": "41.21",
+   "text": "Hunger and thirst, warm and cold"
+  },
+  {
+   "ref": "41.22",
+   "text": "are there struck down forever."
+  },
+  {
+   "ref": "41.23",
+   "text": "No one there shall raise himself above another;"
+  },
+  {
+   "ref": "41.24",
+   "text": "love shall make us all equal there."
+  },
+  {
+   "ref": "41.25",
+   "text": "We shall all be kings there, and rich,"
+  },
+  {
+   "ref": "41.26",
+   "text": "mighty in the kingdom of heaven."
+  },
+  {
+   "ref": "41.27",
+   "text": "We shall be co-heirs of the good Jesus."
+  },
+  {
+   "ref": "41.28",
+   "text": "We shall drink there the unmixed wine,"
+  },
+  {
+   "ref": "41.29",
+   "text": "that is: we shall enjoy the joy there"
+  },
+  {
+   "ref": "41.30",
+   "text": "to which no unhappiness can come near."
+  },
+  {
+   "ref": "41.31",
+   "text": "There those dearest to God shall become so drunk"
+  },
+  {
+   "ref": "41.32",
+   "text": "that they forget whatever they suffered on earth."
+  },
+  {
+   "ref": "41.33",
+   "text": "The good Jesus shall wipe all tears from their eyes;"
+  },
+  {
+   "ref": "41.34",
+   "text": "he shall suckle them with his hidden sweetness."
+  },
+  {
+   "ref": "41.35",
+   "text": "What light, do you think, shall he show to their eyes there,"
+  },
+  {
+   "ref": "41.36",
+   "text": "who in this darkness were willing to weep for his sake?"
+  },
+  {
+   "ref": "41.37",
+   "text": "What sweet song shall the blessed souls hear there"
+  },
+  {
+   "ref": "41.38",
+   "text": "who in this life had chaste and patient ears,"
+  },
+  {
+   "ref": "42.1",
+   "text": "that is, who here would not listen to any unchastity,"
+  },
+  {
+   "ref": "42.2",
+   "text": "and bore hostile tongues with patience?"
+  },
+  {
+   "ref": "42.3",
+   "text": "In return they shall hear there the praise of the angels"
+  },
+  {
+   "ref": "42.4",
+   "text": "from the nine perfect choirs,"
+  },
+  {
+   "ref": "42.5",
+   "text": "and they shall also sing along themselves,"
+  },
+  {
+   "ref": "42.6",
+   "text": "so that the whole of heaven shall ring with joy."
+  },
+  {
+   "ref": "42.7",
+   "text": "What I have said so far is nothing."
+  },
+  {
+   "ref": "42.8",
+   "text": "We shall see there the good Jesus, the sweet light."
+  },
+  {
+   "ref": "42.9",
+   "text": "What radiance, do you think, he himself bears,"
+  },
+  {
+   "ref": "42.10",
+   "text": "since he himself says of the righteous:"
+  },
+  {
+   "ref": "42.11",
+   "text": "'Then the righteous shall shine"
+  },
+  {
+   "ref": "42.12",
+   "text": "like the sun in their father's kingdom'?"
+  },
+  {
+   "ref": "42.13",
+   "text": "Yet each one according to his worth,"
+  },
+  {
+   "ref": "42.14",
+   "text": "as he has deserved here on earth."
+  },
+  {
+   "ref": "42.15",
+   "text": "Each one shall shine there according to his cross,"
+  },
+  {
+   "ref": "42.16",
+   "text": "that is, according to his virtues and according to his pains."
+  },
+  {
+   "ref": "42.17",
+   "text": "According as your cross was broad and long here,"
+  },
+  {
+   "ref": "42.18",
+   "text": "accordingly shall your reward be measured in radiance."
+  },
+  {
+   "ref": "42.19",
+   "text": "By these words the sweet empress"
+  },
+  {
+   "ref": "42.20",
+   "text": "shall wear the crown of the greatest love."
+  },
+  {
+   "ref": "42.21",
+   "text": "Do you know whom I mean?"
+  },
+  {
+   "ref": "42.22",
+   "text": "Sweet Mary, the mother so pure."
+  },
+  {
+   "ref": "42.23",
+   "text": "No one stood so close to her son's cross"
+  },
+  {
+   "ref": "42.24",
+   "text": "in the bitter torment as she did."
+  },
+  {
+   "ref": "42.25",
+   "text": "Therefore he laments so piteously in a prophet:"
+  },
+  {
+   "ref": "42.26",
+   "text": "'I have trodden the winepress of the cross so alone"
+  },
+  {
+   "ref": "42.27",
+   "text": "that no man stands with me,"
+  },
+  {
+   "ref": "42.28",
+   "text": "who would suffer my sorrow with me alike.'"
+  },
+  {
+   "ref": "42.29",
+   "text": "Your lament is just, most sweet redeemer,"
+  },
+  {
+   "ref": "42.30",
+   "text": "for they have all turned away from you."
+  },
+  {
+   "ref": "42.31",
+   "text": "It is a poor little woman who stands by you,"
+  },
+  {
+   "ref": "42.32",
+   "text": "who alone does not depart from you,"
+  },
+  {
+   "ref": "42.33",
+   "text": "in whose heart your cross stands so whole."
+  },
+  {
+   "ref": "42.34",
+   "text": "Therefore you now make her especially glad and joyful;"
+  },
+  {
+   "ref": "42.35",
+   "text": "in a special way she is embraced"
+  },
+  {
+   "ref": "42.36",
+   "text": "by your right hand, after the sorrow."
+  },
+  {
+   "ref": "42.37",
+   "text": "This empress does not come to court alone,"
+  },
+  {
+   "ref": "42.38",
+   "text": "but she brings a white household with great praise."
+  },
+  {
+   "ref": "43.1",
+   "text": "If you would note how we shall follow her in joy:"
+  },
+  {
+   "ref": "43.2",
+   "text": "you shall see eleven thousand suns all together,"
+  },
+  {
+   "ref": "43.3",
+   "text": "and after them all the sweet maidens"
+  },
+  {
+   "ref": "43.4",
+   "text": "whom the empress shall move, if ever she moved any,"
+  },
+  {
+   "ref": "43.5",
+   "text": "with the new vow of their chastity"
+  },
+  {
+   "ref": "43.6",
+   "text": "and with their ways of special purity."
+  },
+  {
+   "ref": "43.7",
+   "text": "These shall all wear special crowns,"
+  },
+  {
+   "ref": "43.8",
+   "text": "with which their bridegroom shall reward his brides."
+  },
+  {
+   "ref": "43.9",
+   "text": "The crown is called in Latin aureola."
+  },
+  {
+   "ref": "43.10",
+   "text": "Apart from the maidens, no one wears it there,"
+  },
+  {
+   "ref": "43.11",
+   "text": "except the bloody martyrs"
+  },
+  {
+   "ref": "43.12",
+   "text": "and the faithful teachers."
+  },
+  {
+   "ref": "43.13",
+   "text": "The empress follows the lamb of God"
+  },
+  {
+   "ref": "43.14",
+   "text": "wherever it goes, with the white household."
+  },
+  {
+   "ref": "43.15",
+   "text": "No one can follow there but the maidens alone"
+  },
+  {
+   "ref": "43.16",
+   "text": "who are kept pure in soul and in body."
+  },
+  {
+   "ref": "43.17",
+   "text": "This choir sings to their bridegroom a new song,"
+  },
+  {
+   "ref": "43.18",
+   "text": "so sweet, so high and long,"
+  },
+  {
+   "ref": "43.19",
+   "text": "constant, delightful, without wavering,"
+  },
+  {
+   "ref": "43.20",
+   "text": "which apart from the maidens no saint ever sang."
+  },
+  {
+   "ref": "43.21",
+   "text": "This choir is led by the sweet empress;"
+  },
+  {
+   "ref": "43.22",
+   "text": "she leads the dance, she is the precentress."
+  },
+  {
+   "ref": "43.23",
+   "text": "Her voice is so sweet, so sweet."
+  },
+  {
+   "ref": "43.24",
+   "text": "Grant, sweet mother, that I may soon hear you."
+  },
+  {
+   "ref": "43.25",
+   "text": "Then the choir sings after, sweet and pure,"
+  },
+  {
+   "ref": "43.26",
+   "text": "and they all follow the singer together."
+  },
+  {
+   "ref": "43.27",
+   "text": "They sing into the heart of the dear bridegroom,"
+  },
+  {
+   "ref": "43.28",
+   "text": "where they have received that same song."
+  },
+  {
+   "ref": "43.29",
+   "text": "Blessed are all those who shall hear this song;"
+  },
+  {
+   "ref": "43.30",
+   "text": "more blessed are they who sing along in the choir,"
+  },
+  {
+   "ref": "43.31",
+   "text": "to which only the pure maidens belong."
+  },
+  {
+   "ref": "43.32",
+   "text": "Yet everyone shall sing his own song"
+  },
+  {
+   "ref": "43.33",
+   "text": "and shall render to God his praise and great thanks."
+  },
+  {
+   "ref": "43.34",
+   "text": "What joy shall glow there in the fiery hearts"
+  },
+  {
+   "ref": "43.35",
+   "text": "when they hear the harps with so many ringing voices!"
+  },
+  {
+   "ref": "43.36",
+   "text": "There shall be sung the long, the sweet alleluia"
+  },
+  {
+   "ref": "43.37",
+   "text": "in all the streets, far and near."
+  },
+  {
+   "ref": "43.38",
+   "text": "What a wonder it shall be, Easter day,"
+  },
+  {
+   "ref": "43.39",
+   "text": "when two alleluias may be sung,"
+  },
+  {
+   "ref": "44.1",
+   "text": "that is, when both body and soul shall be gladdened,"
+  },
+  {
+   "ref": "44.2",
+   "text": "which for God's sake were penitent on this earth."
+  },
+  {
+   "ref": "44.3",
+   "text": "There we shall openly enjoy"
+  },
+  {
+   "ref": "44.4",
+   "text": "the sweet Jesus, whom we here on the altar"
+  },
+  {
+   "ref": "44.5",
+   "text": "receive in the forms of bread and wine"
+  },
+  {
+   "ref": "44.6",
+   "text": "so long as we go about in this flesh."
+  },
+  {
+   "ref": "44.7",
+   "text": "There we shall behold our king in his splendour,"
+  },
+  {
+   "ref": "44.8",
+   "text": "for whom we wait so long in this darkness."
+  },
+  {
+   "ref": "44.9",
+   "text": "Here lies the end of all the joy"
+  },
+  {
+   "ref": "44.10",
+   "text": "for which we wait in these bonds."
+  },
+  {
+   "ref": "44.11",
+   "text": "For our understanding cannot come here,"
+  },
+  {
+   "ref": "44.12",
+   "text": "except to the Father and to the Son"
+  },
+  {
+   "ref": "44.13",
+   "text": "and to the Holy Spirit:"
+  },
+  {
+   "ref": "44.14",
+   "text": "there lies our joy most of all."
+  },
+  {
+   "ref": "44.15",
+   "text": "It lies there entirely too."
+  },
+  {
+   "ref": "44.16",
+   "text": "May the sweet God help us there,"
+  },
+  {
+   "ref": "44.17",
+   "text": "where he himself may enlighten our eyes"
+  },
+  {
+   "ref": "44.18",
+   "text": "and set himself in the light of our heart,"
+  },
+  {
+   "ref": "44.19",
+   "text": "so that we may shine forever"
+  },
+  {
+   "ref": "44.20",
+   "text": "from him, before him, among his own."
+  },
+  {
+   "ref": "44.21",
+   "text": "Help us, Lord, so that we belong to that place"
+  },
+  {
+   "ref": "44.22",
+   "text": "where we shall see and hear you, sweet king,"
+  },
+  {
+   "ref": "44.23",
+   "text": "where the great blessedness shall befall us"
+  },
+  {
+   "ref": "44.24",
+   "text": "that we see you more intimately than the angels do."
+  },
+  {
+   "ref": "44.25",
+   "text": "For you are nearer kin to our nature"
+  },
+  {
+   "ref": "44.26",
+   "text": "than to the angelic creatures,"
+  },
+  {
+   "ref": "44.27",
+   "text": "for you are our lord and our brother"
+  },
+  {
+   "ref": "44.28",
+   "text": "on the side of your blessed mother."
+  },
+  {
+   "ref": "44.29",
+   "text": "We shall truly recognise our humanity in you,"
+  },
+  {
+   "ref": "44.30",
+   "text": "for we truly call you God and man."
+  },
+  {
+   "ref": "44.31",
+   "text": "This is the sweet intimacy"
+  },
+  {
+   "ref": "44.32",
+   "text": "that we shall have with your humanity,"
+  },
+  {
+   "ref": "44.33",
+   "text": "which no other creature can have."
+  },
+  {
+   "ref": "44.34",
+   "text": "Alas, shall the blessed day ever come"
+  },
+  {
+   "ref": "44.35",
+   "text": "when I may see you, sweet beloved,"
+  },
+  {
+   "ref": "44.36",
+   "text": "and lie forever in your embrace"
+  },
+  {
+   "ref": "44.37",
+   "text": "and be sated with your sweet kisses?"
+  },
+  {
+   "ref": "44.38",
+   "text": "Lovely lamb, leader of the white flock,"
+  },
+  {
+   "ref": "44.39",
+   "text": "your fragrance shall surpass all balsams."
+  },
+  {
+   "ref": "44.40",
+   "text": "Ah, what longings it shall create within there,"
+  },
+  {
+   "ref": "45.1",
+   "text": "in the pure hearts, in the wise minds"
+  },
+  {
+   "ref": "45.2",
+   "text": "of the blessed brides, your queens,"
+  },
+  {
+   "ref": "45.3",
+   "text": "when they come into the chamber of spices,"
+  },
+  {
+   "ref": "45.4",
+   "text": "into your heart, sweet bridegroom and lord."
+  },
+  {
+   "ref": "45.5",
+   "text": "Love shall gain the upper hand there;"
+  },
+  {
+   "ref": "45.6",
+   "text": "fear shall there be turned around."
+  },
+  {
+   "ref": "45.7",
+   "text": "One shall go joyfully there to your hand,"
+  },
+  {
+   "ref": "45.8",
+   "text": "into your gentle heart, sweet Saviour."
+  },
+  {
+   "ref": "45.9",
+   "text": "Your voice shall be heard there so joyfully"
+  },
+  {
+   "ref": "45.10",
+   "text": "that neither angel nor human is like it."
+  },
+  {
+   "ref": "45.11",
+   "text": "Whatever can be heard is a weakness"
+  },
+  {
+   "ref": "45.12",
+   "text": "beside the sweet wisdom of your voice."
+  },
+  {
+   "ref": "45.13",
+   "text": "For your voice shall speak in all who are there;"
+  },
+  {
+   "ref": "45.14",
+   "text": "in all who shine there one shall see your radiance."
+  },
+  {
+   "ref": "45.15",
+   "text": "There shall be fulfilled what was lacking in the fifth leaf,"
+  },
+  {
+   "ref": "45.16",
+   "text": "for there your taste shall match your goodness."
+  },
+  {
+   "ref": "45.17",
+   "text": "You are the same, here covered on the altar,"
+  },
+  {
+   "ref": "45.18",
+   "text": "that you are, revealed, in heaven."
+  },
+  {
+   "ref": "45.19",
+   "text": "For we cannot taste the great sweetness"
+  },
+  {
+   "ref": "45.20",
+   "text": "that shall taste sweet to us there, according to your generosity."
+  },
+  {
+   "ref": "45.21",
+   "text": "Sweet Jesus, deign to keep us here,"
+  },
+  {
+   "ref": "45.22",
+   "text": "so that we may journey there to you,"
+  },
+  {
+   "ref": "45.23",
+   "text": "where we shall see you, the living spring,"
+  },
+  {
+   "ref": "45.24",
+   "text": "burning with the eternal light."
+  },
+  {
+   "ref": "45.25",
+   "text": "For you are the spring in which the light springs up,"
+  },
+  {
+   "ref": "45.26",
+   "text": "as the sweet psalm sings to us."
+  },
+  {
+   "ref": "45.27",
+   "text": "In this bright spring we shall behold all hearts,"
+  },
+  {
+   "ref": "45.28",
+   "text": "both of lords and of ladies,"
+  },
+  {
+   "ref": "45.29",
+   "text": "about which we are now in doubt."
+  },
+  {
+   "ref": "45.30",
+   "text": "God knows, they shall all be made plain to us there,"
+  },
+  {
+   "ref": "45.31",
+   "text": "who is worth most in our love."
+  },
+  {
+   "ref": "45.32",
+   "text": "and, alas, who it was that deceived our foolish notion here."
+  },
+  {
+   "ref": "45.33",
+   "text": "For whatever I love, that is mine,"
+  },
+  {
+   "ref": "45.34",
+   "text": "when we see other people's hearts."
+  },
+  {
+   "ref": "45.35",
+   "text": "Here it speaks of boasting."
+  },
+  {
+   "ref": "45.36",
+   "text": "We have spoken beyond our power"
+  },
+  {
+   "ref": "45.37",
+   "text": "and opened our mouth up to heaven."
+  },
+  {
+   "ref": "46.1",
+   "text": "But we must climb down here again"
+  },
+  {
+   "ref": "46.2",
+   "text": "and bow to the earth with the flower of the lily."
+  },
+  {
+   "ref": "46.3",
+   "text": "That the tall flower bows to the earth"
+  },
+  {
+   "ref": "46.4",
+   "text": "is meant to signify to us"
+  },
+  {
+   "ref": "46.5",
+   "text": "that you should always be the humbler in your heart"
+  },
+  {
+   "ref": "46.6",
+   "text": "the more you know of the height of virtue in yourself."
+  },
+  {
+   "ref": "46.7",
+   "text": "Whoever gathers virtues without humility"
+  },
+  {
+   "ref": "46.8",
+   "text": "does as one who carries dust against the wind."
+  },
+  {
+   "ref": "46.9",
+   "text": "Humility has the likeness of good mortar,"
+  },
+  {
+   "ref": "46.10",
+   "text": "for it makes the building of the virtues hold together."
+  },
+  {
+   "ref": "46.11",
+   "text": "However great the building might be,"
+  },
+  {
+   "ref": "46.12",
+   "text": "it would fall apart without the mortar."
+  },
+  {
+   "ref": "46.13",
+   "text": "Humility shall bind the virtues,"
+  },
+  {
+   "ref": "46.14",
+   "text": "or they are surely the soul's fall."
+  },
+  {
+   "ref": "46.15",
+   "text": "For dreadful pride always lies in ambush"
+  },
+  {
+   "ref": "46.16",
+   "text": "for the good man who boasts of his goodness."
+  },
+  {
+   "ref": "46.17",
+   "text": "The snare of boasting is dreadful;"
+  },
+  {
+   "ref": "46.18",
+   "text": "it is so hidden, so secret."
+  },
+  {
+   "ref": "46.19",
+   "text": "It seldom comes into anyone's mind"
+  },
+  {
+   "ref": "46.20",
+   "text": "unless it finds some special good in there."
+  },
+  {
+   "ref": "46.21",
+   "text": "Then it draws its snare; he is ensnared."
+  },
+  {
+   "ref": "46.22",
+   "text": "Whoever escapes it is truly blessed."
+  },
+  {
+   "ref": "46.23",
+   "text": "The first cord is that a person imagines"
+  },
+  {
+   "ref": "46.24",
+   "text": "that God has not lent him his goods."
+  },
+  {
+   "ref": "46.25",
+   "text": "In that snare all those are caught"
+  },
+  {
+   "ref": "46.26",
+   "text": "who will not thank God"
+  },
+  {
+   "ref": "46.27",
+   "text": "for the goods that he has given them,"
+  },
+  {
+   "ref": "46.28",
+   "text": "as if they lived of themselves."
+  },
+  {
+   "ref": "46.29",
+   "text": "Moreover, with worldly goods"
+  },
+  {
+   "ref": "46.30",
+   "text": "they do what they please"
+  },
+  {
+   "ref": "46.31",
+   "text": "and say: 'This is my own and my inheritance;"
+  },
+  {
+   "ref": "46.32",
+   "text": "I shall use it until I die;"
+  },
+  {
+   "ref": "46.33",
+   "text": "I shall do and leave undone with it,"
+  },
+  {
+   "ref": "46.34",
+   "text": "arrange and dispose according to my will."
+  },
+  {
+   "ref": "46.35",
+   "text": "I acknowledge no one's lordship over it"
+  },
+  {
+   "ref": "46.36",
+   "text": "which my father gave me by rightful inheritance.'"
+  },
+  {
+   "ref": "46.37",
+   "text": "To that I answer you in truth"
+  },
+  {
+   "ref": "46.38",
+   "text": "that a strict reckoning awaits you,"
+  },
+  {
+   "ref": "47.1",
+   "text": "where you must give a true account"
+  },
+  {
+   "ref": "47.2",
+   "text": "of everything that you have taken."
+  },
+  {
+   "ref": "47.3",
+   "text": "Not a small farthing will be let off you;"
+  },
+  {
+   "ref": "47.4",
+   "text": "you must give it back in right measure."
+  },
+  {
+   "ref": "47.5",
+   "text": "Then you shall know whose the goods were"
+  },
+  {
+   "ref": "47.6",
+   "text": "of which you were called lord on earth."
+  },
+  {
+   "ref": "47.7",
+   "text": "I say the same of the goods of soul and body,"
+  },
+  {
+   "ref": "47.8",
+   "text": "for it must all remain under one reckoning."
+  },
+  {
+   "ref": "47.9",
+   "text": "The second snare is that a person weighs his good deeds"
+  },
+  {
+   "ref": "47.10",
+   "text": "and puts down to them whatever good he has."
+  },
+  {
+   "ref": "47.11",
+   "text": "These would take from God his grace,"
+  },
+  {
+   "ref": "47.12",
+   "text": "who gives all his gifts freely."
+  },
+  {
+   "ref": "47.13",
+   "text": "The third cord falls most of all on religious people,"
+  },
+  {
+   "ref": "47.14",
+   "text": "who imagine that they alone have the Holy Spirit"
+  },
+  {
+   "ref": "47.15",
+   "text": "and despise other people who are sinful."
+  },
+  {
+   "ref": "47.16",
+   "text": "The wind of pride drives them to this."
+  },
+  {
+   "ref": "47.17",
+   "text": "The fourth cord is when they imagine they have"
+  },
+  {
+   "ref": "47.18",
+   "text": "something of which not even the beginning ever arose in them."
+  },
+  {
+   "ref": "47.19",
+   "text": "Their eyes are so full of the dust of proud boasting"
+  },
+  {
+   "ref": "47.20",
+   "text": "that they have become so mad in their notion."
+  },
+  {
+   "ref": "47.21",
+   "text": "But humility outwits these high snares,"
+  },
+  {
+   "ref": "47.22",
+   "text": "which always goes safely close to the earth."
+  },
+  {
+   "ref": "47.23",
+   "text": "Here it speaks of the yellow flowers of the lily."
+  },
+  {
+   "ref": "47.24",
+   "text": "The flower that signifies love to us is white;"
+  },
+  {
+   "ref": "47.25",
+   "text": "so we rightly ought to be, if we take pains for it."
+  },
+  {
+   "ref": "47.26",
+   "text": "For what can be so beautiful before God's eyes"
+  },
+  {
+   "ref": "47.27",
+   "text": "and so pure as the radiance of love?"
+  },
+  {
+   "ref": "47.28",
+   "text": "Therefore mark with understanding the word of Wisdom:"
+  },
+  {
+   "ref": "47.29",
+   "text": "'I am,' she says, 'the mother of fair love.'"
+  },
+  {
+   "ref": "47.30",
+   "text": "There are other loves that are not fair;"
+  },
+  {
+   "ref": "47.31",
+   "text": "they are far from this praise and from the reward."
+  },
+  {
+   "ref": "47.32",
+   "text": "Some people love treasure and honour,"
+  },
+  {
+   "ref": "47.33",
+   "text": "some the lust of the flesh; they are all in error,"
+  },
+  {
+   "ref": "47.34",
+   "text": "for their love comes from great folly."
+  },
+  {
+   "ref": "47.35",
+   "text": "Fair love comes from wisdom."
+  },
+  {
+   "ref": "47.36",
+   "text": "God is fair love and pure."
+  },
+  {
+   "ref": "47.37",
+   "text": "Love this love especially and alone."
+  },
+  {
+   "ref": "48.1",
+   "text": "This love shall grant you"
+  },
+  {
+   "ref": "48.2",
+   "text": "all that your heart can desire."
+  },
+  {
+   "ref": "48.3",
+   "text": "Look at the flower of this world,"
+  },
+  {
+   "ref": "48.4",
+   "text": "many a lordship with its riches;"
+  },
+  {
+   "ref": "48.5",
+   "text": "look at the sea and the waters all together:"
+  },
+  {
+   "ref": "48.6",
+   "text": "there is nothing to it but the name."
+  },
+  {
+   "ref": "48.7",
+   "text": "It seems to them to be something, the poor blind ones;"
+  },
+  {
+   "ref": "48.8",
+   "text": "it shall well frighten them when they come to find the truth."
+  },
+  {
+   "ref": "48.9",
+   "text": "Go, hear and mark the clearness of heaven:"
+  },
+  {
+   "ref": "48.10",
+   "text": "it is beautiful, that is the truth."
+  },
+  {
+   "ref": "48.11",
+   "text": "But your love shall not stay there."
+  },
+  {
+   "ref": "48.12",
+   "text": "Go further still, to eternal life."
+  },
+  {
+   "ref": "48.13",
+   "text": "If these creatures seem to you beautiful and good,"
+  },
+  {
+   "ref": "48.14",
+   "text": "turn your mind with diligence to their Creator,"
+  },
+  {
+   "ref": "48.15",
+   "text": "for there you shall find the highest nobility,"
+  },
+  {
+   "ref": "48.16",
+   "text": "the sweetest delight, the imperishable riches."
+  },
+  {
+   "ref": "48.17",
+   "text": "To him you shall turn your love;"
+  },
+  {
+   "ref": "48.18",
+   "text": "in him you shall end your love."
+  },
+  {
+   "ref": "48.19",
+   "text": "For the sake of the end of fair love"
+  },
+  {
+   "ref": "48.20",
+   "text": "you shall love without end."
+  },
+  {
+   "ref": "48.21",
+   "text": "For I cannot bring your longing any higher"
+  },
+  {
+   "ref": "48.22",
+   "text": "than where you shall extend your love."
+  },
+  {
+   "ref": "48.23",
+   "text": "It is good that you remain at the end without end"
+  },
+  {
+   "ref": "48.24",
+   "text": "in the king of eternal life."
+  },
+  {
+   "ref": "48.25",
+   "text": "Here it speaks of the love of people."
+  },
+  {
+   "ref": "48.26",
+   "text": "We have written a little of the love of God,"
+  },
+  {
+   "ref": "48.27",
+   "text": "which you willed to give to our weak minds for our love."
+  },
+  {
+   "ref": "48.28",
+   "text": "We have spoken as we could, not as we ought,"
+  },
+  {
+   "ref": "48.29",
+   "text": "as we knew how, not as we wished."
+  },
+  {
+   "ref": "48.30",
+   "text": "Now we must follow the matter"
+  },
+  {
+   "ref": "48.31",
+   "text": "that we have undertaken about the lily,"
+  },
+  {
+   "ref": "48.32",
+   "text": "and speak of the yellow flowers"
+  },
+  {
+   "ref": "48.33",
+   "text": "that you see sticking out in the white flowers."
+  },
+  {
+   "ref": "48.34",
+   "text": "The yellow flowers may signify to us the love"
+  },
+  {
+   "ref": "48.35",
+   "text": "that we are to extend to our fellow Christians."
+  },
+  {
+   "ref": "48.36",
+   "text": "The love of God cannot stand without this:"
+  },
+  {
+   "ref": "48.37",
+   "text": "whoever loves God must also have love for his neighbour."
+  },
+  {
+   "ref": "49.1",
+   "text": "Our neighbours are all people;"
+  },
+  {
+   "ref": "49.2",
+   "text": "I reject neither heathens nor Jews,"
+  },
+  {
+   "ref": "49.3",
+   "text": "for we ought to wish it for all of them"
+  },
+  {
+   "ref": "49.4",
+   "text": "that they be enlightened by the eternal sun."
+  },
+  {
+   "ref": "49.5",
+   "text": "Yet we must have great discernment"
+  },
+  {
+   "ref": "49.6",
+   "text": "as to whom we should bear love most of all."
+  },
+  {
+   "ref": "49.7",
+   "text": "May the good master instruct us in this,"
+  },
+  {
+   "ref": "49.8",
+   "text": "who would lead us to these words."
+  },
+  {
+   "ref": "49.9",
+   "text": "The one whom we are to love without measure is God,"
+  },
+  {
+   "ref": "49.10",
+   "text": "for the first commandment bids that we love him."
+  },
+  {
+   "ref": "49.11",
+   "text": "After that you shall love yourself."
+  },
+  {
+   "ref": "49.12",
+   "text": "Alas, how few there are who understand this!"
+  },
+  {
+   "ref": "49.13",
+   "text": "For no one loves himself"
+  },
+  {
+   "ref": "49.14",
+   "text": "except one who wishes good first of all to his soul"
+  },
+  {
+   "ref": "49.15",
+   "text": "and after that loves his body in such a way"
+  },
+  {
+   "ref": "49.16",
+   "text": "that it does not overcome the soul."
+  },
+  {
+   "ref": "49.17",
+   "text": "Now consider whether you can find anyone"
+  },
+  {
+   "ref": "49.18",
+   "text": "who toils against his own soul and toils for his children,"
+  },
+  {
+   "ref": "49.19",
+   "text": "how he may win them great worldly inheritance,"
+  },
+  {
+   "ref": "49.20",
+   "text": "while he disinherits his soul from heaven."
+  },
+  {
+   "ref": "49.21",
+   "text": "These are the ones who practise usury and do not know for whom."
+  },
+  {
+   "ref": "49.22",
+   "text": "When they die, they do not know who will take the wealth."
+  },
+  {
+   "ref": "49.23",
+   "text": "The prophet says they shall leave it to strangers."
+  },
+  {
+   "ref": "49.24",
+   "text": "This word holds very much sorrow beyond measure,"
+  },
+  {
+   "ref": "49.25",
+   "text": "for we must perceive"
+  },
+  {
+   "ref": "49.26",
+   "text": "how our children, who must take our inheritance,"
+  },
+  {
+   "ref": "49.27",
+   "text": "how they may become forever strangers to us,"
+  },
+  {
+   "ref": "49.28",
+   "text": "who have been so dear to us for so long."
+  },
+  {
+   "ref": "49.29",
+   "text": "On this I will instruct you briefly,"
+  },
+  {
+   "ref": "49.30",
+   "text": "for I will lead you to yourself"
+  },
+  {
+   "ref": "49.31",
+   "text": "and leave it to your own judgement"
+  },
+  {
+   "ref": "49.32",
+   "text": "whether I speak untruth in any part."
+  },
+  {
+   "ref": "49.33",
+   "text": "See what you give your forefathers from your inheritance:"
+  },
+  {
+   "ref": "49.34",
+   "text": "the same you must expect from your heir,"
+  },
+  {
+   "ref": "49.35",
+   "text": "and perhaps much less,"
+  },
+  {
+   "ref": "49.36",
+   "text": "according to how he will turn his mind."
+  },
+  {
+   "ref": "49.37",
+   "text": "As you turn your diligence to your children,"
+  },
+  {
+   "ref": "49.38",
+   "text": "so will your children [turn theirs] to their children."
+  },
+  {
+   "ref": "50.1",
+   "text": "And as much a stranger as you are to your forebears' souls,"
+  },
+  {
+   "ref": "50.2",
+   "text": "so will your heirs be to you; be sure of that."
+  },
+  {
+   "ref": "50.3",
+   "text": "And let all who leave their children sinful wealth know this:"
+  },
+  {
+   "ref": "50.4",
+   "text": "that they kill both their own souls and the heirs' souls."
+  },
+  {
+   "ref": "50.5",
+   "text": "For whoever knows himself to be in possession of wicked wealth,"
+  },
+  {
+   "ref": "50.6",
+   "text": "he must give it back, if he wishes to be saved."
+  },
+  {
+   "ref": "50.7",
+   "text": "This shall last down to the thousandth heir"
+  },
+  {
+   "ref": "50.8",
+   "text": "who can only know that he possesses an unjust inheritance."
+  },
+  {
+   "ref": "50.9",
+   "text": "Therefore those who love themselves less than their children"
+  },
+  {
+   "ref": "50.10",
+   "text": "are very childish and very blind,"
+  },
+  {
+   "ref": "50.11",
+   "text": "for if we wish to speak the plain truth,"
+  },
+  {
+   "ref": "50.12",
+   "text": "they do not love those whom they bring to hell."
+  },
+  {
+   "ref": "50.13",
+   "text": "For whoever takes from another the honour of his soul"
+  },
+  {
+   "ref": "50.14",
+   "text": "is his mortal enemy; he hates him sorely,"
+  },
+  {
+   "ref": "50.15",
+   "text": "for the soul is better than any worldly possession,"
+  },
+  {
+   "ref": "50.16",
+   "text": "which must very soon have an end."
+  },
+  {
+   "ref": "50.17",
+   "text": "For either the possession forsakes you while you still keep your life,"
+  },
+  {
+   "ref": "50.18",
+   "text": "or you must forsake the possession at your sudden death."
+  },
+  {
+   "ref": "50.19",
+   "text": "Then it will cause you sorrow and remorse,"
+  },
+  {
+   "ref": "50.20",
+   "text": "the woeful beer that you have brewed while living;"
+  },
+  {
+   "ref": "50.21",
+   "text": "you can never digest it."
+  },
+  {
+   "ref": "50.22",
+   "text": "Foolish person, drink wine, which will gladden you."
+  },
+  {
+   "ref": "50.23",
+   "text": "Into your beer bad gruit is mixed,"
+  },
+  {
+   "ref": "50.24",
+   "text": "which brings your soul into great distress."
+  },
+  {
+   "ref": "50.25",
+   "text": "Your beer that you brew is worldly dealing;"
+  },
+  {
+   "ref": "50.26",
+   "text": "because it has not the leaven of love, therefore it stays unleavened,"
+  },
+  {
+   "ref": "50.27",
+   "text": "that is to say, it does not belong at the heavenly table."
+  },
+  {
+   "ref": "50.28",
+   "text": "There one drinks only drink that gives joy."
+  },
+  {
+   "ref": "50.29",
+   "text": "Those who let themselves be pressed here in the winepress of adversity,"
+  },
+  {
+   "ref": "50.30",
+   "text": "who are patient here in worldly misfortune,"
+  },
+  {
+   "ref": "50.31",
+   "text": "they shall there be gladdened by the fruits"
+  },
+  {
+   "ref": "50.32",
+   "text": "which they win with their hands here on this earth."
+  },
+  {
+   "ref": "50.33",
+   "text": "Therefore I advise, before you begin to die,"
+  },
+  {
+   "ref": "50.34",
+   "text": "toil rather for yourself than for your heirs."
+  },
+  {
+   "ref": "50.35",
+   "text": "What you do for yourself, of that you have certainty;"
+  },
+  {
+   "ref": "50.36",
+   "text": "with your heirs great uncertainty remains,"
+  },
+  {
+   "ref": "50.37",
+   "text": "for their life often goes amiss."
+  },
+  {
+   "ref": "51.1",
+   "text": "If there is perhaps anyone who keeps right love toward his heirs,"
+  },
+  {
+   "ref": "51.2",
+   "text": "so that for their sake he keeps nothing against his soul,"
+  },
+  {
+   "ref": "51.3",
+   "text": "only with great difficulty will you find anyone"
+  },
+  {
+   "ref": "51.4",
+   "text": "who will bind his flesh according to the law of love"
+  },
+  {
+   "ref": "51.5",
+   "text": "and make it then follow the teaching of the soul and of the spirit,"
+  },
+  {
+   "ref": "51.6",
+   "text": "and not turn the spirit after the flesh."
+  },
+  {
+   "ref": "51.7",
+   "text": "Here all those pervert love who spare their flesh so much"
+  },
+  {
+   "ref": "51.8",
+   "text": "that they do not repay it for its pride,"
+  },
+  {
+   "ref": "51.9",
+   "text": "but love it all too much"
+  },
+  {
+   "ref": "51.10",
+   "text": "and follow it wherever it turns."
+  },
+  {
+   "ref": "51.11",
+   "text": "This love is turned wrongly,"
+  },
+  {
+   "ref": "51.12",
+   "text": "for one should rightly love the soul more."
+  },
+  {
+   "ref": "51.13",
+   "text": "After that one should set the body in that love,"
+  },
+  {
+   "ref": "51.14",
+   "text": "so that one gives it good measure in its nourishment,"
+  },
+  {
+   "ref": "51.15",
+   "text": "so that it does not rise up against the spirit"
+  },
+  {
+   "ref": "51.16",
+   "text": "and that it lives fit for God's service."
+  },
+  {
+   "ref": "51.17",
+   "text": "Sweet God, you who have created all things with measure,"
+  },
+  {
+   "ref": "51.18",
+   "text": "may you so set me in this love"
+  },
+  {
+   "ref": "51.19",
+   "text": "that I may abandon all excess,"
+  },
+  {
+   "ref": "51.20",
+   "text": "that I may come to you by the narrow road."
+  },
+  {
+   "ref": "51.21",
+   "text": "Whoever knows how he should love himself"
+  },
+  {
+   "ref": "51.22",
+   "text": "is well enough taught in the love of his neighbour."
+  },
+  {
+   "ref": "51.23",
+   "text": "For the second commandment teaches you"
+  },
+  {
+   "ref": "51.24",
+   "text": "that each should love his neighbour as himself;"
+  },
+  {
+   "ref": "51.25",
+   "text": "that is to say, you shall bear toward him the same goodwill"
+  },
+  {
+   "ref": "51.26",
+   "text": "that you should rightly have toward yourself."
+  },
+  {
+   "ref": "51.27",
+   "text": "That is the goodwill, namely,"
+  },
+  {
+   "ref": "51.28",
+   "text": "that you diligently wish him"
+  },
+  {
+   "ref": "51.29",
+   "text": "whatever may further him toward the kingdom of heaven."
+  },
+  {
+   "ref": "51.30",
+   "text": "But there are still other loves that people bear toward their neighbours,"
+  },
+  {
+   "ref": "51.31",
+   "text": "which many a foolish person lays upon this commandment,"
+  },
+  {
+   "ref": "51.32",
+   "text": "when he says, 'I do God's commandment;"
+  },
+  {
+   "ref": "51.33",
+   "text": "I love my neighbour; God commands it.'"
+  },
+  {
+   "ref": "51.34",
+   "text": "Here I ask you to turn your mind to it with diligence,"
+  },
+  {
+   "ref": "51.35",
+   "text": "for we will ask God that he may teach us"
+  },
+  {
+   "ref": "51.36",
+   "text": "some useful distinction of this love,"
+  },
+  {
+   "ref": "51.37",
+   "text": "which misleads many and has misled [many]."
+  },
+  {
+   "ref": "52.1",
+   "text": "The love that people are wont to turn toward others,"
+  },
+  {
+   "ref": "52.2",
+   "text": "that it is fourfold we can prove."
+  },
+  {
+   "ref": "52.3",
+   "text": "The first is so pure, good and spiritual;"
+  },
+  {
+   "ref": "52.4",
+   "text": "the last is wholly sour, wicked and carnal."
+  },
+  {
+   "ref": "52.5",
+   "text": "Between these two are two others,"
+  },
+  {
+   "ref": "52.6",
+   "text": "which you shall note with diligence hereafter."
+  },
+  {
+   "ref": "52.7",
+   "text": "Of these two loves one comes from nature,"
+  },
+  {
+   "ref": "52.8",
+   "text": "which makes people persist in love;"
+  },
+  {
+   "ref": "52.9",
+   "text": "the other is produced by a kind of intimacy,"
+  },
+  {
+   "ref": "52.10",
+   "text": "which now goes about much in the world."
+  },
+  {
+   "ref": "52.11",
+   "text": "Now let us turn our words to the first love,"
+  },
+  {
+   "ref": "52.12",
+   "text": "for that should lie most of all upon our minds."
+  },
+  {
+   "ref": "52.13",
+   "text": "This love is wholly spiritual."
+  },
+  {
+   "ref": "52.14",
+   "text": "To this love each one is bound"
+  },
+  {
+   "ref": "52.15",
+   "text": "who does not wish to grow cold in the commandment"
+  },
+  {
+   "ref": "52.16",
+   "text": "that God wishes us to keep toward our neighbour."
+  },
+  {
+   "ref": "52.17",
+   "text": "Now let us see what spiritual love is,"
+  },
+  {
+   "ref": "52.18",
+   "text": "for the other loves falsify it."
+  },
+  {
+   "ref": "52.19",
+   "text": "I say this briefly as I understand it:"
+  },
+  {
+   "ref": "52.20",
+   "text": "you bear spiritual love toward him"
+  },
+  {
+   "ref": "52.21",
+   "text": "toward whose spirit you bear such desire"
+  },
+  {
+   "ref": "52.22",
+   "text": "that you would wish him to prosper only in those things"
+  },
+  {
+   "ref": "52.23",
+   "text": "from which the blessedness of his spirit springs."
+  },
+  {
+   "ref": "52.24",
+   "text": "One can hardly touch on this love fully, for intimate love is wont"
+  },
+  {
+   "ref": "52.25",
+   "text": "to raise itself toward this love,"
+  },
+  {
+   "ref": "52.26",
+   "text": "and often becomes so like it,"
+  },
+  {
+   "ref": "52.27",
+   "text": "that he must be very blessed and wise"
+  },
+  {
+   "ref": "52.28",
+   "text": "who is to distinguish them well;"
+  },
+  {
+   "ref": "52.29",
+   "text": "such great desire lies in them both,"
+  },
+  {
+   "ref": "52.30",
+   "text": "and the desires are, moreover, so alike"
+  },
+  {
+   "ref": "52.31",
+   "text": "that their difference is not evident."
+  },
+  {
+   "ref": "52.32",
+   "text": "But the love that reaches toward the spirit"
+  },
+  {
+   "ref": "52.33",
+   "text": "is most of all careful for the spirit."
+  },
+  {
+   "ref": "52.34",
+   "text": "It fears the snares that are laid for the spirit,"
+  },
+  {
+   "ref": "52.35",
+   "text": "with which it is often brought to sin."
+  },
+  {
+   "ref": "53.1",
+   "text": "Worldly harm and bodily sickness"
+  },
+  {
+   "ref": "53.2",
+   "text": "it fears little, for they produce the virtues."
+  },
+  {
+   "ref": "53.3",
+   "text": "But intimate love has great fear about these things:"
+  },
+  {
+   "ref": "53.4",
+   "text": "that the friend may be burdened by deeds or by words,"
+  },
+  {
+   "ref": "53.5",
+   "text": "and that he may bear sickness and grief."
+  },
+  {
+   "ref": "53.6",
+   "text": "On these things and things like them it lays its lament;"
+  },
+  {
+   "ref": "53.7",
+   "text": "therefore it often makes the heart heavy."
+  },
+  {
+   "ref": "53.8",
+   "text": "Those who have experienced it know well that I speak true."
+  },
+  {
+   "ref": "53.9",
+   "text": "Such anxiety spiritual minds also have"
+  },
+  {
+   "ref": "53.10",
+   "text": "for those whom they love spiritually for their virtues."
+  },
+  {
+   "ref": "53.11",
+   "text": "But yet in these thoughts there is a fine distinction,"
+  },
+  {
+   "ref": "53.12",
+   "text": "for intimate love fears the flesh's suffering,"
+  },
+  {
+   "ref": "53.13",
+   "text": "and spiritual love fears that the soul's profit"
+  },
+  {
+   "ref": "53.14",
+   "text": "may be taken from the friend through impatience."
+  },
+  {
+   "ref": "53.15",
+   "text": "But hope is more readily at hand for spiritual love"
+  },
+  {
+   "ref": "53.16",
+   "text": "than it is for the love that comes from intimacy."
+  },
+  {
+   "ref": "53.17",
+   "text": "Also the one turns more toward the things"
+  },
+  {
+   "ref": "53.18",
+   "text": "that one can reach with the outward senses."
+  },
+  {
+   "ref": "53.19",
+   "text": "At times it takes more pleasure in the beauty of the flesh"
+  },
+  {
+   "ref": "53.20",
+   "text": "than in the health of the spirit."
+  },
+  {
+   "ref": "53.21",
+   "text": "It seeks worldly honour and wealth more"
+  },
+  {
+   "ref": "53.22",
+   "text": "than the blessedness of the soul in a poor man."
+  },
+  {
+   "ref": "53.23",
+   "text": "It wants to turn to those who have castles and land;"
+  },
+  {
+   "ref": "53.24",
+   "text": "the poor are unknown to it."
+  },
+  {
+   "ref": "53.25",
+   "text": "Yet I do not say that one should not love the rich."
+  },
+  {
+   "ref": "53.26",
+   "text": "One should, but so that wealth is not the beginning [of it]."
+  },
+  {
+   "ref": "53.27",
+   "text": "I would rather love a poor man whose spirit I hold greater,"
+  },
+  {
+   "ref": "53.28",
+   "text": "than one poor in the world who would gladly have much."
+  },
+  {
+   "ref": "53.29",
+   "text": "One should love God on both sides;"
+  },
+  {
+   "ref": "53.30",
+   "text": "let each one judge with good sense."
+  },
+  {
+   "ref": "53.31",
+   "text": "Good is the love that comes from nature,"
+  },
+  {
+   "ref": "53.32",
+   "text": "but if spiritual love does not give it its help,"
+  },
+  {
+   "ref": "53.33",
+   "text": "it becomes fleshly and becomes a hatred."
+  },
+  {
+   "ref": "53.34",
+   "text": "I want to explain that a little better."
+  },
+  {
+   "ref": "53.35",
+   "text": "That you love your little children, that is good,"
+  },
+  {
+   "ref": "53.36",
+   "text": "for nature compels your mind to it."
+  },
+  {
+   "ref": "53.37",
+   "text": "But if you will raise them only according to the flesh"
+  },
+  {
+   "ref": "53.38",
+   "text": "and will not look to the spirit,"
+  },
+  {
+   "ref": "54.1",
+   "text": "you shall see your own ill in them,"
+  },
+  {
+   "ref": "54.2",
+   "text": "because you do not raise them according to God's will,"
+  },
+  {
+   "ref": "54.3",
+   "text": "and you must bear their sins with them"
+  },
+  {
+   "ref": "54.4",
+   "text": "and have [a share] in the torments with them."
+  },
+  {
+   "ref": "54.5",
+   "text": "For all those to whom God has lent children should know this:"
+  },
+  {
+   "ref": "54.6",
+   "text": "that they should raise them with such great faithfulness"
+  },
+  {
+   "ref": "54.7",
+   "text": "as [if] they will answer to God for their souls."
+  },
+  {
+   "ref": "54.8",
+   "text": "Hereafter [they should] set right their children's life,"
+  },
+  {
+   "ref": "54.9",
+   "text": "and take pains themselves that they so live"
+  },
+  {
+   "ref": "54.10",
+   "text": "that they give their children no bad example,"
+  },
+  {
+   "ref": "54.11",
+   "text": "nor spare them if they begin their life badly"
+  },
+  {
+   "ref": "54.12",
+   "text": "and if they go out of God's way."
+  },
+  {
+   "ref": "54.13",
+   "text": "For that love is truly a hatred"
+  },
+  {
+   "ref": "54.14",
+   "text": "which makes a person a vessel of sin."
+  },
+  {
+   "ref": "54.15",
+   "text": "And he hates his son, says the wise man,"
+  },
+  {
+   "ref": "54.16",
+   "text": "who cannot give him enough of the rod."
+  },
+  {
+   "ref": "54.17",
+   "text": "With the sour and with the sweet"
+  },
+  {
+   "ref": "54.18",
+   "text": "one should amend the evil will"
+  },
+  {
+   "ref": "54.19",
+   "text": "and rightly guide the children's feet,"
+  },
+  {
+   "ref": "54.20",
+   "text": "so that they may guard themselves from sins."
+  },
+  {
+   "ref": "54.21",
+   "text": "In natural love man and woman also love each other,"
+  },
+  {
+   "ref": "54.22",
+   "text": "for, as God says, the two are all one body."
+  },
+  {
+   "ref": "54.23",
+   "text": "Ah, how great love and joy there is"
+  },
+  {
+   "ref": "54.24",
+   "text": "where both man and woman follow after spiritual love"
+  },
+  {
+   "ref": "54.25",
+   "text": "and live together so of one mind"
+  },
+  {
+   "ref": "54.26",
+   "text": "that they have one spirit as they have one body."
+  },
+  {
+   "ref": "54.27",
+   "text": "For this I want to say to all women:"
+  },
+  {
+   "ref": "54.28",
+   "text": "that they should take pains how they may please their husbands well,"
+  },
+  {
+   "ref": "54.29",
+   "text": "unless it be grossly and openly against God;"
+  },
+  {
+   "ref": "54.30",
+   "text": "there they should keep God's commandment against him."
+  },
+  {
+   "ref": "54.31",
+   "text": "Yet one should sometimes give way to the husbands,"
+  },
+  {
+   "ref": "54.32",
+   "text": "so that they do not fall into greater sins."
+  },
+  {
+   "ref": "54.33",
+   "text": "Great discernment belongs to this,"
+  },
+  {
+   "ref": "54.34",
+   "text": "which would be too long and too broad for us to tell."
+  },
+  {
+   "ref": "54.35",
+   "text": "Of wholly fleshly love I will not speak,"
+  },
+  {
+   "ref": "54.36",
+   "text": "for one should shun it and lament its followers,"
+  },
+  {
+   "ref": "54.37",
+   "text": "for they hasten into the abyss,"
+  },
+  {
+   "ref": "54.38",
+   "text": "into the eternal darkness."
+  },
+  {
+   "ref": "55.1",
+   "text": "Here begins [the part] on the works of love."
+  },
+  {
+   "ref": "55.2",
+   "text": "Now let us go back into our matter"
+  },
+  {
+   "ref": "55.3",
+   "text": "and finish speaking of the yellow flowers of the lily,"
+  },
+  {
+   "ref": "55.4",
+   "text": "which are for us a sign of the love"
+  },
+  {
+   "ref": "55.5",
+   "text": "with which, after God, we love our neighbours."
+  },
+  {
+   "ref": "55.6",
+   "text": "The six yellow flowers that you see standing within the white ones:"
+  },
+  {
+   "ref": "55.7",
+   "text": "by them you shall understand six works of mercy,"
+  },
+  {
+   "ref": "55.8",
+   "text": "by which we should come to the aid of our neighbours"
+  },
+  {
+   "ref": "55.9",
+   "text": "and work both their benefit and ours."
+  },
+  {
+   "ref": "55.10",
+   "text": "No one has this mercy"
+  },
+  {
+   "ref": "55.11",
+   "text": "who cannot yet love his neighbour,"
+  },
+  {
+   "ref": "55.12",
+   "text": "for the heart must first of all grow warm from love"
+  },
+  {
+   "ref": "55.13",
+   "text": "so that it will take pity on its neighbour."
+  },
+  {
+   "ref": "55.14",
+   "text": "Therefore the works of love and of mercy"
+  },
+  {
+   "ref": "55.15",
+   "text": "are all one, without any distinction."
+  },
+  {
+   "ref": "55.16",
+   "text": "Which these six works of mercy are"
+  },
+  {
+   "ref": "55.17",
+   "text": "our Saviour himself was willing to make known to us."
+  },
+  {
+   "ref": "55.18",
+   "text": "The first is that one should give food to the hungry."
+  },
+  {
+   "ref": "55.19",
+   "text": "The second is that one should refresh the thirsty with drink."
+  },
+  {
+   "ref": "55.20",
+   "text": "The third is that one should lead strangers to lodging."
+  },
+  {
+   "ref": "55.21",
+   "text": "The fourth is that one should clothe the naked."
+  },
+  {
+   "ref": "55.22",
+   "text": "The fifth is that one goes to the sick."
+  },
+  {
+   "ref": "55.23",
+   "text": "The sixth is that one stands by the prisoners."
+  },
+  {
+   "ref": "55.24",
+   "text": "In these works there is such great worth"
+  },
+  {
+   "ref": "55.25",
+   "text": "that to whomever one does them for the love of God,"
+  },
+  {
+   "ref": "55.26",
+   "text": "God says it is done to himself,"
+  },
+  {
+   "ref": "55.27",
+   "text": "as he himself chose to say in the gospel:"
+  },
+  {
+   "ref": "55.28",
+   "text": "when the Son of Man sits at the judgement,"
+  },
+  {
+   "ref": "55.29",
+   "text": "he shall divide all people into two companies."
+  },
+  {
+   "ref": "55.30",
+   "text": "The good he shall set at the right hand;"
+  },
+  {
+   "ref": "55.31",
+   "text": "the wicked shall be turned to the left."
+  },
+  {
+   "ref": "55.32",
+   "text": "Then the king shall speak"
+  },
+  {
+   "ref": "55.33",
+   "text": "to those who stand at his right:"
+  },
+  {
+   "ref": "55.34",
+   "text": "'Come, blessed of my Father,"
+  },
+  {
+   "ref": "55.35",
+   "text": "and receive the kingdom altogether"
+  },
+  {
+   "ref": "55.36",
+   "text": "that was prepared for you from the beginning."
+  },
+  {
+   "ref": "55.37",
+   "text": "Joyfully you shall be led into it."
+  },
+  {
+   "ref": "56.1",
+   "text": "For when I was hungry you gave me food;"
+  },
+  {
+   "ref": "56.2",
+   "text": "when I was thirsty you gave me drink;"
+  },
+  {
+   "ref": "56.3",
+   "text": "when I was a stranger I was received by you;"
+  },
+  {
+   "ref": "56.4",
+   "text": "when I was naked I was covered with your clothes;"
+  },
+  {
+   "ref": "56.5",
+   "text": "when I was sick and imprisoned,"
+  },
+  {
+   "ref": "56.6",
+   "text": "you came to me, came to comfort me.'"
+  },
+  {
+   "ref": "56.7",
+   "text": "Then the righteous rejoice"
+  },
+  {
+   "ref": "56.8",
+   "text": "and say, 'Lord, when did we see you,"
+  },
+  {
+   "ref": "56.9",
+   "text": "that we offered you this service?'"
+  },
+  {
+   "ref": "56.10",
+   "text": "Then the king answers the good:"
+  },
+  {
+   "ref": "56.11",
+   "text": "'Wherever you did it to my least ones,"
+  },
+  {
+   "ref": "56.12",
+   "text": "there you were in my service.'"
+  },
+  {
+   "ref": "56.13",
+   "text": "Then he turns to those who shall stand at the left hand"
+  },
+  {
+   "ref": "56.14",
+   "text": "and bids them go into the eternal fire,"
+  },
+  {
+   "ref": "56.15",
+   "text": "for they had not made themselves ready for the kingdom"
+  },
+  {
+   "ref": "56.16",
+   "text": "with the works of mercy,"
+  },
+  {
+   "ref": "56.17",
+   "text": "with which they should have comforted their neighbours"
+  },
+  {
+   "ref": "56.18",
+   "text": "if they had wished to free themselves from the torments."
+  },
+  {
+   "ref": "56.19",
+   "text": "Now mark the worth of these works:"
+  },
+  {
+   "ref": "56.20",
+   "text": "for them alone heaven is prepared;"
+  },
+  {
+   "ref": "56.21",
+   "text": "they alone shall have the praise"
+  },
+  {
+   "ref": "56.22",
+   "text": "and alone shall wear a crown"
+  },
+  {
+   "ref": "56.23",
+   "text": "on the day of the great judgement."
+  },
+  {
+   "ref": "56.24",
+   "text": "Why is this, but that these things"
+  },
+  {
+   "ref": "56.25",
+   "text": "make us perfect in love"
+  },
+  {
+   "ref": "56.26",
+   "text": "and bear the sign of the love"
+  },
+  {
+   "ref": "56.27",
+   "text": "that we should have toward our neighbours?"
+  },
+  {
+   "ref": "56.28",
+   "text": "For as God's lover teaches us,"
+  },
+  {
+   "ref": "56.29",
+   "text": "John, the sweet teacher:"
+  },
+  {
+   "ref": "56.30",
+   "text": "whoever sees his brother standing in need"
+  },
+  {
+   "ref": "56.31",
+   "text": "and does not help him with mercy,"
+  },
+  {
+   "ref": "56.32",
+   "text": "how can God's love be in him,"
+  },
+  {
+   "ref": "56.33",
+   "text": "which does not show itself in works?"
+  },
+  {
+   "ref": "56.34",
+   "text": "By this word we may well mark"
+  },
+  {
+   "ref": "56.35",
+   "text": "that whoever does not have mercy in the works"
+  },
+  {
+   "ref": "56.36",
+   "text": "that are signified by the six yellow flowers"
+  },
+  {
+   "ref": "56.37",
+   "text": "has not yet come to the love of God."
+  },
+  {
+   "ref": "57.1",
+   "text": "For no one can have God's love"
+  },
+  {
+   "ref": "57.2",
+   "text": "unless he also bears love toward all people."
+  },
+  {
+   "ref": "57.3",
+   "text": "If you love all people as our Lord [loved] Saint John,"
+  },
+  {
+   "ref": "57.4",
+   "text": "and bear unlove toward one man,"
+  },
+  {
+   "ref": "57.5",
+   "text": "you have no share at all in love"
+  },
+  {
+   "ref": "57.6",
+   "text": "from which salvation could ever come to you."
+  },
+  {
+   "ref": "57.7",
+   "text": "Here begins [the part] on love toward people."
+  },
+  {
+   "ref": "57.8",
+   "text": "This I will show you by God's grace;"
+  },
+  {
+   "ref": "57.9",
+   "text": "may God show and counsel us the best."
+  },
+  {
+   "ref": "57.10",
+   "text": "Jesus Christ has a body which he took from his mother's body"
+  },
+  {
+   "ref": "57.11",
+   "text": "when for our love he came into this world."
+  },
+  {
+   "ref": "57.12",
+   "text": "He also has a spiritual body:"
+  },
+  {
+   "ref": "57.13",
+   "text": "that is he and Christendom together."
+  },
+  {
+   "ref": "57.14",
+   "text": "The head of this body is the good Jesus alone;"
+  },
+  {
+   "ref": "57.15",
+   "text": "the rest of the body is all Christendom."
+  },
+  {
+   "ref": "57.16",
+   "text": "Every Christian is a limb of this body,"
+  },
+  {
+   "ref": "57.17",
+   "text": "as Saint Paul by name teaches us."
+  },
+  {
+   "ref": "57.18",
+   "text": "Now say: if someone wished to honour your head"
+  },
+  {
+   "ref": "57.19",
+   "text": "and wished to burden your foot or your hand,"
+  },
+  {
+   "ref": "57.20",
+   "text": "would you turn at all to his love,"
+  },
+  {
+   "ref": "57.21",
+   "text": "or does it seem to you that he would be your enemy?"
+  },
+  {
+   "ref": "57.22",
+   "text": "if he set on your head a crown of gold and of precious stones"
+  },
+  {
+   "ref": "57.23",
+   "text": "and kindled a fire on your foot or on your leg,"
+  },
+  {
+   "ref": "57.24",
+   "text": "I think you would thank him little for his crown,"
+  },
+  {
+   "ref": "57.25",
+   "text": "since he would not spare your leg."
+  },
+  {
+   "ref": "57.26",
+   "text": "Just so it is with Jesus' spiritual body:"
+  },
+  {
+   "ref": "57.27",
+   "text": "whoever wishes to love it must love it all together."
+  },
+  {
+   "ref": "57.28",
+   "text": "For whoever hates any one of its members"
+  },
+  {
+   "ref": "57.29",
+   "text": "cannot be a lover of the head."
+  },
+  {
+   "ref": "57.30",
+   "text": "You kiss me all in vain on my mouth"
+  },
+  {
+   "ref": "57.31",
+   "text": "if you wish to wound me in another member."
+  },
+  {
+   "ref": "57.32",
+   "text": "If you want me to thank you for your love,"
+  },
+  {
+   "ref": "57.33",
+   "text": "you must love my finger as [you love] my head."
+  },
+  {
+   "ref": "57.34",
+   "text": "I have said this for such reasons"
+  },
+  {
+   "ref": "57.35",
+   "text": "that I might make love common [to all]."
+  },
+  {
+   "ref": "57.36",
+   "text": "For love has such great breadth"
+  },
+  {
+   "ref": "57.37",
+   "text": "that it will not part anyone from itself."
+  },
+  {
+   "ref": "58.1",
+   "text": "But still, as was partly said before,"
+  },
+  {
+   "ref": "58.2",
+   "text": "this love will have great distinction,"
+  },
+  {
+   "ref": "58.3",
+   "text": "so that we know to whom we should bear more love,"
+  },
+  {
+   "ref": "58.4",
+   "text": "so that our love may have right order."
+  },
+  {
+   "ref": "58.5",
+   "text": "For whatever thing is not reasonable,"
+  },
+  {
+   "ref": "58.6",
+   "text": "however good it may be, it is not praiseworthy."
+  },
+  {
+   "ref": "58.7",
+   "text": "Therefore I will in brief words"
+  },
+  {
+   "ref": "58.8",
+   "text": "tell you the order of love."
+  },
+  {
+   "ref": "58.10",
+   "text": "Those should be nearest to us in our love"
+  },
+  {
+   "ref": "58.11",
+   "text": "by whose teaching we are to be saved in the soul:"
+  },
+  {
+   "ref": "58.12",
+   "text": "these are the good preachers"
+  },
+  {
+   "ref": "58.13",
+   "text": "and other righteous teachers,"
+  },
+  {
+   "ref": "58.14",
+   "text": "who would strengthen us with good teaching"
+  },
+  {
+   "ref": "58.15",
+   "text": "in faith and in good works."
+  },
+  {
+   "ref": "58.16",
+   "text": "After that we should at once love those"
+  },
+  {
+   "ref": "58.17",
+   "text": "who are bound to us by nature."
+  },
+  {
+   "ref": "58.18",
+   "text": "Nature herself shall soon show us"
+  },
+  {
+   "ref": "58.19",
+   "text": "how we should order this love."
+  },
+  {
+   "ref": "58.20",
+   "text": "I think that in this love the children take precedence;"
+  },
+  {
+   "ref": "58.21",
+   "text": "yet more honour shall be paid to father and mother,"
+  },
+  {
+   "ref": "58.22",
+   "text": "for that one should honour them first of all"
+  },
+  {
+   "ref": "58.23",
+   "text": "God our Creator commands. Here begins of the orders of love"
+  },
+  {
+   "ref": "58.24",
+   "text": "After that comes the love of good familiarity,"
+  },
+  {
+   "ref": "58.25",
+   "text": "which we should first of all extend to our household."
+  },
+  {
+   "ref": "58.26",
+   "text": "If this love is not kindled with spiritual love,"
+  },
+  {
+   "ref": "58.27",
+   "text": "how easily it brings both masters and household to torment!"
+  },
+  {
+   "ref": "58.28",
+   "text": "For masters are to govern the life of their household"
+  },
+  {
+   "ref": "58.29",
+   "text": "as they will give account to God for it."
+  },
+  {
+   "ref": "58.30",
+   "text": "After that we should bind our neighbours with love;"
+  },
+  {
+   "ref": "58.31",
+   "text": "after that we should love our countrymen;"
+  },
+  {
+   "ref": "58.32",
+   "text": "after that we should love all who are of our faith;"
+  },
+  {
+   "ref": "58.33",
+   "text": "last of all we should make our love shine on all people."
+  },
+  {
+   "ref": "58.34",
+   "text": "For if we have nothing more,"
+  },
+  {
+   "ref": "58.35",
+   "text": "we should bear good will to all people,"
+  },
+  {
+   "ref": "58.36",
+   "text": "so far that we do not drive away even our enemies,"
+  },
+  {
+   "ref": "58.37",
+   "text": "if we wish to remain with the good Jesus,"
+  },
+  {
+   "ref": "59.1",
+   "text": "who also prayed for his crucifiers."
+  },
+  {
+   "ref": "59.2",
+   "text": "For their help and our teaching he did that."
+  },
+  {
+   "ref": "59.3",
+   "text": "Whoever God grants this grace"
+  },
+  {
+   "ref": "59.4",
+   "text": "is truly a perfect man,"
+  },
+  {
+   "ref": "59.5",
+   "text": "for without doubt he is a friend to other people too"
+  },
+  {
+   "ref": "59.6",
+   "text": "who loves his enemy as God commands."
+  },
+  {
+   "ref": "59.7",
+   "text": "And therefore he shall wear the eternal crown"
+  },
+  {
+   "ref": "59.8",
+   "text": "which is given as reward to perfect lovers."
+  },
+  {
+   "ref": "59.9",
+   "text": "The heads of the six flowers are like gold:"
+  },
+  {
+   "ref": "59.10",
+   "text": "by this understand their worth, which is eternal."
+  },
+  {
+   "ref": "59.11",
+   "text": "The silver stalks bear the sign of good words,"
+  },
+  {
+   "ref": "59.12",
+   "text": "which you should offer to the poor with alms."
+  },
+  {
+   "ref": "59.13",
+   "text": "You should also comfort their poverty with good words,"
+  },
+  {
+   "ref": "59.14",
+   "text": "so that they bear it with a gentle mind."
+  },
+  {
+   "ref": "59.15",
+   "text": "Then your alms has become twofold,"
+  },
+  {
+   "ref": "59.16",
+   "text": "in the deeds and also in the words."
+  },
+  {
+   "ref": "59.17",
+   "text": "And so you do better with the words than with the deeds,"
+  },
+  {
+   "ref": "59.18",
+   "text": "since words strengthen the soul."
+  },
+  {
+   "ref": "59.19",
+   "text": "Here begins of the new love"
+  },
+  {
+   "ref": "59.20",
+   "text": "Neither can I speak, nor can anyone hear,"
+  },
+  {
+   "ref": "59.21",
+   "text": "all that belongs to this love,"
+  },
+  {
+   "ref": "59.22",
+   "text": "but we say what we can:"
+  },
+  {
+   "ref": "59.23",
+   "text": "that no kind of love is of any use"
+  },
+  {
+   "ref": "59.24",
+   "text": "unless spiritual love is with it,"
+  },
+  {
+   "ref": "59.25",
+   "text": "for it loves the peace of the soul."
+  },
+  {
+   "ref": "59.26",
+   "text": "This is the love of which Saint Paul speaks:"
+  },
+  {
+   "ref": "59.27",
+   "text": "whoever loves his neighbour, nothing is lacking to him,"
+  },
+  {
+   "ref": "59.28",
+   "text": "for he has fulfilled the law,"
+  },
+  {
+   "ref": "59.29",
+   "text": "for the whole law is laid upon these commandments."
+  },
+  {
+   "ref": "59.30",
+   "text": "John, the special lover,"
+  },
+  {
+   "ref": "59.31",
+   "text": "he too gives us this teaching,"
+  },
+  {
+   "ref": "59.32",
+   "text": "of which those may sorely take fright"
+  },
+  {
+   "ref": "59.33",
+   "text": "who dare turn away from this love."
+  },
+  {
+   "ref": "59.34",
+   "text": "He says: whoever does not love is dead,"
+  },
+  {
+   "ref": "59.35",
+   "text": "for he scorns what the living God commanded."
+  },
+  {
+   "ref": "59.36",
+   "text": "And when the good Jesus sat at the supper,"
+  },
+  {
+   "ref": "59.37",
+   "text": "all his teaching was of love,"
+  },
+  {
+   "ref": "60.1",
+   "text": "and he said: by this shall you be known,"
+  },
+  {
+   "ref": "60.2",
+   "text": "and how truly shall you be called my disciples,"
+  },
+  {
+   "ref": "60.3",
+   "text": "if you without any fault"
+  },
+  {
+   "ref": "60.4",
+   "text": "have true love among one another."
+  },
+  {
+   "ref": "60.5",
+   "text": "For I command you that you love one another"
+  },
+  {
+   "ref": "60.6",
+   "text": "as you know that I have loved you."
+  },
+  {
+   "ref": "60.7",
+   "text": "One cannot fully praise love,"
+  },
+  {
+   "ref": "60.8",
+   "text": "but this is the highest in the praise of love:"
+  },
+  {
+   "ref": "60.9",
+   "text": "that God is true love,"
+  },
+  {
+   "ref": "60.10",
+   "text": "and if you love, you are in God"
+  },
+  {
+   "ref": "60.11",
+   "text": "and God is in you."
+  },
+  {
+   "ref": "60.12",
+   "text": "Lord, may this love ever be in me."
+  },
+  {
+   "ref": "60.13",
+   "text": "Grant me that I may love you and my neighbour with it"
+  },
+  {
+   "ref": "60.14",
+   "text": "with such peace"
+  },
+  {
+   "ref": "60.15",
+   "text": "that I may love my neighbour in you,"
+  },
+  {
+   "ref": "60.16",
+   "text": "so that we together remain in you with love."
+  },
+  {
+   "ref": "60.17",
+   "text": "I have found yet another kind of love,"
+  },
+  {
+   "ref": "60.18",
+   "text": "which has not yet been well unravelled for me."
+  },
+  {
+   "ref": "60.19",
+   "text": "Those who have not experienced it will not believe it,"
+  },
+  {
+   "ref": "60.20",
+   "text": "but yet it has often happened"
+  },
+  {
+   "ref": "60.21",
+   "text": "that a person had for many years specially"
+  },
+  {
+   "ref": "60.22",
+   "text": "loved another, and intimately,"
+  },
+  {
+   "ref": "60.23",
+   "text": "and that afterwards he chanced to see a stranger,"
+  },
+  {
+   "ref": "60.24",
+   "text": "to whom he had never spoken a word,"
+  },
+  {
+   "ref": "60.25",
+   "text": "and that his soul was at once bound more to the stranger"
+  },
+  {
+   "ref": "60.26",
+   "text": "in a very short while"
+  },
+  {
+   "ref": "60.27",
+   "text": "than it had been before to the old friend,"
+  },
+  {
+   "ref": "60.28",
+   "text": "to whom he had so long wished well"
+  },
+  {
+   "ref": "60.29",
+   "text": "and whom he had long known."
+  },
+  {
+   "ref": "60.30",
+   "text": "What makes this love so swiftly?"
+  },
+  {
+   "ref": "60.31",
+   "text": "What changes a person's mind so secretly?"
+  },
+  {
+   "ref": "60.32",
+   "text": "On this I would gladly hear a wiser man speak,"
+  },
+  {
+   "ref": "60.33",
+   "text": "but still I will say what I know by God's grace,"
+  },
+  {
+   "ref": "60.34",
+   "text": "and yet will always listen to a wise man"
+  },
+  {
+   "ref": "60.35",
+   "text": "who can show me anything better."
+  },
+  {
+   "ref": "60.36",
+   "text": "I think that nature sometimes makes this love,"
+  },
+  {
+   "ref": "60.37",
+   "text": "which one can gain so suddenly without familiarity."
+  },
+  {
+   "ref": "61.1",
+   "text": "For when two people who are of one nature"
+  },
+  {
+   "ref": "61.2",
+   "text": "come together and look at one another,"
+  },
+  {
+   "ref": "61.3",
+   "text": "nature at once quietly shows her power"
+  },
+  {
+   "ref": "61.4",
+   "text": "and binds the hearts that had not thought of it."
+  },
+  {
+   "ref": "61.5",
+   "text": "Against this love I warn all my friends,"
+  },
+  {
+   "ref": "61.6",
+   "text": "for it does not at all times have a holy way or end,"
+  },
+  {
+   "ref": "61.7",
+   "text": "and therefore one should not give it so much rein,"
+  },
+  {
+   "ref": "61.8",
+   "text": "but one should curb it with the bridle of discretion,"
+  },
+  {
+   "ref": "61.9",
+   "text": "so that desire may not lead it out of the right way,"
+  },
+  {
+   "ref": "61.10",
+   "text": "which very easily happens if one lengthens its bridle."
+  },
+  {
+   "ref": "61.11",
+   "text": "Here begins of the Trinity"
+  },
+  {
+   "ref": "61.12",
+   "text": "After long wanderings we must yet seek the end,"
+  },
+  {
+   "ref": "61.13",
+   "text": "the end which alone we should care for,"
+  },
+  {
+   "ref": "61.14",
+   "text": "the end of which there is never an end,"
+  },
+  {
+   "ref": "61.15",
+   "text": "the end which no wise man does without,"
+  },
+  {
+   "ref": "61.16",
+   "text": "which is king and lord over all things."
+  },
+  {
+   "ref": "61.17",
+   "text": "That end is the holy Trinity,"
+  },
+  {
+   "ref": "61.18",
+   "text": "which fills and encompasses all things,"
+  },
+  {
+   "ref": "61.19",
+   "text": "whose sign we found in the three-cornered flower"
+  },
+  {
+   "ref": "61.20",
+   "text": "which has now come to us to speak of."
+  },
+  {
+   "ref": "61.21",
+   "text": "This flower has the highest place on the lily;"
+  },
+  {
+   "ref": "61.22",
+   "text": "that is fitting, and it is very proper,"
+  },
+  {
+   "ref": "61.23",
+   "text": "for it bears the sign of the highest Trinity,"
+  },
+  {
+   "ref": "61.24",
+   "text": "whom no one approaches in worth."
+  },
+  {
+   "ref": "61.25",
+   "text": "The sign of the Trinity we can find in the flower,"
+  },
+  {
+   "ref": "61.26",
+   "text": "if the Trinity will unbind the eyes of our heart."
+  },
+  {
+   "ref": "61.27",
+   "text": "For the flower has a head that is three-cornered;"
+  },
+  {
+   "ref": "61.28",
+   "text": "by this is signified one God who is threefold."
+  },
+  {
+   "ref": "61.29",
+   "text": "This flower shall be the head of the spiritual lily,"
+  },
+  {
+   "ref": "61.30",
+   "text": "for without this head no one can be saved."
+  },
+  {
+   "ref": "61.31",
+   "text": "Therefore they are all dead in the soul"
+  },
+  {
+   "ref": "61.32",
+   "text": "who will not turn themselves to this head;"
+  },
+  {
+   "ref": "61.33",
+   "text": "and they do not belong to the king's court"
+  },
+  {
+   "ref": "61.34",
+   "text": "who do not do all things to his praise."
+  },
+  {
+   "ref": "61.35",
+   "text": "These are all who seek their own honour"
+  },
+  {
+   "ref": "61.36",
+   "text": "and turn themselves to the finery of the world."
+  },
+  {
+   "ref": "61.37",
+   "text": "These do not have the threefold head,"
+  },
+  {
+   "ref": "61.38",
+   "text": "for they are not lilies, but they are a green reed:"
+  },
+  {
+   "ref": "62.1",
+   "text": "the outside seems as if it were something,"
+  },
+  {
+   "ref": "62.2",
+   "text": "but within its frailty becomes plain."
+  },
+  {
+   "ref": "62.3",
+   "text": "But the foolish cannot turn their eyes there,"
+  },
+  {
+   "ref": "62.4",
+   "text": "who ever stare after worldly honours."
+  },
+  {
+   "ref": "62.5",
+   "text": "Sweet God, threefold in oneness,"
+  },
+  {
+   "ref": "62.6",
+   "text": "one in threefoldness,"
+  },
+  {
+   "ref": "62.7",
+   "text": "deign so to guide our thought, word and deed"
+  },
+  {
+   "ref": "62.8",
+   "text": "that we await your honour alone,"
+  },
+  {
+   "ref": "62.9",
+   "text": "until we come to the pasture"
+  },
+  {
+   "ref": "62.10",
+   "text": "where you yourself are our shepherd and our guide,"
+  },
+  {
+   "ref": "62.11",
+   "text": "where we shall feed on you yourself and in you yourself,"
+  },
+  {
+   "ref": "62.12",
+   "text": "so that we never part from you."
+  },
+  {
+   "ref": "62.13",
+   "text": "What does it help that one speaks good words and does good works,"
+  },
+  {
+   "ref": "62.14",
+   "text": "where one seeks anything other than the Godhead,"
+  },
+  {
+   "ref": "62.15",
+   "text": "which shall be the reward of those alone"
+  },
+  {
+   "ref": "62.16",
+   "text": "who seek God's honour alone here on earth?"
+  },
+  {
+   "ref": "62.17",
+   "text": "Therefore grant, sweet God, that we may do all things for your honour,"
+  },
+  {
+   "ref": "62.18",
+   "text": "so that you may hereafter make good our poverty,"
+  },
+  {
+   "ref": "62.19",
+   "text": "and after this mortal life will joyfully greet"
+  },
+  {
+   "ref": "62.20",
+   "text": "those who now lie and weep at your feet."
+  },
+  {
+   "ref": "62.21",
+   "text": "Now it is time that I give praise and thanks to him"
+  },
+  {
+   "ref": "62.22",
+   "text": "by whose grace I am and live,"
+  },
+  {
+   "ref": "62.23",
+   "text": "who, as I can truly feel, has not abandoned me in this unaccustomed labour."
+  },
+  {
+   "ref": "62.24",
+   "text": "I thank you, Jesus, sweet Saviour,"
+  },
+  {
+   "ref": "62.25",
+   "text": "and bless you at all times, and now at once,"
+  },
+  {
+   "ref": "62.26",
+   "text": "that you have so kindly reached me your hand"
+  },
+  {
+   "ref": "62.27",
+   "text": "until I have come over this sea to the land."
+  },
+  {
+   "ref": "62.28",
+   "text": "All the praise of this work shall truly be turned to you,"
+  },
+  {
+   "ref": "62.29",
+   "text": "if anyone found anything praiseworthy here."
+  },
+  {
+   "ref": "62.30",
+   "text": "If there is anything else here, my frailty is made known by it,"
+  },
+  {
+   "ref": "62.31",
+   "text": "which I bear in this fleshly wall,"
+  },
+  {
+   "ref": "62.32",
+   "text": "as long as this mortal bond constrains me,"
+  },
+  {
+   "ref": "62.33",
+   "text": "until I come to the homeland,"
+  },
+  {
+   "ref": "63.1",
+   "text": "where eternal life shall gain the upper hand in me,"
+  },
+  {
+   "ref": "63.2",
+   "text": "where the good Jesus may embrace me with his right hand."
+  },
+  {
+   "ref": "63.3",
+   "text": "If I have said anything that goes against good conduct or against the faith,"
+  },
+  {
+   "ref": "63.4",
+   "text": "I am always ready to amend it."
+  },
+  {
+   "ref": "63.5",
+   "text": "You were [the one] in whom I began this work;"
+  },
+  {
+   "ref": "63.6",
+   "text": "in you I also end it, good sweet love, Jesus."
+  }
+ ]
+}

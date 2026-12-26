@@ -5,38 +5,3833 @@
  "language": "eng",
  "translator": "Claude (AI-generated)",
  "model": "claude-opus-5-5",
- "made": "2026-10-31",
- "updated": "2026-10-31",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
  "header": {
   "title": "Hoffmannsche Predigtsammlung (Wien, Österr. Nationalbibl., Cod. 2718): AI translation (Claude)",
   "author": "Anonymous",
   "publisher": "Classica Codex AI translations",
   "date": "2026",
-  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m165:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. Only some passages are translated so far: those that the Atlas of Ancient Myth, Magic in the Ancient Texts and the demons-and-angels study cite.",
-  "statement": "An AI-generated translation. No specialist has reviewed it.",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m165:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of it is translated, but the corpus holds only extracts of this work. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of all the extracts that the corpus holds. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
   "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
  },
- "notes": {},
+ "notes": {
+  "9r.1": "9r.1–9r.13 conclude a sermon whose beginning is not in this stretch; the saint who enters his grave alive and leaves only 'heavenly bread' (manna) is evidently John the Evangelist. 9r.13 'in circumcisione domini' is the heading of the next sermon. 9r.15 'suplege' read as 'sub lege'. 10r.1 'ih̄c' is the abbreviation for Jesus. 9r.22–23: the sense seems to be a complaint that time in church feels long to people, which the preacher attributes to the devil's snares.",
+  "11r.14": "11r.15 'wandelt': sense uncertain; taken as 'prepare, tend' (the dead for burial). 11v.9: the identification of the bridegroom at Cana as John the Evangelist follows medieval legend. 12r.11 'zehenzicvaltic' (literally 'tenfold-ten', i.e. hundredfold). 12r.18 Ps 136(137):4; 12v.8–9 Ps 136(137):1; 13v.6 Heb 13:14; 13v.12 2 Cor 6:2; 11v.22 cf. Ex 23:15 / Ecclus 35:6.",
+  "13v.24": "14r.19–21: Ecclus 35:18–19, quoted without 'descendunt'; translated as given. 14v.20: the Latin sentence on fasting resembles Leo the Great. 14v.24: 'über über' is a dittography. 15r.13: 'in annuntiatione domini' is a rubric opening a new sermon; the text is Ezekiel 44:2. 16r.4: 'der tulte' read as 'whose feast (tult)'.",
+  "16r.16": "16r.24–25: 'brunne der garten' echoes Song of Songs 4:15 (fons hortorum). 17r.16: 'âne urteil' taken as 'without [need of] judgment'. 17v.10 and 18r.7: the closing Latin formulas are truncated in the manuscript ('quot ipse praestare' for quod ipse praestare dignetur); 18r.6–7 render the Latin purpose clause and its German gloss, which say the same thing. 17v.11–12: 'dies absoluti' rendered 'days of release' (the German gloss has 'verlâzenlîche tage'). 18r.23: 'zehenzicvaltic' = hundredfold (zehenzic = 100), matching Latin centuplum. 18v.10: 'heithaften' read as 'heilhaften'/ordained (uncertain). 18r.21: 'aliut' read as aliud.",
+  "18v.16": "18v.17: 'izdie', 'indie', 'andem' etc. read as divided words. 19r.8–9: Latin 'maxime cum illae pungant, istae delectentur' is elliptical; 'sô lange sô' (19r.9) is taken loosely as 'for as long as', though the sense intended is a contrast (thorns prick, yet riches delight). 19r.15 'hagen' taken as hedge-thorn. 20v.12–13: 'hin ze ... niht gehaben mac' rendered 'cannot turn toward'. 20v.16: 'den mennischen' taken as the human nature Christ assumed. 21r.11 'quot ipse praestare' read as 'quod ipse praestare [dignetur]'.",
+  "21r.12": "21r.14–17: the construction is loose; 'wan' is taken as causal, 'since'. 22r.23–24: Latin 'mille artifex, nomina cui mille... mille nocendi' is a loose echo of Virgil, Aeneid 7.337–8. 23r.13: the Latin adapts Psalm 50(51):12 ('spiritum rectum innova in visceribus meis').",
+  "23v.8": "Latin quotations are kept in Latin as in the text, with obvious slips corrected (accendens for accedens, temptabis for tentabis, 'at' for 'ad'). 24r.19 omits part of Ps. 90:11–12 ('etc.'). 25r.5 'quot ipse' is the truncated closing formula 'Quod ipse praestare dignetur'. 25v.16 'fdomus': a stray letter, read 'domus'. 25v.4–5: the sense seems to be that he kept silent so that the Jews, among whom he was born, would have no ground to accuse him of associating with heathens; the syntax is loose.",
+  "25v.23": "26r.26: 'der juden genôz bin' ('I am the Jews' equal') runs against the sense. The context requires 'ungenôz' ('not the equal'), so [not] is supplied. 27r.26–27v.1: the line break splits 'gelouben sol'. 'sol' is kept on its own line, which repeats 'ought'. 28r.12–13: the sentence runs across the break. 'er ne vünte ie sîn êrstez kint tôt' is rendered on 28r.13 because English word order forces the double negative into one clause. 27v.16: 'quot' is read as 'quod'. 26r.14: 'at' is read as 'ad'.",
+  "28r.20": "Between 28v.26 and 29r.1 the text breaks off mid-sentence ('When the time of his passion…' / '…of the evil spirit not'); a leaf or passage appears to be missing, marked [...]. 28v.6 'villâte' taken as 'venje', prostration (uncertain). 29v.5 'gar beidiu' rendered 'both'. Latin regularised (quot = quod, ap = ab, at = ad, fervidium = fervidum)."
+ },
  "nodes": [
+  {
+   "ref": "9r.1",
+   "text": "it afterwards came back to its former nature. While he"
+  },
+  {
+   "ref": "9r.2",
+   "text": "was still in this world, he was led into the heavens. There he saw"
+  },
+  {
+   "ref": "9r.3",
+   "text": "all the secrets of heavenly things. When God wished to take him to his"
+  },
+  {
+   "ref": "9r.4",
+   "text": "kingdom, he went alive into the grave, and"
+  },
+  {
+   "ref": "9r.5",
+   "text": "a light came from heaven over the grave, and in that light"
+  },
+  {
+   "ref": "9r.6",
+   "text": "God's beloved departed from this world. When the grave was"
+  },
+  {
+   "ref": "9r.7",
+   "text": "opened afterwards, nothing was found in it but bread from heaven."
+  },
+  {
+   "ref": "9r.8",
+   "text": "Therefore we believe that today he is in body and soul before"
+  },
+  {
+   "ref": "9r.9",
+   "text": "almighty God. There he can today be of great benefit to you"
+  },
+  {
+   "ref": "9r.10",
+   "text": "and to all Christendom. Now today we send him as messenger to"
+  },
+  {
+   "ref": "9r.11",
+   "text": "our Creator, that he may win for us there forgiveness of our sins"
+  },
+  {
+   "ref": "9r.12",
+   "text": "and time to earn his favour, that he may help us so that"
+  },
+  {
+   "ref": "9r.13",
+   "text": "we may see him in his kingdom, where he lives. On the Circumcision of the Lord."
+  },
+  {
+   "ref": "9r.14",
+   "text": "When the fullness of time came, God sent his Son, to"
+  },
+  {
+   "ref": "9r.15",
+   "text": "redeem those who were under the law. It would be very right that we"
+  },
+  {
+   "ref": "9r.16",
+   "text": "today, on this day, should very diligently and very fully"
+  },
+  {
+   "ref": "9r.17",
+   "text": "proclaim the word of God to you, for this day is the beginning"
+  },
+  {
+   "ref": "9r.18",
+   "text": "of this year. And it would be right that every Christian person"
+  },
+  {
+   "ref": "9r.19",
+   "text": "should today very diligently commend himself to the grace"
+  },
+  {
+   "ref": "9r.20",
+   "text": "of our Lord, that he may protect him in this year from"
+  },
+  {
+   "ref": "9r.21",
+   "text": "sudden death and from all the things that would harm him"
+  },
+  {
+   "ref": "9r.22",
+   "text": "in body or in soul. But now time seems to us"
+  },
+  {
+   "ref": "9r.23",
+   "text": "nowhere longer than in God's house, where we are to"
+  },
+  {
+   "ref": "9r.24",
+   "text": "come into the favour of our Creator, and where we"
+  },
+  {
+   "ref": "9r.25",
+   "text": "are to be told by what means we should come to the eternal"
+  },
+  {
+   "ref": "9r.26",
+   "text": "grace. You should know very well that this comes from the"
+  },
+  {
+   "ref": "9v.1",
+   "text": "snares of the hateful fiend. For our adversary the devil, as"
+  },
+  {
+   "ref": "9v.2",
+   "text": "a roaring lion, goes about seeking whom he may devour. For our adversary"
+  },
+  {
+   "ref": "9v.3",
+   "text": "goes about like the lion, gaping and seeking"
+  },
+  {
+   "ref": "9v.4",
+   "text": "whom he may lead into sin. Therefore, my very dear ones, when you"
+  },
+  {
+   "ref": "9v.5",
+   "text": "come here to church, you should consider what you have done against"
+  },
+  {
+   "ref": "9v.6",
+   "text": "God, and you should lament your sins, and you should"
+  },
+  {
+   "ref": "9v.7",
+   "text": "seek here after your Creator's favour. Meanwhile you could"
+  },
+  {
+   "ref": "9v.8",
+   "text": "accomplish nothing at home from which you would gain so great a"
+  },
+  {
+   "ref": "9v.9",
+   "text": "benefit. For when you are in your Creator's favour,"
+  },
+  {
+   "ref": "9v.10",
+   "text": "he gives you good fortune and blessing in all your affairs, and grants"
+  },
+  {
+   "ref": "9v.11",
+   "text": "you besides, after this life, eternal life. We have given this address"
+  },
+  {
+   "ref": "9v.12",
+   "text": "for this reason, because this day is the beginning of this"
+  },
+  {
+   "ref": "9v.13",
+   "text": "year: that you should today very diligently arm yourselves against"
+  },
+  {
+   "ref": "9v.14",
+   "text": "the hateful fiend, and today very diligently commend yourselves"
+  },
+  {
+   "ref": "9v.15",
+   "text": "to the protection of almighty God, with your almsgiving,"
+  },
+  {
+   "ref": "9v.16",
+   "text": "with your prayer, that he may protect you today"
+  },
+  {
+   "ref": "9v.17",
+   "text": "from mortal sins and from worldly shame,"
+  },
+  {
+   "ref": "9v.18",
+   "text": "from sudden death, from all adverse things."
+  },
+  {
+   "ref": "9v.19",
+   "text": "But so that you may live this day in peace and in"
+  },
+  {
+   "ref": "9v.20",
+   "text": "grace, for that reason our Lord has adorned and blessed this day"
+  },
+  {
+   "ref": "9v.21",
+   "text": "with his own feast, so that you may the more boldly"
+  },
+  {
+   "ref": "9v.22",
+   "text": "take refuge today in his grace. Today we celebrate"
+  },
+  {
+   "ref": "9v.23",
+   "text": "that our Lord on the eighth day after his holy"
+  },
+  {
+   "ref": "9v.24",
+   "text": "birth was circumcised, according to the old law, and that"
+  },
+  {
+   "ref": "9v.25",
+   "text": "the name was given to him which the holy angel had appointed for him"
+  },
+  {
+   "ref": "9v.26",
+   "text": "before he was ever born into this world. He was called"
+  },
+  {
+   "ref": "10r.1",
+   "text": "Jesus, that is, saviour. That means healer, for he was the one who"
+  },
+  {
+   "ref": "10r.2",
+   "text": "has healed us all of all our sins, and who has freed us"
+  },
+  {
+   "ref": "10r.3",
+   "text": "for eternal grace. Therefore, my very dear ones, you should"
+  },
+  {
+   "ref": "10r.4",
+   "text": "today ask God for the salvation of your souls, and you should today ask"
+  },
+  {
+   "ref": "10r.5",
+   "text": "my Lady Saint Mary that she may graciously remember you today"
+  },
+  {
+   "ref": "10r.6",
+   "text": "there in heaven before her beloved Son. She is the one to whom we all"
+  },
+  {
+   "ref": "10r.7",
+   "text": "should lament our need, for from her all our salvation has"
+  },
+  {
+   "ref": "10r.8",
+   "text": "come to us. Through her we are all delivered from death. Through her"
+  },
+  {
+   "ref": "10r.9",
+   "text": "we are all counted among the children of God. With her help"
+  },
+  {
+   "ref": "10r.10",
+   "text": "we shall all overcome our need. With her help may"
+  },
+  {
+   "ref": "10r.11",
+   "text": "we all come to the salvation of eternal life. Whatever person"
+  },
+  {
+   "ref": "10r.12",
+   "text": "serves her diligently in this world, for him it can never"
+  },
+  {
+   "ref": "10r.13",
+   "text": "go ill, for she is his advocate daily before her"
+  },
+  {
+   "ref": "10r.14",
+   "text": "beloved Son, our Lord, almighty God. A short"
+  },
+  {
+   "ref": "10r.15",
+   "text": "warning you should mark on this day; it is good for you"
+  },
+  {
+   "ref": "10r.16",
+   "text": "for body and for soul. The old heathendom was wont"
+  },
+  {
+   "ref": "10r.17",
+   "text": "formerly, on this night and on this day, to practise very many"
+  },
+  {
+   "ref": "10r.18",
+   "text": "things by which they gave themselves into the power of the hateful fiend."
+  },
+  {
+   "ref": "10r.19",
+   "text": "Of that same custom some part still remains in holy Christendom,"
+  },
+  {
+   "ref": "10r.20",
+   "text": "so that at this time they practise more superstition and frivolous"
+  },
+  {
+   "ref": "10r.21",
+   "text": "things than at other times. Of this we warn you"
+  },
+  {
+   "ref": "10r.22",
+   "text": "today in the name of almighty God. Whoever is still"
+  },
+  {
+   "ref": "10r.23",
+   "text": "innocent of this, let him praise God for it. But whoever knows himself guilty"
+  },
+  {
+   "ref": "10r.24",
+   "text": "of having practised any thing or any such game"
+  },
+  {
+   "ref": "10r.25",
+   "text": "that is against the Christian faith, let him undertake his penance for it."
+  },
+  {
+   "ref": "10r.26",
+   "text": "For we have it from the books: whatever person"
+  },
+  {
+   "ref": "10v.1",
+   "text": "is found in it, that he has forfeited by it the community of holy Christendom."
+  },
+  {
+   "ref": "10v.2",
+   "text": "May almighty God protect you from that today,"
+  },
+  {
+   "ref": "10v.3",
+   "text": "and deign to keep you in his protection for the sake of his"
+  },
+  {
+   "ref": "10v.4",
+   "text": "beloved mother Saint Mary, that after this life you"
+  },
+  {
+   "ref": "10v.5",
+   "text": "may possess eternal life. Sermon on the Epiphany of our Lord."
+  },
+  {
+   "ref": "10v.6",
+   "text": "We keep a holy day adorned with three miracles: for by the magi"
+  },
+  {
+   "ref": "10v.7",
+   "text": "Christ was worshipped, and wine was made from water, and in the Jordan"
+  },
+  {
+   "ref": "10v.8",
+   "text": "he was baptised. If it did not weary you, and if we"
+  },
+  {
+   "ref": "10v.9",
+   "text": "could well manage it, we could hardly, by"
+  },
+  {
+   "ref": "10v.10",
+   "text": "evening, finish telling you the many great miracles which"
+  },
+  {
+   "ref": "10v.11",
+   "text": "my Lord has today, on this day, performed with Christendom."
+  },
+  {
+   "ref": "10v.12",
+   "text": "Yet you shall hear briefly what we"
+  },
+  {
+   "ref": "10v.13",
+   "text": "particularly celebrate today on this day. When our Lord was born into this world"
+  },
+  {
+   "ref": "10v.14",
+   "text": "of Saint Mary, a star appeared, beautiful"
+  },
+  {
+   "ref": "10v.15",
+   "text": "and bright. That signifies that the Lord was born"
+  },
+  {
+   "ref": "10v.16",
+   "text": "who was the Creator of heaven and earth and of all things. Then"
+  },
+  {
+   "ref": "10v.17",
+   "text": "there were three kings far off in heathendom, who could"
+  },
+  {
+   "ref": "10v.18",
+   "text": "well see every thing in the stars. They"
+  },
+  {
+   "ref": "10v.19",
+   "text": "saw clearly in that same star that the Lord was born"
+  },
+  {
+   "ref": "10v.20",
+   "text": "who was the King of all kings and who had power over"
+  },
+  {
+   "ref": "10v.21",
+   "text": "heaven and earth. Then they set out from their land, and never"
+  },
+  {
+   "ref": "10v.22",
+   "text": "delayed until they came, with the guidance of that same"
+  },
+  {
+   "ref": "10v.23",
+   "text": "star, before the house in which our Lady Saint Mary sat"
+  },
+  {
+   "ref": "10v.24",
+   "text": "and held in her lap her beloved Son, our Lord Jesus Christ."
+  },
+  {
+   "ref": "10v.25",
+   "text": "The star which they had seen in the east went before them until,"
+  },
+  {
+   "ref": "10v.26",
+   "text": "coming, it stood over where the child was. The star, says"
+  },
+  {
+   "ref": "11r.1",
+   "text": "holy scripture, never left them until it stood"
+  },
+  {
+   "ref": "11r.2",
+   "text": "over the house in which the little child was. Into the house went"
+  },
+  {
+   "ref": "11r.3",
+   "text": "the kings with great joy, for they then saw clearly that"
+  },
+  {
+   "ref": "11r.4",
+   "text": "they had not travelled astray. Within it they found the eternal"
+  },
+  {
+   "ref": "11r.5",
+   "text": "virgin, our Lady Saint Mary, with her beloved Son, whom she"
+  },
+  {
+   "ref": "11r.6",
+   "text": "bore into this world as a true virgin, and she is ever virgin."
+  },
+  {
+   "ref": "11r.7",
+   "text": "Then they fell down before the little child and worshipped it. Then they drew"
+  },
+  {
+   "ref": "11r.8",
+   "text": "out their gifts and offered him gold, and myrrh and frankincense."
+  },
+  {
+   "ref": "11r.9",
+   "text": "With the gold they signified that he was truly God and"
+  },
+  {
+   "ref": "11r.10",
+   "text": "King of all kings. Frankincense, as you well know, is used"
+  },
+  {
+   "ref": "11r.11",
+   "text": "by the priests in the service of God. By it they signified"
+  },
+  {
+   "ref": "11r.12",
+   "text": "that he was the priest who offered himself to his"
+  },
+  {
+   "ref": "11r.13",
+   "text": "Father on the holy cross for all holy Christendom."
+  },
+  {
+   "ref": "11r.14",
+   "text": "The myrrh is often used when the dead"
+  },
+  {
+   "ref": "11r.15",
+   "text": "are prepared; with it they signified that he was willing to choose death,"
+  },
+  {
+   "ref": "11r.16",
+   "text": "so that he might free us all from eternal death."
+  },
+  {
+   "ref": "11r.17",
+   "text": "That is the great feast which we keep today: that our"
+  },
+  {
+   "ref": "11r.18",
+   "text": "forebears the heathen, from whom we have all come, today"
+  },
+  {
+   "ref": "11r.19",
+   "text": "for the very first time began to know the true Son of God, and"
+  },
+  {
+   "ref": "11r.20",
+   "text": "that God deigned to invite them today, on this day,"
+  },
+  {
+   "ref": "11r.21",
+   "text": "to his grace. We also keep today that our"
+  },
+  {
+   "ref": "11r.22",
+   "text": "Lord, in the thirtieth year after his holy birth,"
+  },
+  {
+   "ref": "11r.23",
+   "text": "deigned to be baptised by Saint John in"
+  },
+  {
+   "ref": "11r.24",
+   "text": "the Jordan. Baptism would have been needless for him, for he"
+  },
+  {
+   "ref": "11r.25",
+   "text": "never committed any sin, nor was any sin inborn in him"
+  },
+  {
+   "ref": "11r.26",
+   "text": "from his birth, for which baptism is appointed; except that"
+  },
+  {
+   "ref": "11v.1",
+   "text": "with his baptism he has consecrated and honoured holy baptism for us all,"
+  },
+  {
+   "ref": "11v.2",
+   "text": "for without baptism no"
+  },
+  {
+   "ref": "11v.3",
+   "text": "human being could ever have come to the full grace of eternal life."
+  },
+  {
+   "ref": "11v.4",
+   "text": "For in baptism a person renounces the hateful enemy"
+  },
+  {
+   "ref": "11v.5",
+   "text": "and is committed to God, and is taken from"
+  },
+  {
+   "ref": "11v.6",
+   "text": "death, and is freed for eternal life. This grace, my"
+  },
+  {
+   "ref": "11v.7",
+   "text": "very dear ones, all begins on this day. On this"
+  },
+  {
+   "ref": "11v.8",
+   "text": "day our Lord deigned to come to the wedding"
+  },
+  {
+   "ref": "11v.9",
+   "text": "of his beloved Saint John the Evangelist; there he turned the"
+  },
+  {
+   "ref": "11v.10",
+   "text": "water into wine. That was his first sign which he himself worked in"
+  },
+  {
+   "ref": "11v.11",
+   "text": "this world when he began to preach, by which he"
+  },
+  {
+   "ref": "11v.12",
+   "text": "revealed his divine power, and by which he strengthened his disciples"
+  },
+  {
+   "ref": "11v.13",
+   "text": "in his service. On this day he raised"
+  },
+  {
+   "ref": "11v.14",
+   "text": "Lazarus from death, and gave us sinners great comfort,"
+  },
+  {
+   "ref": "11v.15",
+   "text": "for as he raised him in the body, so he likewise raises us"
+  },
+  {
+   "ref": "11v.16",
+   "text": "in the soul, if we seek his grace. Now, my very"
+  },
+  {
+   "ref": "11v.17",
+   "text": "dear ones, if only one of these signs had fallen on this day, we ought"
+  },
+  {
+   "ref": "11v.18",
+   "text": "rightly to honour it. But now that our Lord has adorned it with so many"
+  },
+  {
+   "ref": "11v.19",
+   "text": "signs, it is entirely right that we keep this"
+  },
+  {
+   "ref": "11v.20",
+   "text": "day with great diligence, and that today we serve God"
+  },
+  {
+   "ref": "11v.21",
+   "text": "with our churchgoing, with our almsgiving, with"
+  },
+  {
+   "ref": "11v.22",
+   "text": "all good works. Ne appareas in aspectu dei tui vacuus [Do not appear empty-handed in the sight of your God]."
+  },
+  {
+   "ref": "11v.23",
+   "text": "Today we must follow the example of our forebears the holy kings,"
+  },
+  {
+   "ref": "11v.24",
+   "text": "who on this very day came with their offerings to the childbed"
+  },
+  {
+   "ref": "11v.25",
+   "text": "of my Lady Saint Mary. We must take care"
+  },
+  {
+   "ref": "11v.26",
+   "text": "that we do not come with empty hand before the sight"
+  },
+  {
+   "ref": "12r.1",
+   "text": "of our Creator. What then shall we bring? We shall bring him"
+  },
+  {
+   "ref": "12r.2",
+   "text": "true faith, generosity, mercy,"
+  },
+  {
+   "ref": "12r.3",
+   "text": "chastity, and other good works; then he rewards us, not with"
+  },
+  {
+   "ref": "12r.4",
+   "text": "perishable reward: he rewards us with riches that never"
+  },
+  {
+   "ref": "12r.5",
+   "text": "pass away; he gives us eternal bliss in exchange for these very uncertain"
+  },
+  {
+   "ref": "12r.6",
+   "text": "things. Nullum malum inpunitum, nullum bonum irremuneratum [No evil unpunished, no good unrewarded]."
+  },
+  {
+   "ref": "12r.7",
+   "text": "Just as you must believe that there is no evil"
+  },
+  {
+   "ref": "12r.8",
+   "text": "that is not exacted from a person, either"
+  },
+  {
+   "ref": "12r.9",
+   "text": "in this world or in the next, so you must know that"
+  },
+  {
+   "ref": "12r.10",
+   "text": "you never do any good so small that God does not repay you"
+  },
+  {
+   "ref": "12r.11",
+   "text": "a hundredfold in this world and in his kingdom. Therefore,"
+  },
+  {
+   "ref": "12r.12",
+   "text": "my very dear ones, flee today to the help of my Lady Saint"
+  },
+  {
+   "ref": "12r.13",
+   "text": "Mary, that she may commend you today to her beloved Son, that he may bring you"
+  },
+  {
+   "ref": "12r.14",
+   "text": "into the favour of his Father, and that he may help you to [his] favour,"
+  },
+  {
+   "ref": "12r.15",
+   "text": "and grant you so to live in this life of exile that you"
+  },
+  {
+   "ref": "12r.16",
+   "text": "may possess the kingdom which he has prepared from the beginning of the world"
+  },
+  {
+   "ref": "12r.17",
+   "text": "for all his saints. Praestante domino nostro [By the grace of our Lord]. Sunday in Septuagesima."
+  },
+  {
+   "ref": "12r.18",
+   "text": "Quomodo cantabimus canticum domini in terra aliena [How shall we sing the Lord's song in a strange land]? Today"
+  },
+  {
+   "ref": "12r.19",
+   "text": "a new season begins before holy Easter, in which"
+  },
+  {
+   "ref": "12r.20",
+   "text": "all the office is changed that is observed in the"
+  },
+  {
+   "ref": "12r.21",
+   "text": "holy service of God. The joyful song that we sang all this year,"
+  },
+  {
+   "ref": "12r.22",
+   "text": "alleluia, we now forgo until the holy eve"
+  },
+  {
+   "ref": "12r.23",
+   "text": "of Easter. Whence this custom arose in holy"
+  },
+  {
+   "ref": "12r.24",
+   "text": "Christendom, and what it signifies, you shall briefly hear,"
+  },
+  {
+   "ref": "12r.25",
+   "text": "for we are all meant by it, who recognise that"
+  },
+  {
+   "ref": "12r.26",
+   "text": "we are in this exile, and hope that we shall yet"
+  },
+  {
+   "ref": "12v.1",
+   "text": "come into our inheritance, into the holy paradise. Long"
+  },
+  {
+   "ref": "12v.2",
+   "text": "ago, when the people of Israel lived at Jerusalem in peace and in"
+  },
+  {
+   "ref": "12v.3",
+   "text": "grace, they grew so proud that they rose against God"
+  },
+  {
+   "ref": "12v.4",
+   "text": "and forfeited his favour so far that he permitted"
+  },
+  {
+   "ref": "12v.5",
+   "text": "a king of Babylon called Nebuchadnezzar to come there"
+  },
+  {
+   "ref": "12v.6",
+   "text": "with an army to Jerusalem, and he took the city from them, and destroyed"
+  },
+  {
+   "ref": "12v.7",
+   "text": "all that was there, and led the Jews all into captivity to"
+  },
+  {
+   "ref": "12v.8",
+   "text": "Babylon. There they were in captivity seventy years. Illic"
+  },
+  {
+   "ref": "12v.9",
+   "text": "sedimus super flumina Babilonis et flevimus dum recordaremur Sion [There we sat by the rivers of Babylon and wept when we remembered Zion]."
+  },
+  {
+   "ref": "12v.10",
+   "text": "In captivity they suffered such great distress, and longing"
+  },
+  {
+   "ref": "12v.11",
+   "text": "for their homeland came upon them so greatly, that they sat by the"
+  },
+  {
+   "ref": "12v.12",
+   "text": "waters which flowed from Babylon to Jerusalem, and wept"
+  },
+  {
+   "ref": "12v.13",
+   "text": "into them, so that the tears flowed to Jerusalem and made known there the longing"
+  },
+  {
+   "ref": "12v.14",
+   "text": "and the distress which they suffered in captivity."
+  },
+  {
+   "ref": "12v.15",
+   "text": "When the Babylonians then asked them about the singing that they"
+  },
+  {
+   "ref": "12v.16",
+   "text": "had sung at Jerusalem, they said: How could"
+  },
+  {
+   "ref": "12v.17",
+   "text": "we sing in this foreign land the joyful song"
+  },
+  {
+   "ref": "12v.18",
+   "text": "that we sang at home in our land? With such"
+  },
+  {
+   "ref": "12v.19",
+   "text": "longing, my very dear ones, they earned that God"
+  },
+  {
+   "ref": "12v.20",
+   "text": "took pity on them, and that after seventy years he released them"
+  },
+  {
+   "ref": "12v.21",
+   "text": "from captivity, and sent them back to Jerusalem into"
+  },
+  {
+   "ref": "12v.22",
+   "text": "their own land. Now, my very dear ones, this account signifies"
+  },
+  {
+   "ref": "12v.23",
+   "text": "our forebears Adam and Eve, whom God created for his own praise"
+  },
+  {
+   "ref": "12v.24",
+   "text": "and honour, as we read and sing in this season,"
+  },
+  {
+   "ref": "12v.25",
+   "text": "and he set them in paradise, that they might be in it forever"
+  },
+  {
+   "ref": "12v.26",
+   "text": "immortal and without any hardship, until God should bring them to his"
+  },
+  {
+   "ref": "13r.1",
+   "text": "kingdom. They grew so proud of this honour"
+  },
+  {
+   "ref": "13r.2",
+   "text": "that they transgressed the commandment of our Lord, almighty"
+  },
+  {
+   "ref": "13r.3",
+   "text": "God, so that they lost the favour of their Creator, and were"
+  },
+  {
+   "ref": "13r.4",
+   "text": "through their disobedience cast out of the grace for which God had"
+  },
+  {
+   "ref": "13r.5",
+   "text": "created them, into this exile, where they had to be ever after"
+  },
+  {
+   "ref": "13r.6",
+   "text": "in distress, with all their descendants, until"
+  },
+  {
+   "ref": "13r.7",
+   "text": "God took pity on wretched mankind, and"
+  },
+  {
+   "ref": "13r.8",
+   "text": "freed him by his own death, and gave him freedom"
+  },
+  {
+   "ref": "13r.9",
+   "text": "back to Jerusalem, to eternal grace. For this reason, my"
+  },
+  {
+   "ref": "13r.10",
+   "text": "very dear ones, we leave off the alleluia from now until Easter, and"
+  },
+  {
+   "ref": "13r.11",
+   "text": "other joyful song, so that we signify by it: as the Jews"
+  },
+  {
+   "ref": "13r.12",
+   "text": "kept Easter because they were freed from captivity"
+  },
+  {
+   "ref": "13r.13",
+   "text": "out of Babylon, so we too hope that we shall all"
+  },
+  {
+   "ref": "13r.14",
+   "text": "come there, to grace, where the eternal Easter is,"
+  },
+  {
+   "ref": "13r.15",
+   "text": "there in the heavenly bliss. The season which we now keep"
+  },
+  {
+   "ref": "13r.16",
+   "text": "until Easter signifies the life of exile in which"
+  },
+  {
+   "ref": "13r.17",
+   "text": "we are while we live in this world. Now, my"
+  },
+  {
+   "ref": "13r.18",
+   "text": "very dear ones, now we must weep into the waters which flow"
+  },
+  {
+   "ref": "13r.19",
+   "text": "from Babylon to Jerusalem. By Babylon is signified"
+  },
+  {
+   "ref": "13r.20",
+   "text": "this world; by Jerusalem is signified the kingdom of heaven."
+  },
+  {
+   "ref": "13r.21",
+   "text": "The waters which flow between, by them is signified"
+  },
+  {
+   "ref": "13r.22",
+   "text": "holy Scripture, and the holy souls who have departed from this world."
+  },
+  {
+   "ref": "13r.23",
+   "text": "To them we must weep; by them we must"
+  },
+  {
+   "ref": "13r.24",
+   "text": "send our message, now that they have come to eternal"
+  },
+  {
+   "ref": "13r.25",
+   "text": "grace, that they too may help us so to live in this"
+  },
+  {
+   "ref": "13r.26",
+   "text": "exile that we may earn that we may see and possess"
+  },
+  {
+   "ref": "13v.1",
+   "text": "our true inheritance, the heavenly Jerusalem. Now,"
+  },
+  {
+   "ref": "13v.2",
+   "text": "my very dear ones, in this season nothing else is read to us but how"
+  },
+  {
+   "ref": "13v.3",
+   "text": "our forebears forfeited their inheritance, the holy paradise, and"
+  },
+  {
+   "ref": "13v.4",
+   "text": "how they came into this exile through their pride. And we tell"
+  },
+  {
+   "ref": "13v.5",
+   "text": "you this beforehand so that you consider what is written:"
+  },
+  {
+   "ref": "13v.6",
+   "text": "quoniam non habemus hic manentem civitatem [for we have here no lasting city]. That means"
+  },
+  {
+   "ref": "13v.7",
+   "text": "that we can have no lasting dwelling here; and therefore"
+  },
+  {
+   "ref": "13v.8",
+   "text": "strive with your almsgiving, with your prayer, with all"
+  },
+  {
+   "ref": "13v.9",
+   "text": "good works, that you may come where the lasting dwelling and"
+  },
+  {
+   "ref": "13v.10",
+   "text": "the blissful life are, that is, there in eternal grace. May"
+  },
+  {
+   "ref": "13v.11",
+   "text": "almighty God bring you there. Amen. Sermon in Lent."
+  },
+  {
+   "ref": "13v.12",
+   "text": "Ecce nunc tempus acceptabile, ecce nunc dies salutis [Behold, now is the acceptable time; behold, now is the day of salvation]. Now,"
+  },
+  {
+   "ref": "13v.13",
+   "text": "my very dear ones, the season which we now keep is the"
+  },
+  {
+   "ref": "13v.14",
+   "text": "holiest season that we keep in all the year, for these"
+  },
+  {
+   "ref": "13v.15",
+   "text": "days we must give as a tithe to our Lord, almighty"
+  },
+  {
+   "ref": "13v.16",
+   "text": "God, out of all our years, and in these"
+  },
+  {
+   "ref": "13v.17",
+   "text": "days we must atone for all that we have sinned against the"
+  },
+  {
+   "ref": "13v.18",
+   "text": "favour of our Creator and against our souls. Therefore"
+  },
+  {
+   "ref": "13v.19",
+   "text": "holy Scripture says that this season is the season of"
+  },
+  {
+   "ref": "13v.20",
+   "text": "salvation, and that these days are the days in which we must earn all our"
+  },
+  {
+   "ref": "13v.21",
+   "text": "blessedness. Therefore, my very dear ones, whatever"
+  },
+  {
+   "ref": "13v.22",
+   "text": "person ever wishes to gain any hope"
+  },
+  {
+   "ref": "13v.23",
+   "text": "in almighty God, he must strive in these days"
+  },
+  {
+   "ref": "13v.24",
+   "text": "how he may come near to the favour of almighty God. You"
+  },
+  {
+   "ref": "13v.25",
+   "text": "must, in these holy days before this holy Easter,"
+  },
+  {
+   "ref": "13v.26",
+   "text": "set the passion of our Lord Jesus Christ in your mind, and"
+  },
+  {
+   "ref": "14r.1",
+   "text": "must take care that you so live in this Lent that on the"
+  },
+  {
+   "ref": "14r.2",
+   "text": "Easter day you have something to show in return for the passion"
+  },
+  {
+   "ref": "14r.3",
+   "text": "of our Lord. You must in these days very diligently go"
+  },
+  {
+   "ref": "14r.4",
+   "text": "to church. You must live very chastely. You must deny your body"
+  },
+  {
+   "ref": "14r.5",
+   "text": "in eating and in drinking, in play, in all things that"
+  },
+  {
+   "ref": "14r.6",
+   "text": "belong to the world, and must strive to do whatever of those things"
+  },
+  {
+   "ref": "14r.7",
+   "text": "you can by which the soul may be refreshed. You must strive"
+  },
+  {
+   "ref": "14r.8",
+   "text": "to give your alms daily, with which you quench your sins"
+  },
+  {
+   "ref": "14r.9",
+   "text": "in these holy days. For holy scripture says: Sicut"
+  },
+  {
+   "ref": "14r.10",
+   "text": "aqua extinguit ignem, ita eleemosyna extinguit peccatum. As"
+  },
+  {
+   "ref": "14r.11",
+   "text": "water quenches fire, so alms quench sin."
+  },
+  {
+   "ref": "14r.12",
+   "text": "Of all the good deeds that a person can do in this world"
+  },
+  {
+   "ref": "14r.13",
+   "text": "none is so great before God as alms. When you"
+  },
+  {
+   "ref": "14r.14",
+   "text": "gladden the poor with alms, then you have reconciled yourselves"
+  },
+  {
+   "ref": "14r.15",
+   "text": "with almighty God; then you are in the friendship of all the"
+  },
+  {
+   "ref": "14r.16",
+   "text": "heavenly host. As blessed as it is for you that the poor man"
+  },
+  {
+   "ref": "14r.17",
+   "text": "is comforted and gladdened by you, so terrible is it for you whenever"
+  },
+  {
+   "ref": "14r.18",
+   "text": "any poor person through your fault is troubled and"
+  },
+  {
+   "ref": "14r.19",
+   "text": "saddened. For it is written: Nonne lacrimae viduae"
+  },
+  {
+   "ref": "14r.20",
+   "text": "ad maxillam eius, et exclamatio earum super educentem eas, et Dominus"
+  },
+  {
+   "ref": "14r.21",
+   "text": "exauditor earum non delectabitur in illis. When the tears fall"
+  },
+  {
+   "ref": "14r.22",
+   "text": "on the cheek of the poor, they cry up to heaven before the"
+  },
+  {
+   "ref": "14r.23",
+   "text": "throne of almighty God against him who has moved them to it."
+  },
+  {
+   "ref": "14r.24",
+   "text": "Those [tears] the heavenly King avenges, who of all widows and orphans"
+  },
+  {
+   "ref": "14r.25",
+   "text": "is the protector. Now, my very dear ones, you must mark these words"
+  },
+  {
+   "ref": "14r.26",
+   "text": "with great care, and must honour our Lord in the poor."
+  },
+  {
+   "ref": "14v.1",
+   "text": "For whenever you mistreat the poor man, you are under the ban"
+  },
+  {
+   "ref": "14v.2",
+   "text": "of the heavenly King. Whenever you gladden the poor man, you have"
+  },
+  {
+   "ref": "14v.3",
+   "text": "gladdened God and all the heavenly host. Therefore, my very dear ones,"
+  },
+  {
+   "ref": "14v.4",
+   "text": "if you want to understand this for your blessing, you must keep yourselves [right] towards"
+  },
+  {
+   "ref": "14v.5",
+   "text": "the poor. When you see the poor man, if you have nothing to give him,"
+  },
+  {
+   "ref": "14v.6",
+   "text": "then greet him lovingly all the same, and help him as far as"
+  },
+  {
+   "ref": "14v.7",
+   "text": "your means allow. Then you quench your sins, and also earn"
+  },
+  {
+   "ref": "14v.8",
+   "text": "eternal grace. Then you have fasted blessedly; then your fast"
+  },
+  {
+   "ref": "14v.9",
+   "text": "shines before almighty God. For we read that Cornelius,"
+  },
+  {
+   "ref": "14v.10",
+   "text": "a heathen man, earned by his alms that he"
+  },
+  {
+   "ref": "14v.11",
+   "text": "came to the favour of almighty God. Now, my very dear ones, all"
+  },
+  {
+   "ref": "14v.12",
+   "text": "year round we ought to strive in the service of God, how we"
+  },
+  {
+   "ref": "14v.13",
+   "text": "might earn the kingdom of heaven. Alas, in that we are very"
+  },
+  {
+   "ref": "14v.14",
+   "text": "neglectful, for all year round we strive for nothing else"
+  },
+  {
+   "ref": "14v.15",
+   "text": "but how we may pursue the body's will and its comfort."
+  },
+  {
+   "ref": "14v.16",
+   "text": "For that reason, my very dear ones, God has set us these forty days"
+  },
+  {
+   "ref": "14v.17",
+   "text": "before this holy Easter, so that we may at least now help"
+  },
+  {
+   "ref": "14v.18",
+   "text": "the soul, and whatever we have done against God all year round,"
+  },
+  {
+   "ref": "14v.19",
+   "text": "that we may atone for it in these holy days. Alio tempore"
+  },
+  {
+   "ref": "14v.20",
+   "text": "ieiunare aut remedium est aut salutare; isto vero tempore non"
+  },
+  {
+   "ref": "14v.21",
+   "text": "ieiunare peccatum est [At another time fasting is either a remedy or salutary; but at this time not to fast is a sin]. This season, my very dear ones, stands above"
+  },
+  {
+   "ref": "14v.22",
+   "text": "other holy seasons. For whoever serves God at other times"
+  },
+  {
+   "ref": "14v.23",
+   "text": "must increase it in these days. But whoever never"
+  },
+  {
+   "ref": "14v.24",
+   "text": "serves God at all all year round must atone for it all in"
+  },
+  {
+   "ref": "14v.25",
+   "text": "this holy season. Therefore, my very dear ones, you must mark"
+  },
+  {
+   "ref": "14v.26",
+   "text": "how you are to keep this Lent. Commendantes vosmet"
+  },
+  {
+   "ref": "15r.1",
+   "text": "ipsos in multa patientia per arma iustitiae virtutis Dei [Commending yourselves in much patience, through the weapons of the righteousness of the power of God]. You must"
+  },
+  {
+   "ref": "15r.2",
+   "text": "draw near to God with all good works. You must gladly go to the service of God."
+  },
+  {
+   "ref": "15r.3",
+   "text": "You must do no one any harm, yourselves or by counsel. You"
+  },
+  {
+   "ref": "15r.4",
+   "text": "must be merciful and generous. You must gladly make peace"
+  },
+  {
+   "ref": "15r.5",
+   "text": "and keep it. You must live chastely and purely. You must"
+  },
+  {
+   "ref": "15r.6",
+   "text": "keep moderation in eating and in drinking. You must love spiritual"
+  },
+  {
+   "ref": "15r.7",
+   "text": "joy, and shun worldly pride in these days. These"
+  },
+  {
+   "ref": "15r.8",
+   "text": "things all belong to the holy fast. If you"
+  },
+  {
+   "ref": "15r.9",
+   "text": "keep these things rightly, then you have fasted blessedly; then you"
+  },
+  {
+   "ref": "15r.10",
+   "text": "will be rewarded with eternal grace. In this may almighty God"
+  },
+  {
+   "ref": "15r.11",
+   "text": "help you, that you so serve him in these holy times that"
+  },
+  {
+   "ref": "15r.12",
+   "text": "you may rise with him on the holy day of resurrection,"
+  },
+  {
+   "ref": "15r.13",
+   "text": "to the joy and grace of your body and your soul. On the Annunciation of the Lord."
+  },
+  {
+   "ref": "15r.14",
+   "text": "Porta haec clausa erit, et vir non transiet per eam, quia Dominus"
+  },
+  {
+   "ref": "15r.15",
+   "text": "Deus Israel ingressus est per illam [This gate shall be shut, and no man shall pass through it, because the Lord God of Israel has entered through it]. This feast, my very dear ones,"
+  },
+  {
+   "ref": "15r.16",
+   "text": "which we celebrate today, is a beginning of all feasts."
+  },
+  {
+   "ref": "15r.17",
+   "text": "For on this day all the grace began that was to come"
+  },
+  {
+   "ref": "15r.18",
+   "text": "to wretched mankind. On this day almighty God fulfilled"
+  },
+  {
+   "ref": "15r.19",
+   "text": "all the promises that he had promised us from"
+  },
+  {
+   "ref": "15r.20",
+   "text": "the beginning of the world. For on this day he sent his"
+  },
+  {
+   "ref": "15r.21",
+   "text": "only-begotten Son here to earth, so that he might today take humanity upon himself"
+  },
+  {
+   "ref": "15r.22",
+   "text": "from the eternal virgin, my lady Saint Mary."
+  },
+  {
+   "ref": "15r.23",
+   "text": "She conceived him today by the Holy Spirit, through the holy"
+  },
+  {
+   "ref": "15r.24",
+   "text": "message of almighty God. The message, as the Gospel"
+  },
+  {
+   "ref": "15r.25",
+   "text": "tells us, was entrusted to God's holy angel"
+  },
+  {
+   "ref": "15r.26",
+   "text": "Saint Gabriel. He came to Nazareth, where the lady sat in a"
+  },
+  {
+   "ref": "15v.1",
+   "text": "chamber, and went to her, and greeted her with these words:"
+  },
+  {
+   "ref": "15v.2",
+   "text": "Ave Maria, gratia plena, Dominus tecum, benedicta tu in mulieribus. \"Hail"
+  },
+  {
+   "ref": "15v.3",
+   "text": "to you, Mary,\" he said, \"God is with you; blessed are you"
+  },
+  {
+   "ref": "15v.4",
+   "text": "among women.\" The lady took great fright at the greeting,"
+  },
+  {
+   "ref": "15v.5",
+   "text": "and began to think to herself what the greeting might"
+  },
+  {
+   "ref": "15v.6",
+   "text": "mean, for the Holy Spirit had so kept her that"
+  },
+  {
+   "ref": "15v.7",
+   "text": "she had neither by words, nor by deeds, nor by thoughts"
+  },
+  {
+   "ref": "15v.8",
+   "text": "ever joined herself to any man. Then the holy angel comforted her"
+  },
+  {
+   "ref": "15v.9",
+   "text": "and said: Ne timeas, Maria, invenisti"
+  },
+  {
+   "ref": "15v.10",
+   "text": "enim gratiam apud Dominum. \"Do not be afraid, Mary,\" he said."
+  },
+  {
+   "ref": "15v.11",
+   "text": "\"You have become pregnant with a child, and will bear a"
+  },
+  {
+   "ref": "15v.12",
+   "text": "son. You shall call him Jesus. He will be lordly and mighty,"
+  },
+  {
+   "ref": "15v.13",
+   "text": "and will be called a son of the highest God.\" \"How could"
+  },
+  {
+   "ref": "15v.14",
+   "text": "that be,\" said the holy virgin, \"for I have never had knowledge"
+  },
+  {
+   "ref": "15v.15",
+   "text": "of any man?\" To this the angel answered her:"
+  },
+  {
+   "ref": "15v.16",
+   "text": "Spiritus sanctus superveniet in te, et virtus altissimi obumbrabit tibi."
+  },
+  {
+   "ref": "15v.17",
+   "text": "\"The Holy Spirit,\" he said, \"will come upon you, and the power of God"
+  },
+  {
+   "ref": "15v.18",
+   "text": "will overshadow you. Therefore he who will be born of you"
+  },
+  {
+   "ref": "15v.19",
+   "text": "is the true Son of God.\" Then the holy virgin said: Ecce"
+  },
+  {
+   "ref": "15v.20",
+   "text": "ancilla Domini, fiat mihi secundum verbum tuum. That means: \"I"
+  },
+  {
+   "ref": "15v.21",
+   "text": "am a handmaid of almighty God. Now let it happen to me as"
+  },
+  {
+   "ref": "15v.22",
+   "text": "you have promised me.\" At those words the virgin became pregnant"
+  },
+  {
+   "ref": "15v.23",
+   "text": "by the Holy Spirit, and began to grow big through the"
+  },
+  {
+   "ref": "15v.24",
+   "text": "power of God, until the holy day of Christmas. In that"
+  },
+  {
+   "ref": "15v.25",
+   "text": "night she brought into this world for us the true Son of God,"
+  },
+  {
+   "ref": "15v.26",
+   "text": "who by his death has delivered us all from eternal death"
+  },
+  {
+   "ref": "16r.1",
+   "text": "and has brought us all to the favour of his eternal Father."
+  },
+  {
+   "ref": "16r.2",
+   "text": "Now, my very dear ones, all grace began on this"
+  },
+  {
+   "ref": "16r.3",
+   "text": "holy day. The comfort of us all came from my lady Saint"
+  },
+  {
+   "ref": "16r.4",
+   "text": "Mary, whose feast we celebrate today. This day is so"
+  },
+  {
+   "ref": "16r.5",
+   "text": "pre-eminently holy that no tongue nor any speech"
+  },
+  {
+   "ref": "16r.6",
+   "text": "can fully praise it. On this day today, holy scripture tells us,"
+  },
+  {
+   "ref": "16r.7",
+   "text": "many kinds of signs have occurred. The"
+  },
+  {
+   "ref": "16r.8",
+   "text": "greatest and the holiest sign is this, as holy"
+  },
+  {
+   "ref": "16r.9",
+   "text": "Christendom celebrates as wide as the world is: that the holy"
+  },
+  {
+   "ref": "16r.10",
+   "text": "birth of my Lord was announced to the holy"
+  },
+  {
+   "ref": "16r.11",
+   "text": "lady Saint Mary by the holy angel Saint Gabriel,"
+  },
+  {
+   "ref": "16r.12",
+   "text": "as we have told you today. On this day holy scripture"
+  },
+  {
+   "ref": "16r.13",
+   "text": "tells us that God created the world in the beginning."
+  },
+  {
+   "ref": "16r.14",
+   "text": "On this day the Son of God and the virgin's"
+  },
+  {
+   "ref": "16r.15",
+   "text": "Son redeemed the world by his passion on the holy cross."
+  },
+  {
+   "ref": "16r.16",
+   "text": "Holy Scripture also tells us that at the same hour"
+  },
+  {
+   "ref": "16r.17",
+   "text": "as on this day, Saint John, the very holy man, our"
+  },
+  {
+   "ref": "16r.18",
+   "text": "Lord's Baptist, was beheaded, which we celebrate towards autumn."
+  },
+  {
+   "ref": "16r.19",
+   "text": "On this day Saint Peter was freed from two chains, with which"
+  },
+  {
+   "ref": "16r.20",
+   "text": "he was bound. Holy Scripture also tells us that"
+  },
+  {
+   "ref": "16r.21",
+   "text": "at the same hour when the first man was created in"
+  },
+  {
+   "ref": "16r.22",
+   "text": "paradise, at that same time the Son of God was conceived"
+  },
+  {
+   "ref": "16r.23",
+   "text": "by my Lady Saint Mary. My Lady Saint Mary"
+  },
+  {
+   "ref": "16r.24",
+   "text": "is a paradise of delightful fruit. She is a fountain"
+  },
+  {
+   "ref": "16r.25",
+   "text": "of the gardens, for from her most pure body grew the tree of"
+  },
+  {
+   "ref": "16r.26",
+   "text": "life, and from her flowed the fountain of wisdom."
+  },
+  {
+   "ref": "16v.1",
+   "text": "Holy Scripture also tells us that at the time when Adam"
+  },
+  {
+   "ref": "16v.2",
+   "text": "ate the forbidden fruit, at that same time the holy Christ on"
+  },
+  {
+   "ref": "16v.3",
+   "text": "the holy cross was given gall and vinegar to drink;"
+  },
+  {
+   "ref": "16v.4",
+   "text": "at the same time that my Lord thrust the first man"
+  },
+  {
+   "ref": "16v.5",
+   "text": "out of paradise for his disobedience, at the same"
+  },
+  {
+   "ref": "16v.6",
+   "text": "time he led the thief from the gallows of the cross into the"
+  },
+  {
+   "ref": "16v.7",
+   "text": "beauty of paradise. All these signs have fallen"
+  },
+  {
+   "ref": "16v.8",
+   "text": "on this most holy day. Now, my very dear ones, in the measure that"
+  },
+  {
+   "ref": "16v.9",
+   "text": "each of you is able to perform, offer to my Lady Saint"
+  },
+  {
+   "ref": "16v.10",
+   "text": "Mary some honour, each of you individually, with going to church,"
+  },
+  {
+   "ref": "16v.11",
+   "text": "with prostrations, with prayer, with alms, with fasting."
+  },
+  {
+   "ref": "16v.12",
+   "text": "And be quite certain of this, that she will never abandon you in"
+  },
+  {
+   "ref": "16v.13",
+   "text": "any distress without helping you out of it. We wish"
+  },
+  {
+   "ref": "16v.14",
+   "text": "to tell you a short story about her goodness and her grace."
+  },
+  {
+   "ref": "16v.15",
+   "text": "Let that not weary you, for today we have nothing else"
+  },
+  {
+   "ref": "16v.16",
+   "text": "to do but that we should serve God and his"
+  },
+  {
+   "ref": "16v.17",
+   "text": "beloved Mother. There was a young priest to whom the world"
+  },
+  {
+   "ref": "16v.18",
+   "text": "was, alas, far too dear. With everything he could strive for"
+  },
+  {
+   "ref": "16v.19",
+   "text": "he served the world: with women, with eating, with drinking,"
+  },
+  {
+   "ref": "16v.20",
+   "text": "with proud bearing, with handsome clothing, with"
+  },
+  {
+   "ref": "16v.21",
+   "text": "many things. And yet, whatever he did, he still had"
+  },
+  {
+   "ref": "16v.22",
+   "text": "our Lady Saint Mary always before his eyes."
+  },
+  {
+   "ref": "16v.23",
+   "text": "However busy he was with the world, he never forgot"
+  },
+  {
+   "ref": "16v.24",
+   "text": "to say the hours of our Lady"
+  },
+  {
+   "ref": "16v.25",
+   "text": "night and day. Now he had a very dear mistress in secret,"
+  },
+  {
+   "ref": "17r.1",
+   "text": "whom he could never speak with except after matins. When"
+  },
+  {
+   "ref": "17r.2",
+   "text": "the solemn matins had been sung at the cathedral, he would go across"
+  },
+  {
+   "ref": "17r.3",
+   "text": "a stream, over a high footbridge, to his lover, and yet"
+  },
+  {
+   "ref": "17r.4",
+   "text": "he never omitted, however much he hurried, or however eager"
+  },
+  {
+   "ref": "17r.5",
+   "text": "he was for his young lady, to say our"
+  },
+  {
+   "ref": "17r.6",
+   "text": "Lady's matins on the way. When he had carried this on a good while,"
+  },
+  {
+   "ref": "17r.7",
+   "text": "see, one night, when he came to the middle of the footbridge, the"
+  },
+  {
+   "ref": "17r.8",
+   "text": "bridge was frozen, and his foot slipped, and he fell into the"
+  },
+  {
+   "ref": "17r.9",
+   "text": "water and drowned. Meanwhile, my very dear ones, as he was just"
+  },
+  {
+   "ref": "17r.10",
+   "text": "drowning, he was saying in our Lady's matins the verse"
+  },
+  {
+   "ref": "17r.11",
+   "text": "Ave Maria gratia plena, dominus tecum [Hail Mary, full of grace, the Lord is with you], with which the angel greeted her when he"
+  },
+  {
+   "ref": "17r.12",
+   "text": "announced to her the holy birth of Christ, when nothing dearer ever befell her."
+  },
+  {
+   "ref": "17r.13",
+   "text": "When the poor man had met his end thus, there came at once the"
+  },
+  {
+   "ref": "17r.14",
+   "text": "holy angels of God, and there came also of the evil spirits from"
+  },
+  {
+   "ref": "17r.15",
+   "text": "hell a great multitude, and they fought over the soul. The"
+  },
+  {
+   "ref": "17r.16",
+   "text": "evil spirits said he was theirs without judgment, for he"
+  },
+  {
+   "ref": "17r.17",
+   "text": "had been found in a great wrong. When the heavenly"
+  },
+  {
+   "ref": "17r.18",
+   "text": "angels were overcome by right and, very sorrowfully,"
+  },
+  {
+   "ref": "17r.19",
+   "text": "were just about to depart, see, my very dear ones, how"
+  },
+  {
+   "ref": "17r.20",
+   "text": "our Lady Saint Mary comes with a mighty host,"
+  },
+  {
+   "ref": "17r.21",
+   "text": "coelestis exercitus, of the heavenly host, and bids them hand her chaplain"
+  },
+  {
+   "ref": "17r.22",
+   "text": "back to her. Against this were the evil spirits,"
+  },
+  {
+   "ref": "17r.23",
+   "text": "and they said she should not demand that they should"
+  },
+  {
+   "ref": "17r.24",
+   "text": "give up to her one who by right judgment was theirs, for he had been"
+  },
+  {
+   "ref": "17r.25",
+   "text": "found in wrongdoing. Then my Lady Saint Mary bade"
+  },
+  {
+   "ref": "17v.1",
+   "text": "an angel go there, and bade him open the drowned priest's"
+  },
+  {
+   "ref": "17v.2",
+   "text": "mouth. Then they found on his tongue, in golden"
+  },
+  {
+   "ref": "17v.3",
+   "text": "letters written, Ave Maria gratia plena, dominus tecum. When the evil"
+  },
+  {
+   "ref": "17v.4",
+   "text": "spirits saw that, they fled altogether. Then the heavenly"
+  },
+  {
+   "ref": "17v.5",
+   "text": "queen bade the holy angels lead her chaplain's soul to grace."
+  },
+  {
+   "ref": "17v.6",
+   "text": "Now, my very dear ones, pray to the heavenly queen,"
+  },
+  {
+   "ref": "17v.7",
+   "text": "since she can well do either, that she command her son"
+  },
+  {
+   "ref": "17v.8",
+   "text": "and beseech her Lord that he deliver us from every kind of evil"
+  },
+  {
+   "ref": "17v.9",
+   "text": "that harms us in body and in soul, and that after"
+  },
+  {
+   "ref": "17v.10",
+   "text": "this transitory life he may place us in the land of the living for all ages."
+  },
+  {
+   "ref": "17v.11",
+   "text": "On Septuagesima. The days of release pass by, the days of observance"
+  },
+  {
+   "ref": "17v.12",
+   "text": "return; the sober time is here; let us seek with pure"
+  },
+  {
+   "ref": "17v.13",
+   "text": "heart the Lord. My very dear ones, the days have come"
+  },
+  {
+   "ref": "17v.14",
+   "text": "when the Alleluia has been laid aside, so that it may not be"
+  },
+  {
+   "ref": "17v.15",
+   "text": "sung before Easter, and marriage is forbidden from this day,"
+  },
+  {
+   "ref": "17v.16",
+   "text": "today, until the Sunday at the end of Easter week."
+  },
+  {
+   "ref": "17v.17",
+   "text": "On that Sunday it is permitted, and then it is forbidden again"
+  },
+  {
+   "ref": "17v.18",
+   "text": "until the Sunday at the end of Pentecost week. Now"
+  },
+  {
+   "ref": "17v.19",
+   "text": "Holy Scripture speaks to us with these words: dies absoluti"
+  },
+  {
+   "ref": "17v.20",
+   "text": "praetereunt, and so on. The days of release are gone;"
+  },
+  {
+   "ref": "17v.21",
+   "text": "the days of observance have come to us. Tempus"
+  },
+  {
+   "ref": "17v.22",
+   "text": "adest sobrium: a sober and a chaste"
+  },
+  {
+   "ref": "17v.23",
+   "text": "time has come to us. We should seek our Lord with a pure and"
+  },
+  {
+   "ref": "17v.24",
+   "text": "clean heart, for as your proverb says: if the"
+  },
+  {
+   "ref": "17v.25",
+   "text": "heart is good, then all is good. How shall our heart be good?"
+  },
+  {
+   "ref": "17v.26",
+   "text": "We should love my Lord with all our heart"
+  },
+  {
+   "ref": "18r.1",
+   "text": "and with all our senses. We should strive for his favour"
+  },
+  {
+   "ref": "18r.2",
+   "text": "with good works, with alms, with fasting, with"
+  },
+  {
+   "ref": "18r.3",
+   "text": "vigils, with holy prayer, and should prepare ourselves"
+  },
+  {
+   "ref": "18r.4",
+   "text": "for the day of the Lord's resurrection. From today it is seventy days"
+  },
+  {
+   "ref": "18r.5",
+   "text": "to the Easter day of our Lord's resurrection, so that we"
+  },
+  {
+   "ref": "18r.6",
+   "text": "may earn here that we may rise from the death of the soul, that we may"
+  },
+  {
+   "ref": "18r.7",
+   "text": "rise from the death of the soul. Which may he himself grant. On Sexagesima, the Gospel."
+  },
+  {
+   "ref": "18r.8",
+   "text": "When a very great crowd was gathering, and from the cities"
+  },
+  {
+   "ref": "18r.9",
+   "text": "were hastening to Jesus, he spoke in a parable: The sower"
+  },
+  {
+   "ref": "18r.10",
+   "text": "went out to sow his fruit. My very dear ones,"
+  },
+  {
+   "ref": "18r.11",
+   "text": "the holy Gospel that we have read today tells us how"
+  },
+  {
+   "ref": "18r.12",
+   "text": "once to our Lord, from very many places, there came"
+  },
+  {
+   "ref": "18r.13",
+   "text": "a very great multitude. Then he told them a parable, and spoke"
+  },
+  {
+   "ref": "18r.14",
+   "text": "thus: exiit qui seminat seminare fructum. A man went out into the field"
+  },
+  {
+   "ref": "18r.15",
+   "text": "in order to sow his seed. When he began to sow,"
+  },
+  {
+   "ref": "18r.16",
+   "text": "some of it fell by the way and was trodden down, and"
+  },
+  {
+   "ref": "18r.17",
+   "text": "the birds ate it up. Some of it fell on a hard stone;"
+  },
+  {
+   "ref": "18r.18",
+   "text": "when it came up, it withered, for because of the hardness it"
+  },
+  {
+   "ref": "18r.19",
+   "text": "had no moisture. Some of it fell among the thorns; when"
+  },
+  {
+   "ref": "18r.20",
+   "text": "the thorns came up, they choked the good seed."
+  },
+  {
+   "ref": "18r.21",
+   "text": "Et aliud cecidit in terram bonam et fecit fructum centuplum."
+  },
+  {
+   "ref": "18r.22",
+   "text": "Some of the seed fell on good earth and brought forth"
+  },
+  {
+   "ref": "18r.23",
+   "text": "a hundredfold increase. When our Lord"
+  },
+  {
+   "ref": "18r.24",
+   "text": "had told such a parable, he called to all the multitude that"
+  },
+  {
+   "ref": "18r.25",
+   "text": "had gathered there: qui habet aures audiendi audiat. Whoever"
+  },
+  {
+   "ref": "18r.26",
+   "text": "has ears to hear, let him hear this figurative speech."
+  },
+  {
+   "ref": "18v.1",
+   "text": "He did not say that without reason in any way, as if he spoke thus:"
+  },
+  {
+   "ref": "18v.2",
+   "text": "I know well that there is no one here who does not have the ears of the"
+  },
+  {
+   "ref": "18v.3",
+   "text": "body; to this figurative speech everyone should"
+  },
+  {
+   "ref": "18v.4",
+   "text": "open the ears of the heart. Meanwhile his"
+  },
+  {
+   "ref": "18v.5",
+   "text": "disciples, the holy twelve apostles, went to him and asked him"
+  },
+  {
+   "ref": "18v.6",
+   "text": "to deign to tell them the meaning of the deep speech. Then he"
+  },
+  {
+   "ref": "18v.7",
+   "text": "began and told them thus: semen est verbum dei. The seed is"
+  },
+  {
+   "ref": "18v.8",
+   "text": "the word of God. Almighty God sends the seed out into"
+  },
+  {
+   "ref": "18v.9",
+   "text": "the world to be sown, whenever the holy archbishops, bishops"
+  },
+  {
+   "ref": "18v.10",
+   "text": "and other ordained people, teachers of Christendom, speak the word of God,"
+  },
+  {
+   "ref": "18v.11",
+   "text": "in the same way as the diligent farmer casts his"
+  },
+  {
+   "ref": "18v.12",
+   "text": "seed on the field. That which fell there on the way, and"
+  },
+  {
+   "ref": "18v.13",
+   "text": "people trod it down and afterwards the birds ate it, signifies"
+  },
+  {
+   "ref": "18v.14",
+   "text": "those who hear the word of God, and as soon as"
+  },
+  {
+   "ref": "18v.15",
+   "text": "they come from church, forget it, with evil thoughts,"
+  },
+  {
+   "ref": "18v.16",
+   "text": "with evil deeds; and the birds eat it,"
+  },
+  {
+   "ref": "18v.17",
+   "text": "for the evil spirits draw it out of the ungrateful person's"
+  },
+  {
+   "ref": "18v.18",
+   "text": "heart. Thus the seed of the word of God becomes in them"
+  },
+  {
+   "ref": "18v.19",
+   "text": "fruitless. The seed that fell there on the stone signifies"
+  },
+  {
+   "ref": "18v.20",
+   "text": "the people who are hard of heart. 'And these have no"
+  },
+  {
+   "ref": "18v.21",
+   "text": "root, for they believe for a while, and in time of temptation"
+  },
+  {
+   "ref": "18v.22",
+   "text": "fall away.' These same stone-hard people receive"
+  },
+  {
+   "ref": "18v.23",
+   "text": "the seed of the word of God with joy, but they have"
+  },
+  {
+   "ref": "18v.24",
+   "text": "no steadfast root, for they believe for a while."
+  },
+  {
+   "ref": "18v.25",
+   "text": "But if any distress or any temptation comes upon them,"
+  },
+  {
+   "ref": "18v.26",
+   "text": "they at once fall away from the holy faith and"
+  },
+  {
+   "ref": "19r.1",
+   "text": "from good works. So in the end they are fruitless."
+  },
+  {
+   "ref": "19r.2",
+   "text": "The seed that fell among the thorns signifies the people who"
+  },
+  {
+   "ref": "19r.3",
+   "text": "hear the word of God, and by riches and by the world's"
+  },
+  {
+   "ref": "19r.4",
+   "text": "pleasures are so badly choked that the word of God can bring no"
+  },
+  {
+   "ref": "19r.5",
+   "text": "yield in good works. Now, my very dear ones,"
+  },
+  {
+   "ref": "19r.6",
+   "text": "you should nevertheless notice in these words of my Lord a strange"
+  },
+  {
+   "ref": "19r.7",
+   "text": "thing: that he has likened this world's riches and the pleasure"
+  },
+  {
+   "ref": "19r.8",
+   "text": "of this transitory life to thorns, 'especially"
+  },
+  {
+   "ref": "19r.9",
+   "text": "since those prick, while these delight.' For as long as thorns"
+  },
+  {
+   "ref": "19r.10",
+   "text": "prick and scratch, the world's riches and this body's"
+  },
+  {
+   "ref": "19r.11",
+   "text": "pleasures give a person joy and great delight."
+  },
+  {
+   "ref": "19r.12",
+   "text": "This hidden saying of my Lord we shall explain to you, with the"
+  },
+  {
+   "ref": "19r.13",
+   "text": "help of him who spoke it. This world's riches and all its"
+  },
+  {
+   "ref": "19r.14",
+   "text": "honour, and the pleasure of the wretched body, may well be likened"
+  },
+  {
+   "ref": "19r.15",
+   "text": "to the hedge-thorn and the thorns; for as sweet and as soft as they"
+  },
+  {
+   "ref": "19r.16",
+   "text": "are here, so hard and so bitter will they become in that world,"
+  },
+  {
+   "ref": "19r.17",
+   "text": "as your proverb there says: 'All the world's delight ends in"
+  },
+  {
+   "ref": "19r.18",
+   "text": "grief.' From that may almighty God keep you. 'And other fell"
+  },
+  {
+   "ref": "19r.19",
+   "text": "on good ground and brought forth fruit a hundredfold.' Some"
+  },
+  {
+   "ref": "19r.20",
+   "text": "grain fell on good earth and brought a hundredfold"
+  },
+  {
+   "ref": "19r.21",
+   "text": "yield. The earth that brings the hundredfold yield"
+  },
+  {
+   "ref": "19r.22",
+   "text": "signifies the hearts of good and gentle people who"
+  },
+  {
+   "ref": "19r.23",
+   "text": "hear the word of God with good will and afterwards do"
+  },
+  {
+   "ref": "19r.24",
+   "text": "good works. They receive, my very dear ones, the hundredfold"
+  },
+  {
+   "ref": "19r.25",
+   "text": "reward and eternal life, as God himself has promised them:"
+  },
+  {
+   "ref": "19r.26",
+   "text": "'Amen I say to you, that everyone who leaves house or father"
+  },
+  {
+   "ref": "19v.1",
+   "text": "or mother or wife or sons or fields for my"
+  },
+  {
+   "ref": "19v.2",
+   "text": "name's sake shall receive a hundredfold and possess eternal life.' I will"
+  },
+  {
+   "ref": "19v.3",
+   "text": "tell you truly: whoever for the sake of my favour and for my"
+  },
+  {
+   "ref": "19v.4",
+   "text": "name leaves his house, or his father, or his mother, or"
+  },
+  {
+   "ref": "19v.5",
+   "text": "his wife, or his children, or freehold or fief, he shall"
+  },
+  {
+   "ref": "19v.6",
+   "text": "receive the hundredfold yield and the eternal reward"
+  },
+  {
+   "ref": "19v.7",
+   "text": "in the kingdom of my Lord. Which may he himself grant. Quinquagesima Sunday."
+  },
+  {
+   "ref": "19v.8",
+   "text": "'Jesus took the twelve disciples and said to them: Behold, we are going up"
+  },
+  {
+   "ref": "19v.9",
+   "text": "to Jerusalem, and all things shall be fulfilled that were written by the prophets about"
+  },
+  {
+   "ref": "19v.10",
+   "text": "the Son of Man.' My very dear ones, the holy Gospel tells us how"
+  },
+  {
+   "ref": "19v.11",
+   "text": "our Lord, almighty God, once took his disciples,"
+  },
+  {
+   "ref": "19v.12",
+   "text": "the holy twelve apostles, to himself, and came to Jerusalem"
+  },
+  {
+   "ref": "19v.13",
+   "text": "and said to them: 'We have come here to Jerusalem. In"
+  },
+  {
+   "ref": "19v.14",
+   "text": "this city shall come to pass all that the holy prophets long"
+  },
+  {
+   "ref": "19v.15",
+   "text": "ago prophesied of the Virgin's son. For he shall be delivered to the Gentiles"
+  },
+  {
+   "ref": "19v.16",
+   "text": "and shall be mocked and scourged and spat upon.' The Virgin's son shall be"
+  },
+  {
+   "ref": "19v.17",
+   "text": "handed over to the heathen, and shall be mocked, and shall be"
+  },
+  {
+   "ref": "19v.18",
+   "text": "struck, and shall be spat upon. 'And after they have scourged him"
+  },
+  {
+   "ref": "19v.19",
+   "text": "they will kill him, and on the third day he will rise again.' After great torment"
+  },
+  {
+   "ref": "19v.20",
+   "text": "and after heavy beating they shall nail him to the cross;"
+  },
+  {
+   "ref": "19v.21",
+   "text": "on it he will die, and will rise on the third day from"
+  },
+  {
+   "ref": "19v.22",
+   "text": "death. These words, my very dear ones, my Lord said to his"
+  },
+  {
+   "ref": "19v.23",
+   "text": "disciples because he well knew that they would be grieved"
+  },
+  {
+   "ref": "19v.24",
+   "text": "by his death; therefore he told them long beforehand how"
+  },
+  {
+   "ref": "19v.25",
+   "text": "it would go concerning his death, and how he would also rise"
+  },
+  {
+   "ref": "19v.26",
+   "text": "from death. 'And it came to pass, as they drew near to Jericho, a certain blind"
+  },
+  {
+   "ref": "20r.1",
+   "text": "man meanwhile sat by the way begging.' When my Lord had come near,"
+  },
+  {
+   "ref": "20r.2",
+   "text": "from Jerusalem, to a town called Jericho, there"
+  },
+  {
+   "ref": "20r.3",
+   "text": "sat a blind man by the road and begged the people who went to"
+  },
+  {
+   "ref": "20r.4",
+   "text": "and fro to have mercy on him. This same blind man, when he"
+  },
+  {
+   "ref": "20r.5",
+   "text": "heard the great crowd, for a mighty crowd"
+  },
+  {
+   "ref": "20r.6",
+   "text": "went with our Lord God at all times, on account of many"
+  },
+  {
+   "ref": "20r.7",
+   "text": "kinds of need, both of body and of soul, then the blind man asked what"
+  },
+  {
+   "ref": "20r.8",
+   "text": "that was. Then he was told: Jesus of Nazareth was passing there, born in Nazareth."
+  },
+  {
+   "ref": "20r.9",
+   "text": "Jesus, the holy name which the angel gave to our"
+  },
+  {
+   "ref": "20r.10",
+   "text": "Lord before he was born, is translated from the"
+  },
+  {
+   "ref": "20r.11",
+   "text": "Hebrew tongue into the Latin tongue as salvator, a healer"
+  },
+  {
+   "ref": "20r.12",
+   "text": "or a saviour. He may well be called saviour, for he had come into this world"
+  },
+  {
+   "ref": "20r.13",
+   "text": "for the healing and comfort of all"
+  },
+  {
+   "ref": "20r.14",
+   "text": "holy Christendom. When the blind man heard the holy name, because"
+  },
+  {
+   "ref": "20r.15",
+   "text": "he well understood the meaning of the name, he cried out with these"
+  },
+  {
+   "ref": "20r.16",
+   "text": "words: 'Jesus, son of David, have mercy on me.' Holy healer,"
+  },
+  {
+   "ref": "20r.17",
+   "text": "sure saviour, of David's lineage, have mercy on me."
+  },
+  {
+   "ref": "20r.18",
+   "text": "Now hear, my very dear ones, how this man in a few"
+  },
+  {
+   "ref": "20r.19",
+   "text": "words has wholly embraced the holy Christian faith."
+  },
+  {
+   "ref": "20r.20",
+   "text": "In saying that he should have mercy on him, he believes"
+  },
+  {
+   "ref": "20r.21",
+   "text": "that he is the Son of God, and one who can well help him with"
+  },
+  {
+   "ref": "20r.22",
+   "text": "his divine power. In saying 'son of David', by that"
+  },
+  {
+   "ref": "20r.23",
+   "text": "he believes that he is the Virgin's son, for my Lady"
+  },
+  {
+   "ref": "20r.24",
+   "text": "Saint Mary was born of the lineage of the holy king David."
+  },
+  {
+   "ref": "20r.25",
+   "text": "'And those who went before and those who followed rebuked him,"
+  },
+  {
+   "ref": "20r.26",
+   "text": "that he should be silent; but he cried out all the more: Son of David, have mercy on me.'"
+  },
+  {
+   "ref": "20v.1",
+   "text": "'And Jesus stood and commanded him to be called to him. And when he had come near,"
+  },
+  {
+   "ref": "20v.2",
+   "text": "he asked him, saying: What do you want me to do for you? He answered: Lord,"
+  },
+  {
+   "ref": "20v.3",
+   "text": "that I may see. And Jesus said to him: See; your faith has made you whole.'"
+  },
+  {
+   "ref": "20v.4",
+   "text": "Now, my very dear ones, as we began to tell you today, when"
+  },
+  {
+   "ref": "20v.5",
+   "text": "our Lord's disciples doubted whether the Son of God"
+  },
+  {
+   "ref": "20v.6",
+   "text": "and the Virgin's son, since he died of his own will,"
+  },
+  {
+   "ref": "20v.7",
+   "text": "could rise from death on the third day, then"
+  },
+  {
+   "ref": "20v.8",
+   "text": "my Lord performed a sign on the unseeing man:"
+  },
+  {
+   "ref": "20v.9",
+   "text": "him he made seeing by his divine power."
+  },
+  {
+   "ref": "20v.10",
+   "text": "The unseeing man, my very dear ones, signifies every"
+  },
+  {
+   "ref": "20v.11",
+   "text": "person who is caught in great sins. These"
+  },
+  {
+   "ref": "20v.12",
+   "text": "bring it about that the wretched person cannot turn toward the eternal"
+  },
+  {
+   "ref": "20v.13",
+   "text": "grace the eyes of his heart, and"
+  },
+  {
+   "ref": "20v.14",
+   "text": "cannot have the holy light of the kingdom of heaven. What shall the"
+  },
+  {
+   "ref": "20v.15",
+   "text": "wretched person do now? He shall implore God at all times that,"
+  },
+  {
+   "ref": "20v.16",
+   "text": "for the sake of the humanity which he received from our Lady Saint"
+  },
+  {
+   "ref": "20v.17",
+   "text": "Mary, he have mercy on him, that he"
+  },
+  {
+   "ref": "20v.18",
+   "text": "enlighten his heart with the light of the Holy Spirit. Now it stands"
+  },
+  {
+   "ref": "20v.19",
+   "text": "written there: 'And those who went before rebuked him, that he should be silent.'"
+  },
+  {
+   "ref": "20v.20",
+   "text": "When the poor unseeing man called upon our Lord, those"
+  },
+  {
+   "ref": "20v.21",
+   "text": "who went before him rebuked him and told him to be silent."
+  },
+  {
+   "ref": "20v.22",
+   "text": "The crowd, my very dear ones, which shouted at the begging man on account of our"
+  },
+  {
+   "ref": "20v.23",
+   "text": "Lord, and hinders him from calling on our Lord,"
+  },
+  {
+   "ref": "20v.24",
+   "text": "these are the evil thoughts that come upon us"
+  },
+  {
+   "ref": "20v.25",
+   "text": "just when we ought to pray our very best. These the"
+  },
+  {
+   "ref": "20v.26",
+   "text": "hateful enemy sends to us, so that they may hinder us from gaining salvation"
+  },
+  {
+   "ref": "21r.1",
+   "text": "and grace and the eternal light from our Lord."
+  },
+  {
+   "ref": "21r.2",
+   "text": "Now we must resist the devil's snares, and must"
+  },
+  {
+   "ref": "21r.3",
+   "text": "resist the evil thoughts, so that we do not lose heart in the service of God"
+  },
+  {
+   "ref": "21r.4",
+   "text": "and in holy prayer. Then God will have mercy"
+  },
+  {
+   "ref": "21r.5",
+   "text": "on us and give us back our sight, so that we"
+  },
+  {
+   "ref": "21r.6",
+   "text": "may see 'with the eyes of the heart', with the eyes of the heart, 'how"
+  },
+  {
+   "ref": "21r.7",
+   "text": "sweet and how gentle is the Lord', how sweet and how kind our"
+  },
+  {
+   "ref": "21r.8",
+   "text": "Lord is 'to all who call upon him in truth', to all those"
+  },
+  {
+   "ref": "21r.9",
+   "text": "who call upon him with an upright heart. To them he gives eternal"
+  },
+  {
+   "ref": "21r.10",
+   "text": "salvation, both of body and of soul, and gives them after this life"
+  },
+  {
+   "ref": "21r.11",
+   "text": "eternal life. Which may he himself grant. Wednesday at the beginning of the fast."
+  },
+  {
+   "ref": "21r.12",
+   "text": "When you fast, do not be gloomy like the hypocrites. My very"
+  },
+  {
+   "ref": "21r.13",
+   "text": "dear ones, our Lord, almighty God, because he"
+  },
+  {
+   "ref": "21r.14",
+   "text": "is gracious and good, did not want this: since he"
+  },
+  {
+   "ref": "21r.15",
+   "text": "had destined the human race for life,"
+  },
+  {
+   "ref": "21r.16",
+   "text": "he would not allow that it should for ever remain"
+  },
+  {
+   "ref": "21r.17",
+   "text": "in death. Just as the first human beings, Adam"
+  },
+  {
+   "ref": "21r.18",
+   "text": "and Eve, were led into sin by the devil in holy"
+  },
+  {
+   "ref": "21r.19",
+   "text": "paradise, with the very evil eating of the forbidden fruit, so"
+  },
+  {
+   "ref": "21r.20",
+   "text": "God has taught us how we may escape the death of the soul"
+  },
+  {
+   "ref": "21r.21",
+   "text": "and win back the eternal life of the kingdom of heaven,"
+  },
+  {
+   "ref": "21r.22",
+   "text": "with the holy Lenten fast, which we today must"
+  },
+  {
+   "ref": "21r.23",
+   "text": "begin joyfully, in the name of the Lord, in the name of almighty"
+  },
+  {
+   "ref": "21r.24",
+   "text": "God. Now he speaks to us today, my very dear ones, with these"
+  },
+  {
+   "ref": "21r.25",
+   "text": "words: When you fast, do not be like the hypocrites. When you fast and wish to win God's favour with"
+  },
+  {
+   "ref": "21r.26",
+   "text": "your humility, you must not do as"
+  },
+  {
+   "ref": "21v.1",
+   "text": "the hypocrites, who perform all their good deeds for the sake of worldly wealth."
+  },
+  {
+   "ref": "21v.2",
+   "text": "They do not do [it] for God, but so that people may"
+  },
+  {
+   "ref": "21v.3",
+   "text": "think the better of them and show them the more honour. Now hear,"
+  },
+  {
+   "ref": "21v.4",
+   "text": "my very dear ones, what reward they receive. Amen I say to you, they have received"
+  },
+  {
+   "ref": "21v.5",
+   "text": "their reward. I will tell you truly, says my Lord,"
+  },
+  {
+   "ref": "21v.6",
+   "text": "these same hypocrites have received their reward. Such reward"
+  },
+  {
+   "ref": "21v.7",
+   "text": "as they wished to receive from people, honour and praise for their good deeds,"
+  },
+  {
+   "ref": "21v.8",
+   "text": "that reward they have received in this world,"
+  },
+  {
+   "ref": "21v.9",
+   "text": "and they are cast out from the holy reward of the eternal kingdom. But you,"
+  },
+  {
+   "ref": "21v.10",
+   "text": "when you fast, anoint your head and wash your face."
+  },
+  {
+   "ref": "21v.11",
+   "text": "Mark, my very dear ones, these words of my Lord: whenever you"
+  },
+  {
+   "ref": "21v.12",
+   "text": "fast, you must anoint your head and you must wash your face"
+  },
+  {
+   "ref": "21v.13",
+   "text": "clean. These words are figurative. We"
+  },
+  {
+   "ref": "21v.14",
+   "text": "shall open them to you with the help of him who spoke them. How"
+  },
+  {
+   "ref": "21v.15",
+   "text": "shall we anoint our head? With holy churchgoing,"
+  },
+  {
+   "ref": "21v.16",
+   "text": "with holy prayer. We will prove to you that"
+  },
+  {
+   "ref": "21v.17",
+   "text": "holy and pure prayer is a salve for the soul. I saw,"
+  },
+  {
+   "ref": "21v.18",
+   "text": "says John, twenty-four elders standing before"
+  },
+  {
+   "ref": "21v.19",
+   "text": "the face of the Lamb, holding golden bowls full of incense,"
+  },
+  {
+   "ref": "21v.20",
+   "text": "which are the prayers of the saints. Saint John the Evangelist, who had fully seen my Lord's"
+  },
+  {
+   "ref": "21v.21",
+   "text": "secrets, said that he had seen there"
+  },
+  {
+   "ref": "21v.22",
+   "text": "in heaven twenty-four elders, who held"
+  },
+  {
+   "ref": "21v.23",
+   "text": "in their hands golden vessels full of precious salve. That was the"
+  },
+  {
+   "ref": "21v.24",
+   "text": "holy prayer which Christendom brings day and night to my"
+  },
+  {
+   "ref": "21v.25",
+   "text": "Lord's ears. We must also wash our face."
+  },
+  {
+   "ref": "22r.1",
+   "text": "With what? With holy almsgiving. Then it will be with us as"
+  },
+  {
+   "ref": "22r.2",
+   "text": "is written: As water quenches fire, so alms quench"
+  },
+  {
+   "ref": "22r.3",
+   "text": "sin. As water quenches fire, so"
+  },
+  {
+   "ref": "22r.4",
+   "text": "alms quench sin. With these good works, my very dear ones,"
+  },
+  {
+   "ref": "22r.5",
+   "text": "with churchgoing, with prayer, with alms, we earn"
+  },
+  {
+   "ref": "22r.6",
+   "text": "that after this transitory life we possess eternal"
+  },
+  {
+   "ref": "22r.7",
+   "text": "life, as he has promised us. And your Father, who sees in secret,"
+  },
+  {
+   "ref": "22r.8",
+   "text": "will reward you. As if he said thus: the eternal Father"
+  },
+  {
+   "ref": "22r.9",
+   "text": "there in heaven, who well knows the secrets of all hearts,"
+  },
+  {
+   "ref": "22r.10",
+   "text": "rewards the good works which he knows were done very sincerely"
+  },
+  {
+   "ref": "22r.11",
+   "text": "for the sake of his favour, not for worldly"
+  },
+  {
+   "ref": "22r.12",
+   "text": "fame. Do not lay up for yourselves treasures on earth, where"
+  },
+  {
+   "ref": "22r.13",
+   "text": "rust and moth destroy, and where thieves dig through and steal."
+  },
+  {
+   "ref": "22r.14",
+   "text": "My Lord, my very dear ones, admonishes us as a father"
+  },
+  {
+   "ref": "22r.15",
+   "text": "his dear children. He says: you must not lay up treasure on this"
+  },
+  {
+   "ref": "22r.16",
+   "text": "earth, where rust and moths spoil your treasure,"
+  },
+  {
+   "ref": "22r.17",
+   "text": "where thieves also dig in and steal. Our treasure is"
+  },
+  {
+   "ref": "22r.18",
+   "text": "our good works. If we do them for worldly"
+  },
+  {
+   "ref": "22r.19",
+   "text": "wealth, then both rust and moths eat up our treasure,"
+  },
+  {
+   "ref": "22r.20",
+   "text": "for by that we lose both body and soul. The evil"
+  },
+  {
+   "ref": "22r.21",
+   "text": "thieves are the evil spirits, who dig into the chamber"
+  },
+  {
+   "ref": "22r.22",
+   "text": "of our heart and steal our treasure and our"
+  },
+  {
+   "ref": "22r.23",
+   "text": "good deeds. For the devil is a craftsman of a thousand [arts], who has"
+  },
+  {
+   "ref": "22r.24",
+   "text": "a thousand names, a thousand arts of harming. The hateful enemy has"
+  },
+  {
+   "ref": "22r.25",
+   "text": "a thousand names and a thousand wiles, how he may harm us"
+  },
+  {
+   "ref": "22v.1",
+   "text": "and how he may lead us astray from our good deeds. What"
+  },
+  {
+   "ref": "22v.2",
+   "text": "shall we do now? Lay up for yourselves treasures in heaven, where neither rust"
+  },
+  {
+   "ref": "22v.3",
+   "text": "nor moth destroys, and where thieves do not dig through nor steal."
+  },
+  {
+   "ref": "22v.4",
+   "text": "You must lay your treasure in the heavenly chamber. You must"
+  },
+  {
+   "ref": "22v.5",
+   "text": "do as Saint Lawrence did. He was chaplain to a very powerful pope,"
+  },
+  {
+   "ref": "22v.6",
+   "text": "Saint Sixtus, who was martyred for God's sake and"
+  },
+  {
+   "ref": "22v.7",
+   "text": "left to his dear chaplain the great church treasure. Then"
+  },
+  {
+   "ref": "22v.8",
+   "text": "God's treasurer gathered all he could find: widows"
+  },
+  {
+   "ref": "22v.9",
+   "text": "and orphans, blind and lame and sick, and"
+  },
+  {
+   "ref": "22v.10",
+   "text": "all who were in need, and shared the treasure out among them so completely that"
+  },
+  {
+   "ref": "22v.11",
+   "text": "not a penny was left over for him. When the emperor Decius"
+  },
+  {
+   "ref": "22v.12",
+   "text": "ordered him to give him the treasure, and ordered him to be roasted on an iron grill,"
+  },
+  {
+   "ref": "22v.13",
+   "text": "then the holy man said joyfully on the grill:"
+  },
+  {
+   "ref": "22v.14",
+   "text": "I am roasted; now turn [me] and eat. For the riches of the church which you seek"
+  },
+  {
+   "ref": "22v.15",
+   "text": "the hands of the poor have carried into the heavenly treasuries. He said:"
+  },
+  {
+   "ref": "22v.16",
+   "text": "I am well roasted; turn me over and eat me, for"
+  },
+  {
+   "ref": "22v.17",
+   "text": "I am well done. The church treasure that you demand of me,"
+  },
+  {
+   "ref": "22v.18",
+   "text": "the hands of the needy have carried into the heavenly"
+  },
+  {
+   "ref": "22v.19",
+   "text": "treasure chamber. So must we do; then we shall find"
+  },
+  {
+   "ref": "22v.20",
+   "text": "our treasure most surely, for we do no"
+  },
+  {
+   "ref": "22v.21",
+   "text": "good deed here so small that it will not be given back to us in the kingdom of heaven"
+  },
+  {
+   "ref": "22v.22",
+   "text": "with hundredfold reward. Remember,"
+  },
+  {
+   "ref": "22v.23",
+   "text": "my very dear ones, what the priest says to you today"
+  },
+  {
+   "ref": "22v.24",
+   "text": "when, according to Christian custom, he puts the ashes on"
+  },
+  {
+   "ref": "22v.25",
+   "text": "your head. He says thus: Remember, man, that you are ash"
+  },
+  {
+   "ref": "22v.26",
+   "text": "and to ash you will return. Remember well, man, that you"
+  },
+  {
+   "ref": "23r.1",
+   "text": "are ash and must become ash. There is no"
+  },
+  {
+   "ref": "23r.2",
+   "text": "human being who does not know well that my Lord had created the first man,"
+  },
+  {
+   "ref": "23r.3",
+   "text": "lord Adam, from the earth, and had"
+  },
+  {
+   "ref": "23r.4",
+   "text": "yet created him so that he could never die if"
+  },
+  {
+   "ref": "23r.5",
+   "text": "he had not transgressed my Lord's command. When he then became disobedient"
+  },
+  {
+   "ref": "23r.6",
+   "text": "through the devil's envy, my Lord cast him out"
+  },
+  {
+   "ref": "23r.7",
+   "text": "from great honour and bade him till the earth, with these words:"
+  },
+  {
+   "ref": "23r.8",
+   "text": "In the sweat of your face you shall eat your bread, until you return"
+  },
+  {
+   "ref": "23r.9",
+   "text": "to the earth from which you were taken, and to dust you shall return. With the"
+  },
+  {
+   "ref": "23r.10",
+   "text": "sweat of your face you must eat your bread, until you come"
+  },
+  {
+   "ref": "23r.11",
+   "text": "back to the earth from which you were taken, for you are dust"
+  },
+  {
+   "ref": "23r.12",
+   "text": "and must become dust again. Now, my very"
+  },
+  {
+   "ref": "23r.13",
+   "text": "dear ones, now pray my Lord that he may renew the Holy Spirit within"
+  },
+  {
+   "ref": "23r.14",
+   "text": "us, since through habit we have grown old in sins,"
+  },
+  {
+   "ref": "23r.15",
+   "text": "that he may enlighten our heart with the Holy Spirit,"
+  },
+  {
+   "ref": "23r.16",
+   "text": "so that we may complete this holy fast, which we begin today, with"
+  },
+  {
+   "ref": "23r.17",
+   "text": "all good works in such a way that we receive reward"
+  },
+  {
+   "ref": "23r.18",
+   "text": "from my Lord and that it may be fruitful to us"
+  },
+  {
+   "ref": "23r.19",
+   "text": "for body and soul. Which may he himself grant. Sunday in Lent."
+  },
+  {
+   "ref": "23r.20",
+   "text": "Jesus was led into the desert by the Spirit to be tempted by the devil."
+  },
+  {
+   "ref": "23r.21",
+   "text": "My very dear ones, since holy scripture is arranged"
+  },
+  {
+   "ref": "23r.22",
+   "text": "according to each season that holy Christendom is to"
+  },
+  {
+   "ref": "23r.23",
+   "text": "observe, for that reason the holy gospel is appointed to us to live by"
+  },
+  {
+   "ref": "23r.24",
+   "text": "which we have heard today, at the beginning of the holy"
+  },
+  {
+   "ref": "23r.25",
+   "text": "Lenten fast. It tells us how our Lord was led"
+  },
+  {
+   "ref": "23r.26",
+   "text": "by his own Spirit into a desert, so that the enemy might tempt him,"
+  },
+  {
+   "ref": "23v.1",
+   "text": "as he himself permitted. And when he had fasted forty days and forty nights,"
+  },
+  {
+   "ref": "23v.2",
+   "text": "afterwards he was hungry. This holy fast has come to us from"
+  },
+  {
+   "ref": "23v.3",
+   "text": "a great origin. The lord Moses, a very holy"
+  },
+  {
+   "ref": "23v.4",
+   "text": "man, fasted it, so that he was entirely without food, and earned by it that he"
+  },
+  {
+   "ref": "23v.5",
+   "text": "became so especially dear to God that he spoke with him intimately, just"
+  },
+  {
+   "ref": "23v.6",
+   "text": "as a friend speaks intimately with his friend, and that he"
+  },
+  {
+   "ref": "23v.7",
+   "text": "gave him the old law, which he had written with his own hand."
+  },
+  {
+   "ref": "23v.8",
+   "text": "The same fast was also fasted by the lord Elijah, a very holy"
+  },
+  {
+   "ref": "23v.9",
+   "text": "prophet, and he earned by it that God, while he was living, with"
+  },
+  {
+   "ref": "23v.10",
+   "text": "body and with soul, carried him up into the air, and has kept him still so"
+  },
+  {
+   "ref": "23v.11",
+   "text": "in his grace, with his companion the lord Enoch,"
+  },
+  {
+   "ref": "23v.12",
+   "text": "until the general judgement. Then they shall again proclaim the word of God"
+  },
+  {
+   "ref": "23v.13",
+   "text": "to all holy Christendom. The two lords whom"
+  },
+  {
+   "ref": "23v.14",
+   "text": "we have now named, they are two originators of this"
+  },
+  {
+   "ref": "23v.15",
+   "text": "holy Lenten fast. They lived long before our Lord's birth."
+  },
+  {
+   "ref": "23v.16",
+   "text": "When our Lord, after five thousand years, came into this world,"
+  },
+  {
+   "ref": "23v.17",
+   "text": "true God and true man, then he renewed"
+  },
+  {
+   "ref": "23v.18",
+   "text": "this holy fast after his baptism, and hallowed"
+  },
+  {
+   "ref": "23v.19",
+   "text": "it with his own fasting, fully forty days and"
+  },
+  {
+   "ref": "23v.20",
+   "text": "forty nights, so that he ate nothing. Et accedens tentator"
+  },
+  {
+   "ref": "23v.21",
+   "text": "dixit ei: si filius Dei es, dic ut lapides isti panes fiant. The hateful"
+  },
+  {
+   "ref": "23v.22",
+   "text": "enemy, my very dear ones, because with the first man, the"
+  },
+  {
+   "ref": "23v.23",
+   "text": "lord Adam, he had succeeded well, so that by his counsel he"
+  },
+  {
+   "ref": "23v.24",
+   "text": "ate the forbidden fruit, for which he was driven out of the delightful"
+  },
+  {
+   "ref": "23v.25",
+   "text": "paradise, and death was brought both upon him and upon all mankind,"
+  },
+  {
+   "ref": "23v.26",
+   "text": "then he was certain that he"
+  },
+  {
+   "ref": "24r.1",
+   "text": "could likewise deceive the new Adam, our Lord Jesus Christ, the Son of God and"
+  },
+  {
+   "ref": "24r.2",
+   "text": "the Virgin's son. Quia divinitas palliata fuit"
+  },
+  {
+   "ref": "24r.3",
+   "text": "humanitate: because the Godhead was covered with the manhood."
+  },
+  {
+   "ref": "24r.4",
+   "text": "Then the devil wanted to suppose that my Lord was a mere man,"
+  },
+  {
+   "ref": "24r.5",
+   "text": "like any other man, and that he could not hold himself back against any"
+  },
+  {
+   "ref": "24r.6",
+   "text": "human frailty, and spoke thus"
+  },
+  {
+   "ref": "24r.7",
+   "text": "to him: 'If you are the Son of God, then command these stones to become bread.'"
+  },
+  {
+   "ref": "24r.8",
+   "text": "That would have been easy, my very dear ones, for my Lord to do, that he"
+  },
+  {
+   "ref": "24r.9",
+   "text": "should make bread out of the stones, he who from little seed"
+  },
+  {
+   "ref": "24r.10",
+   "text": "fills the mighty fields with grain. But because he well knew the"
+  },
+  {
+   "ref": "24r.11",
+   "text": "devil's guile, he would not do it at that time,"
+  },
+  {
+   "ref": "24r.12",
+   "text": "and answered the devil thus: Non in solo pane vivit"
+  },
+  {
+   "ref": "24r.13",
+   "text": "homo, sed in omni verbo Dei. 'Man cannot"
+  },
+  {
+   "ref": "24r.14",
+   "text": "live from bread alone; he must live from the"
+  },
+  {
+   "ref": "24r.15",
+   "text": "word of God.' Then the enemy led my Lord up onto a great"
+  },
+  {
+   "ref": "24r.16",
+   "text": "height, and spoke thus to him: Si filius Dei es, mitte te deorsum."
+  },
+  {
+   "ref": "24r.17",
+   "text": "'If you are the Son of God, then let yourself down backwards from this great"
+  },
+  {
+   "ref": "24r.18",
+   "text": "height, for it is written of you: Angelis suis mandavit de"
+  },
+  {
+   "ref": "24r.19",
+   "text": "te etc., ne forte offendas ad lapidem pedem"
+  },
+  {
+   "ref": "24r.20",
+   "text": "tuum. God, whom you claim to be your father, has commanded his heavenly"
+  },
+  {
+   "ref": "24r.21",
+   "text": "angels that they should carry you in their hands, so that"
+  },
+  {
+   "ref": "24r.22",
+   "text": "your foot may not even strike against any stone.' That too would have been"
+  },
+  {
+   "ref": "24r.23",
+   "text": "easy for my Lord to do; he would not do it because of"
+  },
+  {
+   "ref": "24r.24",
+   "text": "the devil's guile. Nor would he answer angrily,"
+  },
+  {
+   "ref": "24r.25",
+   "text": "but all according to holy scripture: Non tentabis"
+  },
+  {
+   "ref": "24r.26",
+   "text": "Dominum Deum tuum. 'Scripture says: you shall not tempt your"
+  },
+  {
+   "ref": "24v.1",
+   "text": "Lord, almighty God.' Then the"
+  },
+  {
+   "ref": "24v.2",
+   "text": "enemy took him onto a high mountain, and showed him all the kingdoms of the"
+  },
+  {
+   "ref": "24v.3",
+   "text": "world, and all their honour and their splendour, and spoke thus to"
+  },
+  {
+   "ref": "24v.4",
+   "text": "his Creator: 'All the kingdoms of this world, and their honour and their"
+  },
+  {
+   "ref": "24v.5",
+   "text": "splendour, I give you, if you worship me.' Now hear"
+  },
+  {
+   "ref": "24v.6",
+   "text": "great pride and great folly: that he promised my Lord"
+  },
+  {
+   "ref": "24v.7",
+   "text": "all the kingdoms of the world, to whom heaven and earth and all that"
+  },
+  {
+   "ref": "24v.8",
+   "text": "is therein is fully and as his own subject, for"
+  },
+  {
+   "ref": "24v.9",
+   "text": "he created it all together; and that he demanded to be worshipped"
+  },
+  {
+   "ref": "24v.10",
+   "text": "by him whom the nine choirs of the heavenly angels, and many"
+  },
+  {
+   "ref": "24v.11",
+   "text": "hundred thousand saints, and all who are on"
+  },
+  {
+   "ref": "24v.12",
+   "text": "earth and under the earth, willing or unwilling, must"
+  },
+  {
+   "ref": "24v.13",
+   "text": "worship. After this great outrage which the devil had committed,"
+  },
+  {
+   "ref": "24v.14",
+   "text": "my Lord answered him: Vade, Satanas, scriptum est:"
+  },
+  {
+   "ref": "24v.15",
+   "text": "Dominum Deum tuum adorabis et illi soli servies. 'Go away, devil,"
+  },
+  {
+   "ref": "24v.16",
+   "text": "it is written: you shall worship God your Lord alone,"
+  },
+  {
+   "ref": "24v.17",
+   "text": "and shall serve him.' Tunc reliquit eum diabolus, et ecce angeli"
+  },
+  {
+   "ref": "24v.18",
+   "text": "accesserunt et ministrabant ei. Then the enemy left my"
+  },
+  {
+   "ref": "24v.19",
+   "text": "Lord, and the heavenly angels came there and served"
+  },
+  {
+   "ref": "24v.20",
+   "text": "him, for they knew well that although he was in human form,"
+  },
+  {
+   "ref": "24v.21",
+   "text": "he was nevertheless God and Lord of them and of all the world."
+  },
+  {
+   "ref": "24v.22",
+   "text": "Now, my very dear ones, as we began to tell you today: since"
+  },
+  {
+   "ref": "24v.23",
+   "text": "my Lord permitted the devil to tempt him, although"
+  },
+  {
+   "ref": "24v.24",
+   "text": "there was nowhere a stain, however small, that he could find in him,"
+  },
+  {
+   "ref": "24v.25",
+   "text": "now pray him for his grace, that he remember that we"
+  },
+  {
+   "ref": "24v.26",
+   "text": "are mere men, so that it is impossible too, because"
+  },
+  {
+   "ref": "25r.1",
+   "text": "we are born of sin, that we can be without sin;"
+  },
+  {
+   "ref": "25r.2",
+   "text": "that he nevertheless not permit the devil to make us, by his"
+  },
+  {
+   "ref": "25r.3",
+   "text": "temptation, fall into deadly sins; that we"
+  },
+  {
+   "ref": "25r.4",
+   "text": "may so complete this fast as befits my Lord"
+  },
+  {
+   "ref": "25r.5",
+   "text": "and is profitable to ourselves, for body and for soul. Quod ipse [praestare dignetur]."
+  },
+  {
+   "ref": "25r.6",
+   "text": "Second Sunday in Lent. Egressus Jesus secessit in partes Tyri"
+  },
+  {
+   "ref": "25r.7",
+   "text": "et Sidonis. Et ecce mulier Chananaea a finibus illis egressa"
+  },
+  {
+   "ref": "25r.8",
+   "text": "clamabat dicens ei: Miserere mei, fili David; filia mea"
+  },
+  {
+   "ref": "25r.9",
+   "text": "male a daemonio vexatur. My very dear ones, the holy"
+  },
+  {
+   "ref": "25r.10",
+   "text": "gospel tells us a very comforting story: that no person is so"
+  },
+  {
+   "ref": "25r.11",
+   "text": "sinful, if he will truly turn from his sins and"
+  },
+  {
+   "ref": "25r.12",
+   "text": "not despair in his prayer, [but that] almighty God, qui est"
+  },
+  {
+   "ref": "25r.13",
+   "text": "pater misericordiae, who is a father of mercy, will show"
+  },
+  {
+   "ref": "25r.14",
+   "text": "him grace; and how my Lord went at one time"
+  },
+  {
+   "ref": "25r.15",
+   "text": "out of the land of the Jews towards the heathen, by the sea near two"
+  },
+  {
+   "ref": "25r.16",
+   "text": "cities, Tyre and Sidon. Out of that land came a woman, a heathen woman,"
+  },
+  {
+   "ref": "25r.17",
+   "text": "and called on our Lord with these words:"
+  },
+  {
+   "ref": "25r.18",
+   "text": "Miserere mei etc. 'Have mercy on me, Lord Christ, born of"
+  },
+  {
+   "ref": "25r.19",
+   "text": "David's lineage. My poor daughter is sorely"
+  },
+  {
+   "ref": "25r.20",
+   "text": "tormented by the evil spirit.' This poor woman, although"
+  },
+  {
+   "ref": "25r.21",
+   "text": "she was a heathen, still had great faith"
+  },
+  {
+   "ref": "25r.22",
+   "text": "in my Lord; although she saw him in human"
+  },
+  {
+   "ref": "25r.23",
+   "text": "form, still she believed that by divine"
+  },
+  {
+   "ref": "25r.24",
+   "text": "power he could well help her and her child. Qui non respondit"
+  },
+  {
+   "ref": "25r.25",
+   "text": "ei verbum. When the poor woman called on our Lord with"
+  },
+  {
+   "ref": "25r.26",
+   "text": "such firm faith, he answered her not a word."
+  },
+  {
+   "ref": "25v.1",
+   "text": "No one should think from this that my Lord, after"
+  },
+  {
+   "ref": "25v.2",
+   "text": "the custom of the proud Jews, would not answer the poor"
+  },
+  {
+   "ref": "25v.3",
+   "text": "woman. He did it for this reason: because he was born of the"
+  },
+  {
+   "ref": "25v.4",
+   "text": "Jews, if he associated with the heathen, [it was] so that"
+  },
+  {
+   "ref": "25v.5",
+   "text": "they should have no grounds for accusation there; and he did it also for"
+  },
+  {
+   "ref": "25v.6",
+   "text": "another reason, that by the woman's constancy he might give us an"
+  },
+  {
+   "ref": "25v.7",
+   "text": "example, that we should never despair in our prayer"
+  },
+  {
+   "ref": "25v.8",
+   "text": "until my Lord hears us. Et accesserunt discipuli ad Jesum"
+  },
+  {
+   "ref": "25v.9",
+   "text": "dicentes: Domine, dimitte eam, quia clamat post nos. When my"
+  },
+  {
+   "ref": "25v.10",
+   "text": "Lord, for the two sure reasons which we have told you,"
+  },
+  {
+   "ref": "25v.11",
+   "text": "behaved just as if he would show the poor woman no"
+  },
+  {
+   "ref": "25v.12",
+   "text": "grace, then the holy twelve apostles said"
+  },
+  {
+   "ref": "25v.13",
+   "text": "to their dear Lord: 'Lord, master, have mercy on the poor"
+  },
+  {
+   "ref": "25v.14",
+   "text": "woman, for she keeps calling after us.' Then my Lord answered them"
+  },
+  {
+   "ref": "25v.15",
+   "text": "with these words: Non sum missus nisi ad oves"
+  },
+  {
+   "ref": "25v.16",
+   "text": "quae perierunt domus Israel. 'I am sent only to the"
+  },
+  {
+   "ref": "25v.17",
+   "text": "little sheep that are lost from the land of the Jews.' Whoever"
+  },
+  {
+   "ref": "25v.18",
+   "text": "understands this saying, my very dear ones, no otherwise than as the words"
+  },
+  {
+   "ref": "25v.19",
+   "text": "stand, may understand it thus: that my Lord came into this world for the sake of the"
+  },
+  {
+   "ref": "25v.20",
+   "text": "Jews, not for the sake of the heathen."
+  },
+  {
+   "ref": "25v.21",
+   "text": "That would be a very discomforting story for us Christians, because"
+  },
+  {
+   "ref": "25v.22",
+   "text": "we have come from heathendom to Christianity."
+  },
+  {
+   "ref": "25v.23",
+   "text": "My Lord, my very dear ones, meant this saying in this way:"
+  },
+  {
+   "ref": "25v.24",
+   "text": "that he himself had for no people such great love"
+  },
+  {
+   "ref": "25v.25",
+   "text": "or such great intimacy as for the Jews. However"
+  },
+  {
+   "ref": "25v.26",
+   "text": "little it helped, still he was at all times performing signs"
+  },
+  {
+   "ref": "26r.1",
+   "text": "and preaching among them. But though he did not himself come"
+  },
+  {
+   "ref": "26r.2",
+   "text": "to the heathen, my very dear ones, he still sent us"
+  },
+  {
+   "ref": "26r.3",
+   "text": "his very trustworthy messengers, the holy twelve apostles, and very"
+  },
+  {
+   "ref": "26r.4",
+   "text": "many good teachers, as he himself, when he was here on earth,"
+  },
+  {
+   "ref": "26r.5",
+   "text": "had promised us with these sweet words: *Alias oves habeo quae"
+  },
+  {
+   "ref": "26r.6",
+   "text": "non sunt ex hoc ovili*. 'I have,' he said, 'other sheep"
+  },
+  {
+   "ref": "26r.7",
+   "text": "which are not of the Jews' race.' By that he meant us, who"
+  },
+  {
+   "ref": "26r.8",
+   "text": "have come from heathendom to the Christian faith."
+  },
+  {
+   "ref": "26r.9",
+   "text": "*At illa venit et adoravit eum dicens: Domine, adiuva me.* When"
+  },
+  {
+   "ref": "26r.10",
+   "text": "my Lord would not answer the poor woman, she"
+  },
+  {
+   "ref": "26r.11",
+   "text": "did not lose heart for that, but ran very boldly and fell"
+  },
+  {
+   "ref": "26r.12",
+   "text": "at our Lord's feet and begged him to help her. Then"
+  },
+  {
+   "ref": "26r.13",
+   "text": "my Lord answered her with these words: *Non est bonum sumere panem"
+  },
+  {
+   "ref": "26r.14",
+   "text": "filiorum et mittere canibus ad manducandum.* 'It is not"
+  },
+  {
+   "ref": "26r.15",
+   "text": "fitting that one should snatch away the dear children's bread and"
+  },
+  {
+   "ref": "26r.16",
+   "text": "throw it to the dogs.' These words, my very dear ones, are hard"
+  },
+  {
+   "ref": "26r.17",
+   "text": "to understand. Yet although the woman was a heathen woman and"
+  },
+  {
+   "ref": "26r.18",
+   "text": "had never heard anything said of God, she understood this"
+  },
+  {
+   "ref": "26r.19",
+   "text": "saying at once. By the children my Lord meant the Jews,"
+  },
+  {
+   "ref": "26r.20",
+   "text": "because they had always believed in one God. By the dogs"
+  },
+  {
+   "ref": "26r.21",
+   "text": "he meant the heathen, who worshipped idols, because they"
+  },
+  {
+   "ref": "26r.22",
+   "text": "knew nothing of God. Then the heathen woman answered my"
+  },
+  {
+   "ref": "26r.23",
+   "text": "Lord thus: *Etiam, Domine; nam et catelli edunt de micis quae"
+  },
+  {
+   "ref": "26r.24",
+   "text": "cadunt de mensa dominorum suorum.* 'Lord, as you say, I"
+  },
+  {
+   "ref": "26r.25",
+   "text": "grant it to you, that because of my sins in heathendom"
+  },
+  {
+   "ref": "26r.26",
+   "text": "I am [not] the equal of the Jews. But however that may be,"
+  },
+  {
+   "ref": "26v.1",
+   "text": "still I have often seen that the whelps have eaten"
+  },
+  {
+   "ref": "26v.2",
+   "text": "the crumbs that have fallen from their masters' table.' As if she"
+  },
+  {
+   "ref": "26v.3",
+   "text": "were saying with those words: although the Jews are called God's children,"
+  },
+  {
+   "ref": "26v.4",
+   "text": "because from time to time they hear the word of God, still"
+  },
+  {
+   "ref": "26v.5",
+   "text": "the heathen, who are likened to the dogs, may"
+  },
+  {
+   "ref": "26v.6",
+   "text": "receive some share of the word of God and of the heavenly bread,"
+  },
+  {
+   "ref": "26v.7",
+   "text": "of which the Jews have all too much. In such sweet endearment"
+  },
+  {
+   "ref": "26v.8",
+   "text": "my Lord rejoiced, my very dear ones, because he well"
+  },
+  {
+   "ref": "26v.9",
+   "text": "knew that the sinful woman wanted to turn wholly to him, and"
+  },
+  {
+   "ref": "26v.10",
+   "text": "he answered her thus: *O mulier, magna est fides tua; fiat tibi sicut"
+  },
+  {
+   "ref": "26v.11",
+   "text": "petisti.* 'Dear woman, because you have trusted so far in my mercy"
+  },
+  {
+   "ref": "26v.12",
+   "text": "and your faith is so perfect, may it be done"
+  },
+  {
+   "ref": "26v.13",
+   "text": "to you as you have asked.' *Et sanata est filia eius ex illa hora.*"
+  },
+  {
+   "ref": "26v.14",
+   "text": "At our Lord's word the lady's daughter was set free from"
+  },
+  {
+   "ref": "26v.15",
+   "text": "the bondage of the evil spirit, and both mother"
+  },
+  {
+   "ref": "26v.16",
+   "text": "and daughter came, together with holy Christendom, fully"
+  },
+  {
+   "ref": "26v.17",
+   "text": "into my Lord's favour. May the same happen to us,"
+  },
+  {
+   "ref": "26v.18",
+   "text": "and may we so live in this holy Lenten fast"
+  },
+  {
+   "ref": "26v.19",
+   "text": "that we may be worthy to receive the heavenly reward."
+  },
+  {
+   "ref": "26v.20",
+   "text": "May the Son of God and the Virgin's Son grant us this, *qui vivit [who lives].*"
+  },
+  {
+   "ref": "26v.21",
+   "text": "Third Sunday in Lent. *Erat Iesus eiiciens daemonium, et"
+  },
+  {
+   "ref": "26v.22",
+   "text": "illud erat mutum.* My very dear ones, the holy gospel tells"
+  },
+  {
+   "ref": "26v.23",
+   "text": "us that my Lord set free a poor"
+  },
+  {
+   "ref": "26v.24",
+   "text": "person from the evil spirit. He was unseeing"
+  },
+  {
+   "ref": "26v.25",
+   "text": "and unspeaking and unhearing. When he"
+  },
+  {
+   "ref": "26v.26",
+   "text": "was set free, he became both seeing and speaking"
+  },
+  {
+   "ref": "27r.1",
+   "text": "and hearing. This poor person, my very dear ones,"
+  },
+  {
+   "ref": "27r.2",
+   "text": "signifies the heathen people. It was unseeing,"
+  },
+  {
+   "ref": "27r.3",
+   "text": "because it did not know *lumen veritatis*, the holy light of truth, our"
+  },
+  {
+   "ref": "27r.4",
+   "text": "Lord Jesus Christ. It was also dumb, because"
+  },
+  {
+   "ref": "27r.5",
+   "text": "it had never opened its mouth to faith and to"
+  },
+  {
+   "ref": "27r.6",
+   "text": "the praise of its creator. It was also unhearing, because"
+  },
+  {
+   "ref": "27r.7",
+   "text": "it had never heard anything of my Lord's grace. It was"
+  },
+  {
+   "ref": "27r.8",
+   "text": "also afflicted with the evil spirit, because it worshipped"
+  },
+  {
+   "ref": "27r.9",
+   "text": "idols, to which the devil expressly led them. What my"
+  },
+  {
+   "ref": "27r.10",
+   "text": "Lord did then to the possessed person, he does"
+  },
+  {
+   "ref": "27r.11",
+   "text": "daily in holy Christendom. Every person,"
+  },
+  {
+   "ref": "27r.12",
+   "text": "my very dear ones, before receiving the Christian faith and"
+  },
+  {
+   "ref": "27r.13",
+   "text": "holy baptism, is possessed by the evil spirit"
+  },
+  {
+   "ref": "27r.14",
+   "text": "and is blind and unspeaking and unhearing,"
+  },
   {
    "ref": "27r.15",
    "text": "because it does not know God its creator with"
   },
   {
    "ref": "27r.16",
-   "text": "the mind, nor confesses [him] with the mouth. The"
+   "text": "the mind, nor confess [him] with the mouth. The"
   },
   {
    "ref": "27r.17",
-   "text": "person is freed from the evil spirit when"
+   "text": "person is set free from the evil spirit when"
   },
   {
    "ref": "27r.18",
-   "text": "the priest, or whoever baptises there, blows away the devil"
+   "text": "the priest, or whoever baptises there, blows out the devil"
   },
   {
    "ref": "27r.19",
-   "text": "and conjures [him] in the name of the Father and of the Son and"
+   "text": "and adjures [him] in the name of the Father and of the Son and"
   },
   {
    "ref": "27r.20",
@@ -44,15 +3839,739 @@
   },
   {
    "ref": "27r.21",
-   "text": "and give place to the living and true God: that he give place to the"
+   "text": "*et det locum Deo vivo et vero*, that he give place to the"
   },
   {
    "ref": "27r.22",
-   "text": "true and the living God. The person also becomes"
+   "text": "true and living God. The person also becomes"
   },
   {
    "ref": "27r.23",
-   "text": "able to speak, when the priest asks him whether he believes in"
+   "text": "speaking when the priest asks him whether he believes in"
+  },
+  {
+   "ref": "27r.24",
+   "text": "the Father and in the Son and in the Holy Spirit,"
+  },
+  {
+   "ref": "27r.25",
+   "text": "that the three names are one true God, and whether he believes"
+  },
+  {
+   "ref": "27r.26",
+   "text": "all that a Christian person by right ought to believe"
+  },
+  {
+   "ref": "27v.1",
+   "text": "ought, and he answers 'I believe'. When he is then baptised with the"
+  },
+  {
+   "ref": "27v.2",
+   "text": "three immersions, in the name of the Father the first"
+  },
+  {
+   "ref": "27v.3",
+   "text": "time, in the name of the Son the second time, in the name"
+  },
+  {
+   "ref": "27v.4",
+   "text": "of the Holy Spirit the third time, then the"
+  },
+  {
+   "ref": "27v.5",
+   "text": "person is entirely free of the devil, because he has renounced"
+  },
+  {
+   "ref": "27v.6",
+   "text": "him, all his works and all his pomps."
+  },
+  {
+   "ref": "27v.7",
+   "text": "My very dear ones, now pray to my Lord, for he says:"
+  },
+  {
+   "ref": "27v.8",
+   "text": "*Sine me nihil potestis facere.* 'Without me you can do nothing.'"
+  },
+  {
+   "ref": "27v.9",
+   "text": "Pray to him that he send you his Holy Spirit, *ut"
+  },
+  {
+   "ref": "27v.10",
+   "text": "gratia Dei nos et praeveniat et subsequatur*, that the grace of the Holy"
+  },
+  {
+   "ref": "27v.11",
+   "text": "Spirit may come to us both before and after, *ac bonis"
+  },
+  {
+   "ref": "27v.12",
+   "text": "operibus iugiter praestet esse intentos*, that we may apply ourselves to good works"
+  },
+  {
+   "ref": "27v.13",
+   "text": "at all times with great devotion"
+  },
+  {
+   "ref": "27v.14",
+   "text": "and may bring those same works to a good end in our last"
+  },
+  {
+   "ref": "27v.15",
+   "text": "days, *praestante Deo*. Mid-Lent Sunday."
+  },
+  {
+   "ref": "27v.16",
+   "text": "*Abiit Iesus trans mare Galilaeae, quod est Tiberiadis.*"
+  },
+  {
+   "ref": "27v.17",
+   "text": "My very dear ones, the holy gospel which we have read today"
+  },
+  {
+   "ref": "27v.18",
+   "text": "tells us how our Lord once came"
+  },
+  {
+   "ref": "27v.19",
+   "text": "to the sea in the land of Galilee, and a mighty multitude"
+  },
+  {
+   "ref": "27v.20",
+   "text": "followed him, because they saw the great signs which he worked"
+  },
+  {
+   "ref": "27v.21",
+   "text": "by his power on the sick people, who were sick both"
+  },
+  {
+   "ref": "27v.22",
+   "text": "in body and in soul. *Dominus est verus medicus,"
+  },
+  {
+   "ref": "27v.23",
+   "text": "utrumque sanat, animam videlicet et corpus.* Our Lord,"
+  },
+  {
+   "ref": "27v.24",
+   "text": "almighty God, is a true physician, because he"
+  },
+  {
+   "ref": "27v.25",
+   "text": "can heal both well: the soul from sins,"
+  },
+  {
+   "ref": "27v.26",
+   "text": "the body from sickness. *Erat autem proximum Pascha,"
+  },
+  {
+   "ref": "28r.1",
+   "text": "dies festus Iudaeorum.* At that time Easter was near,"
+  },
+  {
+   "ref": "28r.2",
+   "text": "a great feast day of the Jews. How the Jews' Passover"
+  },
+  {
+   "ref": "28r.3",
+   "text": "first began would take far too long to tell you;"
+  },
+  {
+   "ref": "28r.4",
+   "text": "yet we will tell you of it briefly. There was in the land of Egypt"
+  },
+  {
+   "ref": "28r.5",
+   "text": "a proud king called Pharaoh. He held the whole"
+  },
+  {
+   "ref": "28r.6",
+   "text": "Jewish race in his captivity for nearly four hundred"
+  },
+  {
+   "ref": "28r.7",
+   "text": "years. Then my Lord sent word to the heathen king"
+  },
+  {
+   "ref": "28r.8",
+   "text": "by his intimate messenger, the lord Moses, that he should let his"
+  },
+  {
+   "ref": "28r.9",
+   "text": "people go freely. The king would not"
+  },
+  {
+   "ref": "28r.10",
+   "text": "do it until my Lord worked ten mighty"
+  },
+  {
+   "ref": "28r.11",
+   "text": "signs. The tenth sign was that no"
+  },
+  {
+   "ref": "28r.12",
+   "text": "man in all the land"
+  },
+  {
+   "ref": "28r.13",
+   "text": "did not find his firstborn child dead, from the king's firstborn son, who sat on the king's"
+  },
+  {
+   "ref": "28r.14",
+   "text": "throne, to the firstborn child of the maidservant who was"
+  },
+  {
+   "ref": "28r.15",
+   "text": "shut in the mill so that she might grind. At once, that same"
+  },
+  {
+   "ref": "28r.16",
+   "text": "night, the heathen drove the Jewish people out. On the day"
+  },
+  {
+   "ref": "28r.17",
+   "text": "when the Jews went out of the land of Egypt, they were"
+  },
+  {
+   "ref": "28r.18",
+   "text": "reckoned to be six hundred thousand, without women and without"
+  },
+  {
+   "ref": "28r.19",
+   "text": "children. That day our Lord, almighty God, commanded [them]"
+  },
+  {
+   "ref": "28r.20",
+   "text": "to observe forever with great diligence. Every year that same feast"
+  },
+  {
+   "ref": "28r.21",
+   "text": "they called *pascha*. That is rendered *transitus*, a passing,"
+  },
+  {
+   "ref": "28r.22",
+   "text": "because the whole Jewish race was redeemed and went out of the land of Egypt."
+  },
+  {
+   "ref": "28r.23",
+   "text": "That same feast, my very dear ones, has"
+  },
+  {
+   "ref": "28r.24",
+   "text": "my Lord commanded us to observe, three weeks from today,"
+  },
+  {
+   "ref": "28r.25",
+   "text": "in remembrance of his most holy resurrection, that he rose"
+  },
+  {
+   "ref": "28r.26",
+   "text": "on the third day from death, as you"
+  },
+  {
+   "ref": "28v.1",
+   "text": "say in your creed, true God and true man. And it"
+  },
+  {
+   "ref": "28v.2",
+   "text": "also signifies *transitum illum*, such a passing, that every blessed"
+  },
+  {
+   "ref": "28v.3",
+   "text": "person must pass from vice to grace, from the"
+  },
+  {
+   "ref": "28v.4",
+   "text": "death of the soul to eternal life. Now prepare yourselves, my very"
+  },
+  {
+   "ref": "28v.5",
+   "text": "dear ones, for the very great feast of our Lord Jesus Christ, with"
+  },
+  {
+   "ref": "28v.6",
+   "text": "fasting, with chastity, with churchgoing, with prostration, with"
+  },
+  {
+   "ref": "28v.7",
+   "text": "alms, with prayer, with pure confession, with all the good deeds"
+  },
+  {
+   "ref": "28v.8",
+   "text": "you can strive for, so that you may joyfully and purely"
+  },
+  {
+   "ref": "28v.9",
+   "text": "receive the heavenly food of the holy and"
+  },
+  {
+   "ref": "28v.10",
+   "text": "sacred body of God, for it alone shall be our salvation and our"
+  },
+  {
+   "ref": "28v.11",
+   "text": "help and our comfort, in this life and"
+  },
+  {
+   "ref": "28v.12",
+   "text": "in eternal life. *Quod ipse praestare dignetur.* Sunday of the Lord's Passion."
+  },
+  {
+   "ref": "28v.13",
+   "text": "*Dixit Iesus turbis Iudaeorum: Quis ex vobis arguet me de peccato? [Jesus said to the crowds of the Jews: Which of you will convict me of sin?]*"
+  },
+  {
+   "ref": "28v.14",
+   "text": "My very dear ones, this holy office which we today"
+  },
+  {
+   "ref": "28v.15",
+   "text": "begin and observe through all these fourteen nights, with reading"
+  },
+  {
+   "ref": "28v.16",
+   "text": "and with singing, is all about our Lord's passion, by"
+  },
+  {
+   "ref": "28v.17",
+   "text": "which he dearly earned and redeemed us from the"
+  },
+  {
+   "ref": "28v.18",
+   "text": "common enemy, the devil, and took from us, by"
+  },
+  {
+   "ref": "28v.19",
+   "text": "his holy death, [the death] which we had earned, both"
+  },
+  {
+   "ref": "28v.20",
+   "text": "of body and of soul. When the time had come that our"
+  },
+  {
+   "ref": "28v.21",
+   "text": "Lord's passion began to draw near, for it was not to be before"
+  },
+  {
+   "ref": "28v.22",
+   "text": "he himself willed it, for he himself said: *Potestatem habeo"
+  },
+  {
+   "ref": "28v.23",
+   "text": "ponendi animam meam et iterum sumendi eam.* 'I have,' said"
+  },
+  {
+   "ref": "28v.24",
+   "text": "he, 'full power to let my soul part from me"
+  },
+  {
+   "ref": "28v.25",
+   "text": "in death, and I also have full power that I"
+  },
+  {
+   "ref": "28v.26",
+   "text": "receive it again at the resurrection.' When the time of his passion"
+  },
+  {
+   "ref": "29r.1",
+   "text": "[...] of the evil spirit not. Now, my very dear ones, let each of you look into his heart"
+  },
+  {
+   "ref": "29r.2",
+   "text": "and his conscience, and set before his eyes how he"
+  },
+  {
+   "ref": "29r.3",
+   "text": "has lived in this holy fast. Wherever any of you"
+  },
+  {
+   "ref": "29r.4",
+   "text": "has been negligent in these four weeks, and has lived otherwise"
+  },
+  {
+   "ref": "29r.5",
+   "text": "than was laid down for him, let him make it up in these most holy"
+  },
+  {
+   "ref": "29r.6",
+   "text": "fourteen nights, which are all appointed for this, that"
+  },
+  {
+   "ref": "29r.7",
+   "text": "we observe our Lord's passion, the holy and the sacred,"
+  },
+  {
+   "ref": "29r.8",
+   "text": "with all diligence, and that we come to acknowledgement"
+  },
+  {
+   "ref": "29r.9",
+   "text": "of all our sins with holy confession, and for them"
+  },
+  {
+   "ref": "29r.10",
+   "text": "receive penance according to our priest's counsel, and perform the penance"
+  },
+  {
+   "ref": "29r.11",
+   "text": "according to mercy and according to justice. Pray for this to almighty"
+  },
+  {
+   "ref": "29r.12",
+   "text": "God, since he has redeemed us *suo pretioso sanguine*,"
+  },
+  {
+   "ref": "29r.13",
+   "text": "with his most precious blood, that he keep us *ab insidiis"
+  },
+  {
+   "ref": "29r.14",
+   "text": "inimici*, from the ambush and from the treachery of the hateful"
+  },
+  {
+   "ref": "29r.15",
+   "text": "enemy, that he guard us from deadly sins and"
+  },
+  {
+   "ref": "29r.16",
+   "text": "from worldly disgrace, that we may so live in this"
+  },
+  {
+   "ref": "29r.17",
+   "text": "transitory life that we may gain eternal life. *Quod ipse.*"
+  },
+  {
+   "ref": "29r.18",
+   "text": "Palm Sunday, according to John. *Ante sex dies paschae"
+  },
+  {
+   "ref": "29r.19",
+   "text": "venit Iesus Hierosolymam, et Hebraeorum pueri venerunt ei obviam"
+  },
+  {
+   "ref": "29r.20",
+   "text": "cum ramis palmarum, osanna clamantes in excelsis.* My"
+  },
+  {
+   "ref": "29r.21",
+   "text": "very dear ones, the holy gospel tells us how my Lord"
+  },
+  {
+   "ref": "29r.22",
+   "text": "six days before, as today is, came to Jerusalem, *ubi praeviderat"
+  },
+  {
+   "ref": "29r.23",
+   "text": "locum passionis suae*, where he had foreseen the place of his"
+  },
+  {
+   "ref": "29r.24",
+   "text": "most holy passion. There the holy children came to meet him"
+  },
+  {
+   "ref": "29r.25",
+   "text": "and received him with palms, with praise, with song."
+  },
+  {
+   "ref": "29r.26",
+   "text": "My very dear ones, since the office is long today, as"
+  },
+  {
+   "ref": "29v.1",
+   "text": "befits this most holy day, we cannot today"
+  },
+  {
+   "ref": "29v.2",
+   "text": "tell you as much as we rightly should, and as would also befit this holy"
+  },
+  {
+   "ref": "29v.3",
+   "text": "day. Yet we neither can nor dare, on account of"
+  },
+  {
+   "ref": "29v.4",
+   "text": "our office, leave it undone without telling you something in some"
+  },
+  {
+   "ref": "29v.5",
+   "text": "measure about this consoling day, for both in the"
+  },
+  {
+   "ref": "29v.6",
+   "text": "reading and in the singing it bids us remember the holy and"
+  },
+  {
+   "ref": "29v.7",
+   "text": "sacred passion of God, who with his single death has"
+  },
+  {
+   "ref": "29v.8",
+   "text": "redeemed us *de dupla nostra morte*, from our twofold"
+  },
+  {
+   "ref": "29v.9",
+   "text": "death, of the body as well as of the soul. Our Lord, almighty"
+  },
+  {
+   "ref": "29v.10",
+   "text": "God, has today conquered the strong enemy. The palms"
+  },
+  {
+   "ref": "29v.11",
+   "text": "which we today, according to Christian custom, carry so joyfully,"
+  },
+  {
+   "ref": "29v.12",
+   "text": "signify the joyful victory which my Lord has won over the holy"
+  },
+  {
+   "ref": "29v.13",
+   "text": "Church's enemy, with his death and"
+  },
+  {
+   "ref": "29v.14",
+   "text": "with his resurrection. *Agnus paschatis*, the Easter lamb, which"
+  },
+  {
+   "ref": "29v.15",
+   "text": "formerly redeemed the Jews from the servile bondage of the wicked"
+  },
+  {
+   "ref": "29v.16",
+   "text": "heathen king, was thus by God"
+  },
+  {
+   "ref": "29v.17",
+   "text": "commanded, that it should be offered five days before"
+  },
+  {
+   "ref": "29v.18",
+   "text": "Easter. And it signifies the sacred Lamb of God, who for the"
+  },
+  {
+   "ref": "29v.19",
+   "text": "holy Church *in ara crucis hostiam seipsum obtulit"
+  },
+  {
+   "ref": "29v.20",
+   "text": "Deo Patri*, who gave himself as an offering on the altar"
+  },
+  {
+   "ref": "29v.21",
+   "text": "of the holy cross to God his eternal Father. *Hierosolyma"
+  },
+  {
+   "ref": "29v.22",
+   "text": "interpretatur visio pacis.* Jerusalem is rendered a"
+  },
+  {
+   "ref": "29v.23",
+   "text": "vision of peace. To the holy city, my very dear ones, came"
+  },
+  {
+   "ref": "29v.24",
+   "text": "my Lord, as today is, riding on an ass, *quia ipse"
+  },
+  {
+   "ref": "29v.25",
+   "text": "est rex totius humilitatis*, because he is a king of all"
+  },
+  {
+   "ref": "29v.26",
+   "text": "humility, as the ass is a humble animal. *Non ascendit"
+  },
+  {
+   "ref": "30r.1",
+   "text": "equum fervidum superbiae, qui laetatur in tumultu belli.* My very dear ones,"
+  },
+  {
+   "ref": "30r.2",
+   "text": "my Lord would not ride a proud"
+  },
+  {
+   "ref": "30r.3",
+   "text": "horse, which rejoices when it comes into the din of battle"
+  },
+  {
+   "ref": "30r.4",
+   "text": "or of an assault, for my Lord is *princeps pacis*,"
+  },
+  {
+   "ref": "30r.5",
+   "text": "a prince of peace. Therefore he rode peaceably and humbly"
+  },
+  {
+   "ref": "30r.6",
+   "text": "to the city which is called *visio pacis*, a vision"
+  },
+  {
+   "ref": "30r.7",
+   "text": "of peace, where he suffered the passion that is to bring us"
+  },
+  {
+   "ref": "30r.8",
+   "text": "*ad visionem caelestis pacis*, to the vision of heavenly peace."
+  },
+  {
+   "ref": "30r.9",
+   "text": "Of this the lord David has said: *Orietur in diebus"
+  },
+  {
+   "ref": "30r.10",
+   "text": "Domini iustitia et abundantia pacis.* In my Lord's days"
+  },
+  {
+   "ref": "30r.11",
+   "text": "all justice shall arise and all injustice shall be stilled,"
+  },
+  {
+   "ref": "30r.12",
+   "text": "and there shall also be the abundance of eternal peace."
+  },
+  {
+   "ref": "30r.13",
+   "text": "When will my Lord's days be? All days are my"
+  },
+  {
+   "ref": "30r.14",
+   "text": "Lord's days, for he created all the days and all the time"
+  },
+  {
+   "ref": "30r.15",
+   "text": "that ever were or yet shall be. Yet"
+  },
+  {
+   "ref": "30r.16",
+   "text": "some days are called my Lord's days: when he gathers into his kingdom"
+  },
+  {
+   "ref": "30r.17",
+   "text": "*omnes electos*, all whom he has chosen, when his faithful"
+  },
+  {
+   "ref": "30r.18",
+   "text": "have all overcome the distress they had in this world,"
+  },
+  {
+   "ref": "30r.19",
+   "text": "and the body comes back to the soul, and they can never more"
+  },
+  {
+   "ref": "30r.20",
+   "text": "die, in eternal grace. Then first there will be"
+  },
+  {
+   "ref": "30r.21",
+   "text": "lasting peace, for no care is so small that they will ever"
+  },
+  {
+   "ref": "30r.22",
+   "text": "again have it, and they have such bliss *quam"
+  },
+  {
+   "ref": "30r.23",
+   "text": "oculus non vidit nec auris audivit nec in cor hominis ascendit*."
+  },
+  {
+   "ref": "30r.24",
+   "text": "The bliss that is in heaven, no eye can behold,"
+  },
+  {
+   "ref": "30r.25",
+   "text": "nor any ear hear, nor any heart conceive."
+  },
+  {
+   "ref": "30r.26",
+   "text": "Of this the holy prophet David has said:"
+  },
+  {
+   "ref": "30v.1",
+   "text": "*Melior est dies una in atriis tuis super millia.* One day in my"
+  },
+  {
+   "ref": "30v.2",
+   "text": "Lord's grace, in his kingdom, is better than a thousand days in"
+  },
+  {
+   "ref": "30v.3",
+   "text": "this transitory life. By the one day, my very dear ones,"
+  },
+  {
+   "ref": "30v.4",
+   "text": "we are to understand this: there in grace is only a single day,"
+  },
+  {
+   "ref": "30v.5",
+   "text": "which also never comes to an end, for there is the eternal light;"
+  },
+  {
+   "ref": "30v.6",
+   "text": "there will also never be either night or darkness. My very dear ones,"
+  },
+  {
+   "ref": "30v.7",
+   "text": "you have very often heard how our forebears Adam"
+  },
+  {
+   "ref": "30v.8",
+   "text": "and Eve were cast out of paradise through their disobedience"
+  },
+  {
+   "ref": "30v.9",
+   "text": "into this exile, where they and all their descendants had"
+  },
+  {
+   "ref": "30v.10",
+   "text": "evermore to dwell in sorrow and in hardship, without God's favour,"
+  },
+  {
+   "ref": "30v.11",
+   "text": "until the Son of God, out of his own mercy,"
+  },
+  {
+   "ref": "30v.12",
+   "text": "in obedience to his eternal Father, took humanity"
+  },
+  {
+   "ref": "30v.13",
+   "text": "upon himself, and followed that same obedience so far that"
+  },
+  {
+   "ref": "30v.14",
+   "text": "he suffered death on the holy cross, by which he has freed all"
+  },
+  {
+   "ref": "30v.15",
+   "text": "mankind from eternal death. Now keep,"
+  },
+  {
+   "ref": "30v.16",
+   "text": "my very dear ones, the passion of our Lord Jesus Christ daily"
+  },
+  {
+   "ref": "30v.17",
+   "text": "before your eyes, and imitate it with all good works."
+  },
+  {
+   "ref": "30v.18",
+   "text": "Then you will win the victory over the hateful enemy, and all come"
+  },
+  {
+   "ref": "30v.19",
+   "text": "to the fellowship of the holy angels. For this reason you carry"
+  },
+  {
+   "ref": "30v.20",
+   "text": "the palms in your hand today, so that you show by them that"
+  },
+  {
+   "ref": "30v.21",
+   "text": "you are willing to follow God to his passion, and that you"
+  },
+  {
+   "ref": "30v.22",
+   "text": "are willing to win victory over the devil with his help."
   }
  ]
 }

@@ -1,0 +1,773 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg1799.tlg016",
+ "edition_urn": "urn:cts:greekLit:tlg1799.tlg016.ai-claude",
+ "source_edition": "tlg1799.tlg016.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Fragmenta: AI translation (Claude)",
+  "author": "Euclid",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg1799.tlg016.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. In two places its source file marks a gap or an omission that the library's text does not show, so the English may run on there without a sign. It was chosen because our first search found no complete English translation of it by a person, but a closer search has since found it in English: it is almost wholly made up of passages of Proclus, Pappus, Apollonius and Archimedes, which are in Glenn R. Morrow, Proclus: A Commentary on the First Book of Euclid's Elements (1970), Alexander Jones, Pappus of Alexandria: Book 7 of the Collection (1986), and T. L. Heath's Apollonius (1896) and Archimedes (1897), and its two propositions on dividing figures are in R. C. Archibald, Euclid's Book on Divisions of Figures (1915).",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.1.head": "1.1.2: the opening clause supplies ὁ τοῦ σχήματος λόγος ('the account of figure') as the edition's sc. indicates. 2.1.4: 'Diviner' read as 'Diviser'. 3.1.2: 'Paeudo' and 'Wellies' read as Pseudo and Wallies; footnote marks omitted. 5.1.3: ὑπτίου ἢ παρυπτίου ('supine or nearly supine') is a notoriously obscure expression for a configuration of four lines; Hultsch's text supplies 'system of four lines', here rendered as implied, and the sense is disputed. 'Treasury of Analysis' renders ὁ ἀναλυόμενος (τόπος).",
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.4": "Greek letter labels are transliterated as A, B, C (Γ), D (Δ, printed ∠ by the scan throughout), E, F (Ζ), G (Η), H (Θ), K, L, M. Lemma 1: the points H, K are not in the listed figure ABCDEFG; the text is as given. Lemma 2, line 3: the scan reads 'as E to ZE'; translated as EF to FG, which the argument requires. The proposition names H, K, F but the proof concludes H, L, F (K evidently lies on HL). Lemma 3, line 3: 'A to FG' read as FA to FG; 'EH, G' read as EH, GF. Line 4: 'HD to FA' read as HL to FA, as the sequel requires.",
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.4.1": "Letters are transliterated as before (∠ = D, Η = G, Θ = H, Ξ = X). Evident scanning slips corrected in the English: 6.4.3 τῇ Θ for τῇ ΓΘ; 6.5.1 ἡ Α for ἡ ΑΒ; 6.6.2 ἡ Γ for ἡ ΓΖ, ἡ Θ for ἡ ΘΗ, ἡ ∠ for ἡ ∠Ζ, and τῇ Ηβ read as [ἴσην] τῇ ΗΒ; 6.7.3 ἡ Α read as ἡ ΑΖ; 6.9.2 πρὸς Ν read as πρὸς ΝΗ. In 6.7.3 the conclusion says FG is parallel to AD, though the enunciation requires AC; the text is translated as it stands. In 6.10.1 the enunciation reads 'through A, F', whereas the conclusion shows the line meant is CAF (through C, A, F); a letter has probably dropped out. βωμίσκος ('small altar') in 6.8 is the name of the figure.",
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.10.4": "Letters are rendered as before (Δ = D, Θ = H, Η = G, Ζ = F). Several lettered names are damaged in the scan. 11.3: 'as C is to AG' (twice) lacks a letter; the intended line is uncertain, so it is left as printed. 12.2: 'meeting D at C' is read as DF. In 'as DF is to F', the missing letter is read as C. 13.2: the missing GH after CE is supplied. 14.2–3: 'B' is read as BC, '[rectangle] CB, F' as CB, GF, 'DH to C' as DH to CG, 'contained by CG' as CG, BF, and 'the whole B' as BG; these are all supplied from the context of the proof. 16.3: 'K' is read as KG. The text's 'DC to KL' must be DC to GL, as the argument requires, and is translated so.",
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.17.1": "The edition's ∠ stands for Δ (D) throughout. Scanning errors silently corrected: in 22.2 'ΑΒ, Γγώνοις' read as ΑΒ, ΓΔ, and δὲς/θὶς as δὶς; in 19.3 'ἡ Κ' read as ΚΗ; in 20.1 'Ε∠ τρίγωνον' read as ΔΕΖ; in 22.1 'Α ∠Β' read as ΑΓ, ΔΒ, as the proof's conclusion requires; in 24.1 'ΑΓ Β∠' as ΑΓ, ΔΒ. In 18.2 'ὑπὸ ΚΒΓ' is translated as EBC, as the argument requires. In 22.2 the step 'twice ADC equals the squares on CD, DB' does not follow cleanly as printed; the text may be corrupt.",
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.25.1": "∠ in the edition stands for Δ (D). Scanning slips silently corrected: 25.1 γ = three; 25.2 'Απαλιν' read as ΑΔ, a missing Γ supplied; 26.1 'ἀπὸ ∠' read ΔΓ; 27.2 'ὑπὸ Ε∠' read ΕΔΓ; 28.1 'ἡ Β' read ΒΖ; 29.1 'εὐθεῖαν θεῖαν' a dittography; 29.3–4 E missing before 'πρὸς τὴν Ζ' supplied; 30.3 'ἡ Α' read ΑΘ; 31.1 Z supplied after 'ἀπὸ τοῦ'; 33.2 ZH supplied before τετραγώνῳ. 31.2 'ὅτι ἄρα' rendered as stating what remains to be proved (analysis). 32.1 is a fragment: the opening of lemma 32 is lost. 33: the letters seem confused (KH in the enunciation, but EH at the end; 'ἡ Θ Λ γωνία' presumably the angle ΑΛΒ at L, rendered 'the angle at L'); the lettering of the figure is uncertain. 25.2 'διελόντι' rendered separando.",
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.34.1": "The edition's ∠ is a misread Δ throughout; translated as D. In 34.2 'ΔE' and 'EBΔ' etc. read accordingly. In 35.1 'ΑΝ' read ΑΖ (as 35.2 confirms). In 36.2 'Ζθωσαν' is a scanning corruption of ΖΔ. In 37.1 the text has 'ΑΓ' alone; read ΑΓΒ (AC, CB together), as in 37.2. 38.3 'ΖΓΗ' for the lines in position is probably for ΑΓ, ΓΔ. In 8.2.5 'ἀπὸ ∠' lacks a letter; read ΔΓ. The last sentence of 8.2.5 ('CH is a part') is odd: possibly read 'ZCH is the locus' as the next line suggests. In 8.2.1 the conditions 'is a ratio' are understood as 'given ratio'; the clause 'it is shown that [it lies on a] line' is obscure and may be corrupt.",
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.6": "Pappus's lemmas use ∠ for Δ (D), so ∠ is rendered D throughout. Line 8.2.6: 'ZCH' for ΖΓΗ. Line 8.2.8: 'ἡ Β' read as ἡ Β∠ (BD). The chain 'ratio of ED to DB and of ZD to DB and of ZB to BD' in 8.2.8 is compressed in the text and translated as it stands. Line 8.2.10: 'ἡ Θ Κ' read as ΘΚ; τὸ ἐπίταγμα rendered 'the requirement'. Line 8.2.11: 'ΤΣ πρὸς Σ' supplied as SY and 'ὑπὸ Θ∠' as ThDH, as the argument requires. 8.2.17: 'ἡ τῇ θέσει' and 'των τῶν' are dittographies. 9.1.3: Κὐκλείδης is a scan error for Εὐκλείδης. 10.1.2: διορισμοί (diorismi) are the determinations of the conditions under which a problem is solvable.",
+  "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.10.1.3": "The scan prints ∠ for Δ throughout; Δ is read. 11.1.3: 'ΑμετρονΓ' is a scanning error (a stray 'μετρον' from 'διάμετρον'), read as ΑΔΓ. 11.1.4: 'ΚΖ' read as ΕΖ, as the end of the sentence requires. 12.1.1: 'p. 27Ο' read as p. 270. 13.1.2: 'from Δ towards the end Δ' stands as the text gives it; one of the two letters is probably corrupt (perhaps 'from Δ towards the end Β' or similar). Pappus 'ὅσον δυνατὸν ἦν τοῦ τόπου ... ἔγραψεν' is rendered as 'wrote as much of the locus as was possible'; a participle such as δείξας may have dropped out."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.1.head",
+   "text": "On Divisions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.1.1.1",
+   "text": "1. Proclus, Commentary on Euclid p. 68,23 ff. (ed. Friedlein): Many other mathematical writings of this man [Euclid] are full of wonderful precision and scientific insight. Such are the Optics and the Catoptrics, such too are the elements of music, and further the book On Divisions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.1.1.2",
+   "text": "The same, ibid. p. 144,18 ff.: Secondly, [the account of figure] is completed from the whole as it is divided into unlike parts. Hence he himself also applies the whole to each of the kinds, and each of the figures is cut into its different kinds. For the circle is divisible into parts unlike in ratio, and so is each of the rectilinear figures. This the Elementator himself also treats in the Divisions, dividing the given figures sometimes into like parts, sometimes into unlike."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.1.1.3",
+   "text": "Cf. Studien über Euklid p. 36 ff. Without doubt Book III of Hero's Metrica is joined by a certain affinity with this work of Euclid, but not so that Euclidean material can be sought from it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.2.1.1",
+   "text": "2. Paris MS. Arabic supplement 952,2, ed. Woepcke, Journal Asiatique, 4th series (1851) XVIII p. 233 ff.:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.2.1.2",
+   "text": "Euclid's treatise on division."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.2.1.3",
+   "text": "1. To divide a given triangle into two equal parts by a line parallel to its base."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.2.1.4",
+   "text": "2. To divide a given triangle into three equal parts by two lines parallel to its base."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.3.head",
+   "text": "Pseudaria."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.3.1.1",
+   "text": "3. Proclus, Commentary on Euclid p. 70,1 ff. (ed. Friedlein): Since many things give the appearance of holding to the truth and following scientific principles, but in fact are carried into error away from the principles and deceive the more superficial, he [Euclid] has handed down methods also for the clear-sighted discernment of these. With these in hand we shall be able to train beginners in this study to detect fallacies, and to remain undeceived ourselves. And the treatise by which he puts this equipment in our hands he entitled Pseudaria. In it he enumerated their various kinds in order, and under each he trained our understanding with all sorts of theorems, setting the true beside the false and fitting the refutation of the deception to the trial. This book, then, is cathartic and gymnastic."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.3.1.2",
+   "text": "Cf. Pseudo-Alexander or Michael of Ephesus on Aristotle's Sophistical Refutations p. 76,20 (ed. Wallies): He calls false refutations not only those that do not start from the principles of the science to which the problem belongs, but seem to, but also those that start from the proper principles of the science but reason fallaciously at some point, such as the false diagrams (pseudographemata) of Euclid. Scholia on Plato's Theaetetus 191 b (p. 248 ed. Hermann): when he asks us about things outside sense-perception, whether false opinion can arise, as in the case of what geometers call pseudaria. For they do not draw false diagrams through an admixture of sense-perception."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.4.head",
+   "text": "Porisms."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.4.1.1",
+   "text": "4. Proclus, Commentary on Euclid p. 212,12 ff.: The term porism is used also of certain problems, such as the Porisms written by Euclid; but it is used in a special sense when from what has been demonstrated some other theorem comes to light together with it without our having proposed it. For this reason too they have called it a porism, as being a kind of gain, a by-product of the scientific demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.4.1.2",
+   "text": "The same, ibid. p. 301,21 ff.: The porism is one of the geometrical terms. It has a double meaning. For they call porisms both those theorems that are established along with the demonstrations of others, being like windfalls and gains for the inquirers, and those things that are sought, but require finding, and neither mere generation nor simple contemplation. For that the angles at the base of isosceles triangles are equal one must contemplate, and such knowledge concerns things that already exist; but to bisect an angle, or to construct a triangle, or to take away or to add — all these demand the making of something; whereas to find the centre of a given circle, or to find the greatest common measure of two given commensurable magnitudes, and all things of that sort, lie in some way between problems and theorems. For in these there are neither generations of the things sought, but findings, nor bare contemplation; for one must bring the thing sought under view and set it before the eyes. Of this sort, then, are also the porisms that Euclid wrote, composing 3 books of Porisms. But let us leave aside speaking about porisms of this kind."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.4.1.3",
+   "text": "Cf. scholia on Euclid I nos. 61 and 62 (V p. 144,9 ff., p. 146,19 ff.)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.1",
+   "text": "5. Pappus, Collection VII 3 p. 636,18 ff. (ed. Hultsch): The order of the aforementioned books of the Treasury of Analysis is as follows: Euclid's Data, 1 book; Apollonius' Cutting off of a Ratio, 2; Cutting off of an Area, 2; Determinate Section, two; Tangencies, two; Euclid's Porisms, three; etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.2",
+   "text": "The same, ibid. VII 13 p. 648,18 ff.:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.3",
+   "text": "After the Tangencies come the Porisms of Euclid in three books, for many a most ingenious collection for the analysis of the weightier problems; and although nature furnishes an unlimited number of such kinds, they have added nothing to what was first written by Euclid, except that some of those before us, lacking in taste, have set second proofs beside a few of them, though each has a definite number of demonstrations, as we have shown, and Euclid gave one for each, the one that is in some way most revealing. These offer a subtle and natural theory, necessary and more general, and delightful to those able to see and to find. All their kinds are neither of theorems nor of problems, but of a form somehow intermediate between these, so that their enunciations can be framed either as those of theorems or as those of problems. Hence it has come about that of the many geometers some suppose them to be theorems in kind, others problems, looking only to the form of the enunciation. But that the ancients knew the difference between these three better is clear from the definitions. For they said that a theorem is what is proposed for the demonstration of the very thing proposed, a problem what is put forward for the construction of the very thing proposed, and a porism what is proposed for the finding (porismos) of the very thing proposed. This definition of the porism was altered by the more recent writers, who were unable to find everything, but made use of these elements and proved only this, that the thing sought exists, without finding it, and were refuted by the definition and by those they taught. They wrote, from an accidental feature, thus: a porism is what falls short of a locus-theorem in its hypothesis. Of this genus of porisms the loci are a species, and they abound in the Treasury of Analysis; separated from the porisms, it has been collected, entitled and handed down on its own because it is more widely diffused than the other species. Of the loci, at any rate, some are plane, some solid, some linear, and further there are those relating to means. It has also befallen the porisms that their enunciations are abbreviated, because of their intricacy, many things being customarily understood along with them; so that many geometers take them in a partial sense and are ignorant of the more essential of the things signified. To comprehend many in one enunciation is least possible in these, because Euclid himself did not set down many of each species, but, for the sake of example, one or a few out of the great multitude. Yet at the beginning of the first book he has set down some of like kind belonging to that more abundant species of the loci, about ten in number. Therefore, finding it possible to comprehend these in one enunciation, we have written thus: If in a system of four lines, lying supine or nearly supine, three points on one [line], or two on one parallel to another, are given, and the rest, save one, touch a straight line given in position, this one too will touch a straight line given in position. This has been stated for four straight lines only, of which not more than two pass through the same point; but it is not known that it holds true for any proposed number [of lines] when stated thus. It is not likely that the Elementator was ignorant of this, but [likely] that he laid down only the beginning. And in all the porisms he appears to have laid down only beginnings and seeds of a multitude of many great things, whose genera must be distinguished not according to the differences of the hypotheses, but according to those of the consequences and of the things sought. For the hypotheses all differ from one another, being most specific; but each of the consequences and things sought, being one and the same, follows from many different hypotheses. One must therefore make, in the first book, these genera of the things sought in the enunciations: at the beginning of the book, this diagram:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.4",
+   "text": "if from two given points straight lines are inflected to a [straight line] given in position, and one cuts off from [a straight line given] in position"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.5",
+   "text": "XV. That this area, or this together with a given [area], has a ratio to an intercept."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.6",
+   "text": "XVI. That there is a ratio of the [rectangle] contained by these to an intercept."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.7",
+   "text": "XVII. That there is a ratio of the [rectangle] contained by these two together and by these two together to an intercept."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.8",
+   "text": "XVIII. That the [rectangle] contained by this [line] and by this together with the [line] to which this has a given ratio, and the [rectangle] contained by this and by the [line] to which this has a given ratio, has a ratio to an intercept."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.9",
+   "text": "XIX. That there is a ratio of [the two] together to some [line] from this [point] to a given [point]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.10",
+   "text": "XX. That the [rectangle] contained by these is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.11",
+   "text": "In the third book most of the hypotheses are on semicircles, and a few on a circle and segments; of the things sought, many are close to the preceding ones, but these are additional:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.12",
+   "text": "XXI. That there is a ratio of the [rectangle] contained by these to the [rectangle] contained by these."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.13",
+   "text": "XXII. That there is a ratio of the square on this [line] to an intercept."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.14",
+   "text": "XXIII. That the [rectangle] contained by these [is equal] to the [rectangle] contained by a given [line] and the [line] from this [point] to a given [point]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.15",
+   "text": "XXIV. That the square on this [line is equal] to the [rectangle] contained by a given [line] and the [line] cut off by a perpendicular up to a given [point]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.16",
+   "text": "XXV. That this [line] together with the [line] to which this has a given ratio has a ratio to an intercept."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.17",
+   "text": "XXVI. That there is a given point from which the [lines] joined to these [points] will contain a triangle given in form."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.18",
+   "text": "XXVII. That there is a given point from which the [lines] joined to this [point] cut off equal arcs."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.19",
+   "text": "XXVIII. That this [line] is either parallel to [a line given] in position, or contains a given angle with some straight line verging to a given [point]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.20",
+   "text": "The three books of the Porisms have 38 lemmas, and they themselves consist of 171 theorems."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.5.1.21",
+   "text": "On this passage compare Studien über Eukl. p. 64 ff., p. 72 ff."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.1",
+   "text": "6. Pappus, Collection VII 193 p. 866,1 ff."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.2",
+   "text": "Lemmas to the Porisms."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.3",
+   "text": "Porisms 1, 2, 3."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.4",
+   "text": "Of the first [book], on the first porism."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.1.1",
+   "text": "1. Let there be the figure ABCDEFG, and let AF be to FG as AD is to DC, and let HK be joined; [to prove] that HK is parallel to AC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.1.2",
+   "text": "Let FL be drawn through F parallel to BD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.1.3",
+   "text": "Since, then, AF is to FG as AD is to DC, inversely and componendo and alternately, DA is to AF, that is, in parallels, BA to AL, as CA is to AG; therefore LG is parallel to BC; therefore, as EB is to BL, so, in parallels, is EH to HG. But also, as EB is to BL, so, in parallels, is EK to KF; and therefore as EK is to KF, so is EH to HG. Therefore HK is parallel to AC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.1.4",
+   "text": "By compound ratio, thus: since AF is to FG as AD is to DC, inversely, GF is to FA as CD is to DA. Componendo, alternately and convertendo, AD is to DF as AC is to CG. But the [ratio] of AD to DF is compounded of that of AB to BE and that of EK to KF, and that of AC to CG of that of AB to BE and that of EH to HG; therefore the ratio compounded of that which AB has to BE and [that which] EK [has] to KF is the same as the [ratio] compounded of that which AB has to BE and [that which] EH [has] to HG. And let the common ratio of AB to BE be removed; therefore the remaining ratio of EK to KF is the same as that of EH to HG. Therefore HK is parallel to AC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.2.head",
+   "text": "On the second porism."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.2.1",
+   "text": "2. The figure ABCDEFGH; let AF be parallel to DB, and let AE be to EF as CG is to GF; [to prove] that the [line] through H, K, F is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.2.2",
+   "text": "Let GL be drawn through G parallel to DE, and let HK be joined and produced to L."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.2.3",
+   "text": "Since, then, AE is to EF as CG is to GF, alternately, AE is to CG as EF is to FG. But as AE is to CG, so is EH to GL; and therefore as EF is to FG, so is EH to GL. And EH is parallel to GL; therefore the [line] through H, L, F is straight; which was to be proved."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.3.1",
+   "text": "3. Across three straight lines AB, CA, DA let two straight lines HE, HD be drawn through; [to prove] that as the [rectangle] HE, GF is to the [rectangle] HG, FE, so is the [rectangle] HB, DC to the [rectangle] HD, BC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.3.2",
+   "text": "Let KL be drawn through H parallel to FCA, and let DA, AB meet it at the points K, L; and [let] LM [be drawn] through L parallel to DA, and let it meet EH at M."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.3.3",
+   "text": "Since, then, as EF is to FA, so is EH to HL, and as FA is to FG, so is HL to HM (for so is HK to HG, in parallels), therefore ex aequali, as EF is to FG, so is EH to HM. Therefore the [rectangle] contained by HE, GF is equal to that contained by EF, HM. And [take] some other [rectangle] at random, that contained by EF, HG; therefore, as the [rectangle] contained by EH, GF is to that contained by EF, GH, so is the [rectangle] EF, HM to the [rectangle] EF, GH, that is, HM to HG, that is, LH to HK. In the same way also, as KH is to HL, so is the [rectangle] HD, BC to the [rectangle] HB, CD; inversely, therefore, as LH is to HK, so is the [rectangle] HB, CD to the [rectangle] HD, BC. But as LH is to HK, so, it was shown, is the [rectangle] EH, GF to the [rectangle] EF, GH; and therefore as the [rectangle] EH, GF is to the [rectangle] EF, GH, so is the [rectangle] HB, CD to the [rectangle] HD, BC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.3.4",
+   "text": "By compound ratio, thus: since the ratio of the [rectangle] HE, GF to the [rectangle] HG, FE is compounded of that which HE has to EF and that which FG has to GH, and as HE is to EF, so is HL to FA, and as FG is to GH, so is FA to HK, therefore the [rectangle] HE, GF to the [rectangle] HG, EF is compounded of that which HL has to FA and that which FA has to HK. But the [ratio] compounded of that of HL to FA and that of FA to HK is the same as that of HL to HK; therefore, as the [rectangle] HE, GF is to the [rectangle] HG, FE, so is HL to HK. For the same reasons also, as the [rectangle] HD, BC is to the [rectangle] HB, CD, so is HK to HL. And inversely, as the [rectangle] HB, CD is to the [rectangle] HD, BC, so is HL to HK. But it was also [shown that], as the [rectangle] contained by HE, FG is to the [rectangle] HG, FE, so is HL to HK; and therefore as the [rectangle] contained by HE, FG is to the [rectangle] HG, FE, so is the [rectangle] HB, CD to the [rectangle] HD, BC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.4.1",
+   "text": "4. [Let there be] a figure ABCDEFGHKL, and let it be that, as the [rectangle] contained by AF, BC is to that contained by AB, CF, so is the [rectangle] contained by AF, DE to that contained by AD, EF; [to prove] that the [line] through the points H, G, F is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.4.2",
+   "text": "Since, as the [rectangle] AF, BC is to the [rectangle] AB, CF, so is the [rectangle] AF, DE to the [rectangle] AD, EF, alternately, as the [rectangle] AF, BC is to the [rectangle] AF, DE, that is, as BC is to DE, so is the [rectangle] AB, CF to the [rectangle] AD, EF. But the ratio of BC to DE, if KM is drawn through K parallel to AF, is compounded of that of BC to KN and that of KN to KM and further that of KM to DE; and that of the [rectangle] AB, CF to the [rectangle] AD, EF is compounded of that of BA to AD and that of CF to FE. Let the common [ratio], that of BA to AD, which is the same as that of NK to KM, be removed; therefore the remaining [ratio], that of CF to FE, is compounded of that of BC to KN, that is, of that of HC to KH, and that of KM to DE, that is, of that of KG to GE. Therefore the [line] through H, G, F is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.4.3",
+   "text": "For if I draw EX through E parallel to CH, and HG, when joined, is produced to X, the ratio of KG to GE is the same as that of KH to EX, and the [ratio] compounded of that of CH to HK and that of HK to EX changes into the ratio of HC to EX; and the ratio of CF to FE is the same as that of CH to EX, since CH is parallel to EX; therefore the [line] through H, X, F is straight, for this is evident; so that the [line] through H, G, F is also straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.5.1",
+   "text": "5. If [there is] a figure ABCDEFGH, it comes about that, as AD is to DC, so is AB to BC. Let it be, then, that as AD is to DC, so is AB to BC; [to prove] that the [line] through A, G, H is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.5.2",
+   "text": "Let KL be drawn through G parallel to AD. Since, then, as AD is to DC, so is AB to BC, but as AD is to DC, so is KL to LG, and as AB is to BC, so is KG to GM, therefore also as KL is to LG, so is KG to GM, and the remainder GL is to the remainder LM as KL is to LG, that is, as AD is to DC. Alternately, as AD is to GL, so is CD to LM, that is, DH to HL. And GL is parallel to AD; therefore the [line] through the points A, G, H is straight, for this is evident."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.6.1",
+   "text": "6. Again, if [there is] a figure, and DF is parallel to BC, AB comes to be equal to BC. Let it, then, be equal; [to prove] that [DF is] parallel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.6.2",
+   "text": "And it is; for if I add to EB [a line] BH equal to GB and join AH, HC, AHCG becomes a parallelogram, and because of this, as AD is to DE, so is CF to FE; for each of the said [ratios] is the same as the ratio of HG to GE; so that DF is parallel to AC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.7.1",
+   "text": "7. Let there be a figure, and let BA be a mean proportional between DB, BC; [to prove] that FG is parallel to AC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.7.2",
+   "text": "Let EB be produced, and let AK be drawn through A parallel to the straight line DF, and let CK be joined."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.7.3",
+   "text": "Since, then, as CB is to BA, so is AB to BD, and as AB is to BD, so is KB to BH, therefore also as CB is to BA, so is KB to BH; therefore AH is parallel to KC. So again, as AF is to FE, so is CG to GE; for each of the said ratios is the same as that of KH to HE; so that FG is parallel to AD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.8.1",
+   "text": "8. Let there be a small altar ABCDEFG, and let DE be parallel to BC, and EG to BF; [to prove] that DF is also parallel to CG."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.8.2",
+   "text": "Let BE, DC, FG be joined; therefore the triangle DBE is equal to the triangle DCE. Let the triangle DAE be added in common; therefore the whole triangle ABE is equal to the whole"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.8.3",
+   "text": "triangle CDA. Again, since BF is parallel to EG, the triangle BFE is equal to the triangle BFG. Let the triangle ABF be taken away in common; therefore the remaining triangle ABE is equal to the remaining triangle AGF. But the triangle ABE is equal to the triangle ACD; therefore the triangle ACD is also equal to the triangle AFG. Let the triangle ACG be added in common; therefore the whole triangle CDG is equal to the whole triangle CFG. And they are on the same base CG; therefore CG is parallel to DF."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.9.1",
+   "text": "9. Let there be a triangle ABC, and let AD, AE be drawn across within it, and let FG be drawn parallel to BC, and let FHG be inflected, and let it be that, as BH is to HC, so is DH to HE; [to prove] that KL is parallel to BC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.9.2",
+   "text": "For since, as BH is to HC, so is DH to HE, therefore the remainder BD is to the remainder CE as DH is to HE. But as BD is to EC, so is FM to NG; therefore also as FM is to NG, so is DH to HE. Alternately, as FM is to DH, so is NG to HE. But as FM is to DH, so, in parallels, is FK to KH, and as GN is to HE, so is GL to LH; therefore also as FK is to KH, so is GL to LH. Therefore KL is parallel to GF, so that [it is] also [parallel] to CB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.10.1",
+   "text": "10. Onto two straight lines BAE, DAG let two straight lines DH, HE be drawn across from the point H, and let it be that, as the [rectangle] contained by DH, BC is to that contained by DC, BH, so is the [rectangle] HG, FE to the [rectangle] HE, FG; [to prove] that the [line] through A, F is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.10.2",
+   "text": "Let KL be drawn through H parallel to CA, and let it meet AB, AD at the points K, L, and let LM be drawn through L parallel to AD, and let EH be produced to M, and let KN be drawn through K parallel to AB, and let DH be produced to N."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.10.3",
+   "text": "Since, then, because of the parallels, it comes about that, as DH is to HN, so is DC to CB, therefore the [rectangle] contained by DH, CB is equal to that contained by DC, HN. And [take] some other [rectangle] at random, that contained by DC, BH; therefore, as the [rectangle] DH, BC is to the [rectangle] DC, BH, so is the [rectangle] CD, HN to the [rectangle] DC, BH, that is, HN to HB. But as the [rectangle] HD, BC is to the [rectangle] DC, BH, so, it is assumed, is the [rectangle] HG, FE to the [rectangle] HE, FG; and as HN is to HB, so is KH to HL, that is, in parallels, GH to HM, that is, the [rectangle] HG, FE to the [rectangle] HM, FE; and therefore as the [rectangle] HG, FE is to the [rectangle] HE, FG, so is the [rectangle] HG, FE to the [rectangle] HM, FE; therefore the [rectangle] HE, FG is equal to the [rectangle] HM, FE. And since, as HM is to HE, so is GF to FE, componendo and alternately, as ME is to EG, so is HE to EF. But as ME is to EG, so is LE to EA; and therefore as LE is to EA, so is HE to EF; therefore AF is parallel to KL. But CA is also; therefore CAF is straight; which was to be proved."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.10.4",
+   "text": "Its cases are like those written above; [the theorem] is the converse of them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.11.1",
+   "text": "11. [Let there be] a triangle ABC, and AD parallel to BC, and let DE, drawn across, meet BC at the point E; [to prove] that, as the [rectangle] contained by DE, FG is to that contained by EF, GD, so is CB to BE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.11.2",
+   "text": "Let CH be drawn through C parallel to DE, and let AB be produced to H."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.11.3",
+   "text": "Since, then, as C is to AG, so is CH to FG, and as C is to AG, so is ED to DG; therefore as ED is to DG, so too is HC to FG; therefore the [rectangle] contained by CH, DG is equal to that contained by ED, FG. And [take] some other [rectangle] at random, that contained by EF, GD; therefore, as the [rectangle] DE, FG is to the [rectangle] DG, EF, so is the [rectangle] CH, DG to the [rectangle] DG, EF, that is, CH to EF, that is, CB to BE. Therefore, as the [rectangle] DE, FG is to the [rectangle] EF, GD, so is CB to BE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.11.4",
+   "text": "The same [holds] even if the parallel AD is drawn on the other side, and the straight line is drawn across from D outside, as towards C."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.12.1",
+   "text": "12. These things having been proved, it will be [possible] to prove that, if AB, CD are parallel, and certain straight lines AD, AF, BC, BF fall onto them, and ED, EC are joined, the [line] through G, M, K becomes straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.12.2",
+   "text": "For since DAF is a triangle, and AE is parallel to DF, and EC has been drawn across, meeting D[F] at C, by what was written above it follows that, as DF is to FC, so is the [rectangle] CE, GH to the [rectangle] CG, HE. Again, since CBF is a triangle, and BE has been drawn parallel to CD, and DE has been drawn across, meeting CFD at D, it follows that, as CF is to FD, so is the [rectangle] DE, LK to the [rectangle] DK, LE; therefore, invertendo, as DF is to FC, so is the [rectangle] DK, LE to the [rectangle] DE, LK. But it was also [shown that], as DF is to FC, so is the [rectangle] CE, GH to the [rectangle] CG, HE; and therefore as the [rectangle] CE, GH is to the [rectangle] CG, HE, so is the [rectangle] DK, LE to the [rectangle] DE, KL. Since, then, onto two straight lines CML, HMD two straight lines EC, ED have been drawn across, and, as the [rectangle] CE, GH is to the [rectangle] CG, HE, so is the [rectangle] DK, EL to the [rectangle] DE, LK, therefore the [line] through G, M, K is straight; for this has been proved before."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.13.1",
+   "text": "13. But now let AB, CD not be parallel, but let them meet at N; [to prove] that again the [line] through G, M, K is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.13.2",
+   "text": "Since onto three straight lines AN, AF, AD two [lines] CE, CD have been drawn across from the same point C, it follows that, as the [rectangle] CE, GH is to the [rectangle] CG, HE, so is the [rectangle] contained by CN, FD to that contained by ND, CF. Again, since from the same point D two [lines] DE, DN have been drawn across onto three straight lines BN, BC, BF, as the [rectangle] NC, FD is to the [rectangle] ND, FC, so is the [rectangle] DK, EL to the [rectangle] DE, KL. But as the [rectangle] NC, FD is to the [rectangle] ND, CF, so was the [rectangle] CE, [GH] shown [to be] to the [rectangle] CG, HE; and therefore as the [rectangle] CE, HG is to the [rectangle] CG, HE, so is the [rectangle] DK, EL to the [rectangle] DE, KL. Then by what was written above, the [line] through G, M, K is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.14.1",
+   "text": "14. Let AB be parallel to CD, and let AE, CB be drawn across, and [let there be] a point F on BG, such that, as DE is to EC, so is the [rectangle] CB, GF to the [rectangle] FB, CG; [to prove] that the [line] through A, F, D is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.14.2",
+   "text": "Let DH be drawn through D parallel to BC, and let AE be produced to H, and through H [let] HK [be drawn] parallel to CD, and let B[C] be produced to K."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.14.3",
+   "text": "Since, then, as DE is to EC, so is the [rectangle] CB, [G]F to the [rectangle] BF, CG, and as DE is to EC, so is both DH to C[G] and the [rectangle] DH, BF to the [rectangle] contained by CG, [BF], therefore the [rectangle] contained by BC, FG is equal to that contained by DH, BF; therefore proportionally, as CB is to BF, so is DH, that is CK, to GF; and therefore the whole KB is to the whole B[G] as KC is to FG, that is, as DH is to FG. But as KB is to B[G], in parallels, so is HA to AG, and DH to FG. And DH, FG are parallel; therefore the [line] through the points A, F, D is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.15.1",
+   "text": "15. This having been investigated first, let AB be parallel to CD, and let straight lines AF, FB, CE, ED fall onto them, and let BC, GK be joined; [to prove] that the [line] through A, M, D is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.15.2",
+   "text": "Let DM be joined and produced to H."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.15.3",
+   "text": "Since, then, outside the triangle BCF, from the vertex, the point B, BE has been drawn parallel to CD, and DE has been drawn across, it follows that, as CF is to FD, so is the [rectangle] DE, KL to the [rectangle] EL, KD. And as the [rectangle] DE, KL is to the [rectangle] DK, LE, so is the [rectangle] CG, HE to the [rectangle] CE, GH, since onto three straight lines CL, DH, GK two [lines] EC, ED have been drawn across from the same point E; and therefore as DF is to FC, so is the [rectangle] CE, GH to the [rectangle] CG, HE. Therefore by what was written above the [line] through A, M, D is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.16.1",
+   "text": "16. Onto two straight lines AB, AC let two [lines] DB, DE be drawn across from the same point D, and on them let points G, H be taken, and let it be that, as the [rectangle] EG, FD is to the [rectangle] DE, GF, so is the [rectangle] BH, CD to the [rectangle] BD, CH; [to prove] that the [line] through A, G, H is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.16.2",
+   "text": "Let KL be drawn through G parallel to BD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.16.3",
+   "text": "Since, then, as the [rectangle] EG, FD is to the [rectangle] DE, FG, so is the [rectangle] BH, CD to the [rectangle] BD, CH, but the ratio of the [rectangle] EG, FD to the [rectangle] DE, GF is compounded of the [ratio] which GE has to ED, that is, KG to BD, and of that which DF has to FG, that is, CD to GL, and the ratio of the [rectangle] BH, CD to the [rectangle] BD, CH is compounded of the [ratio] which HB has to BD and of that which DC has to CH, therefore the [ratio] compounded of that of KG to BD and that of DC to GL is the same as that compounded of that of BH to BD and that of DC to CH. But that of KG to BD is compounded of that of KG to BH and that of BH to BD; therefore the [ratio] compounded of that of KG to BH and that of BH to BD and further that of DC to GL is the same as that compounded of that of BH to BD and that of DC to CH. Let the common ratio of HB to BD be removed; therefore the remaining [ratio] compounded of that of KG to BH and that of DC to GL is the same as that of DC to CH, that is, as that compounded of that of DC to GL and that of GL to HC. And again let the common ratio of DC to GL be removed; therefore the remaining ratio of KG to BH is the same as that of GL to HC. And alternately, as KG is to GL, so is BH to HC. And KL, BC are parallel; therefore the [line] through the points A, G, H is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.17.1",
+   "text": "17. But now let AB not be parallel to CD, but let it meet [it] at N."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.17.2",
+   "text": "Since, then, from the same point D two straight lines DE, DN have been drawn across onto three straight lines BN, BC, BF, it is, as the [rectangle] ND, CF is to the [rectangle] NC, DF, so the [rectangle] DE, KL to the [rectangle] EL, KD. And as the [rectangle] ED, KL is to the [rectangle] EL, KD, so is the [rectangle] EH, CG to the [rectangle] EC, HG; for again, onto three [lines] CL, DH, GK, two [lines] EC, ED have been drawn from the same point E; and therefore, as the [rectangle] EH, CG is to the [rectangle] EC, HG, so is the [rectangle] ND, CF to the [rectangle] NC, FD. So by what was written before, the [line] through A, H, D is straight; and therefore the [line] through A, M, D is straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.18.1",
+   "text": "18. [Let there be] a triangle ABC, and let AD be drawn parallel to BC, and let DE, FG be drawn across, and let it be that, as the [square] on EB is to the [rectangle] ECB, so is BG to GC; [to prove] that, if BD is joined, the [line] through H, K, C becomes straight."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.18.2",
+   "text": "Since it is, as the [square] on EB to the [rectangle] ECB, so BG to GC, let the ratio of CE to EB be added as common, being the same as that of the [rectangle] ECB to the [rectangle] EBC; therefore ex aequali the ratio of the [square] on EB to the [rectangle] EBC, that is, that of EB to BC, is the same as that compounded of that of BG to GC and that of the [rectangle] ECB to the [rectangle] EBC, which is the same as that of EC to EB; so that the [ratio] of the [square] on EB to the [rectangle] EBC is compounded of the one which BG has to GC and the one which EC has to EB, which is the same as that of the [rectangle] EC, BG to the [rectangle] EB, CG. And as EB is to BC, so is, by the lemma written before, the [rectangle] DE, FH to the [rectangle] DF, HE; and therefore, as the [rectangle] CE, BG is to the [rectangle] CG, EB, so is the [rectangle] DE, FH to the [rectangle] DF, HE. Therefore the [line] through H, K, C is straight; for this [is shown] among the cases of the converses."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.19.1",
+   "text": "19. Onto three straight lines AB, AC, AD let two [lines] EF, EB be drawn across from some point E, and let it be that, as EF is to FG, so is HE to HG; [to prove] that it also comes about that, as BE is to BC, so is ED to DC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.19.2",
+   "text": "Let LK be drawn through G parallel to BE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.19.3",
+   "text": "Since, then, it is, as EF to FG, so EH to HG, but as EF to FG, so EB to GK, and as EH to HG, so is DE to GL, therefore also, as BE is to GK, so is DE to GL. Alternately, it is, as EB to ED, so KG to GL. And as KG is to GL, so is BC to CD; and therefore, as BE is to ED, so is BC to CD. Alternately, it is, as EB to BC, so ED to DC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.19.4",
+   "text": "And the cases likewise."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.20.1",
+   "text": "20. Let there be two triangles ABC, DEF having the angles A, D equal; [to prove] that it is, as the [rectangle] BAC to the [rectangle] EDF, so the triangle ABC to the triangle DEF."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.20.2",
+   "text": "Let BG, EH be drawn perpendicular."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.20.3",
+   "text": "Since, then, angle A is equal to D, and G to H, it is therefore, as AB to BG, so DE to EH. But as AB is to BG, so is the [rectangle] BAC to the [rectangle] BG, AC, and as DE is to EH, so is the [rectangle] EDF to the [rectangle] EH, DF; it is therefore, as the [rectangle] BAC to the [rectangle] BG, AC, so the [rectangle] EDF to the [rectangle] EH, DF; and alternately. But as the [rectangle] BG, AC is to the [rectangle] EH, DF, so is the triangle ABC to the triangle DEF; for each of BG, EH is a perpendicular of each of the said triangles; and therefore, as the [rectangle] BAC is to the [rectangle] EDF, so is the triangle ABC to the triangle DEF."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.21.1",
+   "text": "21. Now let [the angles] A, D be equal to two right [angles]; [to prove] that again it comes about that, as the [rectangle] BAC to the [rectangle] EDF, so the triangle ABC to the triangle DEF."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.21.2",
+   "text": "Let BA be produced, and let AG be set equal to BA, and let CG be joined."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.21.3",
+   "text": "Since, then, the angles A, D are equal to two right [angles], but the angles BAC, CAG are also [equal] to two right [angles], therefore the angle CAG is equal to D. It is, then, as the [rectangle] GAC to the [rectangle] EDF, so the triangle AGC to the triangle DEF; and GA is equal to AB, and the triangle GAC to the triangle ABC; it is therefore, as the [rectangle] BAC to the [rectangle] EDF, so the triangle ABC to the triangle DEF."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.22.1",
+   "text": "22. [Let there be] a straight line AB, and on it two points C, D, and let twice the [rectangle] AB, CD be equal to the [square] on CB; [to prove] that the [square] on AD is also equal to the squares on AC, DB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.22.2",
+   "text": "For since twice the [rectangle] AB, CD is equal to the [square] on CB, let twice the [rectangle] BDC be taken away as common; therefore the remainder, twice the [rectangle] ADC, is equal to the squares on CD, DB. Let the square on CD be taken away as common; therefore the remainder, twice the [rectangle] ACD together with the [square] on CD, is equal to the square on DB. Let the square on AC be added as common; therefore the whole square on AD is equal to the squares on AC, DB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.23.1",
+   "text": "23. Let the [rectangle] ABC be equal to the square on BD; [to prove] that three [things] come about: the [rectangle] contained by AD, DC together and BD is equal to the [rectangle] AD, DC; the [rectangle] contained by AD, DC together and BC is equal to the square on DC; and the [rectangle] contained by AD, DC together and BA is equal to the square on AD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.23.2",
+   "text": "For since the [rectangle] ABC is equal to the [square] on BD, [they are] proportional, and whole to whole, and invertendo and componendo; it is therefore, as CD, DA together to DA, so CD to DB; therefore the [rectangle] contained by AD, DC together and BD is equal to the [rectangle] AD, DC. Again, since the whole AD is to the whole DC as DB is to BC, componendo it is, as AD, DC together to DC, so DC to CB; therefore the [rectangle] contained by AD, DC together and CB is equal to the [square] on DC. Again, since the whole AD is to the whole DC as AB is to BD, invertendo and componendo it is, as CD, DA together to DA, so DA to AB; therefore the [rectangle] contained by AD, DC together and AB is equal to the square on AD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.24.1",
+   "text": "24. [Let there be] a straight line AB and two points C, D, and let the square on CD be equal to twice the [rectangle] AC, DB; [to prove] that the square on AB is also equal to the squares on AD, CB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.24.2",
+   "text": "For since the [square] on CD is equal to twice the [rectangle] AC, DB, therefore twice the [rectangle] ACB is equal to both the [square] on CD and twice the [rectangle] ACD. Let the [square] on AC be added as common; therefore twice the [rectangle] ACB together with the [square] on AC is equal to the [square] on AD. Let the [square] on BC be added as common; therefore the whole square on AB is equal to the squares on AD, CB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.25.1",
+   "text": "25. Let the [rectangle] ABC be equal to the [square] on BD; [to prove] that three [results] follow: the [rectangle] contained by the difference of AD, DC and BD is equal to the [rectangle] ADC, the [rectangle] contained by the difference of AD, DC and BC is equal to the square on DC, and the [rectangle] contained by the difference of AD, DC and BA is equal to the square on AD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.25.2",
+   "text": "For since, as AB is to BD, so BD is to BC, [they are proportional] remainder to remainder, and separando; it is therefore, as the difference of AD, DC to DC, so AD to DB; therefore the [rectangle] contained by the difference of AD, DC and DB is equal to the [rectangle] AD, DC. Again, since the remainder AD is to the remainder DC as DB is to BC, separando it is, as the difference of AD, DC to DC, so DC to CB; therefore the [rectangle] contained by the difference of AD, DC and BC is equal to the square on DC. Again, since, as AD is to DC, so AB is to BD, invertendo and separando it is, as the difference of AD, DC to DA, so DA to AB; therefore the [rectangle] contained by the difference of AD, DC and AB is equal to the square on AD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.26.1",
+   "text": "26. Let it be, as AB to BC, so the [square] on AD to the [square] on DC; [to prove] that the [rectangle] ABC is equal to the square on BD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.26.2",
+   "text": "Let DE be laid down equal to CD; therefore the [rectangle] EAC together with the [square] on CD, that is the [rectangle] CDE, is equal to the [square] on AD. Since then, as AB is to BC, so the [square] on AD is to the [square] on DC, separando it is, as AC to CB, that is as the [rectangle] EAC to the [rectangle] EA, BC, so the [rectangle] EAC to the [rectangle] CDE; therefore the [rectangle] AE, BC is equal to the [rectangle] CDE. Proportionally and separando it is, as AD to DE, that is to DC, so DB to BC; and therefore the remainder AB is to the remainder BD as BD is to BC. Therefore the [rectangle] ABC is equal to the square on BD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.27.1",
+   "text": "27. Again, let it be, as AB to BC, so the square on AD to the square on DC; [to prove] that the [rectangle] ABC is equal to the square on BD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.27.2",
+   "text": "For let DE likewise be laid down equal to CD; therefore the [rectangle] CAE together with the [square] on CD, that is the [rectangle] EDC, is equal to the [square] on AD. And it follows by separation, as AC to CB, that is as the [rectangle] EAC to the [rectangle] EA, CB, so the [rectangle] CAE to the [rectangle] EDC; therefore the [rectangle] AE, CB is equal to the [rectangle] EDC. Proportionally and componendo it is, as AD to DE, that is to DC, so DB to BC; and therefore the whole AB is to the whole BD as BD is to BC. Therefore the [rectangle] ABC is equal to the square on BD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.28.1",
+   "text": "28. Let AD, DC touch the circle ABC, and let AC be joined, and let any [line] DB be drawn through; [to prove] that it follows, as BD to DE, so BZ to ZE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.28.2",
+   "text": "For since AD is equal to DC, therefore the [rectangle] AZC together with the [square] on ZD is equal to the [square] on DA. But the [rectangle] AZC is equal to the [rectangle] BZE, and the [square] on DA is the [rectangle] BDE; therefore the [rectangle] BZE together with the [square] on DZ is equal to the [rectangle] BDE. And if this [holds], it follows, as BD to DE, so BZ to ZE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.29.1",
+   "text": "29. Given a segment on AB, to inflect a straight line ACB in the given ratio."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.29.2",
+   "text": "Let it be done, and let the tangent CD be drawn from C; therefore, as the [square] on AC to the [square] on BC, so AD to DB. But the ratio of the [square] on AC to the [square] on CB is given; so that the [ratio] of AD to BD is also given. And A, B are two given [points]; therefore D is given; so that C is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.29.3",
+   "text": "The problem will then be synthesised thus. Let the segment be ABC, and the ratio that of E to Z, and let it be made, as the [square] on E to the [square] on Z, so AD to DB, and let the tangent DC be drawn, and let AC, CB be joined. I say that AC, CB solve the problem."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.29.4",
+   "text": "For since, as the [square] on E to the [square] on Z, so AD is to DB, and as AD to DB, so the [square] on AC to the [square] on CB, because CD is tangent, therefore also, as the [square] on E to the [square] on Z, so the [square] on AC to the [square] on CB; so that also, as E to Z, so AC to CB. Therefore ACB solves the problem."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.30.1",
+   "text": "30. A circle, whose diameter is AB, and from any [point] the perpendicular DE upon it; let DZ be drawn through, let EZ be joined and produced, and let the point where it meets the diameter be H; [to prove] that, as AH is to HB, so AΘ to ΘB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.30.2",
+   "text": "Let DA, AE, AZ be joined."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.30.3",
+   "text": "Since then DE is perpendicular to the diameter, the [angle] DAB is equal to the [angle] BAE. But the [angle] DAB is equal to the [angle] ΘZB in the same segment, and the [angle] BAE is equal to the exterior [angle] of the quadrilateral, BZH; and therefore the angle ΘZB is equal to the [angle] BZH. And the angle AZB is right; so by the lemma it follows, as AH to HB, so AΘ to BΘ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.31.1",
+   "text": "31. [Let there be] a semicircle on AB, and from the points A, B let straight lines BD, AE be drawn at right angles to AB, and let any [line] DE be drawn, and from Z let the straight line ZH at right angles to DE meet AB at H; [to prove] that the [rectangle] AE, BD is equal to the [rectangle] AHB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.31.2",
+   "text": "[It is to be proved,] then, that, as EA is to AH, so HB to BD. The sides about equal angles are proportional; [it is to be proved,] then, that the angle AHE is equal to the angle BDH. But the [angle] AHE is equal, in the same segment, to the [angle] AZE, and the [angle] BDH again, in the same segment, to the [angle] BZH; [it is to be proved,] then, that the angle AZE is equal to the angle BZH. And it is; for each of the angles AZB, EZH is right."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.32.1",
+   "text": "to the triangle ABC, and when the common [triangle] ABE is taken away, the remainder DAE is equal to the remainder ACE; and it is on the same base."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.33.1",
+   "text": "33. A circle about the diameter AB, and let AB be produced, and let it be perpendicular to any [line] DE, and let the square on ZH be laid down equal to the [rectangle] AZB; [to prove] that, whatever point such as E is taken, and [a line] joined from it to H is produced to Θ, the [rectangle] ΘEK also becomes equal to the square on KH."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.33.2",
+   "text": "Let AE, BL be joined; therefore the angle at L is right. And the [angle] at Z is also right; therefore the [rectangle] AEL is equal to both the [rectangle] AZB and the square on ZE. But the [rectangle] AEL is equal to the [rectangle] ΘEK, and the [rectangle] AZB is equal to the square on ZH; therefore the [rectangle] ΘEK is equal to the squares on EZ, ZH, that is to the square on EH."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.34.1",
+   "text": "34. Let it be that, as AB is to BC, so AD is to DC. And let AC be bisected at the point E; [to prove] that three [results] follow: the [rectangle] BED equal to the square on EC, the [rectangle] BDE to the [rectangle] ADC, and the [rectangle] ABC to the [rectangle] EBD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.34.2",
+   "text": "For since, as AB is to BC, so AD is to DC, therefore componendo, and [taking] the halves of the antecedents, and convertendo, it is: as BE is to EC, EC is to ED; therefore the [rectangle] BED is equal to the [square] on EC. Let the square on DE be taken away in common; therefore the remainder, the [rectangle] BDE, is equal to the [rectangle] ADC. Again, the [rectangle] BED is equal to the square on EC. Let both be taken away from the square on BE; therefore the remainder, the [rectangle] ABC, is equal to the [rectangle] EBD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.34.3",
+   "text": "But now let the [rectangle] BDE be equal to the [rectangle] ADC, and let CA be bisected at E; [to prove] that, as AB is to BC, so AD is to DC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.34.4",
+   "text": "For since the [rectangle] BDE is equal to the [rectangle] ADC, let the square on DE be added in common; therefore the whole [rectangle] BED is equal to the square on CE. Therefore in proportion, and convertendo, and [taking] twice the antecedents, and separando, it is: as AB is to BC, so AD is to DC."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.35.1",
+   "text": "35. These things being so, let there be a circle about the diameter AB, and let AB be produced, and let it be perpendicular to any [line] DE, and let it be made that, as AZ is to ZB, so AH is to HB; [to prove] that again, whatever point such as E is taken on ED, and EH, when joined, is produced to Θ, it follows that, as ΘE is to EK, so ΘH is to HK."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.35.2",
+   "text": "Let the centre of the circle, L, be taken, and from L let LM be drawn perpendicular to EΘ; therefore KM is equal to MΘ. And since each of the angles at M, Z is right, the points E, Z, L, M are on a circle; therefore the [rectangle] ZHL is equal to the [rectangle] EHM. But the [rectangle] ZHL is equal to the [rectangle] AHB, because as AZ is to ZB, so is AH to HB, and AB is bisected at L; therefore the [rectangle] EHM is also equal to the [rectangle] AHB, that is (for [they are] in a circle) to the [rectangle] ΘHK. And ΘK is bisected at M; so by what was written before it follows that, as ΘE is to EK, so ΘH is to HK."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.36.1",
+   "text": "36. A semicircle on AB, and CD parallel to AB, and let CE, DH be drawn perpendicular; [to prove] that AE is equal to HB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.36.2",
+   "text": "Let the centre of the circle, Z, be taken, and let CZ, ZD be joined; therefore CZ is equal to ZD; so that the square on CZ is also equal to the square on ZD. But the squares on CE, EZ are equal to the square on CZ, and the squares on DH, HZ are equal to the square on DZ; therefore the squares on CE, EZ are equal to the squares on ZH, HD. Of these the square on CE is equal to the square on DH; therefore the remaining square on EZ is equal to the remaining square on ZH; therefore EZ is equal to ZH. And the whole AZ is also equal to the whole ZB; therefore the remainder AE is equal to the remainder HB; which was to be proved."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.37.1",
+   "text": "37. A semicircle on AB, and from any [point] C let CD be drawn through, and let DE be drawn perpendicular; [to prove] that the square on AC exceeds the square on CD by the [rectangle contained] by AC, CB together and AE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.37.2",
+   "text": "[We must show], then, that the square on AC is equal both to the [square] on DC, that is to the [squares] on DE, EC, and to the [rectangle contained] by ACB together and AE. [We must show], then, that when the [rectangle] CAE is taken away in common, the remainder, the [rectangle] ACE, is equal both to the [square] on DE, that is to the [rectangle] AEB, and to the [square] on CE and to the [rectangle] AE, CB. When the [square] on CE is taken away in common, [we must show] that the remainder, the [rectangle] AEC, is equal both to the [rectangle] AEB and to the [rectangle] AE, BC; and it is."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.38.head",
+   "text": "On the porism of Book 1."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.38.1",
+   "text": "38. Given a parallelogram AD in position, from the given [point] E to draw EZ through and make the triangle ZCH equal to the parallelogram AD."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.38.2",
+   "text": "Let it be done. Since then the triangle ZCH is equal to the parallelogram AD, and the parallelogram AD is double the triangle ACD, the triangle ZCH is therefore also double the triangle ACD. And as triangle is to triangle, so, because [they are] about the same angle C, is the [rectangle] ZCH to the [rectangle] ACD. And the [rectangle] ACD is given; therefore the [rectangle] ZCH is also given. And from the given [point] E it has been drawn through to the [lines] AC, CD, [given] in position, for an intercept of an area; therefore EZ is in position."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.6.38.3",
+   "text": "It will be synthesised thus: let the parallelogram in position be AD, and the given [point] E. Let the straight line EZ be drawn through from E to the [lines] ZCH in position, cutting off an area ZCH equal to a given area, double the [triangle] ACD. And in the same way as in the analysis we shall show that the triangle ZCH is equal to the parallelogram AD; therefore EZ does the problem. It is clear, then, that it alone [does], since that [line] too is the only one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.7.head",
+   "text": "Loci on a Surface."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.7.1.1",
+   "text": "7. Pappus, Collection VII 3 p. 636, 23 (among the works belonging to the locus of analysis, in eleventh place, cf. fr. 5): Of Euclid, two [books] of Loci on a Surface. Cf. Studien über Euklid p. 79 ff., Zeuthen, Die Lehre von den Kegelschnitten im Altertum p. 423 ff."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.1",
+   "text": "8. Pappus, Collection VII 312 p. 1004, 16 ff.:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.1.head",
+   "text": "On the [Loci] on a Surface."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.1.1",
+   "text": "1. If there is a straight line AB, and CD [drawn] parallel to [a line] in position, and the ratio of the [rectangle] ADB to the [square] on DC is [given], C lies on a conic line. If then AB is deprived of its position, and A, B are deprived of being given, and [AB] comes to lie on the straight lines AE, EB in position, C, raised [out of the plane], comes to lie on a surface in position. This has been proved."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.1",
+   "text": "2. If there is a straight line AB in position and a given [point] C in the same plane, and DC is drawn through, and DE is drawn parallel to [a line] in position, and the ratio of CD to DE is [given], D lies on a conic section in position; and it is shown that [it lies on a] line; and it will be shown thus, the following locus having been written first:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.2",
+   "text": "Given two [points] A, B, and CD at right angles, let there be a ratio of the [square] on AD to the [squares] on CD, DB. I say that C lies on a section of a cone, whether the ratio is of equal to equal, or greater to less, or less to greater."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.3",
+   "text": "For first let the ratio be of equal to equal. And since the [square] on AD is equal to the [squares] on CD, DB, let DE be laid down equal to BD; therefore the [rectangle] BAE is equal to the [square] on DC. Let AB be bisected at Z; therefore Z is given. And AE will be double ZD; so that the [rectangle] BAE is twice the [rectangle] AB, ZD. And double AB is given; therefore the [rectangle contained] by a given [line] and ZD is equal to the [square] on DC. Therefore C lies on a parabola in position passing through Z."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.4",
+   "text": "So the locus will be synthesised thus:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.5",
+   "text": "Let the given [points] be A, B, and let the ratio be of equal to equal, and let AB be bisected at Z, and let P be double AB, and, ZB being a straight line in position terminated at Z, and P being given in magnitude, let the parabola HZ be described about the axis ZB, such that, whatever point such as C is taken on it and the perpendicular CD drawn, the [rectangle] P, ZD is equal to the [square] on DC. And let BH be drawn at right angles. I say that CH is a part of the parabola."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.6",
+   "text": "For let the perpendicular CD be drawn, and let DE be laid down equal to BD. Since then AB is double BZ, and EB double BD, therefore AE too is double ZD; therefore the [rectangle] BAE is equal to twice the [rectangle] AB, ZD, that is, to the [square] on DC. Let the [square] on ED, which is equal to the [square] on DB, be added in common; therefore the whole [square] on AD is equal to the [squares] on CD, DB. Therefore the line ZCH makes the locus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.7",
+   "text": "Now again let the two given points be A, B, and the straight line DC also at right angles, and let the ratio of the [square] on AD to the [squares] on BD, DC be, in the first case, of less to greater, and in the second, of greater to less. I say that C lies on a section of a cone, in the first case an ellipse, in the second a hyperbola."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.8",
+   "text": "For since there is a ratio of the [square] on AD to the [squares] on BD, DC, let the ratio of the [square] on BD to the [square] on DE be made the same as it; in the first case, then, BD is less than DE, and in the second BD is greater than DE. Let DZ then be laid down equal to ED. Since there is a ratio of the [square] on AD to the [squares] on CD, DB, and the ratio of the [square] on ED to the [square] on DB is the same as it, therefore the remaining ratio of the [rectangle] ZAE to the [square] on DC is also given. And since there is a ratio of ED to DB, and of ZD to DB, and of ZB to BD, let the ratio of AB to BH be made the same as it; therefore the ratio of the whole AZ to DH is also given. Again, since the ratio of ED to DB is given, therefore the ratio of EB to BD is also given. Let the ratio of AB to BTh be made the same as it; therefore the ratio of AB to BTh is also given; therefore Th is given. And the remaining ratio of AE to ThD is given; therefore the ratio of the [rectangle] ZAE to the [rectangle] ThDH is also given. But the ratio of the [rectangle] ZAE to the [square] on CD is given; therefore the ratio of the [rectangle] HDTh to the [square] on DC is also given. And Th, H are two given [points]; therefore in the first case C lies on an ellipse, and in the second on a hyperbola."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.9",
+   "text": "And the locus will be synthesised thus:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.10",
+   "text": "Let the two given points be A, B, and the given ratio that of RT to TS, in the first case of less to greater, in the second of greater to less, and let TY be laid down equal to RT. And let it be contrived that as YS is to ST, so is AB to BH, and let it also be contrived that as RT is to TS, so is ATh to ThB, and let there be described about the axis ThH, in the first case an ellipse, in the second a hyperbola, such that, whatever point such as C is taken on it, and the perpendicular CD is drawn, the ratio of the [rectangle] ThDH to the [square] on DC is that compounded of the ratio which TS has to SY, and of that which TS has to SR, and of that which the given ratio has, which is the ratio of the [square] on RT to the [square] on TS; and let BK be drawn at right angles. I say that ThK fulfils the requirement."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.11",
+   "text": "For let the perpendicular CD be drawn, and let it be contrived that as AB is to BH, so is ZB to BD, and as ATh is to ThB, so is ED to DB; so that the ratio of DH to AZ will be the same as that of HB to BA, that is, as that of TS to SY; and the ratio of ThD to AE is the same as that of TS to SR, for this was proved in the analysis; so that the ratio of the [rectangle] ThDH to the [rectangle] ZAE is compounded of that which TS has to SY and TS to SR. But since the [rectangle] ThDH has to the [square] on DC the ratio compounded of that which TS has to S[Y] and TS to SR and further the given ratio, that of the [square] on RT to the [square] on TS; and the [ratio of the rectangle] ThDH to the [square] on DC is compounded of that which the [rectangle] ThD[H] has to the [rectangle] ZAE and the [rectangle] ZAE to the [square] on DC, and the ratio of the [rectangle] ThDH to the [rectangle] ZAE is the same as that compounded of that which TS has to SY and TS to SR; therefore the remaining ratio of the [rectangle] ZAE to the [square] on DC is the same as that of the [square] on RT to the [square] on TS, that is, as that of the [square] on ED to the [square] on DB. And all to all: therefore as the [square] on AD is to the [squares] on CD, DB, so is the [square] on RT to the [square] on TS, that is, the given ratio; so that the part ThK of the section makes the locus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.12",
+   "text": "This being so, we shall come to the original [problem]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.13",
+   "text": "Let AB be a straight line in position and C given in the same plane, and let DC be drawn through and DE perpendicular, and let there be a ratio of CD to DE. I say that D lies on a section of a cone, and if the ratio is of equal to equal, a parabola, if of less to greater, an ellipse, and if of greater to less, a hyperbola."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.14",
+   "text": "Let first the ratio be of equal to equal, that is, let first CD be equal to DE. To show that D lies on a parabola."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.15",
+   "text": "Let the perpendicular CZ be drawn; therefore it is in position; and DH parallel to AB. And since the [square] on ED is equal to the [square] on DC, and ED is equal to ZH, and the [square] on DC equal to the [squares] on DH, HC, therefore the [square] on ZH is equal to the [squares] on DH, HC. And ZC is in position, and Z, C are two given [points]; therefore D lies on a parabola; for this has been proved before."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.16",
+   "text": "So it will be synthesised thus:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.17",
+   "text": "Let AB be the [line] in position, and C the given [point], and let the perpendicular CZ be drawn, and, CZ being in position and Z, C being two given [points], let the parabola DTh be found, such that, whatever point such as D is taken, and the perpendicular DH is drawn, the [square] on ZH is equal to the [squares] on DH, HC. I say that the line DTh makes the locus, that is, that whatever [line] such as CD is drawn through, and the perpendicular DE, CD is equal to DE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.8.2.18",
+   "text": "Let the perpendicular DH be drawn; therefore by the [property of the] parabola the [square] on ZH is equal to the [squares] on DH, HC. And ED is equal to ZH, and the [square] on DC equal to the [squares] on DH, HC; therefore the [square] on DC is equal to the [square] on DE. Therefore CD is equal to DE; therefore the line DTh makes the locus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.9.head",
+   "text": "Conics."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.9.1.1",
+   "text": "9. Pappus, Collection VII 30, p. 672, 18 ff.:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.9.1.2",
+   "text": "Apollonius, having filled out Euclid's four books of Conics and added four others, produced eight volumes of Conics."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.9.1.3",
+   "text": "Scholiast on Pappus, III p. 1187, on this passage: [Note] that Euclid too wrote four books of conics."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.9.1.4",
+   "text": "Cf. Studien über Euklid p. 83 ff."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.10.1.1",
+   "text": "10. Apollonius of Perga, Conics I p. 4, 10 ff.:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.10.1.2",
+   "text": "The third [book contains] many remarkable theorems useful for the syntheses of solid loci and for the diorismi, most and the finest of which are new; and when we had grasped them we saw that the locus on three and four lines had not been synthesised by Euclid, but only a chance portion of it, and that not successfully; for it was not possible for the synthesis to be completed without the [theorems] discovered by us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.10.1.3",
+   "text": "Cf. Pappus VII 32 p. 676, 3 ff."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.10.1.4",
+   "text": "Pappus VII 33 p. 676, 19 ff.: So says Apollonius. But as for the locus on three and four lines which he says in the third [book] was not completed by Euclid, neither he himself nor anyone else could have completed it, or even added a little to what was written by Euclid, at least by means only of the conics already proved up to Euclid's time, as he himself also testifies when he says that it was impossible for it to be completed without the [theorems] which he himself was compelled to write beforehand. But Euclid, respecting Aristaeus as deserving [credit] for the conics he had already handed down, and not anticipating him or not wishing to lay down a treatise of his own on the same subject over them, wrote as much of the locus as was possible by means of Aristaeus' conics, without saying that what was proved was complete."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.10.1.5",
+   "text": "On the locus on three or four lines see Zeuthen, Die Lehre von den Kegelschn. p. 126 f."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.11.1.1",
+   "text": "11. Archimedes, Quadrature of the Parabola, props. 1–3 (II p. 266 ff.; cf. ibid. II p. 350, 8; 436, 3):"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.11.1.2",
+   "text": "If there is a section of a right-angled cone, on which [lies] ΑΒΓ, and ΒΔ is parallel to the diameter or is itself the diameter, and ΑΓ is parallel to the [line] touching the section of the cone at Β, ΑΔ will be equal to ΔΓ. And if ΑΔ is equal to ΔΓ, both ΑΓ and the [line] touching the section of the cone at Β will be parallel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.11.1.3",
+   "text": "If ΑΒΓ is a section of a right-angled cone, and ΒΔ is parallel to the diameter or is itself the diameter, and ΑΔΓ is parallel to the [line] touching the section of the cone at Β, and ΕΓ touches the section of the cone at Γ, ΒΔ and ΒΕ will be equal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.11.1.4",
+   "text": "If ΑΒΓ is a section of a right-angled cone, and ΒΔ is parallel to the diameter or is itself the diameter, and some [lines] ΑΔ, ΕΖ are drawn parallel to the [line] touching the section of the cone at Β, then as ΒΔ is to ΒΖ, so in square will ΑΔ be to ΕΖ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.11.1.5",
+   "text": "These things have been proved in the Elements of Conics."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.12.1.1",
+   "text": "12. Archimedes, On Conoids and Spheroids, prop. 3 (I p. 270, 15 ff.):"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.12.1.2",
+   "text": "If straight lines drawn from the same point touch any section of a cone whatever, and other straight lines are also drawn within the section of the cone parallel to the tangents and cutting one another, the [rectangles] contained by the segments will have to one another the same ratio as the squares on the tangents; and the [rectangle] contained by the segments of the one line will correspond to the square on the tangent parallel to it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.12.1.3",
+   "text": "This has been proved in the Elements of Conics."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.13.1.1",
+   "text": "13. Archimedes, On Conoids, prop. 3 (I p. 272, 23 ff.):"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1799.tlg016.1st1K-grc1.13.1.2",
+   "text": "Now let Ν have to Μ the ratio which the square on ΑΖ has to the square on ΑΚ. Then the [lines] drawn from the section to ΔΖ parallel to ΑΕ are equal in square to the [areas] applied to [a line] equal to Ν, having as breadth [the lines] which they cut off from Δ towards the end Δ. For it has been proved in the Conics."
+  }
+ ]
+}

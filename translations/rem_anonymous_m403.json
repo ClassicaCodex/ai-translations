@@ -1,0 +1,7518 @@
+{
+ "work_urn": "urn:rem:anonymous:m403",
+ "edition_urn": "urn:rem:anonymous:m403.ai-claude",
+ "source_edition": "urn:rem:anonymous:m403:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Buch der Könige (D1) (Karlsruhe, Landesbibl., Cod. Donaueschingen 739): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m403:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. This file holds one part of the text, translated whole; the other part is in rem_anonymous_m403y.json. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of one part of the work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1r.a.1": "1r.a.4–5 ê: 'law' in the sense of covenant/Testament (Old Law, New Law). 1r.a.27 'underin' read as 'under in' (under them). 1r.b.33 'komeines' read as 'kom eines'. 1v.a.10 'von Ismahel': Ishmaelite merchants. 1v.a.15 thirty pennies, where Genesis has twenty; kept as the text has it. 1v.a.21, 1v.b.12, 2r.a.13 'von Josepch'/'von den tröumen' appear to be rubric headings run into the text; 2r.a.23 'von den tröumen' is another rubric. 1v.a.23 Bonefar = Potiphar; rittermeister rendered 'master of knights'. 2r.a.5 'nâch. den tagen. nam si' is muddled: Joseph's prediction slides into narrative (tenses shift to present in 2r.a.5–7).",
+  "2r.b.2": "2r.b.20–21 'ehern': ears of grain (MHG eher). 2v.b.29–30: the punctuation is unclear; read as 'invited them to his house. They were with him'. 2v.b.36 'heiz nemen' taken as 'have [it] taken'. 3r.a.36 'den kinden' (dative plural, 'the children'): rendered 'the boys'. 3r.b.7 'dâ verkouft' lacks an auxiliary; read as 'sold'.",
+  "3v.a.3": "3v.a.5: 'hundert jâr alt unde drîzic jâr' (130 years, as Gen 47:9). 3v.a.7: 'Iressen' presumably a corruption of Gessen (Goshen); kept as spelled. 3v.a.34–36: 'that it should not be stored up for the soul' means that the punishment should not be held over for the soul. 3v.b.16: 'grabet mich ûz iuweren nâchkomen' read as 'you [or] your descendants dig me up'. 4r.b.6–7: the ox simile is condensed; Num 22:4 has the ox licking up the grass. 4r.b.10: 'Reor' for Beor. 4r.b.29–32: 'ich möhte niht verwandeln' and 'die boten' are written twice in the manuscript (dittography); rendered as written. 4v.a.5–6: 'den worten daz' = to the end that. 4v.a.21–22: 'irren wec' (wrong road) seems to contradict the sense; perhaps corrupt. 4v.a.28: 'alles' taken as intensifier. 4v.b.6: 'der wec ist wider mich' = your way is perverse before me (cf. Num 22:32).",
+  "4v.b.8": "Pines (5r.b.9) is Phinehas; Zambri and Corby correspond to Zimri and Cozbi (Num. 25), kept as the text spells them. 'Ismahel' (6r.a.6 etc.) stands where the Bible has Israel; kept as written. 5r.a.5–6 'ze koufenne geben unde umbe sus': sense uncertain, apparently 'for sale and for nothing'. 5r.b.35 'allen ôsterhalp der sunne': rendered loosely; literally 'all to the east side of the sun'. 5r.a.21 'von Moise' and 5v.b.30 'von Neaman' appear to be section headings. 6r.a.28 seems to conflate a correction ('eder gibe ich ez'); translated as read.",
+  "6r.b.2": "6r.b.36 'ûz von Neaman' and 6v.a.26 'Iezi', 6v.b.26 'Ahap', 7r.b.21 'von dem wîssagen Helias' appear to be rubric headings run into the text; translated in place. 6r.b.35: 'dâ' taken as 'there'. 6v.a.34–35 'reht reht' is a dittography. 6v.a.18 double negative read as 'not allow me to take anything'. 6v.b.10–11 'niender wan in dînem dieneste' rendered loosely as Gehazi's evasive answer. 7r.b.19 'rêroup' is robbery of the dead (here loosely, despoiling). 6v.b.27: the text places Ahab at Jerusalem, though the Bible puts him in Samaria; translated as written. 7r.a.25–26 'verrihte' and 'wert' (= wær?) uncertain; sense taken as 'you rule your kingdom, so you need never go without food and drink'.",
+  "7r.b.33": "7v.a.9: the text makes Jehoshaphat Ahab's enemy; in the Bible (1 Kings 22) he is Ahab's ally against Aram. 7v.a.27: the text places Ahab's death at Naboth's stoning place, unlike the Bible. 8r.a.4 'Senaar' taken as Shinar. 8r.a.30 'smalsât' rendered 'pulse' (coarse vegetable food). 8r.b.31 Arioch is introduced without explanation (the king's captain in Daniel 2).",
+  "8v.b.2": "8v.b.36→9r.a.1: a leaf or passage appears lost; 9r.a.1 begins mid-narrative about Joachim (Jehoiachin). 9r.a.23 'hiez hiez' is a dittography. 9r.a.34 'vervarn' taken as 'died/passed away'. 9r.b.6–7: 'undertân. gemachet' read as one clause. 9r.b.29–30: the genealogy is confused (Zorobabel son of Salathiel; Jeshua son of Jozadak); translated as written. 9v.a.26 'êwart' rendered 'priest'. 9v.b.28–30 appears to lack a verb for 'other priests'. 10r.a.1–3: 'the king' (presumably Darius) slain by Alexander.",
+  "10r.a.17": "10r.a.28 'der sünden' taken as 'of sinners' (1 Macc 1:11 'radix peccatrix'). 10r.a.30: the sentence about Alexander is incomplete in the text; the line is translated as it stands. 11r.a.9 'Galephen' is taken as Caleb (1 Macc 2:56). 11r.b.23 'Masphat' is Mizpah. 11r.b.36 'inan' is taken as 'in an' (against them). 11v.a.4 Gorgias is named here though Ptolemy was named as commander above; this follows the text. 11v.a.16 'Maritima' presumably reflects the coastal city (Tripolis) of 1 Macc 7:1/2 Macc 14:1. The account of Demetrius as a Roman and of Antiochus's capture diverges from the biblical narrative but is translated as given.",
+  "11v.a.36": "From 13r.a.22 to 13r.b.1 the scribe repeats, with variants (forty thousand for fourteen thousand), the narrative of 12v.b.24–13r.a.2, an apparent eye-skip/dittography; translated as written. 13r.a.1: Tryphon's question is clipped in the manuscript ('waz woltestdû der liute aller'). 11v.b.6 'wanden' read as 'prevented' (wenden). 11v.b.30 'Joachim' appears for John (Johannes) of 1 Macc 9, and the slayers are the sons of Jambri; the text's syntax is muddled. 12r.a.17 'vore ime' is obscure. 'paraliticus' rendered paralysed. 12r.b.12 'bischove' = high priest; kept as 'bishop'. 'Cecilia' presumably for Cilicia/Egypt; Kadidiel = Zabdiel; Lithone, Tramathe, Finees = Lydda, Ramathaim, Aphairema; Jobt = Joppa; Azota = Azotus. The ruler after Ptolemy is historically Demetrius II.",
+  "13r.b.2": "Simeon is the Hasmonean Simon (Simon Thassi), rendered Simon. 13r.b.35–36: 'dô der bruoder ledic wart' is temporal ('When his brother was set free'), which contradicts the sequence. 13r.b.34–35 'diu kint ledic wurden' seems confused against the biblical account (1 Macc 13), where the sons are killed. 'Edyam/Edya' is apparently Media (1 Macc 14:1). 13v.a.8 'epitaphivm' kept as epitaph (monument). 13v.b.20 'ander' read as 'an der' (bordered on the)."
+ },
+ "nodes": [
+  {
+   "ref": "1r.a.1",
+   "text": "We shall"
+  },
+  {
+   "ref": "1r.a.2",
+   "text": "begin the book with"
+  },
+  {
+   "ref": "1r.a.3",
+   "text": "God, and it shall end with"
+  },
+  {
+   "ref": "1r.a.4",
+   "text": "God, and we shall prove it with the Old"
+  },
+  {
+   "ref": "1r.a.5",
+   "text": "Law and with the New Law. We do this"
+  },
+  {
+   "ref": "1r.a.6",
+   "text": "for this purpose and for this reason: that the false"
+  },
+  {
+   "ref": "1r.a.7",
+   "text": "people and the faithless people"
+  },
+  {
+   "ref": "1r.a.8",
+   "text": "may not pervert it. For the book"
+  },
+  {
+   "ref": "1r.a.9",
+   "text": "was devised for the sake of true peace"
+  },
+  {
+   "ref": "1r.a.10",
+   "text": "and for the sake of right judgement, for the good"
+  },
+  {
+   "ref": "1r.a.11",
+   "text": "of the poor as of the rich."
+  },
+  {
+   "ref": "1r.a.12",
+   "text": "So we shall first of all name"
+  },
+  {
+   "ref": "1r.a.13",
+   "text": "him to whom almighty God entrusted judgement and"
+  },
+  {
+   "ref": "1r.a.14",
+   "text": "power on earth in the Old Law."
+  },
+  {
+   "ref": "1r.a.15",
+   "text": "Abraham was a patriarch; he"
+  },
+  {
+   "ref": "1r.a.16",
+   "text": "begot a son who was called Isaac. He"
+  },
+  {
+   "ref": "1r.a.17",
+   "text": "too was a patriarch. He begot"
+  },
+  {
+   "ref": "1r.a.18",
+   "text": "a son who was called Jacob. The three patriarchs"
+  },
+  {
+   "ref": "1r.a.19",
+   "text": "earned by their judgement"
+  },
+  {
+   "ref": "1r.a.20",
+   "text": "that they are now powerful patriarchs in heaven,"
+  },
+  {
+   "ref": "1r.a.21",
+   "text": "and so there shall today be three patriarchs"
+  },
+  {
+   "ref": "1r.a.22",
+   "text": "on earth. One of them shall be"
+  },
+  {
+   "ref": "1r.a.23",
+   "text": "in Constantinople, the second at Antioch,"
+  },
+  {
+   "ref": "1r.a.24",
+   "text": "the third in India, in the land"
+  },
+  {
+   "ref": "1r.a.25",
+   "text": "where Saint Thomas was, who touched God"
+  },
+  {
+   "ref": "1r.a.26",
+   "text": "in his wounds. These three patriarchs"
+  },
+  {
+   "ref": "1r.a.27",
+   "text": "have three patriarchs under them,"
+  },
+  {
+   "ref": "1r.a.28",
+   "text": "for these same three lands lie so far"
+  },
+  {
+   "ref": "1r.a.29",
+   "text": "from Rome that they cannot obtain law and Christian"
+  },
+  {
+   "ref": "1r.a.30",
+   "text": "right at Rome."
+  },
+  {
+   "ref": "1r.a.31",
+   "text": "Therefore the see of Rome has granted them"
+  },
+  {
+   "ref": "1r.a.32",
+   "text": "the power that the pope"
+  },
+  {
+   "ref": "1r.a.33",
+   "text": "has. God gave Jacob the grace that"
+  },
+  {
+   "ref": "1r.a.34",
+   "text": "he begot twelve sons. One of them was"
+  },
+  {
+   "ref": "1r.b.1",
+   "text": "called Joseph. He became dearest to God and"
+  },
+  {
+   "ref": "1r.b.2",
+   "text": "to his father and to all the people who were in"
+  },
+  {
+   "ref": "1r.b.3",
+   "text": "the land. Now Joseph saw in"
+  },
+  {
+   "ref": "1r.b.4",
+   "text": "his brothers that they sinned against God;"
+  },
+  {
+   "ref": "1r.b.5",
+   "text": "that grieved him. And they saw that he"
+  },
+  {
+   "ref": "1r.b.6",
+   "text": "was dearest to his father, and they became"
+  },
+  {
+   "ref": "1r.b.7",
+   "text": "hostile to him. Joseph lay on his"
+  },
+  {
+   "ref": "1r.b.8",
+   "text": "bed, and he dreamt how he and his brothers"
+  },
+  {
+   "ref": "1r.b.9",
+   "text": "stood in a field, and they found"
+  },
+  {
+   "ref": "1r.b.10",
+   "text": "cut grain there, and each of them bound"
+  },
+  {
+   "ref": "1r.b.11",
+   "text": "a sheaf there and set it before him on"
+  },
+  {
+   "ref": "1r.b.12",
+   "text": "the ground, and they said thus: \"We"
+  },
+  {
+   "ref": "1r.b.13",
+   "text": "shall see here whose sheaf is the best.\""
+  },
+  {
+   "ref": "1r.b.14",
+   "text": "The eleven sheaves fell before the twelfth"
+  },
+  {
+   "ref": "1r.b.15",
+   "text": "and worshipped it. Then Joseph saw"
+  },
+  {
+   "ref": "1r.b.16",
+   "text": "another dream: how he stood before his father's"
+  },
+  {
+   "ref": "1r.b.17",
+   "text": "house, and he saw the sun and"
+  },
+  {
+   "ref": "1r.b.18",
+   "text": "moon standing together in the sky"
+  },
+  {
+   "ref": "1r.b.19",
+   "text": "and eleven beautiful stars. The sun and"
+  },
+  {
+   "ref": "1r.b.20",
+   "text": "the moon and eleven stars bowed"
+  },
+  {
+   "ref": "1r.b.21",
+   "text": "down from the sky and worshipped Joseph."
+  },
+  {
+   "ref": "1r.b.22",
+   "text": "He told the two dreams to his father and"
+  },
+  {
+   "ref": "1r.b.23",
+   "text": "to his brothers, and the father rebuked him"
+  },
+  {
+   "ref": "1r.b.24",
+   "text": "for it, for he knew well that the"
+  },
+  {
+   "ref": "1r.b.25",
+   "text": "brothers hated him. The father interpreted"
+  },
+  {
+   "ref": "1r.b.26",
+   "text": "the dreams for him and said: \"The eleven sheaves"
+  },
+  {
+   "ref": "1r.b.27",
+   "text": "are your brothers, and they will"
+  },
+  {
+   "ref": "1r.b.28",
+   "text": "worship you. And the sun and the moon,"
+  },
+  {
+   "ref": "1r.b.29",
+   "text": "that is I and your mother. We"
+  },
+  {
+   "ref": "1r.b.30",
+   "text": "will worship you together"
+  },
+  {
+   "ref": "1r.b.31",
+   "text": "because of the distress of real famine.\" For that"
+  },
+  {
+   "ref": "1r.b.32",
+   "text": "the brothers hated him ever more."
+  },
+  {
+   "ref": "1r.b.33",
+   "text": "It came about one day that his"
+  },
+  {
+   "ref": "1r.b.34",
+   "text": "father bade him go to his brothers"
+  },
+  {
+   "ref": "1r.b.35",
+   "text": "and see what they were doing."
+  },
+  {
+   "ref": "1r.b.36",
+   "text": "Then they rushed at him and wanted to have"
+  },
+  {
+   "ref": "1v.a.1",
+   "text": "killed him, and said thus: \"See where"
+  },
+  {
+   "ref": "1v.a.2",
+   "text": "the dreamer comes. Now we shall see what"
+  },
+  {
+   "ref": "1v.a.3",
+   "text": "good his dreams do him.\" Then there was one"
+  },
+  {
+   "ref": "1v.a.4",
+   "text": "among the brothers who was called Reuben. He"
+  },
+  {
+   "ref": "1v.a.5",
+   "text": "would not let him be killed, and asked them to"
+  },
+  {
+   "ref": "1v.a.6",
+   "text": "throw him into a cistern in the wilderness;"
+  },
+  {
+   "ref": "1v.a.7",
+   "text": "there was no water in it. They stripped"
+  },
+  {
+   "ref": "1v.a.8",
+   "text": "him and threw him into it. After that"
+  },
+  {
+   "ref": "1v.a.9",
+   "text": "they were very glad. Straightway merchants came"
+  },
+  {
+   "ref": "1v.a.10",
+   "text": "from Ishmael. Then Judah,"
+  },
+  {
+   "ref": "1v.a.11",
+   "text": "one of the brothers, advised that they give him to the merchants,"
+  },
+  {
+   "ref": "1v.a.12",
+   "text": "who were going to Egypt:"
+  },
+  {
+   "ref": "1v.a.13",
+   "text": "that would be better than if his blood"
+  },
+  {
+   "ref": "1v.a.14",
+   "text": "were shed by them. They"
+  },
+  {
+   "ref": "1v.a.15",
+   "text": "sold him for thirty silver pennies."
+  },
+  {
+   "ref": "1v.a.16",
+   "text": "The brothers killed an animal and"
+  },
+  {
+   "ref": "1v.a.17",
+   "text": "soiled Joseph's coat in it"
+  },
+  {
+   "ref": "1v.a.18",
+   "text": "and showed it to the father and said"
+  },
+  {
+   "ref": "1v.a.19",
+   "text": "a beast had devoured him. The"
+  },
+  {
+   "ref": "1v.a.20",
+   "text": "father said that must have been an evil beast."
+  },
+  {
+   "ref": "1v.a.21",
+   "text": "Of Joseph."
+  },
+  {
+   "ref": "1v.a.22",
+   "text": "The merchants sold him"
+  },
+  {
+   "ref": "1v.a.23",
+   "text": "to Bonefar, who was master of knights"
+  },
+  {
+   "ref": "1v.a.24",
+   "text": "of King Pharaoh."
+  },
+  {
+   "ref": "1v.a.25",
+   "text": "He gave him to the king. Joseph"
+  },
+  {
+   "ref": "1v.a.26",
+   "text": "was the most beautiful person who lived in"
+  },
+  {
+   "ref": "1v.a.27",
+   "text": "those times, and God was with him."
+  },
+  {
+   "ref": "1v.a.28",
+   "text": "Now he became so dear to the king that"
+  },
+  {
+   "ref": "1v.a.29",
+   "text": "he entrusted his chamber to him. He won"
+  },
+  {
+   "ref": "1v.a.30",
+   "text": "at the court all the king's people"
+  },
+  {
+   "ref": "1v.a.31",
+   "text": "with love. It came about one day"
+  },
+  {
+   "ref": "1v.a.32",
+   "text": "that the queen asked him to"
+  },
+  {
+   "ref": "1v.a.33",
+   "text": "lie with her. He refused her that. After that"
+  },
+  {
+   "ref": "1v.a.34",
+   "text": "the queen schemed how he might lie with her"
+  },
+  {
+   "ref": "1v.a.35",
+   "text": "or how she might take his life. Again one day"
+  },
+  {
+   "ref": "1v.a.36",
+   "text": "she asked him in the king's house."
+  },
+  {
+   "ref": "1v.b.1",
+   "text": "He said: \"I would rather lose my"
+  },
+  {
+   "ref": "1v.b.2",
+   "text": "body than soul and body.\" She seized"
+  },
+  {
+   "ref": "1v.b.3",
+   "text": "him by the cloak and cried out"
+  },
+  {
+   "ref": "1v.b.4",
+   "text": "very loudly. He left the cloak and fled"
+  },
+  {
+   "ref": "1v.b.5",
+   "text": "from her. When she cried out so, the king came"
+  },
+  {
+   "ref": "1v.b.6",
+   "text": "and his people, and she complained to him"
+  },
+  {
+   "ref": "1v.b.7",
+   "text": "that Joseph had wanted to lie with her, and she"
+  },
+  {
+   "ref": "1v.b.8",
+   "text": "showed the king the cloak and her"
+  },
+  {
+   "ref": "1v.b.9",
+   "text": "clothing; she had torn it, and claimed"
+  },
+  {
+   "ref": "1v.b.10",
+   "text": "he had done that. The king had"
+  },
+  {
+   "ref": "1v.b.11",
+   "text": "him thrown in anger into the prison."
+  },
+  {
+   "ref": "1v.b.12",
+   "text": "Of the dreams. After that it came"
+  },
+  {
+   "ref": "1v.b.13",
+   "text": "about that the king's cupbearer"
+  },
+  {
+   "ref": "1v.b.14",
+   "text": "and baker were thrown into the prison."
+  },
+  {
+   "ref": "1v.b.15",
+   "text": "The cupbearer dreamt"
+  },
+  {
+   "ref": "1v.b.16",
+   "text": "a dream, and the baker one too."
+  },
+  {
+   "ref": "1v.b.17",
+   "text": "The cupbearer dreamt how he stood before the"
+  },
+  {
+   "ref": "1v.b.18",
+   "text": "king when he sat at table,"
+  },
+  {
+   "ref": "1v.b.19",
+   "text": "and how a cup stood before him, and"
+  },
+  {
+   "ref": "1v.b.20",
+   "text": "how he had three bunches of grapes in his"
+  },
+  {
+   "ref": "1v.b.21",
+   "text": "hand, and he pressed them into the cup"
+  },
+  {
+   "ref": "1v.b.22",
+   "text": "and offered it to the king. The king"
+  },
+  {
+   "ref": "1v.b.23",
+   "text": "took it and drank. So he asked Joseph"
+  },
+  {
+   "ref": "1v.b.24",
+   "text": "to interpret the dream for him. Then"
+  },
+  {
+   "ref": "1v.b.25",
+   "text": "Joseph said: \"The three bunches of grapes"
+  },
+  {
+   "ref": "1v.b.26",
+   "text": "are three days that you will still be in here."
+  },
+  {
+   "ref": "1v.b.27",
+   "text": "After that the king will take you"
+  },
+  {
+   "ref": "1v.b.28",
+   "text": "out and restore you to your honour."
+  },
+  {
+   "ref": "1v.b.29",
+   "text": "So I ask you to remember me"
+  },
+  {
+   "ref": "1v.b.30",
+   "text": "to the king, and that he consider"
+  },
+  {
+   "ref": "1v.b.31",
+   "text": "that I was sold into"
+  },
+  {
+   "ref": "1v.b.32",
+   "text": "this land.\" The baker said: \"I"
+  },
+  {
+   "ref": "1v.b.33",
+   "text": "too have dreamt a dream. Joseph,"
+  },
+  {
+   "ref": "1v.b.34",
+   "text": "interpret it for me. I dreamt"
+  },
+  {
+   "ref": "1v.b.35",
+   "text": "how I carried three baskets full of bread"
+  },
+  {
+   "ref": "1v.b.36",
+   "text": "on my head, and the birds ate it"
+  },
+  {
+   "ref": "2r.a.1",
+   "text": "off my head.\" Joseph"
+  },
+  {
+   "ref": "2r.a.2",
+   "text": "said: \"The three baskets are three days"
+  },
+  {
+   "ref": "2r.a.3",
+   "text": "that you will still remain in here. And the"
+  },
+  {
+   "ref": "2r.a.4",
+   "text": "king will hold a feast on the day of his birth.\""
+  },
+  {
+   "ref": "2r.a.5",
+   "text": "After the days the king took them out and set the"
+  },
+  {
+   "ref": "2r.a.6",
+   "text": "cupbearer in his office and"
+  },
+  {
+   "ref": "2r.a.7",
+   "text": "had the baker hanged. Then"
+  },
+  {
+   "ref": "2r.a.8",
+   "text": "the cupbearer forgot Joseph in the prison."
+  },
+  {
+   "ref": "2r.a.9",
+   "text": "So we do in the world: when God"
+  },
+  {
+   "ref": "2r.a.10",
+   "text": "lets us come into hardship, we call"
+  },
+  {
+   "ref": "2r.a.11",
+   "text": "on God, and when he has helped us, we forget"
+  },
+  {
+   "ref": "2r.a.12",
+   "text": "him, as the cupbearer did."
+  },
+  {
+   "ref": "2r.a.13",
+   "text": "Of the dreams. After that, two"
+  },
+  {
+   "ref": "2r.a.14",
+   "text": "years later, the king dreamt on his"
+  },
+  {
+   "ref": "2r.a.15",
+   "text": "bed how he stood by a river,"
+  },
+  {
+   "ref": "2r.a.16",
+   "text": "and how he saw seven fine and fat"
+  },
+  {
+   "ref": "2r.a.17",
+   "text": "oxen and seven lean oxen, and the"
+  },
+  {
+   "ref": "2r.a.18",
+   "text": "seven lean oxen rushed at the seven"
+  },
+  {
+   "ref": "2r.a.19",
+   "text": "fat ones and devoured them down their throats."
+  },
+  {
+   "ref": "2r.a.20",
+   "text": "And he dreamt further how he saw seven fine"
+  },
+  {
+   "ref": "2r.a.21",
+   "text": "ears of grain and seven bad ones in a field,"
+  },
+  {
+   "ref": "2r.a.22",
+   "text": "standing, and the seven bad ones ate the"
+  },
+  {
+   "ref": "2r.a.23",
+   "text": "seven good ones. Of the dreams."
+  },
+  {
+   "ref": "2r.a.24",
+   "text": "The king awoke, and he feared"
+  },
+  {
+   "ref": "2r.a.25",
+   "text": "the dreams, and sent for all"
+  },
+  {
+   "ref": "2r.a.26",
+   "text": "the wise masters who were in his kingdom,"
+  },
+  {
+   "ref": "2r.a.27",
+   "text": "that they should interpret the dreams for him."
+  },
+  {
+   "ref": "2r.a.28",
+   "text": "The masters took counsel, and could"
+  },
+  {
+   "ref": "2r.a.29",
+   "text": "not find out what it was. The"
+  },
+  {
+   "ref": "2r.a.30",
+   "text": "king threatened their lives. That"
+  },
+  {
+   "ref": "2r.a.31",
+   "text": "the cupbearer heard, who had lain beside Joseph"
+  },
+  {
+   "ref": "2r.a.32",
+   "text": "in the prison, and said: \"Lord,"
+  },
+  {
+   "ref": "2r.a.33",
+   "text": "I and the baker dreamt two"
+  },
+  {
+   "ref": "2r.a.34",
+   "text": "dreams; Joseph interpreted them for us,"
+  },
+  {
+   "ref": "2r.a.35",
+   "text": "and how you would restore me to my honour"
+  },
+  {
+   "ref": "2r.a.36",
+   "text": "and have the baker hanged."
+  },
+  {
+   "ref": "2r.b.1",
+   "text": "That happened, and Joseph asked me to remember him"
+  },
+  {
+   "ref": "2r.b.2",
+   "text": "before you, and I have not done so."
+  },
+  {
+   "ref": "2r.b.3",
+   "text": "That is now two years ago. Then commanded"
+  },
+  {
+   "ref": "2r.b.4",
+   "text": "the king that Joseph be taken out"
+  },
+  {
+   "ref": "2r.b.5",
+   "text": "and bathed and given good clothing"
+  },
+  {
+   "ref": "2r.b.6",
+   "text": "and brought to him after that. Now was"
+  },
+  {
+   "ref": "2r.b.7",
+   "text": "Joseph as handsome as when he was"
+  },
+  {
+   "ref": "2r.b.8",
+   "text": "laid in prison. He came before the"
+  },
+  {
+   "ref": "2r.b.9",
+   "text": "king, and he greeted him and spoke thus:"
+  },
+  {
+   "ref": "2r.b.10",
+   "text": "\"I ask you: I have dreamed two dreams"
+  },
+  {
+   "ref": "2r.b.11",
+   "text": "in one night. These"
+  },
+  {
+   "ref": "2r.b.12",
+   "text": "the wise masters could not interpret for me. That you"
+  },
+  {
+   "ref": "2r.b.13",
+   "text": "tell me what they mean.\" Then said"
+  },
+  {
+   "ref": "2r.b.14",
+   "text": "Joseph, \"Now lay them before me.\" That happened."
+  },
+  {
+   "ref": "2r.b.15",
+   "text": "Then Joseph said, \"The seven good"
+  },
+  {
+   "ref": "2r.b.16",
+   "text": "oxen that you saw, those are seven"
+  },
+  {
+   "ref": "2r.b.17",
+   "text": "good years, the best that ever were."
+  },
+  {
+   "ref": "2r.b.18",
+   "text": "And the seven bad cattle, those are seven"
+  },
+  {
+   "ref": "2r.b.19",
+   "text": "bad years, which will consume whatever the good [years]"
+  },
+  {
+   "ref": "2r.b.20",
+   "text": "brought there in plenty. The other"
+  },
+  {
+   "ref": "2r.b.21",
+   "text": "dream, of the ears [of grain], also signifies"
+  },
+  {
+   "ref": "2r.b.22",
+   "text": "the years of famine.\" Then Joseph said"
+  },
+  {
+   "ref": "2r.b.23",
+   "text": "to the king, \"You should seek out a wise"
+  },
+  {
+   "ref": "2r.b.24",
+   "text": "man to whom you entrust land and people.\""
+  },
+  {
+   "ref": "2r.b.25",
+   "text": "The king took counsel with"
+  },
+  {
+   "ref": "2r.b.26",
+   "text": "the wise men, and they all advised [choosing] Joseph,"
+  },
+  {
+   "ref": "2r.b.27",
+   "text": "for the Holy Spirit dwelt with him."
+  },
+  {
+   "ref": "2r.b.28",
+   "text": "The king gave Joseph power over people,"
+  },
+  {
+   "ref": "2r.b.29",
+   "text": "land and goods, and put his ring"
+  },
+  {
+   "ref": "2r.b.30",
+   "text": "on his hand, and dressed him in royal"
+  },
+  {
+   "ref": "2r.b.31",
+   "text": "clothing, and ordered the judges"
+  },
+  {
+   "ref": "2r.b.32",
+   "text": "to be obedient to him, and whoever did not"
+  },
+  {
+   "ref": "2r.b.33",
+   "text": "do so should be worthy of death. Now came"
+  },
+  {
+   "ref": "2r.b.34",
+   "text": "the seven good years, and Joseph bought"
+  },
+  {
+   "ref": "2r.b.35",
+   "text": "the fifth part of the grain that each"
+  },
+  {
+   "ref": "2r.b.36",
+   "text": "man got. After that came the"
+  },
+  {
+   "ref": "2v.a.1",
+   "text": "bad years, and the people died of hunger."
+  },
+  {
+   "ref": "2v.a.2",
+   "text": "When Jacob heard that there was grain in"
+  },
+  {
+   "ref": "2v.a.3",
+   "text": "Egypt, he said to his sons,"
+  },
+  {
+   "ref": "2v.a.4",
+   "text": "\"Buy us some of the grain, so that"
+  },
+  {
+   "ref": "2v.a.5",
+   "text": "we do not die of hunger, and take"
+  },
+  {
+   "ref": "2v.a.6",
+   "text": "plenty of gold and silver with you.\" Of the"
+  },
+  {
+   "ref": "2v.a.7",
+   "text": "brothers ten went together, and"
+  },
+  {
+   "ref": "2v.a.8",
+   "text": "left the youngest brother at"
+  },
+  {
+   "ref": "2v.a.9",
+   "text": "home; he was called Benjamin. They came"
+  },
+  {
+   "ref": "2v.a.10",
+   "text": "to Joseph, and when they caught sight of him"
+  },
+  {
+   "ref": "2v.a.11",
+   "text": "they fell on their knees and bowed down to"
+  },
+  {
+   "ref": "2v.a.12",
+   "text": "him. Joseph recognised them well, but they [did] not [recognise] him."
+  },
+  {
+   "ref": "2v.a.13",
+   "text": "He asked them where they were from."
+  },
+  {
+   "ref": "2v.a.14",
+   "text": "They said, from Canaan. He said"
+  },
+  {
+   "ref": "2v.a.15",
+   "text": "they were spies. They said they were"
+  },
+  {
+   "ref": "2v.a.16",
+   "text": "his servants, and children of one man,"
+  },
+  {
+   "ref": "2v.a.17",
+   "text": "and wished to buy food,"
+  },
+  {
+   "ref": "2v.a.18",
+   "text": "and [that they] had a younger brother at"
+  },
+  {
+   "ref": "2v.a.19",
+   "text": "home. Joseph said, \"You must prove that"
+  },
+  {
+   "ref": "2v.a.20",
+   "text": "to me. Let one of you go"
+  },
+  {
+   "ref": "2v.a.21",
+   "text": "home and bring your brother.\" The"
+  },
+  {
+   "ref": "2v.a.22",
+   "text": "others he put in prison"
+  },
+  {
+   "ref": "2v.a.23",
+   "text": "and ordered them to be badly treated. On the fourth"
+  },
+  {
+   "ref": "2v.a.24",
+   "text": "day he had them taken out"
+  },
+  {
+   "ref": "2v.a.25",
+   "text": "and said he feared God, and told them"
+  },
+  {
+   "ref": "2v.a.26",
+   "text": "to bring food to their father and their mother, and"
+  },
+  {
+   "ref": "2v.a.27",
+   "text": "that one of them stay there. Then Simeon remained"
+  },
+  {
+   "ref": "2v.a.28",
+   "text": "there; he was bound and thrown"
+  },
+  {
+   "ref": "2v.a.29",
+   "text": "into prison. They went away."
+  },
+  {
+   "ref": "2v.a.30",
+   "text": "When they were on the way, then said"
+  },
+  {
+   "ref": "2v.a.31",
+   "text": "Judah, \"We suffer this misfortune justly,"
+  },
+  {
+   "ref": "2v.a.32",
+   "text": "for we have sinned against"
+  },
+  {
+   "ref": "2v.a.33",
+   "text": "our brother, and when he stood naked before"
+  },
+  {
+   "ref": "2v.a.34",
+   "text": "us, we had no pity on"
+  },
+  {
+   "ref": "2v.a.35",
+   "text": "him. So God does to us.\""
+  },
+  {
+   "ref": "2v.a.36",
+   "text": "They came home and found their"
+  },
+  {
+   "ref": "2v.b.1",
+   "text": "money in the sacks which they"
+  },
+  {
+   "ref": "2v.b.2",
+   "text": "had given for it, and the father was frightened"
+  },
+  {
+   "ref": "2v.b.3",
+   "text": "by it. He asked after Simeon"
+  },
+  {
+   "ref": "2v.b.4",
+   "text": "and said, \"Whoever has"
+  },
+  {
+   "ref": "2v.b.5",
+   "text": "pushed this money in [there], it will bring you trouble.\""
+  },
+  {
+   "ref": "2v.b.6",
+   "text": "They said, \"Simeon we had"
+  },
+  {
+   "ref": "2v.b.7",
+   "text": "to leave with the lord there, until"
+  },
+  {
+   "ref": "2v.b.8",
+   "text": "we bring him our brother Benjamin.\""
+  },
+  {
+   "ref": "2v.b.9",
+   "text": "The father said, \"Now I have"
+  },
+  {
+   "ref": "2v.b.10",
+   "text": "no Joseph, and you want to deprive me"
+  },
+  {
+   "ref": "2v.b.11",
+   "text": "of Benjamin. You want to"
+  },
+  {
+   "ref": "2v.b.12",
+   "text": "kill me before my time.\" Now grew"
+  },
+  {
+   "ref": "2v.b.13",
+   "text": "the famine severe in the land, and the father"
+  },
+  {
+   "ref": "2v.b.14",
+   "text": "asked his sons to go for grain. They"
+  },
+  {
+   "ref": "2v.b.15",
+   "text": "would by no means go without Benjamin. The father"
+  },
+  {
+   "ref": "2v.b.16",
+   "text": "allowed them the brother, and told them"
+  },
+  {
+   "ref": "2v.b.17",
+   "text": "to put twice as much money in the sacks"
+  },
+  {
+   "ref": "2v.b.18",
+   "text": "and bring it to the lord."
+  },
+  {
+   "ref": "2v.b.19",
+   "text": "For whoever takes from a man his goods"
+  },
+  {
+   "ref": "2v.b.20",
+   "text": "wrongfully shall pay it back"
+  },
+  {
+   "ref": "2v.b.21",
+   "text": "twofold, and is liable to the judge"
+  },
+  {
+   "ref": "2v.b.22",
+   "text": "with his life. The Gospel"
+  },
+  {
+   "ref": "2v.b.23",
+   "text": "says, however, that one should pay"
+  },
+  {
+   "ref": "2v.b.24",
+   "text": "fourfold; that is what Zacchaeus did. The sons"
+  },
+  {
+   "ref": "2v.b.25",
+   "text": "took leave of Jacob, and he wept"
+  },
+  {
+   "ref": "2v.b.26",
+   "text": "bitterly for his children. When Joseph saw his"
+  },
+  {
+   "ref": "2v.b.27",
+   "text": "young brother, he was"
+  },
+  {
+   "ref": "2v.b.28",
+   "text": "glad. He had a great feast"
+  },
+  {
+   "ref": "2v.b.29",
+   "text": "prepared, and invited them to his house. They"
+  },
+  {
+   "ref": "2v.b.30",
+   "text": "were with him and spoke thus:"
+  },
+  {
+   "ref": "2v.b.31",
+   "text": "\"Lord, hear our words graciously."
+  },
+  {
+   "ref": "2v.b.32",
+   "text": "When we came home,"
+  },
+  {
+   "ref": "2v.b.33",
+   "text": "we found the money in the sacks"
+  },
+  {
+   "ref": "2v.b.34",
+   "text": "that we had given you for the grain."
+  },
+  {
+   "ref": "2v.b.35",
+   "text": "We have brought it"
+  },
+  {
+   "ref": "2v.b.36",
+   "text": "twofold; have it taken.\""
+  },
+  {
+   "ref": "3r.a.1",
+   "text": "He said, \"God's peace be with you, and"
+  },
+  {
+   "ref": "3r.a.2",
+   "text": "you need not fear, for your father's"
+  },
+  {
+   "ref": "3r.a.3",
+   "text": "God put the money back in for you.\" They fell"
+  },
+  {
+   "ref": "3r.a.4",
+   "text": "on their knees before Joseph. He received them"
+  },
+  {
+   "ref": "3r.a.5",
+   "text": "and their gift kindly, and asked them whether their"
+  },
+  {
+   "ref": "3r.a.6",
+   "text": "father was still alive. They said yes. He said,"
+  },
+  {
+   "ref": "3r.a.7",
+   "text": "\"Is this your youngest brother?\" They said"
+  },
+  {
+   "ref": "3r.a.8",
+   "text": "yes. He went from them into a chamber and"
+  },
+  {
+   "ref": "3r.a.9",
+   "text": "wept bitterly for joy over the brother."
+  },
+  {
+   "ref": "3r.a.10",
+   "text": "After that he washed his face"
+  },
+  {
+   "ref": "3r.a.11",
+   "text": "and came back out, and sat with them at"
+  },
+  {
+   "ref": "3r.a.12",
+   "text": "a table, and seated the eldest brother"
+  },
+  {
+   "ref": "3r.a.13",
+   "text": "next to him, and beside him the eldest after"
+  },
+  {
+   "ref": "3r.a.14",
+   "text": "him. Therefore one should still today honour"
+  },
+  {
+   "ref": "3r.a.15",
+   "text": "age. When they had eaten, he had his steward"
+  },
+  {
+   "ref": "3r.a.16",
+   "text": "come there, and commanded him to"
+  },
+  {
+   "ref": "3r.a.17",
+   "text": "fill all their sacks with grain, and whatever"
+  },
+  {
+   "ref": "3r.a.18",
+   "text": "money they gave him, that he secretly"
+  },
+  {
+   "ref": "3r.a.19",
+   "text": "put it back in the sacks for them, and that he take his good"
+  },
+  {
+   "ref": "3r.a.20",
+   "text": "cup and put it in the"
+  },
+  {
+   "ref": "3r.a.21",
+   "text": "youngest one's sack. That was done thus by Joseph."
+  },
+  {
+   "ref": "3r.a.22",
+   "text": "They went on their way"
+  },
+  {
+   "ref": "3r.a.23",
+   "text": "joyfully. Joseph had men ride after them"
+  },
+  {
+   "ref": "3r.a.24",
+   "text": "and had them seized. They said, \"What have"
+  },
+  {
+   "ref": "3r.a.25",
+   "text": "we done?\" \"There, you have stolen from my lord"
+  },
+  {
+   "ref": "3r.a.26",
+   "text": "his good cup.\""
+  },
+  {
+   "ref": "3r.a.27",
+   "text": "They said, \"What need would we have of that? We have"
+  },
+  {
+   "ref": "3r.a.28",
+   "text": "paid you. Now untie our sacks,"
+  },
+  {
+   "ref": "3r.a.29",
+   "text": "and in whose possession you find it,"
+  },
+  {
+   "ref": "3r.a.30",
+   "text": "kill him.\" They unloaded their sacks."
+  },
+  {
+   "ref": "3r.a.31",
+   "text": "He found it in Benjamin's sack. He"
+  },
+  {
+   "ref": "3r.a.32",
+   "text": "led them back before Joseph. Then Judah said,"
+  },
+  {
+   "ref": "3r.a.33",
+   "text": "\"And if you take the boy from us,"
+  },
+  {
+   "ref": "3r.a.34",
+   "text": "our father will die of grief,"
+  },
+  {
+   "ref": "3r.a.35",
+   "text": "and we will never leave you,"
+  },
+  {
+   "ref": "3r.a.36",
+   "text": "and whatever happens to the boys"
+  },
+  {
+   "ref": "3r.b.1",
+   "text": "must also happen to us.\" He"
+  },
+  {
+   "ref": "3r.b.2",
+   "text": "had all the people leave the room"
+  },
+  {
+   "ref": "3r.b.3",
+   "text": "and wept so loudly that the people"
+  },
+  {
+   "ref": "3r.b.4",
+   "text": "heard it. Then he opened the room and"
+  },
+  {
+   "ref": "3r.b.5",
+   "text": "asked his brothers to come in, and said,"
+  },
+  {
+   "ref": "3r.b.6",
+   "text": "\"I am Joseph your brother, whom you"
+  },
+  {
+   "ref": "3r.b.7",
+   "text": "sold there into Egypt.\" They feared"
+  },
+  {
+   "ref": "3r.b.8",
+   "text": "him greatly. He said, \"Do not be afraid. God"
+  },
+  {
+   "ref": "3r.b.9",
+   "text": "has done this for your salvation.\""
+  },
+  {
+   "ref": "3r.b.10",
+   "text": "He said, \"Two bad years are past;"
+  },
+  {
+   "ref": "3r.b.11",
+   "text": "there are still five bad ones to come, and you cannot"
+  },
+  {
+   "ref": "3r.b.12",
+   "text": "sustain yourselves in your lands; you will die"
+  },
+  {
+   "ref": "3r.b.13",
+   "text": "of hunger.\" They all kissed him and"
+  },
+  {
+   "ref": "3r.b.14",
+   "text": "went home. He said, \"Now bring"
+  },
+  {
+   "ref": "3r.b.15",
+   "text": "your father and all your people"
+  },
+  {
+   "ref": "3r.b.16",
+   "text": "and all your goods, for whatever you"
+  },
+  {
+   "ref": "3r.b.17",
+   "text": "leave at home will all be ruined.\""
+  },
+  {
+   "ref": "3r.b.18",
+   "text": "To King Pharaoh it was told"
+  },
+  {
+   "ref": "3r.b.19",
+   "text": "that Joseph's brothers had come. He"
+  },
+  {
+   "ref": "3r.b.20",
+   "text": "sent for him and for the brothers"
+  },
+  {
+   "ref": "3r.b.21",
+   "text": "and received them kindly and said"
+  },
+  {
+   "ref": "3r.b.22",
+   "text": "to Joseph, \"Tell them to go home, and command"
+  },
+  {
+   "ref": "3r.b.23",
+   "text": "them to bring here their father and their goods and"
+  },
+  {
+   "ref": "3r.b.24",
+   "text": "all their household, and give"
+  },
+  {
+   "ref": "3r.b.25",
+   "text": "them provisions there and back.\" They came"
+  },
+  {
+   "ref": "3r.b.26",
+   "text": "home and said to their father, \"Your son"
+  },
+  {
+   "ref": "3r.b.27",
+   "text": "Joseph lives.\" He hardly believed it. When"
+  },
+  {
+   "ref": "3r.b.28",
+   "text": "he then saw that they brought so many wagons and"
+  },
+  {
+   "ref": "3r.b.29",
+   "text": "goods, then he believed them."
+  },
+  {
+   "ref": "3r.b.30",
+   "text": "They gathered and went towards Egypt."
+  },
+  {
+   "ref": "3r.b.31",
+   "text": "On the way God came to Jacob and"
+  },
+  {
+   "ref": "3r.b.32",
+   "text": "said to him, \"Do not fear to go"
+  },
+  {
+   "ref": "3r.b.33",
+   "text": "into Egypt. I will make from your"
+  },
+  {
+   "ref": "3r.b.34",
+   "text": "lineage so much people that it is countless.\""
+  },
+  {
+   "ref": "3r.b.35",
+   "text": "When Joseph heard that his"
+  },
+  {
+   "ref": "3r.b.36",
+   "text": "father and his brothers were coming, he hurried"
+  },
+  {
+   "ref": "3v.a.1",
+   "text": "out towards them, and when he saw his father, then"
+  },
+  {
+   "ref": "3v.a.2",
+   "text": "he kissed him. They came before King Pharaoh."
+  },
+  {
+   "ref": "3v.a.3",
+   "text": "He received them kindly and asked"
+  },
+  {
+   "ref": "3v.a.4",
+   "text": "the father how old he was. Jacob said,"
+  },
+  {
+   "ref": "3v.a.5",
+   "text": "\"I am a hundred years old and thirty years.\""
+  },
+  {
+   "ref": "3v.a.6",
+   "text": "The king granted him a good land; that"
+  },
+  {
+   "ref": "3v.a.7",
+   "text": "is called Iressen. And he ordered that for the five"
+  },
+  {
+   "ref": "3v.a.8",
+   "text": "years they be given all the provisions they needed."
+  },
+  {
+   "ref": "3v.a.9",
+   "text": "Joseph won for the king wide lands"
+  },
+  {
+   "ref": "3v.a.10",
+   "text": "and great wealth, and many people who gave themselves to him"
+  },
+  {
+   "ref": "3v.a.11",
+   "text": "as his own property in return for the provisions. Now"
+  },
+  {
+   "ref": "3v.a.12",
+   "text": "Jacob's days were worn out, and he lay"
+  },
+  {
+   "ref": "3v.a.13",
+   "text": "at the point of death, and sent for his"
+  },
+  {
+   "ref": "3v.a.14",
+   "text": "sons and said, \"I will tell you things to"
+  },
+  {
+   "ref": "3v.a.15",
+   "text": "come.\" He prophesied of Jesus Christ"
+  },
+  {
+   "ref": "3v.a.16",
+   "text": "all the things that have happened since. He"
+  },
+  {
+   "ref": "3v.a.17",
+   "text": "told them beforehand: \"Fear God, then you will fare well,\""
+  },
+  {
+   "ref": "3v.a.18",
+   "text": "and told them more than stands in the Bible. Jacob"
+  },
+  {
+   "ref": "3v.a.19",
+   "text": "died; all who were in Egypt mourned"
+  },
+  {
+   "ref": "3v.a.20",
+   "text": "him. His sons took him and carried"
+  },
+  {
+   "ref": "3v.a.21",
+   "text": "him into Canaan and laid him in his"
+  },
+  {
+   "ref": "3v.a.22",
+   "text": "father Isaac's grave and in his grandfather"
+  },
+  {
+   "ref": "3v.a.23",
+   "text": "Abraham's. Of Joseph."
+  },
+  {
+   "ref": "3v.a.24",
+   "text": "The brothers sent to Joseph and"
+  },
+  {
+   "ref": "3v.a.25",
+   "text": "had [the messengers] speak thus: \"Your father advised"
+  },
+  {
+   "ref": "3v.a.26",
+   "text": "us when he lay at the point of death that we"
+  },
+  {
+   "ref": "3v.a.27",
+   "text": "should ask you to forgive us"
+  },
+  {
+   "ref": "3v.a.28",
+   "text": "whatever evil we had done to you.\""
+  },
+  {
+   "ref": "3v.a.29",
+   "text": "Joseph began to weep and said,"
+  },
+  {
+   "ref": "3v.a.30",
+   "text": "\"We must do nothing against God. Your evil deed"
+  },
+  {
+   "ref": "3v.a.31",
+   "text": "God has turned to good. Therefore"
+  },
+  {
+   "ref": "3v.a.32",
+   "text": "let it be forgiven you, and I ask you that you"
+  },
+  {
+   "ref": "3v.a.33",
+   "text": "forgive me whatever I have done to you."
+  },
+  {
+   "ref": "3v.a.34",
+   "text": "I also confess to God that I did it to you for"
+  },
+  {
+   "ref": "3v.a.35",
+   "text": "good, so that it should not be"
+  },
+  {
+   "ref": "3v.a.36",
+   "text": "stored up for the soul.\" They went into the land"
+  },
+  {
+   "ref": "3v.b.1",
+   "text": "that Pharaoh had granted them."
+  },
+  {
+   "ref": "3v.b.2",
+   "text": "When Joseph had lived a hundred years"
+  },
+  {
+   "ref": "3v.b.3",
+   "text": "and ten years, he sent for his"
+  },
+  {
+   "ref": "3v.b.4",
+   "text": "children and for his brothers"
+  },
+  {
+   "ref": "3v.b.5",
+   "text": "and spoke thus: \"My days are gone."
+  },
+  {
+   "ref": "3v.b.6",
+   "text": "I must die. Now follow"
+  },
+  {
+   "ref": "3v.b.7",
+   "text": "my father's teaching and fear God,"
+  },
+  {
+   "ref": "3v.b.8",
+   "text": "and keep all good, and of your lineage"
+  },
+  {
+   "ref": "3v.b.9",
+   "text": "there will be many. And the promise"
+  },
+  {
+   "ref": "3v.b.10",
+   "text": "that God made there to Abraham and Isaac and"
+  },
+  {
+   "ref": "3v.b.11",
+   "text": "Jacob, that will be fulfilled in"
+  },
+  {
+   "ref": "3v.b.12",
+   "text": "your descendants, and he will lead you"
+  },
+  {
+   "ref": "3v.b.13",
+   "text": "out of this land into the promised"
+  },
+  {
+   "ref": "3v.b.14",
+   "text": "land. And I ask you, when I die,"
+  },
+  {
+   "ref": "3v.b.15",
+   "text": "lay me here in Egypt. After"
+  },
+  {
+   "ref": "3v.b.16",
+   "text": "that, dig me up, you, your descendants,"
+  },
+  {
+   "ref": "3v.b.17",
+   "text": "and carry me into my father's"
+  },
+  {
+   "ref": "3v.b.18",
+   "text": "grave.\" Joseph died, and his"
+  },
+  {
+   "ref": "3v.b.19",
+   "text": "children mourned him, and the land of Egypt,"
+  },
+  {
+   "ref": "3v.b.20",
+   "text": "rich and poor. Of Moses."
+  },
+  {
+   "ref": "3v.b.21",
+   "text": "Long after that there came a king"
+  },
+  {
+   "ref": "3v.b.22",
+   "text": "who did harm to the Jews and"
+  },
+  {
+   "ref": "3v.b.23",
+   "text": "oppressed them sorely, and they cried out to God"
+  },
+  {
+   "ref": "3v.b.24",
+   "text": "that he should free them. God heard them and sent"
+  },
+  {
+   "ref": "3v.b.25",
+   "text": "them a good man who was called Moses."
+  },
+  {
+   "ref": "3v.b.26",
+   "text": "To him God said, \"Go and free for me"
+  },
+  {
+   "ref": "3v.b.27",
+   "text": "my people from the king, and be"
+  },
+  {
+   "ref": "3v.b.28",
+   "text": "their leader into the promised land.\""
+  },
+  {
+   "ref": "3v.b.29",
+   "text": "Moses said, \"The king will not believe"
+  },
+  {
+   "ref": "3v.b.30",
+   "text": "me.\" God answered him, \"Perform before the king"
+  },
+  {
+   "ref": "3v.b.31",
+   "text": "the signs as I instruct you."
+  },
+  {
+   "ref": "3v.b.32",
+   "text": "Even so he will not let the people go.\" Then"
+  },
+  {
+   "ref": "3v.b.33",
+   "text": "Moses also said, \"Then the people will not believe"
+  },
+  {
+   "ref": "3v.b.34",
+   "text": "me either.\" \"Perform the sign before them"
+  },
+  {
+   "ref": "3v.b.35",
+   "text": "as I instruct you; then they will believe"
+  },
+  {
+   "ref": "3v.b.36",
+   "text": "you.\" The signs stand in Moses'"
+  },
+  {
+   "ref": "4r.a.1",
+   "text": "book. The king let the people go from him unwillingly,"
+  },
+  {
+   "ref": "4r.a.2",
+   "text": "for they were in his service. God did"
+  },
+  {
+   "ref": "4r.a.3",
+   "text": "harm to the king and to the people until"
+  },
+  {
+   "ref": "4r.a.4",
+   "text": "he had to let the people go. Moses dug"
+  },
+  {
+   "ref": "4r.a.5",
+   "text": "Joseph's bones up again and carried them,"
+  },
+  {
+   "ref": "4r.a.6",
+   "text": "and the Jews with him, as far as the"
+  },
+  {
+   "ref": "4r.a.7",
+   "text": "Red Sea. King Pharaoh gathered"
+  },
+  {
+   "ref": "4r.a.8",
+   "text": "a great army and went after them. When the"
+  },
+  {
+   "ref": "4r.a.9",
+   "text": "people heard that he was coming after them, they said"
+  },
+  {
+   "ref": "4r.a.10",
+   "text": "to Moses, \"You should have left us in Egypt;"
+  },
+  {
+   "ref": "4r.a.11",
+   "text": "that would have been better"
+  },
+  {
+   "ref": "4r.a.12",
+   "text": "than that we die"
+  },
+  {
+   "ref": "4r.a.13",
+   "text": "at his hands.\" Moses said, \"Do not be afraid."
+  },
+  {
+   "ref": "4r.a.14",
+   "text": "You see your enemy today and never"
+  },
+  {
+   "ref": "4r.a.15",
+   "text": "again. God himself will fight for you,"
+  },
+  {
+   "ref": "4r.a.16",
+   "text": "and you shall keep silent.\" God said to Moses,"
+  },
+  {
+   "ref": "4r.a.17",
+   "text": "\"Take the rod and strike the"
+  },
+  {
+   "ref": "4r.a.18",
+   "text": "sea; then the sea will divide in two"
+  },
+  {
+   "ref": "4r.a.19",
+   "text": "and become hard as a wall.\""
+  },
+  {
+   "ref": "4r.a.20",
+   "text": "Moses struck the sea. The sea"
+  },
+  {
+   "ref": "4r.a.21",
+   "text": "opened, and the people went through"
+  },
+  {
+   "ref": "4r.a.22",
+   "text": "in good ease. Then Pharaoh said"
+  },
+  {
+   "ref": "4r.a.23",
+   "text": "to his people, \"We shall go"
+  },
+  {
+   "ref": "4r.a.24",
+   "text": "after them. Our gods are as"
+  },
+  {
+   "ref": "4r.a.25",
+   "text": "strong as theirs.\" He went with his"
+  },
+  {
+   "ref": "4r.a.26",
+   "text": "army and with his goods after them. God"
+  },
+  {
+   "ref": "4r.a.27",
+   "text": "struck the sea together and drowned"
+  },
+  {
+   "ref": "4r.a.28",
+   "text": "the people. Moses saw that, and the"
+  },
+  {
+   "ref": "4r.a.29",
+   "text": "people of Israel, and they sang to God a"
+  },
+  {
+   "ref": "4r.a.30",
+   "text": "song of praise, which goes thus: Cantemus"
+  },
+  {
+   "ref": "4r.a.31",
+   "text": "domino gloriose enim magnificatus est [Let us sing to the Lord, for he is gloriously magnified]."
+  },
+  {
+   "ref": "4r.a.32",
+   "text": "That song is found in the"
+  },
+  {
+   "ref": "4r.a.33",
+   "text": "Psalter. Moses and his people went on further"
+  },
+  {
+   "ref": "4r.a.34",
+   "text": "and came into a certain land. They"
+  },
+  {
+   "ref": "4r.a.35",
+   "text": "defeated the people and took"
+  },
+  {
+   "ref": "4r.a.36",
+   "text": "in the land whatever they wanted. After"
+  },
+  {
+   "ref": "4r.b.1",
+   "text": "that they drew near a land called"
+  },
+  {
+   "ref": "4r.b.2",
+   "text": "Moab. There was a king in it called"
+  },
+  {
+   "ref": "4r.b.3",
+   "text": "Balak. He had heard well that they had subdued all the lands"
+  },
+  {
+   "ref": "4r.b.4",
+   "text": "they had passed through. He sent"
+  },
+  {
+   "ref": "4r.b.5",
+   "text": "for his council and spoke thus: \"This"
+  },
+  {
+   "ref": "4r.b.6",
+   "text": "people will make war on us, as the ox"
+  },
+  {
+   "ref": "4r.b.7",
+   "text": "eats the grass down to the root.\""
+  },
+  {
+   "ref": "4r.b.8",
+   "text": "Then his wise council said, \"You have a"
+  },
+  {
+   "ref": "4r.b.9",
+   "text": "wise man in your land who is called"
+  },
+  {
+   "ref": "4r.b.10",
+   "text": "Balaam, and his father was called Reor. He is"
+  },
+  {
+   "ref": "4r.b.11",
+   "text": "so holy that whomever he curses is"
+  },
+  {
+   "ref": "4r.b.12",
+   "text": "cursed, and whomever he blesses"
+  },
+  {
+   "ref": "4r.b.13",
+   "text": "is blessed.\" The king sent"
+  },
+  {
+   "ref": "4r.b.14",
+   "text": "his messengers to Balaam and sent him treasures."
+  },
+  {
+   "ref": "4r.b.15",
+   "text": "Balaam said, \"God was with me last night"
+  },
+  {
+   "ref": "4r.b.16",
+   "text": "and forbade me to curse"
+  },
+  {
+   "ref": "4r.b.17",
+   "text": "his people for him; they were blessed by"
+  },
+  {
+   "ref": "4r.b.18",
+   "text": "him; and he has forbidden me"
+  },
+  {
+   "ref": "4r.b.19",
+   "text": "to come to the king.\""
+  },
+  {
+   "ref": "4r.b.20",
+   "text": "The messengers came back and did not bring the"
+  },
+  {
+   "ref": "4r.b.21",
+   "text": "prophet. That grieved the king."
+  },
+  {
+   "ref": "4r.b.22",
+   "text": "After that the king sent him"
+  },
+  {
+   "ref": "4r.b.23",
+   "text": "noble messengers and greater wealth than before,"
+  },
+  {
+   "ref": "4r.b.24",
+   "text": "and asked that he accept it from him,"
+  },
+  {
+   "ref": "4r.b.25",
+   "text": "and [if] he came he would give him much more,"
+  },
+  {
+   "ref": "4r.b.26",
+   "text": "and that he should curse the people."
+  },
+  {
+   "ref": "4r.b.27",
+   "text": "Balaam spoke thus: \"Even if the king gave me"
+  },
+  {
+   "ref": "4r.b.28",
+   "text": "his house half full of gold,"
+  },
+  {
+   "ref": "4r.b.29",
+   "text": "I could not change, I could"
+  },
+  {
+   "ref": "4r.b.30",
+   "text": "not change our Lord's"
+  },
+  {
+   "ref": "4r.b.31",
+   "text": "word.\" He bade the messengers,"
+  },
+  {
+   "ref": "4r.b.32",
+   "text": "the messengers, stay there again that night."
+  },
+  {
+   "ref": "4r.b.33",
+   "text": "Then God said, \"Stand up and go with"
+  },
+  {
+   "ref": "4r.b.34",
+   "text": "them, and whatever I command you, do that"
+  },
+  {
+   "ref": "4r.b.35",
+   "text": "and nothing else.\" Then they saddled"
+  },
+  {
+   "ref": "4r.b.36",
+   "text": "his ass for him, and he rode with them. Then"
+  },
+  {
+   "ref": "4v.a.1",
+   "text": "God knew well that he did it more for"
+  },
+  {
+   "ref": "4v.a.2",
+   "text": "the reward than for his command;"
+  },
+  {
+   "ref": "4v.a.3",
+   "text": "and if he had even then obeyed God,"
+  },
+  {
+   "ref": "4v.a.4",
+   "text": "he would have kept God's favour. Then God"
+  },
+  {
+   "ref": "4v.a.5",
+   "text": "did more for his sake, to the end"
+  },
+  {
+   "ref": "4v.a.6",
+   "text": "that he would be turned back. In"
+  },
+  {
+   "ref": "4v.a.7",
+   "text": "a road the angel stood between"
+  },
+  {
+   "ref": "4v.a.8",
+   "text": "two vineyards with drawn"
+  },
+  {
+   "ref": "4v.a.9",
+   "text": "sword against Balaam. At that time Balaam had set all"
+  },
+  {
+   "ref": "4v.a.10",
+   "text": "his mind on how he might get more"
+  },
+  {
+   "ref": "4v.a.11",
+   "text": "wealth, and pondered in his"
+  },
+  {
+   "ref": "4v.a.12",
+   "text": "mind how he might curse the people"
+  },
+  {
+   "ref": "4v.a.13",
+   "text": "whom God had blessed, though God and his angel"
+  },
+  {
+   "ref": "4v.a.14",
+   "text": "forbade it him. Balaam did not yet"
+  },
+  {
+   "ref": "4v.a.15",
+   "text": "see [the angel]. Then the ass was afraid"
+  },
+  {
+   "ref": "4v.a.16",
+   "text": "and fled onto the field. Balaam beat"
+  },
+  {
+   "ref": "4v.a.17",
+   "text": "the ass until he brought it back onto the road."
+  },
+  {
+   "ref": "4v.a.18",
+   "text": "Then the angel stood again and barred"
+  },
+  {
+   "ref": "4v.a.19",
+   "text": "his way. The she-ass fled toward"
+  },
+  {
+   "ref": "4v.a.20",
+   "text": "the wall and crushed his foot."
+  },
+  {
+   "ref": "4v.a.21",
+   "text": "He beat her hard, and came back onto the"
+  },
+  {
+   "ref": "4v.a.22",
+   "text": "wrong road. The angel stood again in the"
+  },
+  {
+   "ref": "4v.a.23",
+   "text": "way. Then the ass could go neither to the"
+  },
+  {
+   "ref": "4v.a.24",
+   "text": "right hand nor to the left,"
+  },
+  {
+   "ref": "4v.a.25",
+   "text": "and fell down under him. Balaam struck"
+  },
+  {
+   "ref": "4v.a.26",
+   "text": "hard with a stick. Then"
+  },
+  {
+   "ref": "4v.a.27",
+   "text": "our Lord did for Balaam's sake what"
+  },
+  {
+   "ref": "4v.a.28",
+   "text": "he never did before or since, because he very much"
+  },
+  {
+   "ref": "4v.a.29",
+   "text": "wanted him to be turned back."
+  },
+  {
+   "ref": "4v.a.30",
+   "text": "He opened the she-ass's mouth so that she"
+  },
+  {
+   "ref": "4v.a.31",
+   "text": "began to speak like a human being"
+  },
+  {
+   "ref": "4v.a.32",
+   "text": "and said, \"Why do you strike me"
+  },
+  {
+   "ref": "4v.a.33",
+   "text": "now for the third time?\" Then"
+  },
+  {
+   "ref": "4v.a.34",
+   "text": "Balaam said, \"You have mocked me."
+  },
+  {
+   "ref": "4v.a.35",
+   "text": "Would to God that I had a sword! I"
+  },
+  {
+   "ref": "4v.a.36",
+   "text": "would kill you.\" Balaam believed"
+  },
+  {
+   "ref": "4v.b.1",
+   "text": "it was the devil speaking out of the"
+  },
+  {
+   "ref": "4v.b.2",
+   "text": "ass. Then God opened Balaam's"
+  },
+  {
+   "ref": "4v.b.3",
+   "text": "eyes, and he saw the angel standing"
+  },
+  {
+   "ref": "4v.b.4",
+   "text": "with drawn sword. He worshipped the"
+  },
+  {
+   "ref": "4v.b.5",
+   "text": "angel. Then the angel said, \"The way"
+  },
+  {
+   "ref": "4v.b.6",
+   "text": "is against me, and if the she-ass had"
+  },
+  {
+   "ref": "4v.b.7",
+   "text": "not fallen, I would have killed you.\""
+  },
+  {
+   "ref": "4v.b.8",
+   "text": "Balaam answered the angel,"
+  },
+  {
+   "ref": "4v.b.9",
+   "text": "\"I have sinned, and if my way is"
+  },
+  {
+   "ref": "4v.b.10",
+   "text": "against you, I will go back home.\" The"
+  },
+  {
+   "ref": "4v.b.11",
+   "text": "angel said, \"Go on your way, and take care"
+  },
+  {
+   "ref": "4v.b.12",
+   "text": "that you do nothing except as I command you.\""
+  },
+  {
+   "ref": "4v.b.13",
+   "text": "King Balak rode out to meet Balaam"
+  },
+  {
+   "ref": "4v.b.14",
+   "text": "and received him splendidly. The"
+  },
+  {
+   "ref": "4v.b.15",
+   "text": "king laid before him the anxiety that he"
+  },
+  {
+   "ref": "4v.b.16",
+   "text": "had concerning the people. Balaam said, \"I have no answer"
+  },
+  {
+   "ref": "4v.b.17",
+   "text": "except what God has put into my mind.\" They rode"
+  },
+  {
+   "ref": "4v.b.18",
+   "text": "together up onto a mountain and"
+  },
+  {
+   "ref": "4v.b.19",
+   "text": "saw the people. Balaam said"
+  },
+  {
+   "ref": "4v.b.20",
+   "text": "to the king, \"Balak, make seven"
+  },
+  {
+   "ref": "4v.b.21",
+   "text": "altars here, and let us sacrifice to God, so that he"
+  },
+  {
+   "ref": "4v.b.22",
+   "text": "may appear to me and tell me what I"
+  },
+  {
+   "ref": "4v.b.23",
+   "text": "should say.\" Balaam said to the"
+  },
+  {
+   "ref": "4v.b.24",
+   "text": "king, \"I cannot"
+  },
+  {
+   "ref": "4v.b.25",
+   "text": "curse the people whom God has blessed.\""
+  },
+  {
+   "ref": "4v.b.26",
+   "text": "Then Balak said, \"Then do not bless them"
+  },
+  {
+   "ref": "4v.b.27",
+   "text": "and do not curse them.\" Then"
+  },
+  {
+   "ref": "4v.b.28",
+   "text": "the angel came to Balaam, and he prophesied"
+  },
+  {
+   "ref": "4v.b.29",
+   "text": "that God would be born"
+  },
+  {
+   "ref": "4v.b.30",
+   "text": "of a virgin, and he prophesied many"
+  },
+  {
+   "ref": "4v.b.31",
+   "text": "more things which later came true,"
+  },
+  {
+   "ref": "4v.b.32",
+   "text": "as one reads in a book called"
+  },
+  {
+   "ref": "4v.b.33",
+   "text": "Josephus, or in the Scholastic History."
+  },
+  {
+   "ref": "4v.b.34",
+   "text": "Balaam took leave of"
+  },
+  {
+   "ref": "4v.b.35",
+   "text": "the king and of his men."
+  },
+  {
+   "ref": "4v.b.36",
+   "text": "The king said to Balaam, \"Now"
+  },
+  {
+   "ref": "5r.a.1",
+   "text": "do at least advise me.\" Then Balaam said, \"I"
+  },
+  {
+   "ref": "5r.a.2",
+   "text": "advise you: you shall look for the most beautiful maidens"
+  },
+  {
+   "ref": "5r.a.3",
+   "text": "that you have anywhere, and you shall"
+  },
+  {
+   "ref": "5r.a.4",
+   "text": "give them jewels, and send them among the"
+  },
+  {
+   "ref": "5r.a.5",
+   "text": "Jews, so that they offer these to them for sale"
+  },
+  {
+   "ref": "5r.a.6",
+   "text": "and for nothing, and that they lie with them and"
+  },
+  {
+   "ref": "5r.a.7",
+   "text": "sin with them. Then they will become so"
+  },
+  {
+   "ref": "5r.a.8",
+   "text": "dear to them that they will do whatever they want. Then they shall"
+  },
+  {
+   "ref": "5r.a.9",
+   "text": "ask them to worship their idols."
+  },
+  {
+   "ref": "5r.a.10",
+   "text": "The Jews will do that, and will lose"
+  },
+  {
+   "ref": "5r.a.11",
+   "text": "God's favour.\" This counsel Balaam gave"
+  },
+  {
+   "ref": "5r.a.12",
+   "text": "the king. After that God came"
+  },
+  {
+   "ref": "5r.a.13",
+   "text": "never again to him. Now take note, all you"
+  },
+  {
+   "ref": "5r.a.14",
+   "text": "to whom God has granted power and jurisdiction,"
+  },
+  {
+   "ref": "5r.a.15",
+   "text": "how often God warned this man"
+  },
+  {
+   "ref": "5r.a.16",
+   "text": "out of his own mouth, and that did not help:"
+  },
+  {
+   "ref": "5r.a.17",
+   "text": "the reward was dearer to him than God."
+  },
+  {
+   "ref": "5r.a.18",
+   "text": "Therefore I warn you, for God's sake, that you take no"
+  },
+  {
+   "ref": "5r.a.19",
+   "text": "reward for just judgement,"
+  },
+  {
+   "ref": "5r.a.20",
+   "text": "and know that unjust reward is dearer"
+  },
+  {
+   "ref": "5r.a.21",
+   "text": "than rightful goods. Of Moses."
+  },
+  {
+   "ref": "5r.a.22",
+   "text": "The king went back home and did"
+  },
+  {
+   "ref": "5r.a.23",
+   "text": "as Balaam advised him. When the Jews"
+  },
+  {
+   "ref": "5r.a.24",
+   "text": "had committed the sin, they had"
+  },
+  {
+   "ref": "5r.a.25",
+   "text": "lost God's favour. Now there was a prince"
+  },
+  {
+   "ref": "5r.a.26",
+   "text": "among them who was one of the twelve judges."
+  },
+  {
+   "ref": "5r.a.27",
+   "text": "He had taken a high-born heathen woman"
+  },
+  {
+   "ref": "5r.a.28",
+   "text": "into his house; she was called Corby. It"
+  },
+  {
+   "ref": "5r.a.29",
+   "text": "came about that a great feast of the"
+  },
+  {
+   "ref": "5r.a.30",
+   "text": "Jews fell on a certain day, and they came"
+  },
+  {
+   "ref": "5r.a.31",
+   "text": "to their house of prayer and brought"
+  },
+  {
+   "ref": "5r.a.32",
+   "text": "great offerings there, and that same"
+  },
+  {
+   "ref": "5r.a.33",
+   "text": "Jew who had the heathen woman did not come"
+  },
+  {
+   "ref": "5r.a.34",
+   "text": "there. He was called Zambri. He was"
+  },
+  {
+   "ref": "5r.a.35",
+   "text": "denounced to Moses by the people"
+  },
+  {
+   "ref": "5r.a.36",
+   "text": "for the sin. Then he declared that"
+  },
+  {
+   "ref": "5r.b.1",
+   "text": "he would worship the idols for"
+  },
+  {
+   "ref": "5r.b.2",
+   "text": "her sake, and he would not do what"
+  },
+  {
+   "ref": "5r.b.3",
+   "text": "Moses commanded him, and he went away"
+  },
+  {
+   "ref": "5r.b.4",
+   "text": "insolently before all the people."
+  },
+  {
+   "ref": "5r.b.5",
+   "text": "The people lamented and cried out against him"
+  },
+  {
+   "ref": "5r.b.6",
+   "text": "before the house of God, and begged Moses"
+  },
+  {
+   "ref": "5r.b.7",
+   "text": "to judge him, and they wondered that"
+  },
+  {
+   "ref": "5r.b.8",
+   "text": "he did not kill him. Then a lord called"
+  },
+  {
+   "ref": "5r.b.9",
+   "text": "Phinehas went after Zambri, and seized a"
+  },
+  {
+   "ref": "5r.b.10",
+   "text": "sword, and went into the brothel, and"
+  },
+  {
+   "ref": "5r.b.11",
+   "text": "found Zambri doing wrong upon Corby."
+  },
+  {
+   "ref": "5r.b.12",
+   "text": "He ran them both through at the place where"
+  },
+  {
+   "ref": "5r.b.13",
+   "text": "the power of love lies. They both died;"
+  },
+  {
+   "ref": "5r.b.14",
+   "text": "that was God's will. Then God ordered to be slain"
+  },
+  {
+   "ref": "5r.b.15",
+   "text": "all who had defiled themselves with the heathen"
+  },
+  {
+   "ref": "5r.b.16",
+   "text": "women. There were twenty-four"
+  },
+  {
+   "ref": "5r.b.17",
+   "text": "thousand of them; they had all lost body and soul."
+  },
+  {
+   "ref": "5r.b.18",
+   "text": "The women are not in the count."
+  },
+  {
+   "ref": "5r.b.19",
+   "text": "All that happened through Balaam's counsel"
+  },
+  {
+   "ref": "5r.b.20",
+   "text": "and through the reward which the king gave him."
+  },
+  {
+   "ref": "5r.b.21",
+   "text": "Moses fell prostrate in the night"
+  },
+  {
+   "ref": "5r.b.22",
+   "text": "before God. God heard him and spoke"
+  },
+  {
+   "ref": "5r.b.23",
+   "text": "with him. Moses said to God, \"What shall"
+  },
+  {
+   "ref": "5r.b.24",
+   "text": "I do now with the other judges?\""
+  },
+  {
+   "ref": "5r.b.25",
+   "text": "Then God said, \"Since they did not judge"
+  },
+  {
+   "ref": "5r.b.26",
+   "text": "the people when they became guilty, so"
+  },
+  {
+   "ref": "5r.b.27",
+   "text": "shall you judge them as if they themselves had"
+  },
+  {
+   "ref": "5r.b.28",
+   "text": "committed the guilt. This judgement I give,\""
+  },
+  {
+   "ref": "5r.b.29",
+   "text": "said God, \"upon all the judges who"
+  },
+  {
+   "ref": "5r.b.30",
+   "text": "do not judge: the same punishment shall the"
+  },
+  {
+   "ref": "5r.b.31",
+   "text": "judges suffer, and the higher court"
+  },
+  {
+   "ref": "5r.b.32",
+   "text": "shall judge them.\" Then God said to"
+  },
+  {
+   "ref": "5r.b.33",
+   "text": "Moses, \"You shall hang the eleven judges,"
+  },
+  {
+   "ref": "5r.b.34",
+   "text": "and on the"
+  },
+  {
+   "ref": "5r.b.35",
+   "text": "gallows turn their faces all toward the east, toward the sun.\""
+  },
+  {
+   "ref": "5r.b.36",
+   "text": "Think on this, you judges:"
+  },
+  {
+   "ref": "5v.a.1",
+   "text": "for if God does not judge it upon you here,"
+  },
+  {
+   "ref": "5v.a.2",
+   "text": "he will judge it upon you on the Last"
+  },
+  {
+   "ref": "5v.a.3",
+   "text": "Day, in body and in soul."
+  },
+  {
+   "ref": "5v.a.4",
+   "text": "When the judges had been hanged,"
+  },
+  {
+   "ref": "5v.a.5",
+   "text": "Moses ordered the people to prepare"
+  },
+  {
+   "ref": "5v.a.6",
+   "text": "against Balak; they had to fight with him."
+  },
+  {
+   "ref": "5v.a.7",
+   "text": "Then God was willing to give them victory, for he"
+  },
+  {
+   "ref": "5v.a.8",
+   "text": "was avenged on the guilty."
+  },
+  {
+   "ref": "5v.a.9",
+   "text": "Moses commanded the people to slay all their enemies"
+  },
+  {
+   "ref": "5v.a.10",
+   "text": "and to spare the women and the maidens."
+  },
+  {
+   "ref": "5v.a.11",
+   "text": "Then of the enemies there were slain"
+  },
+  {
+   "ref": "5v.a.12",
+   "text": "thirty-two thousand, not counting women and"
+  },
+  {
+   "ref": "5v.a.13",
+   "text": "children. Then God took vengeance on Balaam."
+  },
+  {
+   "ref": "5v.a.14",
+   "text": "He had to go with the king, whether"
+  },
+  {
+   "ref": "5v.a.15",
+   "text": "he did it willingly or unwillingly. He was slain"
+  },
+  {
+   "ref": "5v.a.16",
+   "text": "beside the king. Now look at"
+  },
+  {
+   "ref": "5v.a.17",
+   "text": "this wise man, how the reward"
+  },
+  {
+   "ref": "5v.a.18",
+   "text": "deceived him, so that for himself and"
+  },
+  {
+   "ref": "5v.a.19",
+   "text": "for many people he lost body and soul."
+  },
+  {
+   "ref": "5v.a.20",
+   "text": "From these things all counsellors should"
+  },
+  {
+   "ref": "5v.a.21",
+   "text": "take example and should counsel"
+  },
+  {
+   "ref": "5v.a.22",
+   "text": "truthfully. When God had been avenged on the"
+  },
+  {
+   "ref": "5v.a.23",
+   "text": "judges and on the guilty, then he"
+  },
+  {
+   "ref": "5v.a.24",
+   "text": "let his anger go. The king asked Balaam"
+  },
+  {
+   "ref": "5v.a.25",
+   "text": "to go with him. That he refused"
+  },
+  {
+   "ref": "5v.a.26",
+   "text": "him. The king said, \"You must go with"
+  },
+  {
+   "ref": "5v.a.27",
+   "text": "me on the campaign.\" Then Balaam said,"
+  },
+  {
+   "ref": "5v.a.28",
+   "text": "\"Shall I go against the people whom God has blessed?\""
+  },
+  {
+   "ref": "5v.a.29",
+   "text": "The king said, \"I have done"
+  },
+  {
+   "ref": "5v.a.30",
+   "text": "all that you advised me, and because of that"
+  },
+  {
+   "ref": "5v.a.31",
+   "text": "they have lost God's favour.\" Balaam"
+  },
+  {
+   "ref": "5v.a.32",
+   "text": "said, \"I hear it said that"
+  },
+  {
+   "ref": "5v.a.33",
+   "text": "God has taken vengeance on them, and if that is"
+  },
+  {
+   "ref": "5v.a.34",
+   "text": "true, then they have his favour as before."
+  },
+  {
+   "ref": "5v.a.35",
+   "text": "Their God is so mighty and so merciful:"
+  },
+  {
+   "ref": "5v.a.36",
+   "text": "whoever he forgives his guilt,"
+  },
+  {
+   "ref": "5v.b.1",
+   "text": "to him he is gracious as before.\" The king said,"
+  },
+  {
+   "ref": "5v.b.2",
+   "text": "\"They have lost their God's favour,"
+  },
+  {
+   "ref": "5v.b.3",
+   "text": "and that has happened through your counsel.\" Balaam"
+  },
+  {
+   "ref": "5v.b.4",
+   "text": "said, \"And if they do not have God's favour,"
+  },
+  {
+   "ref": "5v.b.5",
+   "text": "then you will defeat them.\" Balaam had to go."
+  },
+  {
+   "ref": "5v.b.6",
+   "text": "Moses too gathered his army and encamped"
+  },
+  {
+   "ref": "5v.b.7",
+   "text": "against them on a fair field. One morning"
+  },
+  {
+   "ref": "5v.b.8",
+   "text": "early they fought with one another."
+  },
+  {
+   "ref": "5v.b.9",
+   "text": "God helped his own. Moses was victorious."
+  },
+  {
+   "ref": "5v.b.10",
+   "text": "Balak was slain, and Balaam"
+  },
+  {
+   "ref": "5v.b.11",
+   "text": "with him, at his side, and three powerful"
+  },
+  {
+   "ref": "5v.b.12",
+   "text": "kings, and all who had come there against them."
+  },
+  {
+   "ref": "5v.b.13",
+   "text": "Barely enough of them escaped to"
+  },
+  {
+   "ref": "5v.b.14",
+   "text": "bring the news. And they killed neither"
+  },
+  {
+   "ref": "5v.b.15",
+   "text": "women nor children; these they captured, and rode"
+  },
+  {
+   "ref": "5v.b.16",
+   "text": "into their land and took everything"
+  },
+  {
+   "ref": "5v.b.17",
+   "text": "that was in it, and laid waste castles"
+  },
+  {
+   "ref": "5v.b.18",
+   "text": "and towns, people and goods. After that"
+  },
+  {
+   "ref": "5v.b.19",
+   "text": "they came back to their quarters. Then"
+  },
+  {
+   "ref": "5v.b.20",
+   "text": "Moses was told that they had brought women and"
+  },
+  {
+   "ref": "5v.b.21",
+   "text": "children with them as captives. That"
+  },
+  {
+   "ref": "5v.b.22",
+   "text": "angered him, and he said, \"Why have"
+  },
+  {
+   "ref": "5v.b.23",
+   "text": "you done this? Now we all have our"
+  },
+  {
+   "ref": "5v.b.24",
+   "text": "misfortune from them.\" He said, \"I command"
+  },
+  {
+   "ref": "5v.b.25",
+   "text": "that you kill the women and children,"
+  },
+  {
+   "ref": "5v.b.26",
+   "text": "and whatever maidens are among them, keep them.\""
+  },
+  {
+   "ref": "5v.b.27",
+   "text": "Now see what evil happened"
+  },
+  {
+   "ref": "5v.b.28",
+   "text": "from the wicked counsel. Those too are"
+  },
+  {
+   "ref": "5v.b.29",
+   "text": "guilty who follow wicked, faithless"
+  },
+  {
+   "ref": "5v.b.30",
+   "text": "counsel. Of Naaman."
+  },
+  {
+   "ref": "5v.b.31",
+   "text": "Before this there was a king in Syria"
+  },
+  {
+   "ref": "5v.b.32",
+   "text": "who had a counsellor"
+  },
+  {
+   "ref": "5v.b.33",
+   "text": "called Naaman, and he was a"
+  },
+  {
+   "ref": "5v.b.34",
+   "text": "prince, and was rich, and was"
+  },
+  {
+   "ref": "5v.b.35",
+   "text": "a hero. He was often victorious wherever the"
+  },
+  {
+   "ref": "5v.b.36",
+   "text": "king sent him, in assault and in"
+  },
+  {
+   "ref": "6r.a.1",
+   "text": "battle. And he was also a leper."
+  },
+  {
+   "ref": "6r.a.2",
+   "text": "Yet the king did not keep him away from people;"
+  },
+  {
+   "ref": "6r.a.3",
+   "text": "he was dear to the king, and"
+  },
+  {
+   "ref": "6r.a.4",
+   "text": "no one dared shun him. At that"
+  },
+  {
+   "ref": "6r.a.5",
+   "text": "time the king of Syria and the"
+  },
+  {
+   "ref": "6r.a.6",
+   "text": "king of Ishmael were enemies to each other,"
+  },
+  {
+   "ref": "6r.a.7",
+   "text": "and the people of Syria rode into the"
+  },
+  {
+   "ref": "6r.a.8",
+   "text": "land of Ishmael and took a"
+  },
+  {
+   "ref": "6r.a.9",
+   "text": "great plunder, and captured a beautiful"
+  },
+  {
+   "ref": "6r.a.10",
+   "text": "maiden, and brought her to Naaman's"
+  },
+  {
+   "ref": "6r.a.11",
+   "text": "wife, who was very glad of her. When"
+  },
+  {
+   "ref": "6r.a.12",
+   "text": "the maiden saw that the lord"
+  },
+  {
+   "ref": "6r.a.13",
+   "text": "was sick, she said to her lady,"
+  },
+  {
+   "ref": "6r.a.14",
+   "text": "\"Now would to God that my lord were"
+  },
+  {
+   "ref": "6r.a.15",
+   "text": "in Samaria. There is a prophet there, and"
+  },
+  {
+   "ref": "6r.a.16",
+   "text": "if he came there, he would make him well.\""
+  },
+  {
+   "ref": "6r.a.17",
+   "text": "The lady told it to her husband, who became"
+  },
+  {
+   "ref": "6r.a.18",
+   "text": "glad and went to the king and told"
+  },
+  {
+   "ref": "6r.a.19",
+   "text": "him the maiden's words. That pleased"
+  },
+  {
+   "ref": "6r.a.20",
+   "text": "the king well, and he had a good letter"
+  },
+  {
+   "ref": "6r.a.21",
+   "text": "written to the king of Ishmael."
+  },
+  {
+   "ref": "6r.a.22",
+   "text": "Naaman set out on his way and"
+  },
+  {
+   "ref": "6r.a.23",
+   "text": "took with him fifty marks of silver"
+  },
+  {
+   "ref": "6r.a.24",
+   "text": "and sixty marks of gold and ten"
+  },
+  {
+   "ref": "6r.a.25",
+   "text": "sets of fine clothing, and thought"
+  },
+  {
+   "ref": "6r.a.26",
+   "text": "to himself thus: \"The prophet Elisha will"
+  },
+  {
+   "ref": "6r.a.27",
+   "text": "perhaps take my clothes; I will gladly give them to him"
+  },
+  {
+   "ref": "6r.a.28",
+   "text": "or to his household; if he does not want them, I will give them at the king's"
+  },
+  {
+   "ref": "6r.a.29",
+   "text": "court.\" He came to the king's court"
+  },
+  {
+   "ref": "6r.a.30",
+   "text": "in good peace, and delivered to him"
+  },
+  {
+   "ref": "6r.a.31",
+   "text": "his lord's letter. He received it"
+  },
+  {
+   "ref": "6r.a.32",
+   "text": "kindly, and Naaman just as"
+  },
+  {
+   "ref": "6r.a.33",
+   "text": "courteously too. The king read the letter. In it"
+  },
+  {
+   "ref": "6r.a.34",
+   "text": "was written thus: \"The king greets you"
+  },
+  {
+   "ref": "6r.a.35",
+   "text": "and asks you, for the sake of his service,"
+  },
+  {
+   "ref": "6r.a.36",
+   "text": "that you make his prince Naaman"
+  },
+  {
+   "ref": "6r.b.1",
+   "text": "clean.\" When he had read the writing,"
+  },
+  {
+   "ref": "6r.b.2",
+   "text": "he called together all those who were in the"
+  },
+  {
+   "ref": "6r.b.3",
+   "text": "house, and tore his garment out of"
+  },
+  {
+   "ref": "6r.b.4",
+   "text": "anger, and said: \"Am I then God,"
+  },
+  {
+   "ref": "6r.b.5",
+   "text": "that I should slay people and bring [them] back"
+  },
+  {
+   "ref": "6r.b.6",
+   "text": "to life?\" The people asked him"
+  },
+  {
+   "ref": "6r.b.7",
+   "text": "why he was angry. He said:"
+  },
+  {
+   "ref": "6r.b.8",
+   "text": "\"The king of Syria has sent me"
+  },
+  {
+   "ref": "6r.b.9",
+   "text": "Naaman, that I should make him well"
+  },
+  {
+   "ref": "6r.b.10",
+   "text": "of the leprosy; and"
+  },
+  {
+   "ref": "6r.b.11",
+   "text": "consider how he mocks me, and how gladly"
+  },
+  {
+   "ref": "6r.b.12",
+   "text": "he would lay his ill on me.\" When Elisha"
+  },
+  {
+   "ref": "6r.b.13",
+   "text": "heard that the king"
+  },
+  {
+   "ref": "6r.b.14",
+   "text": "was angry, he sent him his messenger"
+  },
+  {
+   "ref": "6r.b.15",
+   "text": "and sent him word thus: that he surely"
+  },
+  {
+   "ref": "6r.b.16",
+   "text": "knew that there was a prophet in Israel,"
+  },
+  {
+   "ref": "6r.b.17",
+   "text": "and that he should send him Naaman; he"
+  },
+  {
+   "ref": "6r.b.18",
+   "text": "would make him well for his"
+  },
+  {
+   "ref": "6r.b.19",
+   "text": "sake. The king became glad and"
+  },
+  {
+   "ref": "6r.b.20",
+   "text": "did so. Naaman came joyfully"
+  },
+  {
+   "ref": "6r.b.21",
+   "text": "and richly before Elisha. He ordered"
+  },
+  {
+   "ref": "6r.b.22",
+   "text": "the door to be shut. Naaman dismounted"
+  },
+  {
+   "ref": "6r.b.23",
+   "text": "before the door and stood in front of it."
+  },
+  {
+   "ref": "6r.b.24",
+   "text": "Elisha sent word to Naaman that he should"
+  },
+  {
+   "ref": "6r.b.25",
+   "text": "go to the Jordan: \"and wash"
+  },
+  {
+   "ref": "6r.b.26",
+   "text": "yourself seven times in it, and you will become"
+  },
+  {
+   "ref": "6r.b.27",
+   "text": "well.\" Naaman was angry that he"
+  },
+  {
+   "ref": "6r.b.28",
+   "text": "did not come to him himself, and departed"
+  },
+  {
+   "ref": "6r.b.29",
+   "text": "from there scornfully, and"
+  },
+  {
+   "ref": "6r.b.30",
+   "text": "did not offer him his gift either, for"
+  },
+  {
+   "ref": "6r.b.31",
+   "text": "he had no belief that he would become well"
+  },
+  {
+   "ref": "6r.b.32",
+   "text": "by that. Naaman said"
+  },
+  {
+   "ref": "6r.b.33",
+   "text": "to his servants: \"We have"
+  },
+  {
+   "ref": "6r.b.34",
+   "text": "as good water in Damascus"
+  },
+  {
+   "ref": "6r.b.35",
+   "text": "as in Israel; I will wash myself there.\""
+  },
+  {
+   "ref": "6r.b.36",
+   "text": "From Naaman."
+  },
+  {
+   "ref": "6v.a.1",
+   "text": "Then Naaman's servants said:"
+  },
+  {
+   "ref": "6v.a.2",
+   "text": "\"Lord, you are doing wrong; you should do what"
+  },
+  {
+   "ref": "6v.a.3",
+   "text": "he bids you, even if it were a great thing."
+  },
+  {
+   "ref": "6v.a.4",
+   "text": "He is a holy man; it will always go"
+  },
+  {
+   "ref": "6v.a.5",
+   "text": "well with you.\" Then he obeyed and went to the Jordan,"
+  },
+  {
+   "ref": "6v.a.6",
+   "text": "and washed himself in it seven times, and"
+  },
+  {
+   "ref": "6v.a.7",
+   "text": "became entirely well in all his body."
+  },
+  {
+   "ref": "6v.a.8",
+   "text": "It was the Jordan in which God was later baptised."
+  },
+  {
+   "ref": "6v.a.9",
+   "text": "Naaman was glad that"
+  },
+  {
+   "ref": "6v.a.10",
+   "text": "he had obeyed, and said to his"
+  },
+  {
+   "ref": "6v.a.11",
+   "text": "servants: \"We must go back to Elisha and"
+  },
+  {
+   "ref": "6v.a.12",
+   "text": "thank him.\" Then Naaman said"
+  },
+  {
+   "ref": "6v.a.13",
+   "text": "to Elisha: \"Now I know well that there is no"
+  },
+  {
+   "ref": "6v.a.14",
+   "text": "other god but the one of Israel. And I"
+  },
+  {
+   "ref": "6v.a.15",
+   "text": "ask you to take something from"
+  },
+  {
+   "ref": "6v.a.16",
+   "text": "me, for I have plenty to give you.\""
+  },
+  {
+   "ref": "6v.a.17",
+   "text": "Elisha said: \"God, who lives, shall"
+  },
+  {
+   "ref": "6v.a.18",
+   "text": "not allow me to take anything."
+  },
+  {
+   "ref": "6v.a.19",
+   "text": "You too should thank God in heaven"
+  },
+  {
+   "ref": "6v.a.20",
+   "text": "for your health.\" Then Naaman asked"
+  },
+  {
+   "ref": "6v.a.21",
+   "text": "Elisha to give him some of the earth"
+  },
+  {
+   "ref": "6v.a.22",
+   "text": "he stood on; he gave him it. Then"
+  },
+  {
+   "ref": "6v.a.23",
+   "text": "Naaman said he would never again worship any"
+  },
+  {
+   "ref": "6v.a.24",
+   "text": "other god but the one of Israel."
+  },
+  {
+   "ref": "6v.a.25",
+   "text": "At once he went away; Elisha blessed him."
+  },
+  {
+   "ref": "6v.a.26",
+   "text": "Gehazi. Now Elisha had a servant"
+  },
+  {
+   "ref": "6v.a.27",
+   "text": "who was called Gehazi. He said: \"What does it help my lord"
+  },
+  {
+   "ref": "6v.a.28",
+   "text": "that he did not take Naaman's treasures?"
+  },
+  {
+   "ref": "6v.a.29",
+   "text": "I will run after him and"
+  },
+  {
+   "ref": "6v.a.30",
+   "text": "take something from him.\" When Naaman"
+  },
+  {
+   "ref": "6v.a.31",
+   "text": "saw that Gehazi was running after him, he feared"
+  },
+  {
+   "ref": "6v.a.32",
+   "text": "he had done something that was not"
+  },
+  {
+   "ref": "6v.a.33",
+   "text": "pleasing to him. He leapt down from the chariot"
+  },
+  {
+   "ref": "6v.a.34",
+   "text": "and ran towards him and said: \"Have I done"
+  },
+  {
+   "ref": "6v.a.35",
+   "text": "right or wrong?\" He said: \"To my"
+  },
+  {
+   "ref": "6v.a.36",
+   "text": "lord two young men have come"
+  },
+  {
+   "ref": "6v.b.1",
+   "text": "from Ephraim who are sons of the"
+  },
+  {
+   "ref": "6v.b.2",
+   "text": "prophets; give them a pound of silver.\" Then"
+  },
+  {
+   "ref": "6v.b.3",
+   "text": "Naaman said: \"It is better that you take"
+  },
+  {
+   "ref": "6v.b.4",
+   "text": "two pounds, and two sets"
+  },
+  {
+   "ref": "6v.b.5",
+   "text": "of clothing.\" All that he loaded on two"
+  },
+  {
+   "ref": "6v.b.6",
+   "text": "young boys who had run along with him,"
+  },
+  {
+   "ref": "6v.b.7",
+   "text": "and they came home at vespertime,"
+  },
+  {
+   "ref": "6v.b.8",
+   "text": "and he took the sacks and kept them."
+  },
+  {
+   "ref": "6v.b.9",
+   "text": "After that he came before his lord,"
+  },
+  {
+   "ref": "6v.b.10",
+   "text": "who asked: \"Where are you coming from?\" \"Nowhere but"
+  },
+  {
+   "ref": "6v.b.11",
+   "text": "about your service.\" The lord said: \"That"
+  },
+  {
+   "ref": "6v.b.12",
+   "text": "is not so. Where was I when Naaman"
+  },
+  {
+   "ref": "6v.b.13",
+   "text": "leapt down from the chariot? You have taken from him"
+  },
+  {
+   "ref": "6v.b.14",
+   "text": "silver and clothing without right"
+  },
+  {
+   "ref": "6v.b.15",
+   "text": "and against my will, and you wanted"
+  },
+  {
+   "ref": "6v.b.16",
+   "text": "to have put it to your own profit."
+  },
+  {
+   "ref": "6v.b.17",
+   "text": "For the lie that you have told"
+  },
+  {
+   "ref": "6v.b.18",
+   "text": "about me, I curse you for it,"
+  },
+  {
+   "ref": "6v.b.19",
+   "text": "and be as leprous as Naaman"
+  },
+  {
+   "ref": "6v.b.20",
+   "text": "was, and all who come from your seed.\""
+  },
+  {
+   "ref": "6v.b.21",
+   "text": "He became so"
+  },
+  {
+   "ref": "6v.b.22",
+   "text": "disfigured that no one could look at him. Now"
+  },
+  {
+   "ref": "6v.b.23",
+   "text": "let all the world mark what, from the beginning"
+  },
+  {
+   "ref": "6v.b.24",
+   "text": "of the world, evil has come"
+  },
+  {
+   "ref": "6v.b.25",
+   "text": "from ill-gotten goods, and from lying and from falsehood."
+  },
+  {
+   "ref": "6v.b.26",
+   "text": "Ahab. There was a king called Ahab,"
+  },
+  {
+   "ref": "6v.b.27",
+   "text": "who was king at Jerusalem."
+  },
+  {
+   "ref": "6v.b.28",
+   "text": "As long as he feared God, God did"
+  },
+  {
+   "ref": "6v.b.29",
+   "text": "well by him. In the city where he was lord"
+  },
+  {
+   "ref": "6v.b.30",
+   "text": "a man had a vineyard"
+  },
+  {
+   "ref": "6v.b.31",
+   "text": "which lay so near the king's house"
+  },
+  {
+   "ref": "6v.b.32",
+   "text": "that the king's mind was set"
+  },
+  {
+   "ref": "6v.b.33",
+   "text": "on it. The man whose vineyard it was"
+  },
+  {
+   "ref": "6v.b.34",
+   "text": "was called Naboth. The king sent for"
+  },
+  {
+   "ref": "6v.b.35",
+   "text": "him and bade him give him the vineyard for"
+  },
+  {
+   "ref": "6v.b.36",
+   "text": "sale: \"for it lies so near my"
+  },
+  {
+   "ref": "7r.a.1",
+   "text": "house that I have great need of it,"
+  },
+  {
+   "ref": "7r.a.2",
+   "text": "and I will give you whatever pleases you.\" Then"
+  },
+  {
+   "ref": "7r.a.3",
+   "text": "Naboth said: \"God shall not allow"
+  },
+  {
+   "ref": "7r.a.4",
+   "text": "that I should ever lose my father's inheritance."
+  },
+  {
+   "ref": "7r.a.5",
+   "text": "You would have to take my life first. And"
+  },
+  {
+   "ref": "7r.a.6",
+   "text": "you know well that no one may sell his"
+  },
+  {
+   "ref": "7r.a.7",
+   "text": "father's inheritance except out of lawful"
+  },
+  {
+   "ref": "7r.a.8",
+   "text": "necessity.\" The king left him in"
+  },
+  {
+   "ref": "7r.a.9",
+   "text": "anger. The poor man was afraid of that. The"
+  },
+  {
+   "ref": "7r.a.10",
+   "text": "king went home and lay down on"
+  },
+  {
+   "ref": "7r.a.11",
+   "text": "his bed without eating, and pondered how he"
+  },
+  {
+   "ref": "7r.a.12",
+   "text": "might gain the vineyard from him by cunning."
+  },
+  {
+   "ref": "7r.a.13",
+   "text": "He thought he would neither"
+  },
+  {
+   "ref": "7r.a.14",
+   "text": "eat nor drink because of the vineyard."
+  },
+  {
+   "ref": "7r.a.15",
+   "text": "Queen Jezebel went after"
+  },
+  {
+   "ref": "7r.a.16",
+   "text": "the king into the chamber and asked"
+  },
+  {
+   "ref": "7r.a.17",
+   "text": "him what was wrong with him, and bade him get up"
+  },
+  {
+   "ref": "7r.a.18",
+   "text": "and be merry with his people. He"
+  },
+  {
+   "ref": "7r.a.19",
+   "text": "said: \"I asked Naboth for his vineyard,"
+  },
+  {
+   "ref": "7r.a.20",
+   "text": "that he should give it to me for"
+  },
+  {
+   "ref": "7r.a.21",
+   "text": "sale. He refused me. Therefore I will"
+  },
+  {
+   "ref": "7r.a.22",
+   "text": "never be glad again unless it becomes"
+  },
+  {
+   "ref": "7r.a.23",
+   "text": "mine.\" The queen said: \"You are grieving"
+  },
+  {
+   "ref": "7r.a.24",
+   "text": "for nothing. You have ruled your whole kingdom"
+  },
+  {
+   "ref": "7r.a.25",
+   "text": "so that you have never gone without food"
+  },
+  {
+   "ref": "7r.a.26",
+   "text": "or drink. Be glad"
+  },
+  {
+   "ref": "7r.a.27",
+   "text": "and know that the vineyard will be yours"
+  },
+  {
+   "ref": "7r.a.28",
+   "text": "within three days.\" He got up and was"
+  },
+  {
+   "ref": "7r.a.29",
+   "text": "glad. The queen wrote letters"
+  },
+  {
+   "ref": "7r.a.30",
+   "text": "and sealed them with the king's"
+  },
+  {
+   "ref": "7r.a.31",
+   "text": "ring, and sent them to the city where"
+  },
+  {
+   "ref": "7r.a.32",
+   "text": "the poor man was. And she sent word"
+  },
+  {
+   "ref": "7r.a.33",
+   "text": "to the judge and to the powerful men"
+  },
+  {
+   "ref": "7r.a.34",
+   "text": "that they should proclaim a fast, and that"
+  },
+  {
+   "ref": "7r.a.35",
+   "text": "all the people should come together in the"
+  },
+  {
+   "ref": "7r.a.36",
+   "text": "city. She said: \"And bring Naboth before you and"
+  },
+  {
+   "ref": "7r.b.1",
+   "text": "have two false witnesses testify against him"
+  },
+  {
+   "ref": "7r.b.2",
+   "text": "that he has cursed the king, and"
+  },
+  {
+   "ref": "7r.b.3",
+   "text": "when he is convicted, have him stoned"
+  },
+  {
+   "ref": "7r.b.4",
+   "text": "until he dies.\" That was done. The judge"
+  },
+  {
+   "ref": "7r.b.5",
+   "text": "sent word to the king that Naboth was dead."
+  },
+  {
+   "ref": "7r.b.6",
+   "text": "The queen said: \"Now take the vineyard"
+  },
+  {
+   "ref": "7r.b.7",
+   "text": "for nothing, which he would not"
+  },
+  {
+   "ref": "7r.b.8",
+   "text": "give you for money.\" The king said: \"Alas,"
+  },
+  {
+   "ref": "7r.b.9",
+   "text": "should we not fear before God because of this"
+  },
+  {
+   "ref": "7r.b.10",
+   "text": "death?\" She said: \"Lord, it is better"
+  },
+  {
+   "ref": "7r.b.11",
+   "text": "that he is dead than you.\" The king"
+  },
+  {
+   "ref": "7r.b.12",
+   "text": "led the queen into the vineyard"
+  },
+  {
+   "ref": "7r.b.13",
+   "text": "and took possession of it. He did"
+  },
+  {
+   "ref": "7r.b.14",
+   "text": "more evil: he took from the widow and the children"
+  },
+  {
+   "ref": "7r.b.15",
+   "text": "their other goods too, and they had to"
+  },
+  {
+   "ref": "7r.b.16",
+   "text": "beg for alms. In this he committed three"
+  },
+  {
+   "ref": "7r.b.17",
+   "text": "crimes: he broke his faith to his"
+  },
+  {
+   "ref": "7r.b.18",
+   "text": "man, he committed manslaughter and"
+  },
+  {
+   "ref": "7r.b.19",
+   "text": "robbery of the dead, on women and on children."
+  },
+  {
+   "ref": "7r.b.20",
+   "text": "For this he and his wife lost God's favour;"
+  },
+  {
+   "ref": "7r.b.21",
+   "text": "that was just. Of the prophet Elijah."
+  },
+  {
+   "ref": "7r.b.22",
+   "text": "At that time there was a prophet called"
+  },
+  {
+   "ref": "7r.b.23",
+   "text": "Elijah, who was a holy man. With him"
+  },
+  {
+   "ref": "7r.b.24",
+   "text": "God spoke thus: \"Elijah, say to the king,"
+  },
+  {
+   "ref": "7r.b.25",
+   "text": "Ahab of Israel: You have slain Naboth"
+  },
+  {
+   "ref": "7r.b.26",
+   "text": "and have taken from the widow and the children"
+  },
+  {
+   "ref": "7r.b.27",
+   "text": "the vineyard and all their goods"
+  },
+  {
+   "ref": "7r.b.28",
+   "text": "by force, without right. Therefore"
+  },
+  {
+   "ref": "7r.b.29",
+   "text": "it shall happen to you, as God says: where"
+  },
+  {
+   "ref": "7r.b.30",
+   "text": "the dogs lick Naboth's blood, in"
+  },
+  {
+   "ref": "7r.b.31",
+   "text": "that same place, however mighty a king you"
+  },
+  {
+   "ref": "7r.b.32",
+   "text": "are, there the dogs will lick your blood."
+  },
+  {
+   "ref": "7r.b.33",
+   "text": "your body and your soul are lost. And"
+  },
+  {
+   "ref": "7r.b.34",
+   "text": "tell him more: that the dogs will devour"
+  },
+  {
+   "ref": "7r.b.35",
+   "text": "the queen in the vineyard"
+  },
+  {
+   "ref": "7r.b.36",
+   "text": "which she betrayed the poor man for,"
+  },
+  {
+   "ref": "7v.a.1",
+   "text": "and her carcass is not worthy to be given to the earth"
+  },
+  {
+   "ref": "7v.a.2",
+   "text": "as its share. Now see, king, how mighty"
+  },
+  {
+   "ref": "7v.a.3",
+   "text": "God is: he does not want this"
+  },
+  {
+   "ref": "7v.a.4",
+   "text": "thing to befall you anywhere except in your"
+  },
+  {
+   "ref": "7v.a.5",
+   "text": "own place.\" When the prophet had said that"
+  },
+  {
+   "ref": "7v.a.6",
+   "text": "to the king, he was grieved, and he did not believe"
+  },
+  {
+   "ref": "7v.a.7",
+   "text": "the prophet. Jehoshaphat."
+  },
+  {
+   "ref": "7v.a.8",
+   "text": "In those times there was a king who was called"
+  },
+  {
+   "ref": "7v.a.9",
+   "text": "Jehoshaphat. He was his enemy, and declared defiance"
+  },
+  {
+   "ref": "7v.a.10",
+   "text": "to King Ahab, and marched against him"
+  },
+  {
+   "ref": "7v.a.11",
+   "text": "with an army. That was three years after"
+  },
+  {
+   "ref": "7v.a.12",
+   "text": "this crime. Now God was ever merciful"
+  },
+  {
+   "ref": "7v.a.13",
+   "text": "and good, and waited for the king"
+  },
+  {
+   "ref": "7v.a.14",
+   "text": "for that reason so long, [to see] whether he would"
+  },
+  {
+   "ref": "7v.a.15",
+   "text": "turn back; then he would have received him."
+  },
+  {
+   "ref": "7v.a.16",
+   "text": "Then King Ahab went against Jehoshaphat"
+  },
+  {
+   "ref": "7v.a.17",
+   "text": "onto a field, and they fought with each other."
+  },
+  {
+   "ref": "7v.a.18",
+   "text": "Then Ahab was shot through his body"
+  },
+  {
+   "ref": "7v.a.19",
+   "text": "so hard that of all that was in"
+  },
+  {
+   "ref": "7v.a.20",
+   "text": "him a good half fell out of him."
+  },
+  {
+   "ref": "7v.a.21",
+   "text": "He fled, and all his men. He"
+  },
+  {
+   "ref": "7v.a.22",
+   "text": "had himself laid on a wagon and"
+  },
+  {
+   "ref": "7v.a.23",
+   "text": "taken toward his city. At that same"
+  },
+  {
+   "ref": "7v.a.24",
+   "text": "time the enemies came into the city,"
+  },
+  {
+   "ref": "7v.a.25",
+   "text": "and those who were driving the wagon ran away"
+  },
+  {
+   "ref": "7v.a.26",
+   "text": "from it. So the king was left"
+  },
+  {
+   "ref": "7v.a.27",
+   "text": "in the place where the poor man had been stoned,"
+  },
+  {
+   "ref": "7v.a.28",
+   "text": "and died on the wagon. And"
+  },
+  {
+   "ref": "7v.a.29",
+   "text": "the enemies threw him off and took"
+  },
+  {
+   "ref": "7v.a.30",
+   "text": "the wagon and the horses away. There"
+  },
+  {
+   "ref": "7v.a.31",
+   "text": "the king lay, as he had deserved for the poor man,"
+  },
+  {
+   "ref": "7v.a.32",
+   "text": "and the dogs devoured him"
+  },
+  {
+   "ref": "7v.a.33",
+   "text": "and the birds. The enemies slew in"
+  },
+  {
+   "ref": "7v.a.34",
+   "text": "the city all the people, and found the"
+  },
+  {
+   "ref": "7v.a.35",
+   "text": "queen in the vineyard. She"
+  },
+  {
+   "ref": "7v.a.36",
+   "text": "was slain; the dogs devoured"
+  },
+  {
+   "ref": "7v.b.1",
+   "text": "her carcass, as she had well deserved for"
+  },
+  {
+   "ref": "7v.b.2",
+   "text": "the poor man. Now"
+  },
+  {
+   "ref": "7v.b.3",
+   "text": "women should not be angry that people"
+  },
+  {
+   "ref": "7v.b.4",
+   "text": "speak ill of them, for Eve betrayed"
+  },
+  {
+   "ref": "7v.b.5",
+   "text": "Adam; in that she did wrong. Whatever evil Eve"
+  },
+  {
+   "ref": "7v.b.6",
+   "text": "ever did, that"
+  },
+  {
+   "ref": "7v.b.7",
+   "text": "Mary atoned for, and she has given all women their praise"
+  },
+  {
+   "ref": "7v.b.8",
+   "text": "back again. Therefore women ought"
+  },
+  {
+   "ref": "7v.b.9",
+   "text": "to be better than men. Therefore"
+  },
+  {
+   "ref": "7v.b.10",
+   "text": "we set Queen Jezebel"
+  },
+  {
+   "ref": "7v.b.11",
+   "text": "in this book in Eve's place. The"
+  },
+  {
+   "ref": "7v.b.12",
+   "text": "reproach that women"
+  },
+  {
+   "ref": "7v.b.13",
+   "text": "had from Eve, Mary has atoned for."
+  },
+  {
+   "ref": "7v.b.14",
+   "text": "Here, moreover, we admonish those who have jurisdiction"
+  },
+  {
+   "ref": "7v.b.15",
+   "text": "and power, that they take an example"
+  },
+  {
+   "ref": "7v.b.16",
+   "text": "from this king, and let"
+  },
+  {
+   "ref": "7v.b.17",
+   "text": "neither wife nor child advise them"
+  },
+  {
+   "ref": "7v.b.18",
+   "text": "to anything that is against God. Now some"
+  },
+  {
+   "ref": "7v.b.19",
+   "text": "people say: God does not judge"
+  },
+  {
+   "ref": "7v.b.20",
+   "text": "like that now. And the foolish take comfort in that."
+  },
+  {
+   "ref": "7v.b.21",
+   "text": "It would be much better that he judged in"
+  },
+  {
+   "ref": "7v.b.22",
+   "text": "this world than in the other. But if God"
+  },
+  {
+   "ref": "7v.b.23",
+   "text": "judges here, they suffer it so ungraciously"
+  },
+  {
+   "ref": "7v.b.24",
+   "text": "that they are punished there as well."
+  },
+  {
+   "ref": "7v.b.25",
+   "text": "Now we should"
+  },
+  {
+   "ref": "7v.b.26",
+   "text": "pray God that he let us be so"
+  },
+  {
+   "ref": "7v.b.27",
+   "text": "judged here, and do penance, that"
+  },
+  {
+   "ref": "7v.b.28",
+   "text": "we may be spared eternal torment."
+  },
+  {
+   "ref": "7v.b.29",
+   "text": "May the Father and the"
+  },
+  {
+   "ref": "7v.b.30",
+   "text": "Son and the Holy Spirit grant us this. Amen."
+  },
+  {
+   "ref": "7v.b.31",
+   "text": "Of King Nebuchadnezzar."
+  },
+  {
+   "ref": "7v.b.32",
+   "text": "The mighty King Nebuchadnezzar"
+  },
+  {
+   "ref": "7v.b.33",
+   "text": "gathered a great"
+  },
+  {
+   "ref": "7v.b.34",
+   "text": "army and besieged the city of Jerusalem,"
+  },
+  {
+   "ref": "7v.b.35",
+   "text": "and took it quickly,"
+  },
+  {
+   "ref": "7v.b.36",
+   "text": "and took great wealth in it,"
+  },
+  {
+   "ref": "8r.a.1",
+   "text": "and captured all whom he wished, and"
+  },
+  {
+   "ref": "8r.a.2",
+   "text": "took in the temple all the ornaments"
+  },
+  {
+   "ref": "8r.a.3",
+   "text": "that he found, and rode back"
+  },
+  {
+   "ref": "8r.a.4",
+   "text": "home to his land at Shinar, and"
+  },
+  {
+   "ref": "8r.a.5",
+   "text": "took with him people and goods. The"
+  },
+  {
+   "ref": "8r.a.6",
+   "text": "king was a heathen, and those he"
+  },
+  {
+   "ref": "8r.a.7",
+   "text": "led captive were Jews;"
+  },
+  {
+   "ref": "8r.a.8",
+   "text": "he kept them in captivity seventy"
+  },
+  {
+   "ref": "8r.a.9",
+   "text": "years. And whatever ornaments he took"
+  },
+  {
+   "ref": "8r.a.10",
+   "text": "in the temple, he distributed among"
+  },
+  {
+   "ref": "8r.a.11",
+   "text": "his houses of worship in honour of his gods."
+  },
+  {
+   "ref": "8r.a.12",
+   "text": "He said to a knight who was in charge of his"
+  },
+  {
+   "ref": "8r.a.13",
+   "text": "knighthood: \"You shall choose for me"
+  },
+  {
+   "ref": "8r.a.14",
+   "text": "from the people of Israel the"
+  },
+  {
+   "ref": "8r.a.15",
+   "text": "eldest and the wisest, and the most handsome"
+  },
+  {
+   "ref": "8r.a.16",
+   "text": "youths who are under twenty"
+  },
+  {
+   "ref": "8r.a.17",
+   "text": "years; these I want to teach the Chaldean"
+  },
+  {
+   "ref": "8r.a.18",
+   "text": "books, and the wise"
+  },
+  {
+   "ref": "8r.a.19",
+   "text": "I want to take into my council.\" Of these"
+  },
+  {
+   "ref": "8r.a.20",
+   "text": "youths four were born of the tribe of Judah"
+  },
+  {
+   "ref": "8r.a.21",
+   "text": "and were called thus: Daniel,"
+  },
+  {
+   "ref": "8r.a.22",
+   "text": "Ananias, Azarias, Mishael. Daniel said"
+  },
+  {
+   "ref": "8r.a.23",
+   "text": "to the youths' master: \"We will not eat"
+  },
+  {
+   "ref": "8r.a.24",
+   "text": "the food that you give us.\" Then"
+  },
+  {
+   "ref": "8r.a.25",
+   "text": "the youths' master said: \"My lord"
+  },
+  {
+   "ref": "8r.a.26",
+   "text": "has provided good food for you so"
+  },
+  {
+   "ref": "8r.a.27",
+   "text": "that you may be handsome when you stand before him;"
+  },
+  {
+   "ref": "8r.a.28",
+   "text": "therefore I dare not give you anything but good"
+  },
+  {
+   "ref": "8r.a.29",
+   "text": "food.\" Then Daniel said: \"Now"
+  },
+  {
+   "ref": "8r.a.30",
+   "text": "give us for ten days nothing but pulse"
+  },
+  {
+   "ref": "8r.a.31",
+   "text": "to eat and water to drink;"
+  },
+  {
+   "ref": "8r.a.32",
+   "text": "and if we are not more handsome"
+  },
+  {
+   "ref": "8r.a.33",
+   "text": "than all the youths in your charge,"
+  },
+  {
+   "ref": "8r.a.34",
+   "text": "then afterwards we will eat whatever"
+  },
+  {
+   "ref": "8r.a.35",
+   "text": "you give us.\" He did so, and after the"
+  },
+  {
+   "ref": "8r.a.36",
+   "text": "tenth day he looked at the youths,"
+  },
+  {
+   "ref": "8r.b.1",
+   "text": "and none were as handsome as Daniel"
+  },
+  {
+   "ref": "8r.b.2",
+   "text": "and his companions. God gave them"
+  },
+  {
+   "ref": "8r.b.3",
+   "text": "great knowledge and grace, more than the"
+  },
+  {
+   "ref": "8r.b.4",
+   "text": "others. The king ordered the youths"
+  },
+  {
+   "ref": "8r.b.5",
+   "text": "from Jerusalem to come before him, and"
+  },
+  {
+   "ref": "8r.b.6",
+   "text": "tested them in their learning. Then they answered"
+  },
+  {
+   "ref": "8r.b.7",
+   "text": "him so wisely, and much better"
+  },
+  {
+   "ref": "8r.b.8",
+   "text": "than the masters. Nebuchadnezzar"
+  },
+  {
+   "ref": "8r.b.9",
+   "text": "lay one night on his bed, and"
+  },
+  {
+   "ref": "8r.b.10",
+   "text": "he dreamed a dream, and he woke"
+  },
+  {
+   "ref": "8r.b.11",
+   "text": "at once, and he was troubled by the"
+  },
+  {
+   "ref": "8r.b.12",
+   "text": "dream; and when he woke, he did not"
+  },
+  {
+   "ref": "8r.b.13",
+   "text": "know where the dream had gone."
+  },
+  {
+   "ref": "8r.b.14",
+   "text": "He had all his masters summoned;"
+  },
+  {
+   "ref": "8r.b.15",
+   "text": "the king told them: \"I have dreamed"
+  },
+  {
+   "ref": "8r.b.16",
+   "text": "a dream; I have forgotten it."
+  },
+  {
+   "ref": "8r.b.17",
+   "text": "Tell me what I dreamed,"
+  },
+  {
+   "ref": "8r.b.18",
+   "text": "and interpret for me what is to come"
+  },
+  {
+   "ref": "8r.b.19",
+   "text": "of it, or I will take the lives of you all, and"
+  },
+  {
+   "ref": "8r.b.20",
+   "text": "destroy all your children, and take"
+  },
+  {
+   "ref": "8r.b.21",
+   "text": "all your goods from you.\" The masters said:"
+  },
+  {
+   "ref": "8r.b.22",
+   "text": "\"Lord, there is no one alive today who"
+  },
+  {
+   "ref": "8r.b.23",
+   "text": "could fulfil your words, except the"
+  },
+  {
+   "ref": "8r.b.24",
+   "text": "god who is not on earth.\""
+  },
+  {
+   "ref": "8r.b.25",
+   "text": "The king became so mad with anger"
+  },
+  {
+   "ref": "8r.b.26",
+   "text": "that he ordered all the wise people"
+  },
+  {
+   "ref": "8r.b.27",
+   "text": "who were in the land and in Babylon"
+  },
+  {
+   "ref": "8r.b.28",
+   "text": "to be destroyed. The sentence came to"
+  },
+  {
+   "ref": "8r.b.29",
+   "text": "Daniel. He asked why this dreadful"
+  },
+  {
+   "ref": "8r.b.30",
+   "text": "sentence had been given,"
+  },
+  {
+   "ref": "8r.b.31",
+   "text": "that only the wise were to be killed. Arioch"
+  },
+  {
+   "ref": "8r.b.32",
+   "text": "told Daniel how it had come about."
+  },
+  {
+   "ref": "8r.b.33",
+   "text": "Daniel went before the king and spoke to him"
+  },
+  {
+   "ref": "8r.b.34",
+   "text": "thus: \"Lord, let the wise people live,"
+  },
+  {
+   "ref": "8r.b.35",
+   "text": "and give me a respite; I will tell"
+  },
+  {
+   "ref": "8r.b.36",
+   "text": "you the dream and what it means.\""
+  },
+  {
+   "ref": "8v.a.1",
+   "text": "The king did so and was glad of it. Daniel"
+  },
+  {
+   "ref": "8v.a.2",
+   "text": "went home and was glad that he had saved"
+  },
+  {
+   "ref": "8v.a.3",
+   "text": "the wise. Daniel asked his companions"
+  },
+  {
+   "ref": "8v.a.4",
+   "text": "to help him pray to God that he would"
+  },
+  {
+   "ref": "8v.a.5",
+   "text": "reveal the secret matter to him. In that"
+  },
+  {
+   "ref": "8v.a.6",
+   "text": "same night God made it known to Daniel."
+  },
+  {
+   "ref": "8v.a.7",
+   "text": "Then he praised God and said thus: \"God's"
+  },
+  {
+   "ref": "8v.a.8",
+   "text": "name be honoured for ever and ever.\" He"
+  },
+  {
+   "ref": "8v.a.9",
+   "text": "went before the king and said: \"These"
+  },
+  {
+   "ref": "8v.a.10",
+   "text": "secrets all the gods and"
+  },
+  {
+   "ref": "8v.a.11",
+   "text": "all the masters who are under"
+  },
+  {
+   "ref": "8v.a.12",
+   "text": "heaven cannot explain to you, but the God who is in"
+  },
+  {
+   "ref": "8v.a.13",
+   "text": "heaven has informed me"
+  },
+  {
+   "ref": "8v.a.14",
+   "text": "of the secret, so that I shall tell you what"
+  },
+  {
+   "ref": "8v.a.15",
+   "text": "is to come for you and other people.\" He"
+  },
+  {
+   "ref": "8v.a.16",
+   "text": "told him what he had dreamed and"
+  },
+  {
+   "ref": "8v.a.17",
+   "text": "explained to him what it meant. He told him"
+  },
+  {
+   "ref": "8v.a.18",
+   "text": "all things that are to come hereafter."
+  },
+  {
+   "ref": "8v.a.19",
+   "text": "Daniel prophesied in it about Jesus Christ, which"
+  },
+  {
+   "ref": "8v.a.20",
+   "text": "has since come to pass, as one reads in Daniel's"
+  },
+  {
+   "ref": "8v.a.21",
+   "text": "book about this dream. The king"
+  },
+  {
+   "ref": "8v.a.22",
+   "text": "said to Daniel: \"Your god is above all"
+  },
+  {
+   "ref": "8v.a.23",
+   "text": "gods and all kings.\" Then God became"
+  },
+  {
+   "ref": "8v.a.24",
+   "text": "well disposed to Daniel and showed him great favour,"
+  },
+  {
+   "ref": "8v.a.25",
+   "text": "and made him prince over all"
+  },
+  {
+   "ref": "8v.a.26",
+   "text": "the lands that belonged to Babylon."
+  },
+  {
+   "ref": "8v.a.27",
+   "text": "However kindly God dealt with the king, in that he"
+  },
+  {
+   "ref": "8v.a.28",
+   "text": "let him live and had his dear"
+  },
+  {
+   "ref": "8v.a.29",
+   "text": "child Daniel warn him, it did no good. He turned"
+  },
+  {
+   "ref": "8v.a.30",
+   "text": "his mind away from God all the same. Nebuchadnezzar"
+  },
+  {
+   "ref": "8v.a.31",
+   "text": "was deceived by the devil, and he had"
+  },
+  {
+   "ref": "8v.a.32",
+   "text": "a pillar set up for himself that was sixty"
+  },
+  {
+   "ref": "8v.a.33",
+   "text": "fathoms high and six fathoms wide,"
+  },
+  {
+   "ref": "8v.a.34",
+   "text": "and was of gold; and he ordered all"
+  },
+  {
+   "ref": "8v.a.35",
+   "text": "wise people and the powerful to assemble, so that they"
+  },
+  {
+   "ref": "8v.a.36",
+   "text": "would help him consecrate his pillar. They came"
+  },
+  {
+   "ref": "8v.b.1",
+   "text": "all there. The king stood before the pillar."
+  },
+  {
+   "ref": "8v.b.2",
+   "text": "and his [men]. And he had his herald proclaim that when they"
+  },
+  {
+   "ref": "8v.b.3",
+   "text": "heard the music playing, they should all"
+  },
+  {
+   "ref": "8v.b.4",
+   "text": "fall down and worship the pillar. And"
+  },
+  {
+   "ref": "8v.b.5",
+   "text": "whoever did not do so was to be thrown"
+  },
+  {
+   "ref": "8v.b.6",
+   "text": "into a glowing furnace. After that"
+  },
+  {
+   "ref": "8v.b.7",
+   "text": "the Chaldeans went to the king"
+  },
+  {
+   "ref": "8v.b.8",
+   "text": "and said: \"The Jews will not"
+  },
+  {
+   "ref": "8v.b.9",
+   "text": "worship your pillar.\" Then the king said:"
+  },
+  {
+   "ref": "8v.b.10",
+   "text": "\"Worship my pillar, or I shall have"
+  },
+  {
+   "ref": "8v.b.11",
+   "text": "you thrown into a glowing furnace."
+  },
+  {
+   "ref": "8v.b.12",
+   "text": "From that your god can never shield you.\""
+  },
+  {
+   "ref": "8v.b.13",
+   "text": "They said: \"Our god can"
+  },
+  {
+   "ref": "8v.b.14",
+   "text": "surely deliver us from you.\" The king"
+  },
+  {
+   "ref": "8v.b.15",
+   "text": "grew angry, and had the furnace"
+  },
+  {
+   "ref": "8v.b.16",
+   "text": "made seven times as hot as before,"
+  },
+  {
+   "ref": "8v.b.17",
+   "text": "and had all three of the youths thrown"
+  },
+  {
+   "ref": "8v.b.18",
+   "text": "into it. The fire struck out of the furnace"
+  },
+  {
+   "ref": "8v.b.19",
+   "text": "and burned up all who stood before the furnace,"
+  },
+  {
+   "ref": "8v.b.20",
+   "text": "and to the youths [it did harm] neither"
+  },
+  {
+   "ref": "8v.b.21",
+   "text": "to clothing nor to hair, nor to"
+  },
+  {
+   "ref": "8v.b.22",
+   "text": "the body. And they sang the psalm"
+  },
+  {
+   "ref": "8v.b.23",
+   "text": "Benedicite omnia opera domini domino,"
+  },
+  {
+   "ref": "8v.b.24",
+   "text": "laudate et superexal[tate] [Bless the Lord, all you works of the Lord; praise and exalt him above all]. The king"
+  },
+  {
+   "ref": "8v.b.25",
+   "text": "went before the furnace and saw the wonder,"
+  },
+  {
+   "ref": "8v.b.26",
+   "text": "and said: \"Now we threw three"
+  },
+  {
+   "ref": "8v.b.27",
+   "text": "youths into the furnace, and there are four of them,"
+  },
+  {
+   "ref": "8v.b.28",
+   "text": "and the fire does nothing to them, and the one"
+  },
+  {
+   "ref": "8v.b.29",
+   "text": "is like the son of God.\" At once he"
+  },
+  {
+   "ref": "8v.b.30",
+   "text": "had the youths come out, and sent"
+  },
+  {
+   "ref": "8v.b.31",
+   "text": "for all his wise men, so that they might see"
+  },
+  {
+   "ref": "8v.b.32",
+   "text": "God's wonder. The king had"
+  },
+  {
+   "ref": "8v.b.33",
+   "text": "the masters smell at their clothing,"
+  },
+  {
+   "ref": "8v.b.34",
+   "text": "and [see] whether fire had touched their hair and body"
+  },
+  {
+   "ref": "8v.b.35",
+   "text": "anywhere. Nothing had happened to them."
+  },
+  {
+   "ref": "8v.b.36",
+   "text": "The king confessed God."
+  },
+  {
+   "ref": "9r.a.1",
+   "text": "When Nebuchadnezzar heard that he had become king, he sent his envoys there and had him seized,"
+  },
+  {
+   "ref": "9r.a.2",
+   "text": "and led him to Babylon, and"
+  },
+  {
+   "ref": "9r.a.3",
+   "text": "made his uncle king;"
+  },
+  {
+   "ref": "9r.a.4",
+   "text": "he was called Zedekiah. And whatever adornment"
+  },
+  {
+   "ref": "9r.a.5",
+   "text": "had remained, he had it all"
+  },
+  {
+   "ref": "9r.a.6",
+   "text": "taken. Joachim was eight years"
+  },
+  {
+   "ref": "9r.a.7",
+   "text": "old when he became king, and was"
+  },
+  {
+   "ref": "9r.a.8",
+   "text": "king for three months and ten days."
+  },
+  {
+   "ref": "9r.a.9",
+   "text": "Zedekiah. Zedekiah was Joachim's"
+  },
+  {
+   "ref": "9r.a.10",
+   "text": "uncle. Nebuchadnezzar made him"
+  },
+  {
+   "ref": "9r.a.11",
+   "text": "king. He did evil"
+  },
+  {
+   "ref": "9r.a.12",
+   "text": "things in the sight of God. He did not believe"
+  },
+  {
+   "ref": "9r.a.13",
+   "text": "Jeremiah; it seemed a mockery to him,"
+  },
+  {
+   "ref": "9r.a.14",
+   "text": "whatever was told him from God."
+  },
+  {
+   "ref": "9r.a.15",
+   "text": "He let the people live as they pleased."
+  },
+  {
+   "ref": "9r.a.16",
+   "text": "They estranged God's temple"
+  },
+  {
+   "ref": "9r.a.17",
+   "text": "with wicked things. The people were"
+  },
+  {
+   "ref": "9r.a.18",
+   "text": "like the lord. Then God's wrath came"
+  },
+  {
+   "ref": "9r.a.19",
+   "text": "upon the king and upon the"
+  },
+  {
+   "ref": "9r.a.20",
+   "text": "people, and Nebuchadnezzar came into"
+  },
+  {
+   "ref": "9r.a.21",
+   "text": "the city of Jerusalem, and they slew"
+  },
+  {
+   "ref": "9r.a.22",
+   "text": "all who were in it. And he"
+  },
+  {
+   "ref": "9r.a.23",
+   "text": "had the enemies take all the"
+  },
+  {
+   "ref": "9r.a.24",
+   "text": "goods that were in the temple and in the"
+  },
+  {
+   "ref": "9r.a.25",
+   "text": "city, and had fire set in the"
+  },
+  {
+   "ref": "9r.a.26",
+   "text": "temple and in the city. Then there befell"
+  },
+  {
+   "ref": "9r.a.27",
+   "text": "great misery to people and to"
+  },
+  {
+   "ref": "9r.a.28",
+   "text": "goods. They tore down the walls and"
+  },
+  {
+   "ref": "9r.a.29",
+   "text": "the towers. They led the people captive to Babylon;"
+  },
+  {
+   "ref": "9r.a.30",
+   "text": "there they had to"
+  },
+  {
+   "ref": "9r.a.31",
+   "text": "serve the king and his sons"
+  },
+  {
+   "ref": "9r.a.32",
+   "text": "seventy years. Then God let his wrath"
+  },
+  {
+   "ref": "9r.a.33",
+   "text": "go from the Jews. Then Nebuchadnezzar"
+  },
+  {
+   "ref": "9r.a.34",
+   "text": "had passed away, and his"
+  },
+  {
+   "ref": "9r.a.35",
+   "text": "sons, and after him there became a king"
+  },
+  {
+   "ref": "9r.a.36",
+   "text": "in Persia, who was called"
+  },
+  {
+   "ref": "9r.b.1",
+   "text": "Cyrus. In him God wished to fulfil"
+  },
+  {
+   "ref": "9r.b.2",
+   "text": "what Jeremiah had spoken:"
+  },
+  {
+   "ref": "9r.b.3",
+   "text": "\"A good spirit comes into Cyrus"
+  },
+  {
+   "ref": "9r.b.4",
+   "text": "of Persia.\" He proclaimed the words"
+  },
+  {
+   "ref": "9r.b.5",
+   "text": "in all his realm: \"All"
+  },
+  {
+   "ref": "9r.b.6",
+   "text": "realms God of heaven has subjected"
+  },
+  {
+   "ref": "9r.b.7",
+   "text": "to me; the same God of heaven has"
+  },
+  {
+   "ref": "9r.b.8",
+   "text": "commanded me to build him a house"
+  },
+  {
+   "ref": "9r.b.9",
+   "text": "in his city. The city lies in Judea.\""
+  },
+  {
+   "ref": "9r.b.10",
+   "text": "This same Cyrus freed the Jews in"
+  },
+  {
+   "ref": "9r.b.11",
+   "text": "Babylon. He had power over the city"
+  },
+  {
+   "ref": "9r.b.12",
+   "text": "and the kingdom. He took all"
+  },
+  {
+   "ref": "9r.b.13",
+   "text": "the treasure that Nebuchadnezzar"
+  },
+  {
+   "ref": "9r.b.14",
+   "text": "had taken at Jerusalem and"
+  },
+  {
+   "ref": "9r.b.15",
+   "text": "handed it over to a prince who was called"
+  },
+  {
+   "ref": "9r.b.16",
+   "text": "Sasabassar, and commanded him to"
+  },
+  {
+   "ref": "9r.b.17",
+   "text": "put the goods back in the temple and"
+  },
+  {
+   "ref": "9r.b.18",
+   "text": "restore the temple. He did that willingly."
+  },
+  {
+   "ref": "9r.b.19",
+   "text": "A thousand and four hundred"
+  },
+  {
+   "ref": "9r.b.20",
+   "text": "were the vessels that belonged"
+  },
+  {
+   "ref": "9r.b.21",
+   "text": "to the temple. He asked all who were in his realm"
+  },
+  {
+   "ref": "9r.b.22",
+   "text": "to give their contribution so that"
+  },
+  {
+   "ref": "9r.b.23",
+   "text": "the temple might be restored. He gathered"
+  },
+  {
+   "ref": "9r.b.24",
+   "text": "all the priests and had the"
+  },
+  {
+   "ref": "9r.b.25",
+   "text": "temple consecrated, and the delivered"
+  },
+  {
+   "ref": "9r.b.26",
+   "text": "people praised God. Cyrus restored the"
+  },
+  {
+   "ref": "9r.b.27",
+   "text": "temple. When the temple was ready,"
+  },
+  {
+   "ref": "9r.b.28",
+   "text": "there was a bishop at Jerusalem"
+  },
+  {
+   "ref": "9r.b.29",
+   "text": "who was called Zerubbabel, and his son Shealtiel,"
+  },
+  {
+   "ref": "9r.b.30",
+   "text": "and Joseve, and his son Josedech,"
+  },
+  {
+   "ref": "9r.b.31",
+   "text": "and the others who belonged to it consecrated the temple."
+  },
+  {
+   "ref": "9r.b.32",
+   "text": "Many people came there, and God gave up"
+  },
+  {
+   "ref": "9r.b.33",
+   "text": "his wrath. Cyrus and the Jews"
+  },
+  {
+   "ref": "9r.b.34",
+   "text": "lived in ease. Soon after, Cyrus"
+  },
+  {
+   "ref": "9r.b.35",
+   "text": "died. Then there became a king called"
+  },
+  {
+   "ref": "9r.b.36",
+   "text": "Artaxerxes of Persia. His wise men advised him"
+  },
+  {
+   "ref": "9v.a.1",
+   "text": "that he should not build Jerusalem;"
+  },
+  {
+   "ref": "9v.a.2",
+   "text": "he forbade them. The people of Jerusalem"
+  },
+  {
+   "ref": "9v.a.3",
+   "text": "said Cyrus had permitted them"
+  },
+  {
+   "ref": "9v.a.4",
+   "text": "the building, and proved it from the"
+  },
+  {
+   "ref": "9v.a.5",
+   "text": "chronicle to Artaxerxes, of Syria a"
+  },
+  {
+   "ref": "9v.a.6",
+   "text": "mighty king. Of King Darius:"
+  },
+  {
+   "ref": "9v.a.7",
+   "text": "Darius became king after him in"
+  },
+  {
+   "ref": "9v.a.8",
+   "text": "Syria. He was gracious to the Jews"
+  },
+  {
+   "ref": "9v.a.9",
+   "text": "and bade the city be built. When Darius"
+  },
+  {
+   "ref": "9v.a.10",
+   "text": "had been king six years, the temple"
+  },
+  {
+   "ref": "9v.a.11",
+   "text": "was finished, as beautiful as it [had been]."
+  },
+  {
+   "ref": "9v.a.12",
+   "text": "Then there was a bishop called Ezra;"
+  },
+  {
+   "ref": "9v.a.13",
+   "text": "to him the king gave authority in all"
+  },
+  {
+   "ref": "9v.a.14",
+   "text": "his lands to appoint judges,"
+  },
+  {
+   "ref": "9v.a.15",
+   "text": "and whoever did not act by the Law of Moses"
+  },
+  {
+   "ref": "9v.a.16",
+   "text": "was to be put to death. Ezra praised God, and"
+  },
+  {
+   "ref": "9v.a.17",
+   "text": "the people, that he gave the king so good"
+  },
+  {
+   "ref": "9v.a.18",
+   "text": "a spirit that he bestowed his grace so"
+  },
+  {
+   "ref": "9v.a.19",
+   "text": "fully upon the people. After"
+  },
+  {
+   "ref": "9v.a.20",
+   "text": "that the people forgot God and"
+  },
+  {
+   "ref": "9v.a.21",
+   "text": "his commandment. Then happened what still"
+  },
+  {
+   "ref": "9v.a.22",
+   "text": "happens: the high princes and"
+  },
+  {
+   "ref": "9v.a.23",
+   "text": "the learned masters who should teach"
+  },
+  {
+   "ref": "9v.a.24",
+   "text": "the people began"
+  },
+  {
+   "ref": "9v.a.25",
+   "text": "with it first and broke God's"
+  },
+  {
+   "ref": "9v.a.26",
+   "text": "commandment among the first. When their priest"
+  },
+  {
+   "ref": "9v.a.27",
+   "text": "Ezra heard that, he lamented it to God"
+  },
+  {
+   "ref": "9v.a.28",
+   "text": "and tore his mantle off himself, and"
+  },
+  {
+   "ref": "9v.a.29",
+   "text": "summoned the people before him, and complained"
+  },
+  {
+   "ref": "9v.a.30",
+   "text": "about the powerful and about the"
+  },
+  {
+   "ref": "9v.a.31",
+   "text": "teachers, and spoke thus: \"Our fathers"
+  },
+  {
+   "ref": "9v.a.32",
+   "text": "have sinned against God before us;"
+  },
+  {
+   "ref": "9v.a.33",
+   "text": "God avenged that on them. Now he has taken"
+  },
+  {
+   "ref": "9v.a.34",
+   "text": "from us the grace that we"
+  },
+  {
+   "ref": "9v.a.35",
+   "text": "should have no king of our own."
+  },
+  {
+   "ref": "9v.a.36",
+   "text": "In return he has given us the grace"
+  },
+  {
+   "ref": "9v.b.1",
+   "text": "that the foreign"
+  },
+  {
+   "ref": "9v.b.2",
+   "text": "kings are so gracious to us that"
+  },
+  {
+   "ref": "9v.b.3",
+   "text": "they permit us to"
+  },
+  {
+   "ref": "9v.b.4",
+   "text": "keep our Law thus and to rebuild the temple"
+  },
+  {
+   "ref": "9v.b.5",
+   "text": "and the city. The powerful"
+  },
+  {
+   "ref": "9v.b.6",
+   "text": "and the learned have"
+  },
+  {
+   "ref": "9v.b.7",
+   "text": "taken wives in the heathens' power"
+  },
+  {
+   "ref": "9v.b.8",
+   "text": "and have given their children"
+  },
+  {
+   "ref": "9v.b.9",
+   "text": "into their power. That is"
+  },
+  {
+   "ref": "9v.b.10",
+   "text": "against God's commandment, and God will"
+  },
+  {
+   "ref": "9v.b.11",
+   "text": "be angry with us.\" When Ezra had spoken these"
+  },
+  {
+   "ref": "9v.b.12",
+   "text": "words, the people began"
+  },
+  {
+   "ref": "9v.b.13",
+   "text": "weeping to God, and they asked Ezra"
+  },
+  {
+   "ref": "9v.b.14",
+   "text": "to judge those who"
+  },
+  {
+   "ref": "9v.b.15",
+   "text": "were guilty. Ezra asked all"
+  },
+  {
+   "ref": "9v.b.16",
+   "text": "who were before him to come before him"
+  },
+  {
+   "ref": "9v.b.17",
+   "text": "within three days. The high"
+  },
+  {
+   "ref": "9v.b.18",
+   "text": "and the low came before him"
+  },
+  {
+   "ref": "9v.b.19",
+   "text": "and all swore that whoever had done the sin"
+  },
+  {
+   "ref": "9v.b.20",
+   "text": "should repent of it"
+  },
+  {
+   "ref": "9v.b.21",
+   "text": "and put foreign wives away from them,"
+  },
+  {
+   "ref": "9v.b.22",
+   "text": "and whoever did not do so, that he"
+  },
+  {
+   "ref": "9v.b.23",
+   "text": "should thereby have forfeited his property."
+  },
+  {
+   "ref": "9v.b.24",
+   "text": "Ezra made the people good and"
+  },
+  {
+   "ref": "9v.b.25",
+   "text": "righteous, and they won God's favour,"
+  },
+  {
+   "ref": "9v.b.26",
+   "text": "and in those times the people lived"
+  },
+  {
+   "ref": "9v.b.27",
+   "text": "in peace. The temple was restored"
+  },
+  {
+   "ref": "9v.b.28",
+   "text": "in Ezra's time. He proclaimed a"
+  },
+  {
+   "ref": "9v.b.29",
+   "text": "feast, and other priests who"
+  },
+  {
+   "ref": "9v.b.30",
+   "text": "consecrated it. In the temple the people offered"
+  },
+  {
+   "ref": "9v.b.31",
+   "text": "with good will. Then"
+  },
+  {
+   "ref": "9v.b.32",
+   "text": "Ezra had the books of Moses brought forth"
+  },
+  {
+   "ref": "9v.b.33",
+   "text": "and had the ten commandments"
+  },
+  {
+   "ref": "9v.b.34",
+   "text": "read to the people, and the judgements, and"
+  },
+  {
+   "ref": "9v.b.35",
+   "text": "had judgement given according to them. The feast"
+  },
+  {
+   "ref": "9v.b.36",
+   "text": "lasted eight days. Then the"
+  },
+  {
+   "ref": "10r.a.1",
+   "text": "people departed joyfully. The king was"
+  },
+  {
+   "ref": "10r.a.2",
+   "text": "an upright man; yet he was slain by"
+  },
+  {
+   "ref": "10r.a.3",
+   "text": "a king called Alexander, the"
+  },
+  {
+   "ref": "10r.a.4",
+   "text": "son of Philip of Macedon, who was the first"
+  },
+  {
+   "ref": "10r.a.5",
+   "text": "king who became king in Greece,"
+  },
+  {
+   "ref": "10r.a.6",
+   "text": "of whom this book tells more."
+  },
+  {
+   "ref": "10r.a.7",
+   "text": "Of Antiochus. Here begins"
+  },
+  {
+   "ref": "10r.a.8",
+   "text": "the book that is called"
+  },
+  {
+   "ref": "10r.a.9",
+   "text": "Maccabees. The Alexander named"
+  },
+  {
+   "ref": "10r.a.10",
+   "text": "above slew Darius"
+  },
+  {
+   "ref": "10r.a.11",
+   "text": "and afterward became a mighty"
+  },
+  {
+   "ref": "10r.a.12",
+   "text": "man. He subdued Greece"
+  },
+  {
+   "ref": "10r.a.13",
+   "text": "and many lands. He took from high and"
+  },
+  {
+   "ref": "10r.a.14",
+   "text": "low all their movable goods, and"
+  },
+  {
+   "ref": "10r.a.15",
+   "text": "won a great hoard. He"
+  },
+  {
+   "ref": "10r.a.16",
+   "text": "made all the lands tributary to him."
+  },
+  {
+   "ref": "10r.a.17",
+   "text": "When he was then at the height of his"
+  },
+  {
+   "ref": "10r.a.18",
+   "text": "honour, he fell sick and"
+  },
+  {
+   "ref": "10r.a.19",
+   "text": "sent for his princes, and for"
+  },
+  {
+   "ref": "10r.a.20",
+   "text": "his children, and divided his realm"
+  },
+  {
+   "ref": "10r.a.21",
+   "text": "and his movable goods among the children"
+  },
+  {
+   "ref": "10r.a.22",
+   "text": "and among the lords. And he died"
+  },
+  {
+   "ref": "10r.a.23",
+   "text": "when he had been a mighty king for twelve years."
+  },
+  {
+   "ref": "10r.a.24",
+   "text": "His friends mourned"
+  },
+  {
+   "ref": "10r.a.25",
+   "text": "with diligence. His sons and his"
+  },
+  {
+   "ref": "10r.a.26",
+   "text": "sons' children were for many years"
+  },
+  {
+   "ref": "10r.a.27",
+   "text": "mighty kings after him. From the"
+  },
+  {
+   "ref": "10r.a.28",
+   "text": "lineage of sinners there arose a clever"
+  },
+  {
+   "ref": "10r.a.29",
+   "text": "man, who was called Antiochus. He reigned"
+  },
+  {
+   "ref": "10r.a.30",
+   "text": "at the time that, in Greece, Alexander [...]."
+  },
+  {
+   "ref": "10r.a.31",
+   "text": "From when Alexander was king until"
+  },
+  {
+   "ref": "10r.a.32",
+   "text": "Antiochus, there were a hundred years"
+  },
+  {
+   "ref": "10r.a.33",
+   "text": "and seven years. In his time he"
+  },
+  {
+   "ref": "10r.a.34",
+   "text": "became a mighty king. The"
+  },
+  {
+   "ref": "10r.a.35",
+   "text": "people of Jerusalem again turned away"
+  },
+  {
+   "ref": "10r.a.36",
+   "text": "from God, for they had no masters,"
+  },
+  {
+   "ref": "10r.b.1",
+   "text": "and again they joined themselves to the"
+  },
+  {
+   "ref": "10r.b.2",
+   "text": "heathen. They came to the king"
+  },
+  {
+   "ref": "10r.b.3",
+   "text": "Antiochus and spoke thus: 'Lord"
+  },
+  {
+   "ref": "10r.b.4",
+   "text": "king, we ask you to allow"
+  },
+  {
+   "ref": "10r.b.5",
+   "text": "us to keep your law. We wish"
+  },
+  {
+   "ref": "10r.b.6",
+   "text": "to renounce God's Law.' Then he allowed"
+  },
+  {
+   "ref": "10r.b.7",
+   "text": "them his law. Antiochus forced"
+  },
+  {
+   "ref": "10r.b.8",
+   "text": "the kingdom of Egypt under"
+  },
+  {
+   "ref": "10r.b.9",
+   "text": "himself, and went to Jerusalem and took"
+  },
+  {
+   "ref": "10r.b.10",
+   "text": "it by force, and came"
+  },
+  {
+   "ref": "10r.b.11",
+   "text": "into the Temple and broke there a"
+  },
+  {
+   "ref": "10r.b.12",
+   "text": "golden altar, and took the"
+  },
+  {
+   "ref": "10r.b.13",
+   "text": "adornment that was in the Temple,"
+  },
+  {
+   "ref": "10r.b.14",
+   "text": "and all the gold and all the"
+  },
+  {
+   "ref": "10r.b.15",
+   "text": "silver that was in the city, and"
+  },
+  {
+   "ref": "10r.b.16",
+   "text": "went back to his land. Then"
+  },
+  {
+   "ref": "10r.b.17",
+   "text": "the people lamented greatly, for"
+  },
+  {
+   "ref": "10r.b.18",
+   "text": "whoever did not do the king's will"
+  },
+  {
+   "ref": "10r.b.19",
+   "text": "had to suffer death."
+  },
+  {
+   "ref": "10r.b.20",
+   "text": "Then the people lost heart, for they had"
+  },
+  {
+   "ref": "10r.b.21",
+   "text": "no king. The king sent"
+  },
+  {
+   "ref": "10r.b.22",
+   "text": "his messengers and ordered the city destroyed."
+  },
+  {
+   "ref": "10r.b.23",
+   "text": "The messengers came there"
+  },
+  {
+   "ref": "10r.b.24",
+   "text": "and set fire to the city and slew"
+  },
+  {
+   "ref": "10r.b.25",
+   "text": "the people, and there was great"
+  },
+  {
+   "ref": "10r.b.26",
+   "text": "lamentation. At that time there was a"
+  },
+  {
+   "ref": "10r.b.27",
+   "text": "worthy man among the Jews, who"
+  },
+  {
+   "ref": "10r.b.28",
+   "text": "was a king and was called Mattathias."
+  },
+  {
+   "ref": "10r.b.29",
+   "text": "He lived in a city that was called"
+  },
+  {
+   "ref": "10r.b.30",
+   "text": "Modin. When he saw the lamentation,"
+  },
+  {
+   "ref": "10r.b.31",
+   "text": "he sent for his sons and"
+  },
+  {
+   "ref": "10r.b.32",
+   "text": "lamented to them the great distress"
+  },
+  {
+   "ref": "10r.b.33",
+   "text": "that the king inflicted on the"
+  },
+  {
+   "ref": "10r.b.34",
+   "text": "people. He said, 'Why should"
+  },
+  {
+   "ref": "10r.b.35",
+   "text": "I live now? Death would be"
+  },
+  {
+   "ref": "10r.b.36",
+   "text": "better for me now than that I should"
+  },
+  {
+   "ref": "10v.a.1",
+   "text": "live thus.' Mattathias and his sons"
+  },
+  {
+   "ref": "10v.a.2",
+   "text": "tore their clothes off themselves and"
+  },
+  {
+   "ref": "10v.a.3",
+   "text": "put on haircloth, and lamented to God"
+  },
+  {
+   "ref": "10v.a.4",
+   "text": "the great distress that he allowed upon"
+  },
+  {
+   "ref": "10v.a.5",
+   "text": "the people. The king sent into the"
+  },
+  {
+   "ref": "10v.a.6",
+   "text": "city to Mattathias, and few people"
+  },
+  {
+   "ref": "10v.a.7",
+   "text": "with him. The messenger was a cunning"
+  },
+  {
+   "ref": "10v.a.8",
+   "text": "man, and won many of the people"
+  },
+  {
+   "ref": "10v.a.9",
+   "text": "over to himself secretly. He asked Mattathias"
+  },
+  {
+   "ref": "10v.a.10",
+   "text": "to summon the people before him into"
+  },
+  {
+   "ref": "10v.a.11",
+   "text": "the house of God; there he would"
+  },
+  {
+   "ref": "10v.a.12",
+   "text": "announce the king's message. In this"
+  },
+  {
+   "ref": "10v.a.13",
+   "text": "he followed him, and summoned the people"
+  },
+  {
+   "ref": "10v.a.14",
+   "text": "into the house of God. The people came"
+  },
+  {
+   "ref": "10v.a.15",
+   "text": "to Mattathias and said: 'Hail to you,"
+  },
+  {
+   "ref": "10v.a.16",
+   "text": "noble prince in this city! You are adorned"
+  },
+  {
+   "ref": "10v.a.17",
+   "text": "with sons and with brothers."
+  },
+  {
+   "ref": "10v.a.18",
+   "text": "You shall be the first to fulfil the king's"
+  },
+  {
+   "ref": "10v.a.19",
+   "text": "command. Now come here"
+  },
+  {
+   "ref": "10v.a.20",
+   "text": "and sacrifice to the gods, as others, your"
+  },
+  {
+   "ref": "10v.a.21",
+   "text": "peers, have done in Jerusalem"
+  },
+  {
+   "ref": "10v.a.22",
+   "text": "and in Judea. Your sons and your brothers"
+  },
+  {
+   "ref": "10v.a.23",
+   "text": "shall sacrifice after you to the"
+  },
+  {
+   "ref": "10v.a.24",
+   "text": "devil. For this you will be thanked by"
+  },
+  {
+   "ref": "10v.a.25",
+   "text": "the king with gold.' Mattathias"
+  },
+  {
+   "ref": "10v.a.26",
+   "text": "answered with a loud"
+  },
+  {
+   "ref": "10v.a.27",
+   "text": "voice: 'Even if all my peers become"
+  },
+  {
+   "ref": "10v.a.28",
+   "text": "subject to King Antiochus,"
+  },
+  {
+   "ref": "10v.a.29",
+   "text": "I and my sons and my brothers"
+  },
+  {
+   "ref": "10v.a.30",
+   "text": "will never obey him. We"
+  },
+  {
+   "ref": "10v.a.31",
+   "text": "wish to keep our fathers' Law."
+  },
+  {
+   "ref": "10v.a.32",
+   "text": "May God be gracious to us! We will not abandon God's"
+  },
+  {
+   "ref": "10v.a.33",
+   "text": "justice nor his Law.' At once"
+  },
+  {
+   "ref": "10v.a.34",
+   "text": "there was a high-ranking Jew there, who went before"
+  },
+  {
+   "ref": "10v.a.35",
+   "text": "Mattathias's eyes and sacrificed"
+  },
+  {
+   "ref": "10v.a.36",
+   "text": "to the devil. Mattathias saw that;"
+  },
+  {
+   "ref": "10v.b.1",
+   "text": "he was shocked, and grew so angry"
+  },
+  {
+   "ref": "10v.b.2",
+   "text": "that he laid the Jew on the altar"
+  },
+  {
+   "ref": "10v.b.3",
+   "text": "and cut off his head,"
+  },
+  {
+   "ref": "10v.b.4",
+   "text": "and did the same to the king's chief"
+  },
+  {
+   "ref": "10v.b.5",
+   "text": "messenger. And when he had done that,"
+  },
+  {
+   "ref": "10v.b.6",
+   "text": "he cried out with a very loud voice:"
+  },
+  {
+   "ref": "10v.b.7",
+   "text": "'All who love God and God's Law,"
+  },
+  {
+   "ref": "10v.b.8",
+   "text": "let them go out with me.' Mattathias"
+  },
+  {
+   "ref": "10v.b.9",
+   "text": "and his sons, and with him"
+  },
+  {
+   "ref": "10v.b.10",
+   "text": "a thousand men, left the city,"
+  },
+  {
+   "ref": "10v.b.11",
+   "text": "and abandoned for God's sake all that"
+  },
+  {
+   "ref": "10v.b.12",
+   "text": "they had in the city and in the land,"
+  },
+  {
+   "ref": "10v.b.13",
+   "text": "and fled into the mountains."
+  },
+  {
+   "ref": "10v.b.14",
+   "text": "They did that for the sake of justice. Many people"
+  },
+  {
+   "ref": "10v.b.15",
+   "text": "fled to them, and they settled the mountains"
+  },
+  {
+   "ref": "10v.b.16",
+   "text": "and built strongholds. King"
+  },
+  {
+   "ref": "10v.b.17",
+   "text": "Antiochus ordered them attacked,"
+  },
+  {
+   "ref": "10v.b.18",
+   "text": "and on the Sabbath, when the Jews"
+  },
+  {
+   "ref": "10v.b.19",
+   "text": "kept holy day, the Jews let themselves"
+  },
+  {
+   "ref": "10v.b.20",
+   "text": "be slain. Mattathias summoned the"
+  },
+  {
+   "ref": "10v.b.21",
+   "text": "people before him and spoke thus:"
+  },
+  {
+   "ref": "10v.b.22",
+   "text": "'Our brothers have died in their simplicity;"
+  },
+  {
+   "ref": "10v.b.23",
+   "text": "we shall not die like that.'"
+  },
+  {
+   "ref": "10v.b.24",
+   "text": "He commanded that they should make war"
+  },
+  {
+   "ref": "10v.b.25",
+   "text": "on the Sabbath as on other"
+  },
+  {
+   "ref": "10v.b.26",
+   "text": "days. When the people saw that they had a"
+  },
+  {
+   "ref": "10v.b.27",
+   "text": "leader, they all fled"
+  },
+  {
+   "ref": "10v.b.28",
+   "text": "into the mountains to Mattathias."
+  },
+  {
+   "ref": "10v.b.29",
+   "text": "They gathered a good five thousand"
+  },
+  {
+   "ref": "10v.b.30",
+   "text": "men; with them they defended God's"
+  },
+  {
+   "ref": "10v.b.31",
+   "text": "Law. Then Mattathias's end"
+  },
+  {
+   "ref": "10v.b.32",
+   "text": "drew near. He made his preparations; he sent"
+  },
+  {
+   "ref": "10v.b.33",
+   "text": "for his sons and spoke thus:"
+  },
+  {
+   "ref": "10v.b.34",
+   "text": "'Remember, dear children, how well"
+  },
+  {
+   "ref": "10v.b.35",
+   "text": "God has dealt with us with few"
+  },
+  {
+   "ref": "10v.b.36",
+   "text": "people. We must keep our Law."
+  },
+  {
+   "ref": "11r.a.1",
+   "text": "My sons, be steadfast in the war"
+  },
+  {
+   "ref": "11r.a.2",
+   "text": "and act manfully; then you will have"
+  },
+  {
+   "ref": "11r.a.3",
+   "text": "honour in this world, and receive"
+  },
+  {
+   "ref": "11r.a.4",
+   "text": "eternal reward from God. Remember"
+  },
+  {
+   "ref": "11r.a.5",
+   "text": "Abraham's testing"
+  },
+  {
+   "ref": "11r.a.6",
+   "text": "that God put him to; Joseph's patience"
+  },
+  {
+   "ref": "11r.a.7",
+   "text": "that he had in great distress;"
+  },
+  {
+   "ref": "11r.a.8",
+   "text": "and Job; and Phinehas's courage;"
+  },
+  {
+   "ref": "11r.a.9",
+   "text": "Caleb; Elijah; Ananias,"
+  },
+  {
+   "ref": "11r.a.10",
+   "text": "Azarias, and Mishael, and"
+  },
+  {
+   "ref": "11r.a.11",
+   "text": "Daniel; and all our fathers,"
+  },
+  {
+   "ref": "11r.a.12",
+   "text": "how they with God overcame all their hardship."
+  },
+  {
+   "ref": "11r.a.13",
+   "text": "So you too live in his"
+  },
+  {
+   "ref": "11r.a.14",
+   "text": "command; then he will come to your help. Whoever"
+  },
+  {
+   "ref": "11r.a.15",
+   "text": "still fears God and loves [him]"
+  },
+  {
+   "ref": "11r.a.16",
+   "text": "has his help at all times.'"
+  },
+  {
+   "ref": "11r.a.17",
+   "text": "Mattathias blessed his sons and died."
+  },
+  {
+   "ref": "11r.a.18",
+   "text": "Judas Maccabeus his son"
+  },
+  {
+   "ref": "11r.a.19",
+   "text": "Judas Maccabeus stood in his"
+  },
+  {
+   "ref": "11r.a.20",
+   "text": "place. He was a strong man; he was"
+  },
+  {
+   "ref": "11r.a.21",
+   "text": "a lion in all his deeds. He"
+  },
+  {
+   "ref": "11r.a.22",
+   "text": "slew many people with his own"
+  },
+  {
+   "ref": "11r.a.23",
+   "text": "hand. At that time there was a prince"
+  },
+  {
+   "ref": "11r.a.24",
+   "text": "in Syria, who was called Apollonius. He gathered"
+  },
+  {
+   "ref": "11r.a.25",
+   "text": "a great army and marched against Judas"
+  },
+  {
+   "ref": "11r.a.26",
+   "text": "Maccabeus, who also gathered [men] and"
+  },
+  {
+   "ref": "11r.a.27",
+   "text": "marched against him. They fought with one another"
+  },
+  {
+   "ref": "11r.a.28",
+   "text": "on a wide field. Judas slew"
+  },
+  {
+   "ref": "11r.a.29",
+   "text": "Apollonius with his sword,"
+  },
+  {
+   "ref": "11r.a.30",
+   "text": "and took his sword from his hand,"
+  },
+  {
+   "ref": "11r.a.31",
+   "text": "with which he later slew many"
+  },
+  {
+   "ref": "11r.a.32",
+   "text": "a man. His people were for the greater"
+  },
+  {
+   "ref": "11r.a.33",
+   "text": "part slain; the others escaped."
+  },
+  {
+   "ref": "11r.a.34",
+   "text": "God helped him in this, for he had far"
+  },
+  {
+   "ref": "11r.a.35",
+   "text": "fewer people. Judas and his men"
+  },
+  {
+   "ref": "11r.a.36",
+   "text": "took great plunder from the enemies."
+  },
+  {
+   "ref": "11r.b.1",
+   "text": "A prince was called Seron. He came with"
+  },
+  {
+   "ref": "11r.b.2",
+   "text": "an army against Judas, and they"
+  },
+  {
+   "ref": "11r.b.3",
+   "text": "fought with one another. Judas won"
+  },
+  {
+   "ref": "11r.b.4",
+   "text": "and slew eight hundred of his men;"
+  },
+  {
+   "ref": "11r.b.5",
+   "text": "the others escaped, and"
+  },
+  {
+   "ref": "11r.b.6",
+   "text": "he took much goods from them. When Antiochus"
+  },
+  {
+   "ref": "11r.b.7",
+   "text": "heard that his people had been slain,"
+  },
+  {
+   "ref": "11r.b.8",
+   "text": "he grew angry, and opened his hoard"
+  },
+  {
+   "ref": "11r.b.9",
+   "text": "and gave with a generous hand."
+  },
+  {
+   "ref": "11r.b.10",
+   "text": "He raised three great armies. A"
+  },
+  {
+   "ref": "11r.b.11",
+   "text": "prince was called Lysias; to him he entrusted"
+  },
+  {
+   "ref": "11r.b.12",
+   "text": "his son, and an army which he"
+  },
+  {
+   "ref": "11r.b.13",
+   "text": "sent there against Judas. The king took the"
+  },
+  {
+   "ref": "11r.b.14",
+   "text": "two parts and went over the river"
+  },
+  {
+   "ref": "11r.b.15",
+   "text": "Euphrates, east into the lands, and forced"
+  },
+  {
+   "ref": "11r.b.16",
+   "text": "them under himself. Lysias sent a prince"
+  },
+  {
+   "ref": "11r.b.17",
+   "text": "against Judas with forty thousand"
+  },
+  {
+   "ref": "11r.b.18",
+   "text": "foot soldiers and seven thousand knights;"
+  },
+  {
+   "ref": "11r.b.19",
+   "text": "he was called Ptolemy. When Judas heard that,"
+  },
+  {
+   "ref": "11r.b.20",
+   "text": "he summoned his people. At that same"
+  },
+  {
+   "ref": "11r.b.21",
+   "text": "time Jerusalem lay waste. Judas said"
+  },
+  {
+   "ref": "11r.b.22",
+   "text": "to the people: 'We shall go"
+  },
+  {
+   "ref": "11r.b.23",
+   "text": "to Mizpah; there we shall say our prayers"
+  },
+  {
+   "ref": "11r.b.24",
+   "text": "and call on God to"
+  },
+  {
+   "ref": "11r.b.25",
+   "text": "protect us from the king's"
+  },
+  {
+   "ref": "11r.b.26",
+   "text": "anger and from his people. Without God's"
+  },
+  {
+   "ref": "11r.b.27",
+   "text": "help we cannot withstand so many people.'"
+  },
+  {
+   "ref": "11r.b.28",
+   "text": "Then they came together"
+  },
+  {
+   "ref": "11r.b.29",
+   "text": "in the house of God, and put on hair"
+  },
+  {
+   "ref": "11r.b.30",
+   "text": "shirts, and went in wool and"
+  },
+  {
+   "ref": "11r.b.31",
+   "text": "barefoot, and strewed their heads"
+  },
+  {
+   "ref": "11r.b.32",
+   "text": "with ashes, and called on God to"
+  },
+  {
+   "ref": "11r.b.33",
+   "text": "protect them from their enemies. God"
+  },
+  {
+   "ref": "11r.b.34",
+   "text": "heard their prayer. In the"
+  },
+  {
+   "ref": "11r.b.35",
+   "text": "morning they clashed. Judas won"
+  },
+  {
+   "ref": "11r.b.36",
+   "text": "against them, and slew three"
+  },
+  {
+   "ref": "11v.a.1",
+   "text": "thousand of the heathen. Judas forbade anyone"
+  },
+  {
+   "ref": "11v.a.2",
+   "text": "to take any plunder, [as] they would have to"
+  },
+  {
+   "ref": "11v.a.3",
+   "text": "fight more. When the heathen saw"
+  },
+  {
+   "ref": "11v.a.4",
+   "text": "that Gorgias their prince had been"
+  },
+  {
+   "ref": "11v.a.5",
+   "text": "defeated, they all fled together and"
+  },
+  {
+   "ref": "11v.a.6",
+   "text": "left great treasure behind them; and"
+  },
+  {
+   "ref": "11v.a.7",
+   "text": "Judas went after them and took great"
+  },
+  {
+   "ref": "11v.a.8",
+   "text": "treasure. God helped him in this, for he at all"
+  },
+  {
+   "ref": "11v.a.9",
+   "text": "times had fewer people. Demetrius"
+  },
+  {
+   "ref": "11v.a.10",
+   "text": "Demetrius was a Roman. From him"
+  },
+  {
+   "ref": "11v.a.11",
+   "text": "Antiochus had taken his kingdom"
+  },
+  {
+   "ref": "11v.a.12",
+   "text": "after his father's death,"
+  },
+  {
+   "ref": "11v.a.13",
+   "text": "when he was a child. The Romans did"
+  },
+  {
+   "ref": "11v.a.14",
+   "text": "him their courtesy and sent with him a"
+  },
+  {
+   "ref": "11v.a.15",
+   "text": "great army, and he came into his"
+  },
+  {
+   "ref": "11v.a.16",
+   "text": "father's city, which was called Maritima;"
+  },
+  {
+   "ref": "11v.a.17",
+   "text": "he garrisoned it with people and"
+  },
+  {
+   "ref": "11v.a.18",
+   "text": "from there made war on Antiochus."
+  },
+  {
+   "ref": "11v.a.19",
+   "text": "Antiochus and Lysias raised a great"
+  },
+  {
+   "ref": "11v.a.20",
+   "text": "army and wanted to besiege him"
+  },
+  {
+   "ref": "11v.a.21",
+   "text": "in the city. The Romans were worthy"
+  },
+  {
+   "ref": "11v.a.22",
+   "text": "people. Demetrius took Romans to himself,"
+  },
+  {
+   "ref": "11v.a.23",
+   "text": "and many of the lords of the land came to him"
+  },
+  {
+   "ref": "11v.a.24",
+   "text": "against Antiochus. They fought with one another"
+  },
+  {
+   "ref": "11v.a.25",
+   "text": "on a field. Demetrius won. Antiochus"
+  },
+  {
+   "ref": "11v.a.26",
+   "text": "and Lysias were captured."
+  },
+  {
+   "ref": "11v.a.27",
+   "text": "It was made known to King Demetrius."
+  },
+  {
+   "ref": "11v.a.28",
+   "text": "He said thus: 'Do not bring"
+  },
+  {
+   "ref": "11v.a.29",
+   "text": "them before my eyes; I will"
+  },
+  {
+   "ref": "11v.a.30",
+   "text": "not look on them.' The lords were"
+  },
+  {
+   "ref": "11v.a.31",
+   "text": "both slain. Then God had avenged"
+  },
+  {
+   "ref": "11v.a.32",
+   "text": "his own. Demetrius sat on his"
+  },
+  {
+   "ref": "11v.a.33",
+   "text": "father's throne. When Judas heard that Demetrius"
+  },
+  {
+   "ref": "11v.a.34",
+   "text": "had won with the Romans' help,"
+  },
+  {
+   "ref": "11v.a.35",
+   "text": "he sent him his honourable messengers"
+  },
+  {
+   "ref": "11v.a.36",
+   "text": "that they should make with him and his brothers"
+  },
+  {
+   "ref": "11v.b.1",
+   "text": "a lasting friendship. That"
+  },
+  {
+   "ref": "11v.b.2",
+   "text": "happened. They swore to each other thus:"
+  },
+  {
+   "ref": "11v.b.3",
+   "text": "whatever harm should befall those of Jerusalem,"
+  },
+  {
+   "ref": "11v.b.4",
+   "text": "that they would be their helpers. The same did"
+  },
+  {
+   "ref": "11v.b.5",
+   "text": "they in return. Demetrius wanted to have done Judah"
+  },
+  {
+   "ref": "11v.b.6",
+   "text": "harm; the Romans prevented that."
+  },
+  {
+   "ref": "11v.b.7",
+   "text": "They were powerful; to them"
+  },
+  {
+   "ref": "11v.b.8",
+   "text": "many a land had to pay tribute, which they with their"
+  },
+  {
+   "ref": "11v.b.9",
+   "text": "might had subdued. Demetrius sent against them"
+  },
+  {
+   "ref": "11v.b.10",
+   "text": "an army, and sent it to his prince"
+  },
+  {
+   "ref": "11v.b.11",
+   "text": "Bacchides, so that he should fight against Judas."
+  },
+  {
+   "ref": "11v.b.12",
+   "text": "He too gathered a great army against"
+  },
+  {
+   "ref": "11v.b.13",
+   "text": "him. Judas was defeated, and was"
+  },
+  {
+   "ref": "11v.b.14",
+   "text": "also slain in the battle. When"
+  },
+  {
+   "ref": "11v.b.15",
+   "text": "the people saw that Judas was"
+  },
+  {
+   "ref": "11v.b.16",
+   "text": "slain, they took to flight."
+  },
+  {
+   "ref": "11v.b.17",
+   "text": "Jonathan and Simeon took up their"
+  },
+  {
+   "ref": "11v.b.18",
+   "text": "brother and carried him into the"
+  },
+  {
+   "ref": "11v.b.19",
+   "text": "town of Modin, and buried him in"
+  },
+  {
+   "ref": "11v.b.20",
+   "text": "his father's grave, and wept for"
+  },
+  {
+   "ref": "11v.b.21",
+   "text": "him greatly, and all the people in Israel."
+  },
+  {
+   "ref": "11v.b.22",
+   "text": "In the Bible one finds more about"
+  },
+  {
+   "ref": "11v.b.23",
+   "text": "their valour and about their excellence."
+  },
+  {
+   "ref": "11v.b.24",
+   "text": "Jonathan rose up in his place"
+  },
+  {
+   "ref": "11v.b.25",
+   "text": "and became prince of the people. Of this"
+  },
+  {
+   "ref": "11v.b.26",
+   "text": "Bacchides became aware. He set"
+  },
+  {
+   "ref": "11v.b.27",
+   "text": "an ambush for him and meant to have slain him."
+  },
+  {
+   "ref": "11v.b.28",
+   "text": "Jonathan and his brother escaped"
+  },
+  {
+   "ref": "11v.b.29",
+   "text": "from there. The enemies came upon Joachim,"
+  },
+  {
+   "ref": "11v.b.30",
+   "text": "whom they struck dead. These were Jambres'"
+  },
+  {
+   "ref": "11v.b.31",
+   "text": "sons. And the same young man"
+  },
+  {
+   "ref": "11v.b.32",
+   "text": "took a prince's daughter [as wife]. When Jonathan"
+  },
+  {
+   "ref": "11v.b.33",
+   "text": "heard that, and Simeon"
+  },
+  {
+   "ref": "11v.b.34",
+   "text": "his brother, they set an ambush for him on the"
+  },
+  {
+   "ref": "11v.b.35",
+   "text": "road along which they were bringing the bride."
+  },
+  {
+   "ref": "11v.b.36",
+   "text": "They rode with great noise and"
+  },
+  {
+   "ref": "12r.a.1",
+   "text": "displayed great arrogance. They charged"
+  },
+  {
+   "ref": "12r.a.2",
+   "text": "them and slew both the brothers"
+  },
+  {
+   "ref": "12r.a.3",
+   "text": "who had slain their brother. Other"
+  },
+  {
+   "ref": "12r.a.4",
+   "text": "people they slew with them. The wedding"
+  },
+  {
+   "ref": "12r.a.5",
+   "text": "came to a bad end. Thus they avenged"
+  },
+  {
+   "ref": "12r.a.6",
+   "text": "their brother. They took all the goods that"
+  },
+  {
+   "ref": "12r.a.7",
+   "text": "they were carrying. Of Alcimus"
+  },
+  {
+   "ref": "12r.a.8",
+   "text": "Alcimus was the name of a prince. He came"
+  },
+  {
+   "ref": "12r.a.9",
+   "text": "to Jerusalem, and whatever"
+  },
+  {
+   "ref": "12r.a.10",
+   "text": "wall was still there, he ordered it torn down."
+  },
+  {
+   "ref": "12r.a.11",
+   "text": "And as he spoke that word,"
+  },
+  {
+   "ref": "12r.a.12",
+   "text": "he became speechless and remained"
+  },
+  {
+   "ref": "12r.a.13",
+   "text": "so until his death, and became"
+  },
+  {
+   "ref": "12r.a.14",
+   "text": "also paralysed in all his body."
+  },
+  {
+   "ref": "12r.a.15",
+   "text": "He got many another sickness"
+  },
+  {
+   "ref": "12r.a.16",
+   "text": "and afterwards died miserably."
+  },
+  {
+   "ref": "12r.a.17",
+   "text": "God protected his house well against him. They fought"
+  },
+  {
+   "ref": "12r.a.18",
+   "text": "after that a battle with Bacchides"
+  },
+  {
+   "ref": "12r.a.19",
+   "text": "and defeated him, and slew"
+  },
+  {
+   "ref": "12r.a.20",
+   "text": "a thousand of his men. Alexander"
+  },
+  {
+   "ref": "12r.a.21",
+   "text": "At that time Antiochus' son"
+  },
+  {
+   "ref": "12r.a.22",
+   "text": "Alexander became ruler. He gathered a great"
+  },
+  {
+   "ref": "12r.a.23",
+   "text": "army and marched against Demetrius."
+  },
+  {
+   "ref": "12r.a.24",
+   "text": "When Demetrius heard that, he thought"
+  },
+  {
+   "ref": "12r.a.25",
+   "text": "to himself: 'I will win Jonathan"
+  },
+  {
+   "ref": "12r.a.26",
+   "text": "and his brothers over to me"
+  },
+  {
+   "ref": "12r.a.27",
+   "text": "before Alexander the noble [does]. They are such good"
+  },
+  {
+   "ref": "12r.a.28",
+   "text": "warriors that in the land there are none"
+  },
+  {
+   "ref": "12r.a.29",
+   "text": "better.' The king came to Jonathan"
+  },
+  {
+   "ref": "12r.a.30",
+   "text": "and made a lasting"
+  },
+  {
+   "ref": "12r.a.31",
+   "text": "friendship with him. The king"
+  },
+  {
+   "ref": "12r.a.32",
+   "text": "gave him authority to rebuild"
+  },
+  {
+   "ref": "12r.a.33",
+   "text": "Jerusalem, and all the fortresses"
+  },
+  {
+   "ref": "12r.a.34",
+   "text": "that had been destroyed before. That"
+  },
+  {
+   "ref": "12r.a.35",
+   "text": "he did willingly. The princes"
+  },
+  {
+   "ref": "12r.a.36",
+   "text": "advised Alexander that he should send his messengers"
+  },
+  {
+   "ref": "12r.b.1",
+   "text": "into other lands, to Jonathan,"
+  },
+  {
+   "ref": "12r.b.2",
+   "text": "so that he might win the man over to himself:"
+  },
+  {
+   "ref": "12r.b.3",
+   "text": "he was a bold man and"
+  },
+  {
+   "ref": "12r.b.4",
+   "text": "had bold people with him. He sent him"
+  },
+  {
+   "ref": "12r.b.5",
+   "text": "his letter, which said thus: 'King"
+  },
+  {
+   "ref": "12r.b.6",
+   "text": "Alexander greets you as his"
+  },
+  {
+   "ref": "12r.b.7",
+   "text": "brother. May you be well. We have"
+  },
+  {
+   "ref": "12r.b.8",
+   "text": "heard that you are a powerful man"
+  },
+  {
+   "ref": "12r.b.9",
+   "text": "and are also of great excellence. Therefore"
+  },
+  {
+   "ref": "12r.b.10",
+   "text": "it is very fitting that you"
+  },
+  {
+   "ref": "12r.b.11",
+   "text": "should be our friend. We will"
+  },
+  {
+   "ref": "12r.b.12",
+   "text": "make you bishop over Judea and over"
+  },
+  {
+   "ref": "12r.b.13",
+   "text": "Jerusalem, and you shall be our friend.'"
+  },
+  {
+   "ref": "12r.b.14",
+   "text": "He sent him a silk robe and a"
+  },
+  {
+   "ref": "12r.b.15",
+   "text": "crown. Jonathan put the crown"
+  },
+  {
+   "ref": "12r.b.16",
+   "text": "on and put on the holy vestment"
+  },
+  {
+   "ref": "12r.b.17",
+   "text": "and ordered the people to assemble"
+  },
+  {
+   "ref": "12r.b.18",
+   "text": "and told the people how he"
+  },
+  {
+   "ref": "12r.b.19",
+   "text": "had made friends with the king."
+  },
+  {
+   "ref": "12r.b.20",
+   "text": "The people were glad of the news. When Demetrius"
+  },
+  {
+   "ref": "12r.b.21",
+   "text": "heard that Jonathan had"
+  },
+  {
+   "ref": "12r.b.22",
+   "text": "broken away from him, from his pledge, that was"
+  },
+  {
+   "ref": "12r.b.23",
+   "text": "painful to him. He sent him his high messengers"
+  },
+  {
+   "ref": "12r.b.24",
+   "text": "and his letter, which said thus: 'The"
+  },
+  {
+   "ref": "12r.b.25",
+   "text": "king Demetrius sends you and all"
+  },
+  {
+   "ref": "12r.b.26",
+   "text": "the Jews all good wishes. Jonathan, you"
+  },
+  {
+   "ref": "12r.b.27",
+   "text": "have made a friendship:"
+  },
+  {
+   "ref": "12r.b.28",
+   "text": "keep it firm. I will make you and all"
+  },
+  {
+   "ref": "12r.b.29",
+   "text": "your Jews as powerful"
+  },
+  {
+   "ref": "12r.b.30",
+   "text": "as you ever were at your most powerful."
+  },
+  {
+   "ref": "12r.b.31",
+   "text": "I will set free all your captives"
+  },
+  {
+   "ref": "12r.b.32",
+   "text": "and will rebuild the temple for you"
+  },
+  {
+   "ref": "12r.b.33",
+   "text": "at no cost to you.' He"
+  },
+  {
+   "ref": "12r.b.34",
+   "text": "promised him much honour and wealth."
+  },
+  {
+   "ref": "12r.b.35",
+   "text": "Yet Jonathan would not turn to him."
+  },
+  {
+   "ref": "12r.b.36",
+   "text": "He and his people had"
+  },
+  {
+   "ref": "12v.a.1",
+   "text": "not kept their peace before. They stayed with"
+  },
+  {
+   "ref": "12v.a.2",
+   "text": "Alexander. Alexander gathered a great"
+  },
+  {
+   "ref": "12v.a.3",
+   "text": "army; so did Demetrius. They fought"
+  },
+  {
+   "ref": "12v.a.4",
+   "text": "each other. Then Alexander's army fled;"
+  },
+  {
+   "ref": "12v.a.5",
+   "text": "Demetrius gave chase. Then the fleeing army"
+  },
+  {
+   "ref": "12v.a.6",
+   "text": "recovered and turned"
+  },
+  {
+   "ref": "12v.a.7",
+   "text": "around and slew most of the army,"
+  },
+  {
+   "ref": "12v.a.8",
+   "text": "and King Demetrius was slain."
+  },
+  {
+   "ref": "12v.a.9",
+   "text": "Then Demetrius left a son"
+  },
+  {
+   "ref": "12v.a.10",
+   "text": "behind him; he too was called Demetrius"
+  },
+  {
+   "ref": "12v.a.11",
+   "text": "and held the kingdom in his"
+  },
+  {
+   "ref": "12v.a.12",
+   "text": "place. He was still a child. He"
+  },
+  {
+   "ref": "12v.a.13",
+   "text": "appointed Apollonius as steward. Apollonius"
+  },
+  {
+   "ref": "12v.a.14",
+   "text": "sent his messengers to Jonathan,"
+  },
+  {
+   "ref": "12v.a.15",
+   "text": "and they said thus: 'You alone"
+  },
+  {
+   "ref": "12v.a.16",
+   "text": "resist us; you make a mockery of it."
+  },
+  {
+   "ref": "12v.a.17",
+   "text": "You stay always in the mountains. If you can,"
+  },
+  {
+   "ref": "12v.a.18",
+   "text": "come down onto the plain and"
+  },
+  {
+   "ref": "12v.a.19",
+   "text": "fight with us, if you trust your valour"
+  },
+  {
+   "ref": "12v.a.20",
+   "text": "enough that you can defeat us.'"
+  },
+  {
+   "ref": "12v.a.21",
+   "text": "He said to the messengers: 'I"
+  },
+  {
+   "ref": "12v.a.22",
+   "text": "trust my valour well. I"
+  },
+  {
+   "ref": "12v.a.23",
+   "text": "will come out to you onto the plain.' He gathered"
+  },
+  {
+   "ref": "12v.a.24",
+   "text": "ten thousand men of fighting folk"
+  },
+  {
+   "ref": "12v.a.25",
+   "text": "and set out from Jerusalem."
+  },
+  {
+   "ref": "12v.a.26",
+   "text": "His brother Simeon came to him with"
+  },
+  {
+   "ref": "12v.a.27",
+   "text": "as large an army. He came to a town"
+  },
+  {
+   "ref": "12v.a.28",
+   "text": "called Jobt, which was Apollonius';"
+  },
+  {
+   "ref": "12v.a.29",
+   "text": "he took it by force. He"
+  },
+  {
+   "ref": "12v.a.30",
+   "text": "left three thousand of his people in the town"
+  },
+  {
+   "ref": "12v.a.31",
+   "text": "and went with them onto a plain,"
+  },
+  {
+   "ref": "12v.a.32",
+   "text": "and they fought each other. Apollonius"
+  },
+  {
+   "ref": "12v.a.33",
+   "text": "escaped with a thousand men. Jonathan"
+  },
+  {
+   "ref": "12v.a.34",
+   "text": "advanced before a town called Azotus."
+  },
+  {
+   "ref": "12v.a.35",
+   "text": "There the people fled from him. He took it."
+  },
+  {
+   "ref": "12v.a.36",
+   "text": "Then the people fled into the"
+  },
+  {
+   "ref": "12v.b.1",
+   "text": "temple; he set fire to it and burned"
+  },
+  {
+   "ref": "12v.b.2",
+   "text": "them all together. There a thousand"
+  },
+  {
+   "ref": "12v.b.3",
+   "text": "men lost their lives, besides women and children."
+  },
+  {
+   "ref": "12v.b.4",
+   "text": "Of Ptolemy. Ptolemy"
+  },
+  {
+   "ref": "12v.b.5",
+   "text": "was the name of a king who was in Cecilia. He"
+  },
+  {
+   "ref": "12v.b.6",
+   "text": "attacked Alexander with a"
+  },
+  {
+   "ref": "12v.b.7",
+   "text": "great army. They fought each other."
+  },
+  {
+   "ref": "12v.b.8",
+   "text": "Ptolemy defeated Alexander."
+  },
+  {
+   "ref": "12v.b.9",
+   "text": "Alexander and his men fled into Arabia."
+  },
+  {
+   "ref": "12v.b.10",
+   "text": "The king [there] was called Kadidiel the Arab;"
+  },
+  {
+   "ref": "12v.b.11",
+   "text": "he cut off Alexander's head"
+  },
+  {
+   "ref": "12v.b.12",
+   "text": "and sent it to Ptolemy. He was"
+  },
+  {
+   "ref": "12v.b.13",
+   "text": "glad of it. Afterwards Ptolemy died"
+  },
+  {
+   "ref": "12v.b.14",
+   "text": "on the third day. Demetrius"
+  },
+  {
+   "ref": "12v.b.15",
+   "text": "became ruler after him. He was"
+  },
+  {
+   "ref": "12v.b.16",
+   "text": "gracious to Jonathan. He gave him authority"
+  },
+  {
+   "ref": "12v.b.17",
+   "text": "by charter. He gave him"
+  },
+  {
+   "ref": "12v.b.18",
+   "text": "three of his towns in Samaria, Lithone"
+  },
+  {
+   "ref": "12v.b.19",
+   "text": "and Tramathe and Finees. The towns became"
+  },
+  {
+   "ref": "12v.b.20",
+   "text": "subject to him. King Tryphon"
+  },
+  {
+   "ref": "12v.b.21",
+   "text": "Tryphon was the name of a king, and"
+  },
+  {
+   "ref": "12v.b.22",
+   "text": "Antiochus. They gathered a great"
+  },
+  {
+   "ref": "12v.b.23",
+   "text": "army and marched against Demetrius."
+  },
+  {
+   "ref": "12v.b.24",
+   "text": "Demetrius was put to flight; of his"
+  },
+  {
+   "ref": "12v.b.25",
+   "text": "people many were slain. Jonathan sent"
+  },
+  {
+   "ref": "12v.b.26",
+   "text": "a messenger to Rome and wanted"
+  },
+  {
+   "ref": "12v.b.27",
+   "text": "to renew his friendship."
+  },
+  {
+   "ref": "12v.b.28",
+   "text": "The Romans benefited from Jonathan's friendship;"
+  },
+  {
+   "ref": "12v.b.29",
+   "text": "so too he benefited from theirs. Tryphon"
+  },
+  {
+   "ref": "12v.b.30",
+   "text": "gathered a great army and meant [to march]"
+  },
+  {
+   "ref": "12v.b.31",
+   "text": "against Antiochus. He sent word to Jonathan"
+  },
+  {
+   "ref": "12v.b.32",
+   "text": "that he should come to his aid. Then he came to him"
+  },
+  {
+   "ref": "12v.b.33",
+   "text": "with fourteen thousand men."
+  },
+  {
+   "ref": "12v.b.34",
+   "text": "He received him with great"
+  },
+  {
+   "ref": "12v.b.35",
+   "text": "honour. However well he received him,"
+  },
+  {
+   "ref": "12v.b.36",
+   "text": "he feared him nonetheless. He said: 'Jonathan,"
+  },
+  {
+   "ref": "13r.a.1",
+   "text": "what did you want with all these people?'"
+  },
+  {
+   "ref": "13r.a.2",
+   "text": "He said: 'Lord, it was done for your honour.'"
+  },
+  {
+   "ref": "13r.a.3",
+   "text": "Then Tryphon said:"
+  },
+  {
+   "ref": "13r.a.4",
+   "text": "'No one will fight with us;"
+  },
+  {
+   "ref": "13r.a.5",
+   "text": "let the people go home, all but a thousand"
+  },
+  {
+   "ref": "13r.a.6",
+   "text": "men.' Jonathan did so. The"
+  },
+  {
+   "ref": "13r.a.7",
+   "text": "king led him with him in great"
+  },
+  {
+   "ref": "13r.a.8",
+   "text": "treachery into a town called Ptolemais,"
+  },
+  {
+   "ref": "13r.a.9",
+   "text": "and claimed he would make him"
+  },
+  {
+   "ref": "13r.a.10",
+   "text": "master of it. When he came into the town,"
+  },
+  {
+   "ref": "13r.a.11",
+   "text": "then they shut the town"
+  },
+  {
+   "ref": "13r.a.12",
+   "text": "and slew all who had come with him."
+  },
+  {
+   "ref": "13r.a.13",
+   "text": "Among them they captured"
+  },
+  {
+   "ref": "13r.a.14",
+   "text": "Jonathan himself, and the king broke"
+  },
+  {
+   "ref": "13r.a.15",
+   "text": "his faith with him. The"
+  },
+  {
+   "ref": "13r.a.16",
+   "text": "king sent for Simeon and"
+  },
+  {
+   "ref": "13r.a.17",
+   "text": "meant to have slain him too."
+  },
+  {
+   "ref": "13r.a.18",
+   "text": "Then he was warned and came"
+  },
+  {
+   "ref": "13r.a.19",
+   "text": "back home in peace; in that God helped"
+  },
+  {
+   "ref": "13r.a.20",
+   "text": "him. Simeon"
+  },
+  {
+   "ref": "13r.a.21",
+   "text": "Simeon stood in his brothers'"
+  },
+  {
+   "ref": "13r.a.22",
+   "text": "place. The people also lamented to him. Tryphon"
+  },
+  {
+   "ref": "13r.a.23",
+   "text": "gathered an army and marched against"
+  },
+  {
+   "ref": "13r.a.24",
+   "text": "Demetrius, and they fought with him."
+  },
+  {
+   "ref": "13r.a.25",
+   "text": "Demetrius was put to flight; of his"
+  },
+  {
+   "ref": "13r.a.26",
+   "text": "people many were slain. Jonathan sent"
+  },
+  {
+   "ref": "13r.a.27",
+   "text": "his messengers to Rome and wanted"
+  },
+  {
+   "ref": "13r.a.28",
+   "text": "to renew his friendship with them."
+  },
+  {
+   "ref": "13r.a.29",
+   "text": "The Romans were glad of that."
+  },
+  {
+   "ref": "13r.a.30",
+   "text": "Tryphon sent a great army and"
+  },
+  {
+   "ref": "13r.a.31",
+   "text": "meant [to march] against Antiochus. He sent word to Jonathan"
+  },
+  {
+   "ref": "13r.a.32",
+   "text": "that he should come to him. He came to him"
+  },
+  {
+   "ref": "13r.a.33",
+   "text": "with forty thousand men. He received"
+  },
+  {
+   "ref": "13r.a.34",
+   "text": "him with great honour."
+  },
+  {
+   "ref": "13r.a.35",
+   "text": "However well he received him, he feared"
+  },
+  {
+   "ref": "13r.a.36",
+   "text": "him nonetheless, and [Jonathan] said: 'Lord, for"
+  },
+  {
+   "ref": "13r.b.1",
+   "text": "your honour it was done.'"
+  },
+  {
+   "ref": "13r.b.2",
+   "text": "Simon stood in his brother's"
+  },
+  {
+   "ref": "13r.b.3",
+   "text": "place. He gathered his people before him. He"
+  },
+  {
+   "ref": "13r.b.4",
+   "text": "lamented his brother from the heart. Tryphon"
+  },
+  {
+   "ref": "13r.b.5",
+   "text": "raised a great army and marched"
+  },
+  {
+   "ref": "13r.b.6",
+   "text": "against Simon, and rode into his land."
+  },
+  {
+   "ref": "13r.b.7",
+   "text": "Tryphon sent to the city where Jonathan"
+  },
+  {
+   "ref": "13r.b.8",
+   "text": "was held captive, and ordered"
+  },
+  {
+   "ref": "13r.b.9",
+   "text": "him to be brought with them, so that he might"
+  },
+  {
+   "ref": "13r.b.10",
+   "text": "see his land. When Simon heard that Tryphon"
+  },
+  {
+   "ref": "13r.b.11",
+   "text": "had an army, he gathered [his forces]"
+  },
+  {
+   "ref": "13r.b.12",
+   "text": "too, and spoke thus to his men:"
+  },
+  {
+   "ref": "13r.b.13",
+   "text": "'You know well how I and my father"
+  },
+  {
+   "ref": "13r.b.14",
+   "text": "and my brother have"
+  },
+  {
+   "ref": "13r.b.15",
+   "text": "made war with the king, and how we"
+  },
+  {
+   "ref": "13r.b.16",
+   "text": "have defended God's law and our fathers' law"
+  },
+  {
+   "ref": "13r.b.17",
+   "text": "with God's help. Now I am"
+  },
+  {
+   "ref": "13r.b.18",
+   "text": "alone. If you now want me to"
+  },
+  {
+   "ref": "13r.b.19",
+   "text": "be of use to you, then I am prince of your army.'"
+  },
+  {
+   "ref": "13r.b.20",
+   "text": "They all said with one voice:"
+  },
+  {
+   "ref": "13r.b.21",
+   "text": "'Yes, you shall be our duke and"
+  },
+  {
+   "ref": "13r.b.22",
+   "text": "shall protect us, as your father"
+  },
+  {
+   "ref": "13r.b.23",
+   "text": "and your brother [did].' When Tryphon heard"
+  },
+  {
+   "ref": "13r.b.24",
+   "text": "that Simon had come out with an army,"
+  },
+  {
+   "ref": "13r.b.25",
+   "text": "he did not want to fight with him."
+  },
+  {
+   "ref": "13r.b.26",
+   "text": "He sent his messenger to him"
+  },
+  {
+   "ref": "13r.b.27",
+   "text": "and sent him word: he had [taken] Jonathan"
+  },
+  {
+   "ref": "13r.b.28",
+   "text": "captive for this reason, [that] he owed him"
+  },
+  {
+   "ref": "13r.b.29",
+   "text": "a hundred pounds of silver; and he said: 'Send"
+  },
+  {
+   "ref": "13r.b.30",
+   "text": "me his two sons with the silver as hostages,"
+  },
+  {
+   "ref": "13r.b.31",
+   "text": "and so that I may be safe from him and from"
+  },
+  {
+   "ref": "13r.b.32",
+   "text": "you.' Simon wanted to ransom his brother"
+  },
+  {
+   "ref": "13r.b.33",
+   "text": "with the children and with the"
+  },
+  {
+   "ref": "13r.b.34",
+   "text": "silver. God helped him well, so that the"
+  },
+  {
+   "ref": "13r.b.35",
+   "text": "children were set free. When his brother"
+  },
+  {
+   "ref": "13r.b.36",
+   "text": "was set free, he sent the silver and"
+  },
+  {
+   "ref": "13v.a.1",
+   "text": "the children there. When he received them,"
+  },
+  {
+   "ref": "13v.a.2",
+   "text": "he had Jonathan beheaded,"
+  },
+  {
+   "ref": "13v.a.3",
+   "text": "and his sons. Simon sent to Tryphon"
+  },
+  {
+   "ref": "13v.a.4",
+   "text": "that he should send him his brother's"
+  },
+  {
+   "ref": "13v.a.5",
+   "text": "bones. He did so. Then he buried"
+  },
+  {
+   "ref": "13v.a.6",
+   "text": "him with great lamentation in the city"
+  },
+  {
+   "ref": "13v.a.7",
+   "text": "of Modin, in his father's tomb. There"
+  },
+  {
+   "ref": "13v.a.8",
+   "text": "he made over him an epitaph"
+  },
+  {
+   "ref": "13v.a.9",
+   "text": "of gold and of silver. Tryphon"
+  },
+  {
+   "ref": "13v.a.10",
+   "text": "invited the young king Antiochus"
+  },
+  {
+   "ref": "13v.a.11",
+   "text": "to him in good faith, and"
+  },
+  {
+   "ref": "13v.a.12",
+   "text": "slew him with his own hand."
+  },
+  {
+   "ref": "13v.a.13",
+   "text": "And when he took his life, then"
+  },
+  {
+   "ref": "13v.a.14",
+   "text": "he also took his kingdom from him, and"
+  },
+  {
+   "ref": "13v.a.15",
+   "text": "slew many of the people most treacherously."
+  },
+  {
+   "ref": "13v.a.16",
+   "text": "King Demetrius gathered a"
+  },
+  {
+   "ref": "13v.a.17",
+   "text": "great army and went into Edya, and"
+  },
+  {
+   "ref": "13v.a.18",
+   "text": "wanted to win Tryphon's land."
+  },
+  {
+   "ref": "13v.a.19",
+   "text": "At that time there was a king in Persia"
+  },
+  {
+   "ref": "13v.a.20",
+   "text": "who was called Arsaces, and was also king"
+  },
+  {
+   "ref": "13v.a.21",
+   "text": "in Edya. When he heard that King Demetrius"
+  },
+  {
+   "ref": "13v.a.22",
+   "text": "had gone into his land"
+  },
+  {
+   "ref": "13v.a.23",
+   "text": "with force, he sent one of his princes"
+  },
+  {
+   "ref": "13v.a.24",
+   "text": "there with an army, and commanded"
+  },
+  {
+   "ref": "13v.a.25",
+   "text": "him to bring him Demetrius captive"
+  },
+  {
+   "ref": "13v.a.26",
+   "text": "and alive. They came"
+  },
+  {
+   "ref": "13v.a.27",
+   "text": "together and fought with each other."
+  },
+  {
+   "ref": "13v.a.28",
+   "text": "Then Demetrius was defeated,"
+  },
+  {
+   "ref": "13v.a.29",
+   "text": "and the prince captured him and brought"
+  },
+  {
+   "ref": "13v.a.30",
+   "text": "him to King Arsaces, who kept"
+  },
+  {
+   "ref": "13v.a.31",
+   "text": "him under guard. Simon afterwards lived"
+  },
+  {
+   "ref": "13v.a.32",
+   "text": "in peace many a day; the people"
+  },
+  {
+   "ref": "13v.a.33",
+   "text": "then had good peace. When the Romans heard"
+  },
+  {
+   "ref": "13v.a.34",
+   "text": "that Jonathan was dead, they lamented"
+  },
+  {
+   "ref": "13v.a.35",
+   "text": "him faithfully and sent"
+  },
+  {
+   "ref": "13v.a.36",
+   "text": "their honourable messengers to Jerusalem"
+  },
+  {
+   "ref": "13v.b.1",
+   "text": "to Simon. The messengers found him"
+  },
+  {
+   "ref": "13v.b.2",
+   "text": "in the city. Simon gathered"
+  },
+  {
+   "ref": "13v.b.3",
+   "text": "the people before him. Then the Romans"
+  },
+  {
+   "ref": "13v.b.4",
+   "text": "promised him to keep the friendship"
+  },
+  {
+   "ref": "13v.b.5",
+   "text": "steadfast, provided Simon in return"
+  },
+  {
+   "ref": "13v.b.6",
+   "text": "did the same. They made charters"
+  },
+  {
+   "ref": "13v.b.7",
+   "text": "on both sides concerning the friendship."
+  },
+  {
+   "ref": "13v.b.8",
+   "text": "After that Simon sent"
+  },
+  {
+   "ref": "13v.b.9",
+   "text": "his messengers to Rome, and sent the Romans"
+  },
+  {
+   "ref": "13v.b.10",
+   "text": "a golden shield, which"
+  },
+  {
+   "ref": "13v.b.11",
+   "text": "was large and weighed a thousand marks."
+  },
+  {
+   "ref": "13v.b.12",
+   "text": "The Romans thanked him for it earnestly."
+  },
+  {
+   "ref": "13v.b.13",
+   "text": "They wrote their friendship"
+  },
+  {
+   "ref": "13v.b.14",
+   "text": "for him on a bronze tablet, and thanked"
+  },
+  {
+   "ref": "13v.b.15",
+   "text": "Simon for his great gift,"
+  },
+  {
+   "ref": "13v.b.16",
+   "text": "and [said that] whatever harm befell him and his people"
+  },
+  {
+   "ref": "13v.b.17",
+   "text": "would be as if it had befallen them and their people."
+  },
+  {
+   "ref": "13v.b.18",
+   "text": "The Romans sent letters to all"
+  },
+  {
+   "ref": "13v.b.19",
+   "text": "the kings and to all the"
+  },
+  {
+   "ref": "13v.b.20",
+   "text": "lords whose land bordered on the Jews' land,"
+  },
+  {
+   "ref": "13v.b.21",
+   "text": "and sent them every good greeting,"
+  },
+  {
+   "ref": "13v.b.22",
+   "text": "and made known to them that they had taken Simon"
+  },
+  {
+   "ref": "13v.b.23",
+   "text": "and his land and his people into their"
+  },
+  {
+   "ref": "13v.b.24",
+   "text": "protection, and asked"
+  },
+  {
+   "ref": "13v.b.25",
+   "text": "them to protect the Jews"
+  },
+  {
+   "ref": "13v.b.26",
+   "text": "and to stand before them wherever they could."
+  },
+  {
+   "ref": "13v.b.27",
+   "text": "For that they would have their service; and"
+  },
+  {
+   "ref": "13v.b.28",
+   "text": "if they did not do so, they would have their displeasure."
+  },
+  {
+   "ref": "13v.b.29",
+   "text": "The kings and the"
+  },
+  {
+   "ref": "13v.b.30",
+   "text": "lords answered the Romans"
+  },
+  {
+   "ref": "13v.b.31",
+   "text": "thus: 'We complain much to you: they hold"
+  },
+  {
+   "ref": "13v.b.32",
+   "text": "our cities, and do us"
+  },
+  {
+   "ref": "13v.b.33",
+   "text": "much harm. Wherever we can overlook that for the"
+  },
+  {
+   "ref": "13v.b.34",
+   "text": "Romans' sake, that we"
+  },
+  {
+   "ref": "13v.b.35",
+   "text": "will do.' There was a good friendship"
+  },
+  {
+   "ref": "13v.b.36",
+   "text": "between the Romans and"
+  },
+  {
+   "ref": "14r.a.1",
+   "text": "Simon."
+  }
+ ]
+}

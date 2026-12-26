@@ -1,0 +1,6455 @@
+{
+ "work_urn": "urn:rem:albert-von-augsburg:m503",
+ "edition_urn": "urn:rem:albert-von-augsburg:m503.ai-claude",
+ "source_edition": "urn:rem:albert-von-augsburg:m503:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Albert von Augsburg: Leben des heiligen Ulrich (München, Staatsbibl., Cgm 94): AI translation (Claude)",
+  "author": "Albert von Augsburg",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:albert-von-augsburg:m503:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of the library's whole text of this work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1": "Line 1: 'Vita Sc̄i Vlrici' is a rubric fused with the first verse. Line 5–6 'lobes er eine werdicheit wile hân' read as 'he alone will have'; uncertain. Line 81: 'zweliv' = zwelf. Line 108–110: syntax loose; 'vüre quam' taken as 'comes to mind'. Lines 131–140 form an anacoluthon in the original. Line 180: Ps 55:12 (Vulgate), left in Latin as the text interprets it next. Line 195–198: the city is Augsburg on the Lech, not named here. Line 204 'obegeliget' = obe geliget 'will prevail'. Line 215 'honiges seim' = honeycomb.",
+  "224": "236: 'entvulhen sie in· reinez leben' is punctuated oddly; taken as 'they entrusted him to [Adalbero], whose pure life was given him beyond others'. 265-266: the subject of 'niht vergaz ... lieben sich' may be Marinus or Ulrich; read as Marinus. 273: 'niht wærlîche' read as 'not so in truth' (i.e. you are chaplain no longer). 305: 'des alten lîch' (the old [bishop]'s body) is obscure; perhaps 'des alten lîp' or a misreading. 314: Hiltine is the text's form for Hiltine (Hiltin), Ulrich's predecessor. 319: 'voregelæze' taken as 'prophecy/foretelling'. 342: 'zwivalte predigât' perhaps preaching by word and example. 359-360: the punctuation splits the sentence oddly; 'diu heidenschaft' (the heathens, i.e. Hungarians) begins a new clause. 411: 'sihticlîche' read as 'visibly'.",
+  "444": "460 *bliuclîchen* 'shyly' is marked doubtful in the edition; the subject is unclear (probably Conrad). 474–5: Conrad's question and his smiling resumption of the talk are hard to divide; the reading given is tentative. 485: *vore trunkenheit* is taken as 'for drunkenness', i.e. spiritual inebriation. 487: sense uncertain. 521 *klingen* is marked doubtful; it is taken as 'sing out', of singing the Mass. 536, 578 *segenen*: the asterisk marks an editorial reading. 554: Waringen is perhaps Wehringen, but this is not certain. 592 *broedicheit* is taken as 'frailty'. 601–2 recall the living creatures 'full of eyes before and behind'. 625 *entsebet* is taken as 'perceived'. 635–7: the construction is uncertain.",
+  "656": "Line 667: sent = synod. Line 673: cf. Revelation 6:9–10. Lines 691: the hilted sword is apparently the king who is anointed, the hiltless one Duke Arnold's unconsecrated rule. Line 694: 'hiuser' taken as tents/lodgings (the Lechfeld camp of 955). Line 701: 'sic' read as 'sige'. Line 712: 'zeswen ersante' refers to the appearance of the divine right hand over his own hand at Mass. Line 749: 'reien' (round dance) used figuratively, 'in the same line'. Line 795: 'Nordentrîche' presumably for Bavaria (Noricum); line 797 'Diutischlant' apparently for Swabia (Alemannia) in the Latin source; translated as identifications here only because the text's own place names are opaque — the literal words are 'Nordentrich' and 'Germany'. Line 810: 'Norwægenlant' stands for Latin Noricum, i.e. Bavaria; translated accordingly. Line 817: Menichingen identified as Schwabmünchen. Line 821: Tiebalt = Dietpald, Ulrich's brother; line 826 Hermann is Arnulf's brother.",
+  "865": "Line 898: 'ietweder sun' ('each son') is taken as referring to Otto's son and the prodigal son of the Gospel parable; the sense is uncertain. Lines 948–950: syntax compressed; 'harten' read as 'persist'. Line 941: Rahab (Raap) is taken as the figure of the Church, as the text says. 'Eistet' is taken as Eichstätt.",
+  "978": "Line 994: Sintpreht is Simpert, bishop of Augsburg. Line 1047: Habunden presumably St Abundus. Line 1058: the sense seems inverted; it is Eberhard who foresees they will not meet again (as 1061–63 show); the text as given makes Ulrich the subject. Line 1055: Eberhard, first abbot of Einsiedeln (St Meinrad's cell). Line 1077: St Maurice and the Theban Legion at Agaune.",
+  "1081": "1083 Augia: Reichenau. 1084 Alewich: Abbot Alawich of Reichenau; meiſterscaft rendered 'office of abbot'. 1097 'karc' here means 'shrewd, clever'; the sense seems to be that he declined to treat the blessing as his own. 1120, 1138 'ſok' taken as sock/stocking. 1162 'târ' is the river Taro in Italy.",
+  "1181": "1198: Gelenheim not identified. 1203–1205: the text implies Ruphret, after Ulrich's death, was healed through him. 1232: 'the living man' is Ulrich. 1250: lazen taken as 'bloodletting' (lâzen). 1262: Vͦtenbvͦr taken as Ottobeuren. 1275: 'die alten' unclear; perhaps the elders or the old clergy are meant.",
+  "1282": "1292–93: 'vzen' / 'luzen' read as ûzen 'outwardly' and lûzen 'to lie hidden'. 1302 'gebot' is read as 'commanded', with 'schafphæren' as stewards. 1335–37: the sense is unclear; the conditional may express Ulrich's plan for Adalbero to obtain the bishopric after him. 1343 'gehal' is read as 'indulged/covered for'; the sense is uncertain. 1346–47: Paschasius was a deacon of the Roman see. 1363 'wider sich' is uncertain. 1371: Peter is Gregory's interlocutor in the Dialogues. 1378–79 'irget' is read as ergât 'turns out'.",
+  "1386": "1391: 'Ern muͦſe' read as exceptive 'without his having to', i.e. God would not overlook it without his atoning in pain. 1395: 'Zuͦrnde' = zürnte. 1452-53: the bishops were all in the land of the Franks, at the assembly ('ſprache'), so Ulrich's answer implies the reader himself should bury him. 1459-60: apparently Friday (day of the Passion) coinciding with the vigil of Sts Peter and Paul; 'Des tageſ' taken with 1460. 1472-73: 'wan' read as 'hope/expectation'.",
+  "1486": "1497: the text gives 983; Ulrich died in 973, and the count is probably an error. 1499: 'zald er' is read as 'he counted'. 1508–1510: the narrative breaks abruptly. 'Her' has no antecedent, so a passage seems to be missing between the washing of the body and a miracle of a possessed woman. 1515: 'viher' is taken as vîre, 'feast day'. 1554–1556: the sense is obscure; it is taken as the readers' prayers removing the time lost to sin. 1570: 'pat̄ n̄r' is read as pater noster. 1576–1577: the author's name is given by the red initials on the first leaf (an acrostic). 1597: 'ba\\,ͤrmede' is read as barmede, 'mercy'."
+ },
+ "nodes": [
+  {
+   "ref": "1",
+   "text": "Life of St Ulrich. Everything that one shall begin,"
+  },
+  {
+   "ref": "2",
+   "text": "that cannot come to a good end"
+  },
+  {
+   "ref": "3",
+   "text": "unless God makes [his] help manifest"
+  },
+  {
+   "ref": "4",
+   "text": "out of his dear generosity."
+  },
+  {
+   "ref": "5",
+   "text": "He alone will have the dignity of praise;"
+  },
+  {
+   "ref": "6",
+   "text": "let that grieve no one."
+  },
+  {
+   "ref": "7",
+   "text": "As the prophet tells us,"
+  },
+  {
+   "ref": "8",
+   "text": "he alone wears the crown of honour,"
+  },
+  {
+   "ref": "9",
+   "text": "both honour and power."
+  },
+  {
+   "ref": "10",
+   "text": "His excellence is manifold:"
+  },
+  {
+   "ref": "11",
+   "text": "steadfast, generous, praiseworthy,"
+  },
+  {
+   "ref": "12",
+   "text": "very far and wide is his name known."
+  },
+  {
+   "ref": "13",
+   "text": "He is pure, sweet, good,"
+  },
+  {
+   "ref": "14",
+   "text": "he is firm, not fickle."
+  },
+  {
+   "ref": "15",
+   "text": "He is full of mercy"
+  },
+  {
+   "ref": "16",
+   "text": "and of patience, as he should be,"
+  },
+  {
+   "ref": "17",
+   "text": "just and delightful."
+  },
+  {
+   "ref": "18",
+   "text": "No one, truly, is like him."
+  },
+  {
+   "ref": "19",
+   "text": "If the understanding of my heart were of any use to him,"
+  },
+  {
+   "ref": "20",
+   "text": "I would praise him with all diligence."
+  },
+  {
+   "ref": "21",
+   "text": "Altogether he is pure,"
+  },
+  {
+   "ref": "22",
+   "text": "common to the rich and to the poor."
+  },
+  {
+   "ref": "23",
+   "text": "He gives himself to anyone whose heart,"
+  },
+  {
+   "ref": "24",
+   "text": "without envy, is wide with love."
+  },
+  {
+   "ref": "25",
+   "text": "Jesus, father of all goodness,"
+  },
+  {
+   "ref": "26",
+   "text": "guard me from lies,"
+  },
+  {
+   "ref": "27",
+   "text": "for I have the good will"
+  },
+  {
+   "ref": "28",
+   "text": "to interpret a book, if I can,"
+  },
+  {
+   "ref": "29",
+   "text": "about St Ulrich,"
+  },
+  {
+   "ref": "30",
+   "text": "the worthy one, rich in understanding."
+  },
+  {
+   "ref": "31",
+   "text": "For spiritual children"
+  },
+  {
+   "ref": "32",
+   "text": "are locked within my heart,"
+  },
+  {
+   "ref": "33",
+   "text": "each one according to its worth,"
+  },
+  {
+   "ref": "34",
+   "text": "as God has clothed it."
+  },
+  {
+   "ref": "35",
+   "text": "So for their love I will"
+  },
+  {
+   "ref": "36",
+   "text": "begin something new,"
+  },
+  {
+   "ref": "37",
+   "text": "which I never before began."
+  },
+  {
+   "ref": "38",
+   "text": "The dearest ones bring me to it,"
+  },
+  {
+   "ref": "39",
+   "text": "whom I will not name now."
+  },
+  {
+   "ref": "40",
+   "text": "I save their praise for the goal"
+  },
+  {
+   "ref": "41",
+   "text": "where praise lasts without end,"
+  },
+  {
+   "ref": "42",
+   "text": "[for those] who make themselves worthy of it here."
+  },
+  {
+   "ref": "43",
+   "text": "I could praise them much,"
+  },
+  {
+   "ref": "44",
+   "text": "except that I do not wish to sell them."
+  },
+  {
+   "ref": "45",
+   "text": "Now let us pray to sweet Christ,"
+  },
+  {
+   "ref": "46",
+   "text": "who is called the Father's wisdom,"
+  },
+  {
+   "ref": "47",
+   "text": "that I, by his spirit,"
+  },
+  {
+   "ref": "48",
+   "text": "may so fulfil the promise"
+  },
+  {
+   "ref": "49",
+   "text": "that his name may be honoured"
+  },
+  {
+   "ref": "50",
+   "text": "and our salvation increased."
+  },
+  {
+   "ref": "51",
+   "text": "My [preface] here has an end."
+  },
+  {
+   "ref": "52",
+   "text": "I will do what I was asked."
+  },
+  {
+   "ref": "53",
+   "text": "The truth, no fable,"
+  },
+  {
+   "ref": "54",
+   "text": "says that a helper in need"
+  },
+  {
+   "ref": "55",
+   "text": "was in the German land,"
+  },
+  {
+   "ref": "56",
+   "text": "the one I named before."
+  },
+  {
+   "ref": "57",
+   "text": "Hiupaldus his father was called,"
+  },
+  {
+   "ref": "58",
+   "text": "Dietbirga his mother was known,"
+  },
+  {
+   "ref": "59",
+   "text": "in the world's esteem"
+  },
+  {
+   "ref": "60",
+   "text": "noble, rich, well established."
+  },
+  {
+   "ref": "61",
+   "text": "But towards the love of God"
+  },
+  {
+   "ref": "62",
+   "text": "their minds were set even more."
+  },
+  {
+   "ref": "63",
+   "text": "To them a child was given by God,"
+  },
+  {
+   "ref": "64",
+   "text": "for their pure life earned it."
+  },
+  {
+   "ref": "65",
+   "text": "It was brought up with diligence."
+  },
+  {
+   "ref": "66",
+   "text": "However it was their way,"
+  },
+  {
+   "ref": "67",
+   "text": "a sign happened from God"
+  },
+  {
+   "ref": "68",
+   "text": "which increased their heart's distress,"
+  },
+  {
+   "ref": "69",
+   "text": "for the child was pitiable,"
+  },
+  {
+   "ref": "70",
+   "text": "however rich their provision was."
+  },
+  {
+   "ref": "71",
+   "text": "At all times their door stood open;"
+  },
+  {
+   "ref": "72",
+   "text": "a road-weary man seldom went past."
+  },
+  {
+   "ref": "73",
+   "text": "Now it so happened that a stranger"
+  },
+  {
+   "ref": "74",
+   "text": "who lacked lodging"
+  },
+  {
+   "ref": "75",
+   "text": "came walking in there."
+  },
+  {
+   "ref": "76",
+   "text": "He was well received,"
+  },
+  {
+   "ref": "77",
+   "text": "for he was a lord, a priest,"
+  },
+  {
+   "ref": "78",
+   "text": "and a pilgrim, as I read it."
+  },
+  {
+   "ref": "79",
+   "text": "He stayed a while there with them."
+  },
+  {
+   "ref": "80",
+   "text": "One day, when the pilgrim was eating,"
+  },
+  {
+   "ref": "81",
+   "text": "when the child was not yet twelve weeks old,"
+  },
+  {
+   "ref": "82",
+   "text": "God then worked a wonder through him,"
+  },
+  {
+   "ref": "83",
+   "text": "for he saw things to come in him."
+  },
+  {
+   "ref": "84",
+   "text": "Therefore the lord spoke thus:"
+  },
+  {
+   "ref": "85",
+   "text": "'Let the breast be taken from him,"
+  },
+  {
+   "ref": "86",
+   "text": "or else the little child will not stay healthy.'"
+  },
+  {
+   "ref": "87",
+   "text": "They did not follow him in this at once;"
+  },
+  {
+   "ref": "88",
+   "text": "afterwards they were reminded of it twice."
+  },
+  {
+   "ref": "89",
+   "text": "Then the third day came,"
+  },
+  {
+   "ref": "90",
+   "text": "when the child lay very sick."
+  },
+  {
+   "ref": "91",
+   "text": "The good man bent his ear down"
+  },
+  {
+   "ref": "92",
+   "text": "and said, when he straightened up again:"
+  },
+  {
+   "ref": "93",
+   "text": "'Know truly, if you do not follow me,"
+  },
+  {
+   "ref": "94",
+   "text": "the child's end will come soon:"
+  },
+  {
+   "ref": "95",
+   "text": "tonight it must die."
+  },
+  {
+   "ref": "96",
+   "text": "If it is weaned, it will be cured of this"
+  },
+  {
+   "ref": "97",
+   "text": "and will yet become worthy before God;"
+  },
+  {
+   "ref": "98",
+   "text": "it shall keep his commandment.'"
+  },
+  {
+   "ref": "99",
+   "text": "That the prophecy is true,"
+  },
+  {
+   "ref": "100",
+   "text": "we are free of [the need] to prove,"
+  },
+  {
+   "ref": "101",
+   "text": "for the miracles that have happened"
+  },
+  {
+   "ref": "102",
+   "text": "at his grave, they shall bear witness to the truth."
+  },
+  {
+   "ref": "103",
+   "text": "When the child was taken from the nurse,"
+  },
+  {
+   "ref": "104",
+   "text": "it began to recover in body."
+  },
+  {
+   "ref": "105",
+   "text": "Its virtuous mind also became"
+  },
+  {
+   "ref": "106",
+   "text": "so good in improvement"
+  },
+  {
+   "ref": "107",
+   "text": "that all wondered"
+  },
+  {
+   "ref": "108",
+   "text": "and rejoiced. This brings to mind"
+  },
+  {
+   "ref": "109",
+   "text": "what about Isaac and Abraham"
+  },
+  {
+   "ref": "110",
+   "text": "Scripture made it fitting for me to set here:"
+  },
+  {
+   "ref": "111",
+   "text": "when the child grew and was weaned,"
+  },
+  {
+   "ref": "112",
+   "text": "Lord Abraham waited no longer;"
+  },
+  {
+   "ref": "113",
+   "text": "he held a great feast."
+  },
+  {
+   "ref": "114",
+   "text": "The account finds good force here:"
+  },
+  {
+   "ref": "115",
+   "text": "the great patriarch,"
+  },
+  {
+   "ref": "116",
+   "text": "because he enjoyed God's goodness"
+  },
+  {
+   "ref": "117",
+   "text": "in that the child was given him,"
+  },
+  {
+   "ref": "118",
+   "text": "rightly ought to strive for a feast."
+  },
+  {
+   "ref": "119",
+   "text": "So shall the mighty Father of heaven,"
+  },
+  {
+   "ref": "120",
+   "text": "to whom Abraham is unlike,"
+  },
+  {
+   "ref": "121",
+   "text": "make a feast for his children"
+  },
+  {
+   "ref": "122",
+   "text": "of wondrous things,"
+  },
+  {
+   "ref": "123",
+   "text": "which you, Lord, have prepared"
+  },
+  {
+   "ref": "124",
+   "text": "in Christendom."
+  },
+  {
+   "ref": "125",
+   "text": "Jesus, noble gem,"
+  },
+  {
+   "ref": "126",
+   "text": "invite them with [your] voice:"
+  },
+  {
+   "ref": "127",
+   "text": "'Eat, drink, my friends;"
+  },
+  {
+   "ref": "128",
+   "text": "the wine shall make you drunk"
+  },
+  {
+   "ref": "129",
+   "text": "that ran from my body,"
+  },
+  {
+   "ref": "130",
+   "text": "for I wish you every good.'"
+  },
+  {
+   "ref": "131",
+   "text": "This future provider of food"
+  },
+  {
+   "ref": "132",
+   "text": "at the holy altar,"
+  },
+  {
+   "ref": "133",
+   "text": "who in godly signification"
+  },
+  {
+   "ref": "134",
+   "text": "had to be prepared for it"
+  },
+  {
+   "ref": "135",
+   "text": "with very lofty food,"
+  },
+  {
+   "ref": "136",
+   "text": "so that he after that manner"
+  },
+  {
+   "ref": "137",
+   "text": "could make a feast"
+  },
+  {
+   "ref": "138",
+   "text": "out of visible things,"
+  },
+  {
+   "ref": "139",
+   "text": "as is the custom in heaven,"
+  },
+  {
+   "ref": "140",
+   "text": "in whom the angels' joy lies:"
+  },
+  {
+   "ref": "141",
+   "text": "that is our Lord Christ,"
+  },
+  {
+   "ref": "142",
+   "text": "who is also our feast here."
+  },
+  {
+   "ref": "143",
+   "text": "He learned early to give the measure"
+  },
+  {
+   "ref": "144",
+   "text": "by which the people should live."
+  },
+  {
+   "ref": "145",
+   "text": "In the days of childhood"
+  },
+  {
+   "ref": "146",
+   "text": "he began to sustain himself very sparingly."
+  },
+  {
+   "ref": "147",
+   "text": "He loved the fear of God greatly;"
+  },
+  {
+   "ref": "148",
+   "text": "he showed honour to his kinsmen."
+  },
+  {
+   "ref": "149",
+   "text": "Wantonness he avoided"
+  },
+  {
+   "ref": "150",
+   "text": "as much as he could for his childhood."
+  },
+  {
+   "ref": "151",
+   "text": "Outwardly he showed well in his bearing"
+  },
+  {
+   "ref": "152",
+   "text": "what his heart was full of within."
+  },
+  {
+   "ref": "153",
+   "text": "When the child's pure kinsmen"
+  },
+  {
+   "ref": "154",
+   "text": "saw that God's grace shone in him,"
+  },
+  {
+   "ref": "155",
+   "text": "they entrusted him to St Gall,"
+  },
+  {
+   "ref": "156",
+   "text": "to all the holy people [there],"
+  },
+  {
+   "ref": "157",
+   "text": "so that he would be taught secular letters"
+  },
+  {
+   "ref": "158",
+   "text": "and his mind be turned to spiritual discipline."
+  },
+  {
+   "ref": "159",
+   "text": "There he received the masters' discipline"
+  },
+  {
+   "ref": "160",
+   "text": "and sweet fruit from the Godhead,"
+  },
+  {
+   "ref": "161",
+   "text": "for the words of those same books"
+  },
+  {
+   "ref": "162",
+   "text": "he made, with deeds, a sweet treasure."
+  },
+  {
+   "ref": "163",
+   "text": "He began to step onto Jacob's ladder;"
+  },
+  {
+   "ref": "164",
+   "text": "he began to weed vice out from among the virtues."
+  },
+  {
+   "ref": "165",
+   "text": "He had heard well from Jesus:"
+  },
+  {
+   "ref": "166",
+   "text": "'If you wish to be perfect,"
+  },
+  {
+   "ref": "167",
+   "text": "then sell what you have, and follow me,"
+  },
+  {
+   "ref": "168",
+   "text": "and give it to the poor; that I advise you.'"
+  },
+  {
+   "ref": "169",
+   "text": "In those same times, near them,"
+  },
+  {
+   "ref": "170",
+   "text": "there was enclosed a recluse;"
+  },
+  {
+   "ref": "171",
+   "text": "Wibrat was her name,"
+  },
+  {
+   "ref": "172",
+   "text": "well known for good works,"
+  },
+  {
+   "ref": "173",
+   "text": "for by sweet labour she"
+  },
+  {
+   "ref": "174",
+   "text": "prepared a temple for God,"
+  },
+  {
+   "ref": "175",
+   "text": "into which her Creator"
+  },
+  {
+   "ref": "176",
+   "text": "would never come empty."
+  },
+  {
+   "ref": "177",
+   "text": "She burned her offering in it"
+  },
+  {
+   "ref": "178",
+   "text": "with true love."
+  },
+  {
+   "ref": "179",
+   "text": "She said with the psalmist:"
+  },
+  {
+   "ref": "180",
+   "text": "In me sunt deus vota tua."
+  },
+  {
+   "ref": "181",
+   "text": "I interpret the words thus"
+  },
+  {
+   "ref": "182",
+   "text": "for unlearned people:"
+  },
+  {
+   "ref": "183",
+   "text": "'God, your vows are with me,"
+  },
+  {
+   "ref": "184",
+   "text": "which I shall render to you in praise.'"
+  },
+  {
+   "ref": "185",
+   "text": "St Ulrich, the young man,"
+  },
+  {
+   "ref": "186",
+   "text": "made known his affairs to the lady."
+  },
+  {
+   "ref": "187",
+   "text": "She said: 'God must be asked about this;"
+  },
+  {
+   "ref": "188",
+   "text": "do not let three days weary you.'"
+  },
+  {
+   "ref": "189",
+   "text": "When the time came to an end,"
+  },
+  {
+   "ref": "190",
+   "text": "the young man came to her again."
+  },
+  {
+   "ref": "191",
+   "text": "She answered him at once from the Spirit:"
+  },
+  {
+   "ref": "192",
+   "text": "'It is not God's will, venerable man,"
+  },
+  {
+   "ref": "193",
+   "text": "that you spend your time here."
+  },
+  {
+   "ref": "194",
+   "text": "I tell you where you will remain."
+  },
+  {
+   "ref": "195",
+   "text": "Towards the eastern lands there is a city"
+  },
+  {
+   "ref": "196",
+   "text": "where a river flows, so Christ tells you;"
+  },
+  {
+   "ref": "197",
+   "text": "that same river divides two lands."
+  },
+  {
+   "ref": "198",
+   "text": "There you will be bishop; be reminded of it."
+  },
+  {
+   "ref": "199",
+   "text": "From heathens and also from Christendom"
+  },
+  {
+   "ref": "200",
+   "text": "you will suffer much adversity there."
+  },
+  {
+   "ref": "201",
+   "text": "Do not despair because of it,"
+  },
+  {
+   "ref": "202",
+   "text": "for he himself says thus:"
+  },
+  {
+   "ref": "203",
+   "text": "\"Trust in me, I have conquered"
+  },
+  {
+   "ref": "204",
+   "text": "the world.\" Your struggle will prevail."
+  },
+  {
+   "ref": "205",
+   "text": "Say: if we act virtuously in God,"
+  },
+  {
+   "ref": "206",
+   "text": "our enemy's command is weakened.'"
+  },
+  {
+   "ref": "207",
+   "text": "As soon as he heard that,"
+  },
+  {
+   "ref": "208",
+   "text": "he came to his most intimate friends"
+  },
+  {
+   "ref": "209",
+   "text": "and told them this secretly,"
+  },
+  {
+   "ref": "210",
+   "text": "and asked them to keep it hidden."
+  },
+  {
+   "ref": "211",
+   "text": "After that he began to seek"
+  },
+  {
+   "ref": "212",
+   "text": "the flowers in the books,"
+  },
+  {
+   "ref": "213",
+   "text": "just in the manner of a bee;"
+  },
+  {
+   "ref": "214",
+   "text": "what was sweetest, that he gathered in."
+  },
+  {
+   "ref": "215",
+   "text": "He strove to win much"
+  },
+  {
+   "ref": "216",
+   "text": "honeycomb, so that at home"
+  },
+  {
+   "ref": "217",
+   "text": "he might pour it out among his people"
+  },
+  {
+   "ref": "218",
+   "text": "and give them to drink of sweet teaching."
+  },
+  {
+   "ref": "219",
+   "text": "He could well say with the psalmist:"
+  },
+  {
+   "ref": "220",
+   "text": "'Your word is far sweeter to me,"
+  },
+  {
+   "ref": "221",
+   "text": "Lord, in my mouth,"
+  },
+  {
+   "ref": "222",
+   "text": "than honey or the honeycomb.'"
+  },
+  {
+   "ref": "223",
+   "text": "He might well also be in the number"
+  },
+  {
+   "ref": "224",
+   "text": "who now preach everywhere,"
+  },
+  {
+   "ref": "225",
+   "text": "Lord Christ, your sweetness,"
+  },
+  {
+   "ref": "226",
+   "text": "which lord David told us of before,"
+  },
+  {
+   "ref": "227",
+   "text": "which is hateful to many a wicked creature."
+  },
+  {
+   "ref": "228",
+   "text": "He took his leave of the brothers."
+  },
+  {
+   "ref": "229",
+   "text": "When he then came home,"
+  },
+  {
+   "ref": "230",
+   "text": "his friends everywhere rejoiced"
+  },
+  {
+   "ref": "231",
+   "text": "and thanked God most willingly"
+  },
+  {
+   "ref": "232",
+   "text": "that he was so greatly improved."
+  },
+  {
+   "ref": "233",
+   "text": "Now Adalbero was then bishop,"
+  },
+  {
+   "ref": "234",
+   "text": "lord over Augsburg,"
+  },
+  {
+   "ref": "235",
+   "text": "not far from there."
+  },
+  {
+   "ref": "236",
+   "text": "To him they entrusted him; a pure life"
+  },
+  {
+   "ref": "237",
+   "text": "was given to him beyond other people;"
+  },
+  {
+   "ref": "238",
+   "text": "his faith and his pure life"
+  },
+  {
+   "ref": "239",
+   "text": "shone before very many men."
+  },
+  {
+   "ref": "240",
+   "text": "They did that for this reason:"
+  },
+  {
+   "ref": "241",
+   "text": "that he might become a chosen vessel;"
+  },
+  {
+   "ref": "242",
+   "text": "if anything blameworthy"
+  },
+  {
+   "ref": "243",
+   "text": "were in his conduct,"
+  },
+  {
+   "ref": "244",
+   "text": "that he should in that mirror"
+  },
+  {
+   "ref": "245",
+   "text": "amend [it], if he would."
+  },
+  {
+   "ref": "246",
+   "text": "When the bishop perceived"
+  },
+  {
+   "ref": "247",
+   "text": "that he was a very steadfast man"
+  },
+  {
+   "ref": "248",
+   "text": "in faith and also in works,"
+  },
+  {
+   "ref": "249",
+   "text": "a diamond of true love,"
+  },
+  {
+   "ref": "250",
+   "text": "adorned with very good ways,"
+  },
+  {
+   "ref": "251",
+   "text": "he began to beg him earnestly"
+  },
+  {
+   "ref": "252",
+   "text": "that outwardly and inwardly"
+  },
+  {
+   "ref": "253",
+   "text": "he should take charge, with his wits,"
+  },
+  {
+   "ref": "254",
+   "text": "of the counsel over the bishopric,"
+  },
+  {
+   "ref": "255",
+   "text": "for he thought him fit for that."
+  },
+  {
+   "ref": "256",
+   "text": "After that it befitted the honourable cleric"
+  },
+  {
+   "ref": "257",
+   "text": "[to make] a journey to Rome,"
+  },
+  {
+   "ref": "258",
+   "text": "so that he might both his affairs and himself"
+  },
+  {
+   "ref": "259",
+   "text": "entrust to those who in the kingdom of heaven"
+  },
+  {
+   "ref": "260",
+   "text": "have power to lock and to open,"
+  },
+  {
+   "ref": "261",
+   "text": "and refresh us here with teaching."
+  },
+  {
+   "ref": "262",
+   "text": "When he came to Rome, to the court,"
+  },
+  {
+   "ref": "263",
+   "text": "the bishop received him very well"
+  },
+  {
+   "ref": "264",
+   "text": "who occupied the apostles' throne."
+  },
+  {
+   "ref": "265",
+   "text": "He was called Marinus; he did not neglect"
+  },
+  {
+   "ref": "266",
+   "text": "to make himself dear to God and to people."
+  },
+  {
+   "ref": "267",
+   "text": "He asked St Ulrich"
+  },
+  {
+   "ref": "268",
+   "text": "who he was and whence he came."
+  },
+  {
+   "ref": "269",
+   "text": "The courtly man answered him:"
+  },
+  {
+   "ref": "270",
+   "text": "'I am, father, a German man,"
+  },
+  {
+   "ref": "271",
+   "text": "Bishop Adalbero's chaplain.'"
+  },
+  {
+   "ref": "272",
+   "text": "Marinus then answered him:"
+  },
+  {
+   "ref": "273",
+   "text": "'Not truly, my son."
+  },
+  {
+   "ref": "274",
+   "text": "Bishop Adalbero is dead;"
+  },
+  {
+   "ref": "275",
+   "text": "he has overcome the body's distress."
+  },
+  {
+   "ref": "276",
+   "text": "God himself has ordained it"
+  },
+  {
+   "ref": "277",
+   "text": "that you shall occupy the see.'"
+  },
+  {
+   "ref": "278",
+   "text": "Then he did as the wise man"
+  },
+  {
+   "ref": "279",
+   "text": "Solomon teaches, and looked at himself."
+  },
+  {
+   "ref": "280",
+   "text": "Humility taught him this:"
+  },
+  {
+   "ref": "281",
+   "text": "he said he was not fit for it,"
+  },
+  {
+   "ref": "282",
+   "text": "he was not worthy of the honour."
+  },
+  {
+   "ref": "283",
+   "text": "The Holy Spirit began to teach"
+  },
+  {
+   "ref": "284",
+   "text": "the pope, so that he said to him:"
+  },
+  {
+   "ref": "285",
+   "text": "'Now that the Church has ease,"
+  },
+  {
+   "ref": "286",
+   "text": "do you flee the little ship,"
+  },
+  {
+   "ref": "287",
+   "text": "so that you will not be its steersman now?"
+  },
+  {
+   "ref": "288",
+   "text": "The day will come, however unwillingly you do it,"
+  },
+  {
+   "ref": "289",
+   "text": "that you must keep God's command,"
+  },
+  {
+   "ref": "290",
+   "text": "when it turns stormy"
+  },
+  {
+   "ref": "291",
+   "text": "and the weather does not spare you"
+  },
+  {
+   "ref": "292",
+   "text": "nor do sorrow and hardship;"
+  },
+  {
+   "ref": "293",
+   "text": "then you must take care of Christendom"
+  },
+  {
+   "ref": "294",
+   "text": "against your will"
+  },
+  {
+   "ref": "295",
+   "text": "and quite cast off fear."
+  },
+  {
+   "ref": "296",
+   "text": "Yet God will be your helper,"
+  },
+  {
+   "ref": "297",
+   "text": "so that you bring that same little ship,"
+  },
+  {
+   "ref": "298",
+   "text": "very weary, to the shore"
+  },
+  {
+   "ref": "299",
+   "text": "to which I now summon you.'"
+  },
+  {
+   "ref": "300",
+   "text": "When the pure man heard that,"
+  },
+  {
+   "ref": "301",
+   "text": "he went away to ponder it."
+  },
+  {
+   "ref": "302",
+   "text": "He made great offerings with prayer;"
+  },
+  {
+   "ref": "303",
+   "text": "a rain of tears flowed from him."
+  },
+  {
+   "ref": "304",
+   "text": "He commended himself to the holy apostles"
+  },
+  {
+   "ref": "305",
+   "text": "and also commended to God the old man's body."
+  },
+  {
+   "ref": "306",
+   "text": "The next day he departed from there;"
+  },
+  {
+   "ref": "307",
+   "text": "his great humility counselled him so."
+  },
+  {
+   "ref": "308",
+   "text": "He did as John tells us"
+  },
+  {
+   "ref": "309",
+   "text": "of Jesus, whom the people pursued"
+  },
+  {
+   "ref": "310",
+   "text": "so that he should not become a king:"
+  },
+  {
+   "ref": "311",
+   "text": "so this man fled the burden."
+  },
+  {
+   "ref": "312",
+   "text": "Here we must turn back."
+  },
+  {
+   "ref": "313",
+   "text": "Then Bishop Adalbero died."
+  },
+  {
+   "ref": "314",
+   "text": "Hiltine was bishop after him"
+  },
+  {
+   "ref": "315",
+   "text": "fifteen years, as I read it,"
+  },
+  {
+   "ref": "316",
+   "text": "whom God took hence for this reason:"
+  },
+  {
+   "ref": "317",
+   "text": "that the praiseworthy St Ulrich"
+  },
+  {
+   "ref": "318",
+   "text": "should occupy the bishop's throne,"
+  },
+  {
+   "ref": "319",
+   "text": "and that the prophecy"
+  },
+  {
+   "ref": "320",
+   "text": "should come to its true fulfilment."
+  },
+  {
+   "ref": "321",
+   "text": "Clergy and people were ready"
+  },
+  {
+   "ref": "322",
+   "text": "to elect him as their lord;"
+  },
+  {
+   "ref": "323",
+   "text": "King Henry also offered his will [to it]."
+  },
+  {
+   "ref": "324",
+   "text": "Here he was elected bishop"
+  },
+  {
+   "ref": "325",
+   "text": "and counted as a prince."
+  },
+  {
+   "ref": "326",
+   "text": "When the virtuous man"
+  },
+  {
+   "ref": "327",
+   "text": "had obtained that same bishopric,"
+  },
+  {
+   "ref": "328",
+   "text": "he began to grow like the day;"
+  },
+  {
+   "ref": "329",
+   "text": "he kept constantly at prayer."
+  },
+  {
+   "ref": "330",
+   "text": "He read and also pondered deeply"
+  },
+  {
+   "ref": "331",
+   "text": "how the noble apostle"
+  },
+  {
+   "ref": "332",
+   "text": "writes of the bishop"
+  },
+  {
+   "ref": "333",
+   "text": "to whom the honour falls."
+  },
+  {
+   "ref": "334",
+   "text": "He says the bishop must be without reproach,"
+  },
+  {
+   "ref": "335",
+   "text": "if he wishes to be saved in his soul,"
+  },
+  {
+   "ref": "336",
+   "text": "and God's steward,"
+  },
+  {
+   "ref": "337",
+   "text": "free of pride and anger,"
+  },
+  {
+   "ref": "338",
+   "text": "of provoking and insolence;"
+  },
+  {
+   "ref": "339",
+   "text": "dishonest gain should be hateful to him;"
+  },
+  {
+   "ref": "340",
+   "text": "a generous host, gentle of mind,"
+  },
+  {
+   "ref": "341",
+   "text": "sober, just, chaste, good;"
+  },
+  {
+   "ref": "342",
+   "text": "he must have a twofold preaching;"
+  },
+  {
+   "ref": "343",
+   "text": "he must stand against false teaching."
+  },
+  {
+   "ref": "344",
+   "text": "Two kinds of virtue in alternation"
+  },
+  {
+   "ref": "345",
+   "text": "the good St Ulrich had."
+  },
+  {
+   "ref": "346",
+   "text": "Unless some need drove him to it,"
+  },
+  {
+   "ref": "347",
+   "text": "he seldom ever remained idle."
+  },
+  {
+   "ref": "348",
+   "text": "When he was not at prayer,"
+  },
+  {
+   "ref": "349",
+   "text": "he constantly read the Holy Scripture."
+  },
+  {
+   "ref": "350",
+   "text": "When he went from embracing"
+  },
+  {
+   "ref": "351",
+   "text": "Rachel, he embraced Leah."
+  },
+  {
+   "ref": "352",
+   "text": "Through Rachel's fair face"
+  },
+  {
+   "ref": "353",
+   "text": "one becomes useless to the world."
+  },
+  {
+   "ref": "354",
+   "text": "This lord did not neglect Leah,"
+  },
+  {
+   "ref": "355",
+   "text": "though he was far better off with Rachel."
+  },
+  {
+   "ref": "356",
+   "text": "He rebuilt God's walls"
+  },
+  {
+   "ref": "357",
+   "text": "and the town's, which had fallen down"
+  },
+  {
+   "ref": "358",
+   "text": "through the force of fire"
+  },
+  {
+   "ref": "359",
+   "text": "and through age. The heathens"
+  },
+  {
+   "ref": "360",
+   "text": "had slain some of his household;"
+  },
+  {
+   "ref": "361",
+   "text": "those who were wounded were healed."
+  },
+  {
+   "ref": "362",
+   "text": "Well could the excellent lord"
+  },
+  {
+   "ref": "363",
+   "text": "guard himself before and behind."
+  },
+  {
+   "ref": "364",
+   "text": "He bore care for all people,"
+  },
+  {
+   "ref": "365",
+   "text": "and yet was steadfast enough of mind."
+  },
+  {
+   "ref": "366",
+   "text": "He acted on St Paul's counsel,"
+  },
+  {
+   "ref": "367",
+   "text": "as he had read [it],"
+  },
+  {
+   "ref": "368",
+   "text": "for he got wise master builders"
+  },
+  {
+   "ref": "369",
+   "text": "who undertook the outer building;"
+  },
+  {
+   "ref": "370",
+   "text": "the inner building he tended himself."
+  },
+  {
+   "ref": "371",
+   "text": "Christ, the foundation, lay beneath it;"
+  },
+  {
+   "ref": "372",
+   "text": "upon it were built gold and silver,"
+  },
+  {
+   "ref": "373",
+   "text": "precious stones of rich kind."
+  },
+  {
+   "ref": "374",
+   "text": "For through his preaching"
+  },
+  {
+   "ref": "375",
+   "text": "and also through good counsel"
+  },
+  {
+   "ref": "376",
+   "text": "many a house of God arose in souls"
+  },
+  {
+   "ref": "377",
+   "text": "to whom God's love was quite unknown,"
+  },
+  {
+   "ref": "378",
+   "text": "whom he by example and teaching"
+  },
+  {
+   "ref": "379",
+   "text": "brought to the sweet conversion."
+  },
+  {
+   "ref": "380",
+   "text": "If anyone was in need of his help,"
+  },
+  {
+   "ref": "381",
+   "text": "how willingly he offered it!"
+  },
+  {
+   "ref": "382",
+   "text": "Far and near"
+  },
+  {
+   "ref": "383",
+   "text": "one found people who credited him"
+  },
+  {
+   "ref": "384",
+   "text": "with goodness and generosity."
+  },
+  {
+   "ref": "385",
+   "text": "His gift was ready for the sick"
+  },
+  {
+   "ref": "386",
+   "text": "and for those who were captive;"
+  },
+  {
+   "ref": "387",
+   "text": "to all people [he] extended bounty."
+  },
+  {
+   "ref": "388",
+   "text": "He might well say, like Job:"
+  },
+  {
+   "ref": "389",
+   "text": "'Upon the ruined came my blessing;"
+  },
+  {
+   "ref": "390",
+   "text": "to the widow I gave comfort,"
+  },
+  {
+   "ref": "391",
+   "text": "to the blind the eye, to the lame the staff;"
+  },
+  {
+   "ref": "392",
+   "text": "I am father of the poor;"
+  },
+  {
+   "ref": "393",
+   "text": "if anyone was wronged, I wept for him;"
+  },
+  {
+   "ref": "394",
+   "text": "whatever hardship did not spare the poor,"
+  },
+  {
+   "ref": "395",
+   "text": "my soul bears the same with him.'"
+  },
+  {
+   "ref": "396",
+   "text": "When he sat at his table,"
+  },
+  {
+   "ref": "397",
+   "text": "he did not forget the poor."
+  },
+  {
+   "ref": "398",
+   "text": "When he had given them every provision,"
+  },
+  {
+   "ref": "399",
+   "text": "he also saw to their clothing."
+  },
+  {
+   "ref": "400",
+   "text": "He mortified himself severely"
+  },
+  {
+   "ref": "401",
+   "text": "for the honour of God."
+  },
+  {
+   "ref": "402",
+   "text": "He wore garments of wool;"
+  },
+  {
+   "ref": "403",
+   "text": "the holy man also avoided meat."
+  },
+  {
+   "ref": "404",
+   "text": "He could say by his deeds,"
+  },
+  {
+   "ref": "405",
+   "text": "as he had seen in St Paul's writing:"
+  },
+  {
+   "ref": "406",
+   "text": "'I make my body ready with chastisement,"
+  },
+  {
+   "ref": "407",
+   "text": "so that my wickedness may not condemn me.'"
+  },
+  {
+   "ref": "408",
+   "text": "At night he lay on the bed"
+  },
+  {
+   "ref": "409",
+   "text": "quite wakeful until day."
+  },
+  {
+   "ref": "410",
+   "text": "At night he brought himself as an offering;"
+  },
+  {
+   "ref": "411",
+   "text": "by day, visibly upon the altar,"
+  },
+  {
+   "ref": "412",
+   "text": "our Lord Jesus Christ,"
+  },
+  {
+   "ref": "413",
+   "text": "who is our saving offering."
+  },
+  {
+   "ref": "414",
+   "text": "Thus he made dear and pleasing"
+  },
+  {
+   "ref": "415",
+   "text": "the offering to his Creator."
+  },
+  {
+   "ref": "416",
+   "text": "By day he served God with Martha;"
+  },
+  {
+   "ref": "417",
+   "text": "Mary he would attend at night,"
+  },
+  {
+   "ref": "418",
+   "text": "where she sat at the feet"
+  },
+  {
+   "ref": "419",
+   "text": "of Jesus; he did not forget the scripture:"
+  },
+  {
+   "ref": "420",
+   "text": "those who draw near his feet"
+  },
+  {
+   "ref": "421",
+   "text": "receive his teaching."
+  },
+  {
+   "ref": "422",
+   "text": "After compline he avoided eating"
+  },
+  {
+   "ref": "423",
+   "text": "and drinking; nor would he forget"
+  },
+  {
+   "ref": "424",
+   "text": "what God himself has spoken:"
+  },
+  {
+   "ref": "425",
+   "text": "'By your words comes your deliverance;"
+  },
+  {
+   "ref": "426",
+   "text": "your words all condemn you.'"
+  },
+  {
+   "ref": "427",
+   "text": "Therefore he constantly said:"
+  },
+  {
+   "ref": "428",
+   "text": "'Lord, set a guard on my mouth;"
+  },
+  {
+   "ref": "429",
+   "text": "keep my lips in your protection.'"
+  },
+  {
+   "ref": "430",
+   "text": "Whenever need compelled him"
+  },
+  {
+   "ref": "431",
+   "text": "so that he had to speak against his will,"
+  },
+  {
+   "ref": "432",
+   "text": "his speech was adorned,"
+  },
+  {
+   "ref": "433",
+   "text": "well embellished with wisdom;"
+  },
+  {
+   "ref": "434",
+   "text": "it was full of measure and sweetness;"
+  },
+  {
+   "ref": "435",
+   "text": "he knew well how to keep discretion."
+  },
+  {
+   "ref": "436",
+   "text": "To humility and to improvement"
+  },
+  {
+   "ref": "437",
+   "text": "his tongue was always ready."
+  },
+  {
+   "ref": "438",
+   "text": "As a wise man taught,"
+  },
+  {
+   "ref": "439",
+   "text": "he turned his words to profit."
+  },
+  {
+   "ref": "440",
+   "text": "Whenever his limbs were weary"
+  },
+  {
+   "ref": "441",
+   "text": "from God's service, he laid them down."
+  },
+  {
+   "ref": "442",
+   "text": "He cared for no kind of feathers;"
+  },
+  {
+   "ref": "443",
+   "text": "he sought bench-cloths or carpets;"
+  },
+  {
+   "ref": "444",
+   "text": "there he took a little sleep on them."
+  },
+  {
+   "ref": "445",
+   "text": "And, to make my story short,"
+  },
+  {
+   "ref": "446",
+   "text": "outwardly people took him for a secular cleric"
+  },
+  {
+   "ref": "447",
+   "text": "and inwardly [he was] in the place of a monk."
+  },
+  {
+   "ref": "448",
+   "text": "He ate very moderately,"
+  },
+  {
+   "ref": "449",
+   "text": "and behaved as if"
+  },
+  {
+   "ref": "450",
+   "text": "he had eaten meat;"
+  },
+  {
+   "ref": "451",
+   "text": "he deceived his table-companions,"
+  },
+  {
+   "ref": "452",
+   "text": "for when he went from table"
+  },
+  {
+   "ref": "453",
+   "text": "he sang Mass and received"
+  },
+  {
+   "ref": "454",
+   "text": "the holy body of God."
+  },
+  {
+   "ref": "455",
+   "text": "At one time it so happened"
+  },
+  {
+   "ref": "456",
+   "text": "that Bishop Conrad of Constance"
+  },
+  {
+   "ref": "457",
+   "text": "came to the city of Augsburg."
+  },
+  {
+   "ref": "458",
+   "text": "There they sat together"
+  },
+  {
+   "ref": "459",
+   "text": "at St Afra's and ate,"
+  },
+  {
+   "ref": "460",
+   "text": "and [he] very shyly went away from there."
+  },
+  {
+   "ref": "461",
+   "text": "Afterwards he sent to the holy man"
+  },
+  {
+   "ref": "462",
+   "text": "a messenger, who found him"
+  },
+  {
+   "ref": "463",
+   "text": "where he was offering the Saviour"
+  },
+  {
+   "ref": "464",
+   "text": "on the altar. When the messenger saw it,"
+  },
+  {
+   "ref": "465",
+   "text": "he afterwards told his lord,"
+  },
+  {
+   "ref": "466",
+   "text": "when he asked for the news"
+  },
+  {
+   "ref": "467",
+   "text": "of where he had been so long."
+  },
+  {
+   "ref": "468",
+   "text": "Then the messenger at once answered him:"
+  },
+  {
+   "ref": "469",
+   "text": "\"I had to wait for the holy man"
+  },
+  {
+   "ref": "470",
+   "text": "until he had finished the Mass.\""
+  },
+  {
+   "ref": "471",
+   "text": "Straight away, when he thought about this,"
+  },
+  {
+   "ref": "472",
+   "text": "with these words on the spot"
+  },
+  {
+   "ref": "473",
+   "text": "Bishop Conrad answered:"
+  },
+  {
+   "ref": "474",
+   "text": "\"Has he sung Mass since?\""
+  },
+  {
+   "ref": "475",
+   "text": "With a smile he took up the talk again:"
+  },
+  {
+   "ref": "476",
+   "text": "\"No one went today so sated"
+  },
+  {
+   "ref": "477",
+   "text": "to where the offering was received at the altar.\""
+  },
+  {
+   "ref": "478",
+   "text": "Whether he said it in jest,"
+  },
+  {
+   "ref": "479",
+   "text": "he spoke it then of the truth,"
+  },
+  {
+   "ref": "480",
+   "text": "for God offered him the food"
+  },
+  {
+   "ref": "481",
+   "text": "that is called the living bread."
+  },
+  {
+   "ref": "482",
+   "text": "With true understanding"
+  },
+  {
+   "ref": "483",
+   "text": "he drank the water of wisdom,"
+  },
+  {
+   "ref": "484",
+   "text": "for he drank from the chalice."
+  },
+  {
+   "ref": "485",
+   "text": "For drunkenness he sang with David:"
+  },
+  {
+   "ref": "486",
+   "text": "Eructavit cor meum verbum bonum [My heart has poured forth a good word]."
+  },
+  {
+   "ref": "487",
+   "text": "For that song God's passion was of profit to him,"
+  },
+  {
+   "ref": "488",
+   "text": "for he thought on it rightly"
+  },
+  {
+   "ref": "489",
+   "text": "when he brought God the offering:"
+  },
+  {
+   "ref": "490",
+   "text": "\"Lord, your chalice makes him drunk"
+  },
+  {
+   "ref": "491",
+   "text": "who wholly despises the wickedness of the flesh.\""
+  },
+  {
+   "ref": "492",
+   "text": "When he read the psalmody,"
+  },
+  {
+   "ref": "493",
+   "text": "very sweet was the voice of the tone,"
+  },
+  {
+   "ref": "494",
+   "text": "so that he and all who read with him"
+  },
+  {
+   "ref": "495",
+   "text": "gained pure hearts without stain,"
+  },
+  {
+   "ref": "496",
+   "text": "and in the sweet devotion"
+  },
+  {
+   "ref": "497",
+   "text": "God's secrets were brought to them,"
+  },
+  {
+   "ref": "498",
+   "text": "that they saw things to come."
+  },
+  {
+   "ref": "499",
+   "text": "That I will tell, as they declared it,"
+  },
+  {
+   "ref": "500",
+   "text": "so that I may make it good,"
+  },
+  {
+   "ref": "501",
+   "text": "for I very unwillingly lie."
+  },
+  {
+   "ref": "502",
+   "text": "When the crypt was being rebuilt,"
+  },
+  {
+   "ref": "503",
+   "text": "after it had fallen down,"
+  },
+  {
+   "ref": "504",
+   "text": "his priest, Rambertus was his name,"
+  },
+  {
+   "ref": "505",
+   "text": "one day went out of his senses."
+  },
+  {
+   "ref": "506",
+   "text": "It seemed to him that St Ulrich"
+  },
+  {
+   "ref": "507",
+   "text": "was reading with him, as was customary,"
+  },
+  {
+   "ref": "508",
+   "text": "and he saw Bishop Adalbero standing,"
+  },
+  {
+   "ref": "509",
+   "text": "coming to him in priestly vestments,"
+  },
+  {
+   "ref": "510",
+   "text": "on the west side in the crypt."
+  },
+  {
+   "ref": "511",
+   "text": "As soon as the lord called to him,"
+  },
+  {
+   "ref": "512",
+   "text": "his mind began to waver;"
+  },
+  {
+   "ref": "513",
+   "text": "what he might do, he was in doubt of it."
+  },
+  {
+   "ref": "514",
+   "text": "He fled the dead man, he ran to the living one;"
+  },
+  {
+   "ref": "515",
+   "text": "\"What shall I do?\" he cried out loud."
+  },
+  {
+   "ref": "516",
+   "text": "Then the holy man answered him:"
+  },
+  {
+   "ref": "517",
+   "text": "\"Tell me, Rambert, why do you look at me?\""
+  },
+  {
+   "ref": "518",
+   "text": "He said, \"Here stands Bishop Adalbero,"
+  },
+  {
+   "ref": "519",
+   "text": "who calls me, and his wish is"
+  },
+  {
+   "ref": "520",
+   "text": "that I help him sing Mass;"
+  },
+  {
+   "ref": "521",
+   "text": "he is ready to sing out.\""
+  },
+  {
+   "ref": "522",
+   "text": "Then Bishop Ulrich said:"
+  },
+  {
+   "ref": "523",
+   "text": "\"Show him obedience quickly.\""
+  },
+  {
+   "ref": "524",
+   "text": "With these words he went to him"
+  },
+  {
+   "ref": "525",
+   "text": "and received such words from him:"
+  },
+  {
+   "ref": "526",
+   "text": "\"Rambert, tell your lord"
+  },
+  {
+   "ref": "527",
+   "text": "that he remembered me so well,"
+  },
+  {
+   "ref": "528",
+   "text": "both with alms and with prayer;"
+  },
+  {
+   "ref": "529",
+   "text": "very finely it lives for him before God,"
+  },
+  {
+   "ref": "530",
+   "text": "for he will find the reward from God."
+  },
+  {
+   "ref": "531",
+   "text": "I tell you a sign of it:"
+  },
+  {
+   "ref": "532",
+   "text": "for I and Fortunatus,"
+  },
+  {
+   "ref": "533",
+   "text": "if our Lord Jesus grants it,"
+  },
+  {
+   "ref": "534",
+   "text": "on Maundy Thursday,"
+  },
+  {
+   "ref": "535",
+   "text": "which comes soon, I tell you this,"
+  },
+  {
+   "ref": "536",
+   "text": "shall bless the chrism here."
+  },
+  {
+   "ref": "537",
+   "text": "Besides that, this crypt will soon fall;"
+  },
+  {
+   "ref": "538",
+   "text": "therefore he must not fail"
+  },
+  {
+   "ref": "539",
+   "text": "to make the foundation well firmer."
+  },
+  {
+   "ref": "540",
+   "text": "You shall also admonish your brothers"
+  },
+  {
+   "ref": "541",
+   "text": "that they have so forgotten me"
+  },
+  {
+   "ref": "542",
+   "text": "in the prayer they promised me;"
+  },
+  {
+   "ref": "543",
+   "text": "unless they perform it soon,"
+  },
+  {
+   "ref": "544",
+   "text": "let them know it, as God lives,"
+  },
+  {
+   "ref": "545",
+   "text": "that they must give answer for it.\""
+  },
+  {
+   "ref": "546",
+   "text": "In the meantime"
+  },
+  {
+   "ref": "547",
+   "text": "the bishop began to hasten,"
+  },
+  {
+   "ref": "548",
+   "text": "going from the king's hall."
+  },
+  {
+   "ref": "549",
+   "text": "Then the fall of the crypt was told him,"
+  },
+  {
+   "ref": "550",
+   "text": "as had been made known to Rambert before."
+  },
+  {
+   "ref": "551",
+   "text": "At this the holy man grew impatient,"
+  },
+  {
+   "ref": "552",
+   "text": "and did not leave off the labour"
+  },
+  {
+   "ref": "553",
+   "text": "until the crypt was made ready."
+  },
+  {
+   "ref": "554",
+   "text": "Later it happened at Waringen"
+  },
+  {
+   "ref": "555",
+   "text": "that he was again to sing"
+  },
+  {
+   "ref": "556",
+   "text": "the psalms with St Ulrich."
+  },
+  {
+   "ref": "557",
+   "text": "Then he was terribly frightened"
+  },
+  {
+   "ref": "558",
+   "text": "and again looked at the bishop."
+  },
+  {
+   "ref": "559",
+   "text": "He too began to ask him"
+  },
+  {
+   "ref": "560",
+   "text": "what troubled him. Then he said:"
+  },
+  {
+   "ref": "561",
+   "text": "\"I see Bishop Adalbero"
+  },
+  {
+   "ref": "562",
+   "text": "in holy vestments standing here by me,"
+  },
+  {
+   "ref": "563",
+   "text": "who wants to go to the altar"
+  },
+  {
+   "ref": "564",
+   "text": "and wants to serve my Lord here;"
+  },
+  {
+   "ref": "565",
+   "text": "he commands me to be his helper.\""
+  },
+  {
+   "ref": "566",
+   "text": "In this man has come true"
+  },
+  {
+   "ref": "567",
+   "text": "what David said many years ago:"
+  },
+  {
+   "ref": "568",
+   "text": "Cum sancto sanctus eris"
+  },
+  {
+   "ref": "569",
+   "text": "et cum perverso perverteris [With the holy you will be holy, and with the perverse you will be perverted]."
+  },
+  {
+   "ref": "570",
+   "text": "This I must interpret thus:"
+  },
+  {
+   "ref": "571",
+   "text": "if you are with holy people,"
+  },
+  {
+   "ref": "572",
+   "text": "you become pure with holy people."
+  },
+  {
+   "ref": "573",
+   "text": "That showed well in this man,"
+  },
+  {
+   "ref": "574",
+   "text": "here, truly, I do not pass over in silence"
+  },
+  {
+   "ref": "575",
+   "text": "how on Easter Day it"
+  },
+  {
+   "ref": "576",
+   "text": "befell him, when he wished to sing Mass"
+  },
+  {
+   "ref": "577",
+   "text": "amid significant things:"
+  },
+  {
+   "ref": "578",
+   "text": "when he began to bless God's body,"
+  },
+  {
+   "ref": "579",
+   "text": "many a man saw there God's right hand."
+  },
+  {
+   "ref": "580",
+   "text": "When the Mass was completed,"
+  },
+  {
+   "ref": "581",
+   "text": "a priest, Helrich, thought of it,"
+  },
+  {
+   "ref": "582",
+   "text": "who had led the singing in the choir;"
+  },
+  {
+   "ref": "583",
+   "text": "he went after the bishop"
+  },
+  {
+   "ref": "584",
+   "text": "and told him of it very indiscreetly."
+  },
+  {
+   "ref": "585",
+   "text": "Then he said it were better kept silent"
+  },
+  {
+   "ref": "586",
+   "text": "than that it be told in the ears"
+  },
+  {
+   "ref": "587",
+   "text": "of the people; that did not please him."
+  },
+  {
+   "ref": "588",
+   "text": "When the priest heard that,"
+  },
+  {
+   "ref": "589",
+   "text": "he was ashamed, and destroyed"
+  },
+  {
+   "ref": "590",
+   "text": "his sight entirely with weeping:"
+  },
+  {
+   "ref": "591",
+   "text": "never again did he see the light."
+  },
+  {
+   "ref": "592",
+   "text": "The man of God thought of [human] frailty;"
+  },
+  {
+   "ref": "593",
+   "text": "human praise was hateful to him;"
+  },
+  {
+   "ref": "594",
+   "text": "he feared he might fall into pride,"
+  },
+  {
+   "ref": "595",
+   "text": "as people very often do from praise."
+  },
+  {
+   "ref": "596",
+   "text": "He thanked God for the graces he had."
+  },
+  {
+   "ref": "597",
+   "text": "Of the saints it is written thus:"
+  },
+  {
+   "ref": "598",
+   "text": "from virtue to virtue they go"
+  },
+  {
+   "ref": "599",
+   "text": "until they abide with God in Zion."
+  },
+  {
+   "ref": "600",
+   "text": "He was like"
+  },
+  {
+   "ref": "601",
+   "text": "a creature of heaven"
+  },
+  {
+   "ref": "602",
+   "text": "that saw behind and also before."
+  },
+  {
+   "ref": "603",
+   "text": "To the Holy Spirit he gave the choice;"
+  },
+  {
+   "ref": "604",
+   "text": "he made himself ready for the ascent;"
+  },
+  {
+   "ref": "605",
+   "text": "he followed it wherever it led him."
+  },
+  {
+   "ref": "606",
+   "text": "For since he cared nothing for wickedness,"
+  },
+  {
+   "ref": "607",
+   "text": "he climbed the ridge of virtue."
+  },
+  {
+   "ref": "608",
+   "text": "One night before Maundy Thursday"
+  },
+  {
+   "ref": "609",
+   "text": "a voice spoke to him, I tell you:"
+  },
+  {
+   "ref": "610",
+   "text": "\"Know, Bishop Ulrich,"
+  },
+  {
+   "ref": "611",
+   "text": "that guests are coming to your court,"
+  },
+  {
+   "ref": "612",
+   "text": "whom you shall receive;"
+  },
+  {
+   "ref": "613",
+   "text": "the time is very near.\""
+  },
+  {
+   "ref": "614",
+   "text": "The lord, because of these things,"
+  },
+  {
+   "ref": "615",
+   "text": "began to wake from the dream,"
+  },
+  {
+   "ref": "616",
+   "text": "and then began to ponder hard"
+  },
+  {
+   "ref": "617",
+   "text": "who the noble guests might be."
+  },
+  {
+   "ref": "618",
+   "text": "The sleep that the lord slept"
+  },
+  {
+   "ref": "619",
+   "text": "when the voice called to him thus,"
+  },
+  {
+   "ref": "620",
+   "text": "the dream was not deceptive;"
+  },
+  {
+   "ref": "621",
+   "text": "it was very like the sleep"
+  },
+  {
+   "ref": "622",
+   "text": "of which in the Canticles"
+  },
+  {
+   "ref": "623",
+   "text": "the bride of love says to her beloved:"
+  },
+  {
+   "ref": "624",
+   "text": "\"I sleep, my heart wakes;"
+  },
+  {
+   "ref": "625",
+   "text": "I have perceived his love.\""
+  },
+  {
+   "ref": "626",
+   "text": "When God's watchman"
+  },
+  {
+   "ref": "627",
+   "text": "lay resting in the dream,"
+  },
+  {
+   "ref": "628",
+   "text": "a voice spoke to him thus:"
+  },
+  {
+   "ref": "629",
+   "text": "\"Bishop Ulrich, hear me:"
+  },
+  {
+   "ref": "630",
+   "text": "God has heard your prayer;"
+  },
+  {
+   "ref": "631",
+   "text": "your almsgiving is a worthy messenger,"
+  },
+  {
+   "ref": "632",
+   "text": "to whom he has entrusted you."
+  },
+  {
+   "ref": "633",
+   "text": "Bishop Adalbero and Fortunatus"
+  },
+  {
+   "ref": "634",
+   "text": "are sent to you for this,"
+  },
+  {
+   "ref": "635",
+   "text": "that they may be there, [and with] your hand"
+  },
+  {
+   "ref": "636",
+   "text": "shall bless God's body today and tomorrow,"
+  },
+  {
+   "ref": "637",
+   "text": "not hidden from some.\""
+  },
+  {
+   "ref": "638",
+   "text": "The next morning very early"
+  },
+  {
+   "ref": "639",
+   "text": "the noble prince set to it,"
+  },
+  {
+   "ref": "640",
+   "text": "where he wished to serve God."
+  },
+  {
+   "ref": "641",
+   "text": "Then above him was seen shining"
+  },
+  {
+   "ref": "642",
+   "text": "God's right hand with his hand,"
+  },
+  {
+   "ref": "643",
+   "text": "wherever he turned the sign of the cross."
+  },
+  {
+   "ref": "644",
+   "text": "Good people saw that,"
+  },
+  {
+   "ref": "645",
+   "text": "who declared it after his death."
+  },
+  {
+   "ref": "646",
+   "text": "When they went to the altar"
+  },
+  {
+   "ref": "647",
+   "text": "and received God's body,"
+  },
+  {
+   "ref": "648",
+   "text": "he laid his finger over their mouth;"
+  },
+  {
+   "ref": "649",
+   "text": "by that he made known to them"
+  },
+  {
+   "ref": "650",
+   "text": "that they should not tell it"
+  },
+  {
+   "ref": "651",
+   "text": "to anyone, nor proclaim it."
+  },
+  {
+   "ref": "652",
+   "text": "When the Mass had been sung,"
+  },
+  {
+   "ref": "653",
+   "text": "that night he no longer held it back:"
+  },
+  {
+   "ref": "654",
+   "text": "he invited them into his private chamber"
+  },
+  {
+   "ref": "655",
+   "text": "and told them the meaning."
+  },
+  {
+   "ref": "656",
+   "text": "and commanded them that in his lifetime"
+  },
+  {
+   "ref": "657",
+   "text": "they should tell it to no person."
+  },
+  {
+   "ref": "658",
+   "text": "Later it happened again at one time,"
+  },
+  {
+   "ref": "659",
+   "text": "when he lay at rest in the night,"
+  },
+  {
+   "ref": "660",
+   "text": "that St Afra, fair of appearance,"
+  },
+  {
+   "ref": "661",
+   "text": "with her robe girded up, in bright garments,"
+  },
+  {
+   "ref": "662",
+   "text": "came to his bed,"
+  },
+  {
+   "ref": "663",
+   "text": "and she at once asked him to follow her,"
+  },
+  {
+   "ref": "664",
+   "text": "and led him straight to the Lechfeld."
+  },
+  {
+   "ref": "665",
+   "text": "There they found St Peter"
+  },
+  {
+   "ref": "666",
+   "text": "with bishops and with many saints,"
+  },
+  {
+   "ref": "667",
+   "text": "as when one means to hold a synod."
+  },
+  {
+   "ref": "668",
+   "text": "He well recognised the saints"
+  },
+  {
+   "ref": "669",
+   "text": "whom he had sent on ahead in his own time,"
+  },
+  {
+   "ref": "670",
+   "text": "and whom God's grace made known to him there."
+  },
+  {
+   "ref": "671",
+   "text": "They sat in council in that place"
+  },
+  {
+   "ref": "672",
+   "text": "and did as John says,"
+  },
+  {
+   "ref": "673",
+   "text": "where the voice of the martyrs complains"
+  },
+  {
+   "ref": "674",
+   "text": "and asks for vengeance upon those"
+  },
+  {
+   "ref": "675",
+   "text": "who torment them here in the body."
+  },
+  {
+   "ref": "676",
+   "text": "So their complaint was united"
+  },
+  {
+   "ref": "677",
+   "text": "against Duke Arnold alone."
+  },
+  {
+   "ref": "678",
+   "text": "He was still among the number of the living"
+  },
+  {
+   "ref": "679",
+   "text": "and laid waste the churches everywhere;"
+  },
+  {
+   "ref": "680",
+   "text": "he gave their property wholly to the laity."
+  },
+  {
+   "ref": "681",
+   "text": "For that they condemned him, truly."
+  },
+  {
+   "ref": "682",
+   "text": "Two swords were brought forward there,"
+  },
+  {
+   "ref": "683",
+   "text": "one of which has no hilt."
+  },
+  {
+   "ref": "684",
+   "text": "About this St Peter began to speak"
+  },
+  {
+   "ref": "685",
+   "text": "with St Ulrich, the pure man."
+  },
+  {
+   "ref": "686",
+   "text": "He said: 'Tell King Henry"
+  },
+  {
+   "ref": "687",
+   "text": "the swords have a meaning."
+  },
+  {
+   "ref": "688",
+   "text": "The one that you see without the hilt"
+  },
+  {
+   "ref": "689",
+   "text": "signifies the one who is not consecrated;"
+  },
+  {
+   "ref": "690",
+   "text": "the sword with the hilt"
+  },
+  {
+   "ref": "691",
+   "text": "[signifies] the one who through consecration is worthy of the realm.'"
+  },
+  {
+   "ref": "692",
+   "text": "Then the council of the saints broke up."
+  },
+  {
+   "ref": "693",
+   "text": "St Afra showed him the place"
+  },
+  {
+   "ref": "694",
+   "text": "where later King Otto pitched his tents."
+  },
+  {
+   "ref": "695",
+   "text": "With a speech he stirred up his army"
+  },
+  {
+   "ref": "696",
+   "text": "so that they made an expedition into Lombardy"
+  },
+  {
+   "ref": "697",
+   "text": "and King Berengar became subject to him."
+  },
+  {
+   "ref": "698",
+   "text": "She told him that the dreadful people"
+  },
+  {
+   "ref": "699",
+   "text": "of the Hungarians would fall upon the German lands,"
+  },
+  {
+   "ref": "700",
+   "text": "and though they did us great harm,"
+  },
+  {
+   "ref": "701",
+   "text": "Christendom would still win the victory."
+  },
+  {
+   "ref": "702",
+   "text": "Oh, how well [it goes with] a worthy man"
+  },
+  {
+   "ref": "703",
+   "text": "to whom God grants such great honour"
+  },
+  {
+   "ref": "704",
+   "text": "that he is made like the apostles!"
+  },
+  {
+   "ref": "705",
+   "text": "St Peter dreamed at one time"
+  },
+  {
+   "ref": "706",
+   "text": "that a vessel was let down to him from heaven;"
+  },
+  {
+   "ref": "707",
+   "text": "that signified to him the conversion of the people."
+  },
+  {
+   "ref": "708",
+   "text": "St Paul too was caught up"
+  },
+  {
+   "ref": "709",
+   "text": "as far as the third heaven,"
+  },
+  {
+   "ref": "710",
+   "text": "where he heard God's secrets,"
+  },
+  {
+   "ref": "711",
+   "text": "that is undeniable."
+  },
+  {
+   "ref": "712",
+   "text": "To St Ulrich [God] sent his right hand;"
+  },
+  {
+   "ref": "713",
+   "text": "it appeared upon his hand,"
+  },
+  {
+   "ref": "714",
+   "text": "as I will tell hereafter"
+  },
+  {
+   "ref": "715",
+   "text": "before I come to the end."
+  },
+  {
+   "ref": "716",
+   "text": "He heard and saw God's secrets;"
+  },
+  {
+   "ref": "717",
+   "text": "he knew beforehand of the people's misfortune."
+  },
+  {
+   "ref": "718",
+   "text": "That he did not wish at that time"
+  },
+  {
+   "ref": "719",
+   "text": "to make known to the people;"
+  },
+  {
+   "ref": "720",
+   "text": "he told it to his close"
+  },
+  {
+   "ref": "721",
+   "text": "friends, secretly."
+  },
+  {
+   "ref": "722",
+   "text": "When the blessed man perceived"
+  },
+  {
+   "ref": "723",
+   "text": "that the people spoke of him as the best,"
+  },
+  {
+   "ref": "724",
+   "text": "he did not exalt himself on that account;"
+  },
+  {
+   "ref": "725",
+   "text": "he gave thanks to God for what had happened."
+  },
+  {
+   "ref": "726",
+   "text": "He thanked God alone;"
+  },
+  {
+   "ref": "727",
+   "text": "the pure man could say"
+  },
+  {
+   "ref": "728",
+   "text": "with St Paul: 'Whatever is mine"
+  },
+  {
+   "ref": "729",
+   "text": "must be by the grace of God.'"
+  },
+  {
+   "ref": "730",
+   "text": "Nor did he leave it undone;"
+  },
+  {
+   "ref": "731",
+   "text": "he began to care for his people."
+  },
+  {
+   "ref": "732",
+   "text": "He taught them with the word of God;"
+  },
+  {
+   "ref": "733",
+   "text": "he put his talents out to interest."
+  },
+  {
+   "ref": "734",
+   "text": "He took his whole bishopric in hand;"
+  },
+  {
+   "ref": "735",
+   "text": "laity, clergy, all alike"
+  },
+  {
+   "ref": "736",
+   "text": "he took pains to provide for,"
+  },
+  {
+   "ref": "737",
+   "text": "evening and morning."
+  },
+  {
+   "ref": "738",
+   "text": "He pursued justice with propriety;"
+  },
+  {
+   "ref": "739",
+   "text": "he was in great haste for the kingdom of heaven."
+  },
+  {
+   "ref": "740",
+   "text": "First he began to inquire,"
+  },
+  {
+   "ref": "741",
+   "text": "pressing the priests hard,"
+  },
+  {
+   "ref": "742",
+   "text": "whether with right teaching"
+  },
+  {
+   "ref": "743",
+   "text": "they stood for the people's conversion,"
+  },
+  {
+   "ref": "744",
+   "text": "and whether by their deeds"
+  },
+  {
+   "ref": "745",
+   "text": "they confirmed their preaching;"
+  },
+  {
+   "ref": "746",
+   "text": "for wherever their life is in any way despised,"
+  },
+  {
+   "ref": "747",
+   "text": "there their preaching is worthless."
+  },
+  {
+   "ref": "748",
+   "text": "After that the laity had to"
+  },
+  {
+   "ref": "749",
+   "text": "[join] in the same dance."
+  },
+  {
+   "ref": "750",
+   "text": "He asked whether they would follow"
+  },
+  {
+   "ref": "751",
+   "text": "their teaching, as they should,"
+  },
+  {
+   "ref": "752",
+   "text": "whether they kept holy the days"
+  },
+  {
+   "ref": "753",
+   "text": "that God gives them to keep holy,"
+  },
+  {
+   "ref": "754",
+   "text": "and whether they went to church"
+  },
+  {
+   "ref": "755",
+   "text": "and received God's sacraments."
+  },
+  {
+   "ref": "756",
+   "text": "He ordered the tithe to be given rightly."
+  },
+  {
+   "ref": "757",
+   "text": "When he had set all that straight,"
+  },
+  {
+   "ref": "758",
+   "text": "simony and all heretics' ways"
+  },
+  {
+   "ref": "759",
+   "text": "the wise grey-haired man forbade."
+  },
+  {
+   "ref": "760",
+   "text": "When he was to ordain priests"
+  },
+  {
+   "ref": "761",
+   "text": "or to grant churches"
+  },
+  {
+   "ref": "762",
+   "text": "or to give chrism,"
+  },
+  {
+   "ref": "763",
+   "text": "he wanted no gift for it."
+  },
+  {
+   "ref": "764",
+   "text": "The place was very well known to him"
+  },
+  {
+   "ref": "765",
+   "text": "where it stood in the Gospel:"
+  },
+  {
+   "ref": "766",
+   "text": "'You have received it freely;"
+  },
+  {
+   "ref": "767",
+   "text": "freely you shall give it.'"
+  },
+  {
+   "ref": "768",
+   "text": "If anyone gave him something willingly,"
+  },
+  {
+   "ref": "769",
+   "text": "he graciously did not refuse it."
+  },
+  {
+   "ref": "770",
+   "text": "For St Mary's he established the law,"
+  },
+  {
+   "ref": "771",
+   "text": "whether knight or servant,"
+  },
+  {
+   "ref": "772",
+   "text": "for whoever belonged to her household,"
+  },
+  {
+   "ref": "773",
+   "text": "that neither by deeds nor by word"
+  },
+  {
+   "ref": "774",
+   "text": "should anyone do him any harm."
+  },
+  {
+   "ref": "775",
+   "text": "He made this statute firm."
+  },
+  {
+   "ref": "776",
+   "text": "He also began to direct them"
+  },
+  {
+   "ref": "777",
+   "text": "and smooth them in good discipline,"
+  },
+  {
+   "ref": "778",
+   "text": "so that they spared the people harm,"
+  },
+  {
+   "ref": "779",
+   "text": "for they"
+  },
+  {
+   "ref": "780",
+   "text": "should profit by nature's command,"
+  },
+  {
+   "ref": "781",
+   "text": "which God gave them in the beginning:"
+  },
+  {
+   "ref": "782",
+   "text": "'What you would wish a man to"
+  },
+  {
+   "ref": "783",
+   "text": "spare you, spare me that too.'"
+  },
+  {
+   "ref": "784",
+   "text": "The Gospel also says,"
+  },
+  {
+   "ref": "785",
+   "text": "if we keep it, it will benefit us:"
+  },
+  {
+   "ref": "786",
+   "text": "'Whatever you desire from people,"
+  },
+  {
+   "ref": "787",
+   "text": "that they shall be granted by you.'"
+  },
+  {
+   "ref": "788",
+   "text": "So he stepped from virtue to virtue."
+  },
+  {
+   "ref": "789",
+   "text": "Now he wished to dislodge him from that place,"
+  },
+  {
+   "ref": "790",
+   "text": "who for many years and many a season"
+  },
+  {
+   "ref": "791",
+   "text": "has been the enemy of the human race."
+  },
+  {
+   "ref": "792",
+   "text": "For it happened at that same time"
+  },
+  {
+   "ref": "793",
+   "text": "that Emperor Otto's son began a conflict"
+  },
+  {
+   "ref": "794",
+   "text": "against his uncle Henry,"
+  },
+  {
+   "ref": "795",
+   "text": "duke over Bavaria."
+  },
+  {
+   "ref": "796",
+   "text": "Liudolf was the son called,"
+  },
+  {
+   "ref": "797",
+   "text": "and was lord over Swabia."
+  },
+  {
+   "ref": "798",
+   "text": "When the emperor could not quell the trouble,"
+  },
+  {
+   "ref": "799",
+   "text": "he then offered help to his brother."
+  },
+  {
+   "ref": "800",
+   "text": "Now there was a count palatine Arnulf"
+  },
+  {
+   "ref": "801",
+   "text": "by name, in loyalty a wolf."
+  },
+  {
+   "ref": "802",
+   "text": "To him the lord entrusted Bavaria"
+  },
+  {
+   "ref": "803",
+   "text": "and went at once to Saxony to the emperor."
+  },
+  {
+   "ref": "804",
+   "text": "Then this same faithless man"
+  },
+  {
+   "ref": "805",
+   "text": "made the land subject to Liudolf."
+  },
+  {
+   "ref": "806",
+   "text": "When St Ulrich heard of that,"
+  },
+  {
+   "ref": "807",
+   "text": "he gathered himself with knights"
+  },
+  {
+   "ref": "808",
+   "text": "and left plenty of them in the city,"
+  },
+  {
+   "ref": "809",
+   "text": "which he asked them to guard closely,"
+  },
+  {
+   "ref": "810",
+   "text": "and set out toward the land of Bavaria,"
+  },
+  {
+   "ref": "811",
+   "text": "where he found Emperor Otto."
+  },
+  {
+   "ref": "812",
+   "text": "The tyrant at once marched before Augsburg;"
+  },
+  {
+   "ref": "813",
+   "text": "with plunder he did great damage."
+  },
+  {
+   "ref": "814",
+   "text": "He captured a great part of the knights;"
+  },
+  {
+   "ref": "815",
+   "text": "the rope of sin encircled his soul."
+  },
+  {
+   "ref": "816",
+   "text": "Soon after these things"
+  },
+  {
+   "ref": "817",
+   "text": "St Ulrich came to Schwabmünchen."
+  },
+  {
+   "ref": "818",
+   "text": "There King Liudolf besieged him."
+  },
+  {
+   "ref": "819",
+   "text": "From that his gain turned out badly,"
+  },
+  {
+   "ref": "820",
+   "text": "for because of that, within a few days,"
+  },
+  {
+   "ref": "821",
+   "text": "his brother Dietpald began to chase him,"
+  },
+  {
+   "ref": "822",
+   "text": "and with him Count Adalbert,"
+  },
+  {
+   "ref": "823",
+   "text": "who was a good warrior in the fight."
+  },
+  {
+   "ref": "824",
+   "text": "They drove him back to his land"
+  },
+  {
+   "ref": "825",
+   "text": "with very great disgrace."
+  },
+  {
+   "ref": "826",
+   "text": "His brother Hermann was slain."
+  },
+  {
+   "ref": "827",
+   "text": "Of Count Adalbert I will tell,"
+  },
+  {
+   "ref": "828",
+   "text": "for he fought very manfully."
+  },
+  {
+   "ref": "829",
+   "text": "One may liken him to Maccabeus:"
+  },
+  {
+   "ref": "830",
+   "text": "Judas fought for his brothers,"
+  },
+  {
+   "ref": "831",
+   "text": "so did this man for Christendom."
+  },
+  {
+   "ref": "832",
+   "text": "Therefore one may well believe"
+  },
+  {
+   "ref": "833",
+   "text": "that he is delivered from death,"
+  },
+  {
+   "ref": "834",
+   "text": "and that he has the joy"
+  },
+  {
+   "ref": "835",
+   "text": "from which he shall never be parted."
+  },
+  {
+   "ref": "836",
+   "text": "The bishop took up his body;"
+  },
+  {
+   "ref": "837",
+   "text": "he buried him at St Mary's."
+  },
+  {
+   "ref": "838",
+   "text": "And since things then went so well for him,"
+  },
+  {
+   "ref": "839",
+   "text": "fear constrained all the people,"
+  },
+  {
+   "ref": "840",
+   "text": "so that no one laid hands on anything"
+  },
+  {
+   "ref": "841",
+   "text": "that belonged to Augsburg, throughout the land;"
+  },
+  {
+   "ref": "842",
+   "text": "for all came to grief from it"
+  },
+  {
+   "ref": "843",
+   "text": "who did any harm to the holy man."
+  },
+  {
+   "ref": "844",
+   "text": "When they made amends to the pure man,"
+  },
+  {
+   "ref": "845",
+   "text": "he won God's favour for them."
+  },
+  {
+   "ref": "846",
+   "text": "Much of the wonder I will pass over in silence;"
+  },
+  {
+   "ref": "847",
+   "text": "a very little I will tell."
+  },
+  {
+   "ref": "848",
+   "text": "There was a man near here;"
+  },
+  {
+   "ref": "849",
+   "text": "many say that it is the truth."
+  },
+  {
+   "ref": "850",
+   "text": "He raved and tore his hands;"
+  },
+  {
+   "ref": "851",
+   "text": "so raving he departed [this life]."
+  },
+  {
+   "ref": "852",
+   "text": "Someone stole a book in Augsburg"
+  },
+  {
+   "ref": "853",
+   "text": "and bought a horse; he did not hide it"
+  },
+  {
+   "ref": "854",
+   "text": "from his wife, for he said to her:"
+  },
+  {
+   "ref": "855",
+   "text": "'It turned out far better for me"
+  },
+  {
+   "ref": "856",
+   "text": "that I carried the book away,"
+  },
+  {
+   "ref": "857",
+   "text": "with which I got this fine horse,"
+  },
+  {
+   "ref": "858",
+   "text": "than if I had left it there.'"
+  },
+  {
+   "ref": "859",
+   "text": "Then the woman said, when she heard it:"
+  },
+  {
+   "ref": "860",
+   "text": "'It would have been better for you to avoid"
+  },
+  {
+   "ref": "861",
+   "text": "ever touching it with your limbs.'"
+  },
+  {
+   "ref": "862",
+   "text": "When later he stroked the horse,"
+  },
+  {
+   "ref": "863",
+   "text": "it dealt him his death."
+  },
+  {
+   "ref": "864",
+   "text": "Later Count Palatine Arnulf paid for it,"
+  },
+  {
+   "ref": "865",
+   "text": "who was so bold to his own harm."
+  },
+  {
+   "ref": "866",
+   "text": "When Regensburg was besieged,"
+  },
+  {
+   "ref": "867",
+   "text": "he was slain on a sally."
+  },
+  {
+   "ref": "868",
+   "text": "A man from Eichstätt took a tablecloth"
+  },
+  {
+   "ref": "869",
+   "text": "among the plunder; that was a poor thing."
+  },
+  {
+   "ref": "870",
+   "text": "The devil at once tormented him,"
+  },
+  {
+   "ref": "871",
+   "text": "who nowhere found the place"
+  },
+  {
+   "ref": "872",
+   "text": "where he could hide himself."
+  },
+  {
+   "ref": "873",
+   "text": "Holy water did him no good."
+  },
+  {
+   "ref": "874",
+   "text": "He could never become free of him,"
+  },
+  {
+   "ref": "875",
+   "text": "but he was visibly beside him at all times,"
+  },
+  {
+   "ref": "876",
+   "text": "until he brought the cloth back."
+  },
+  {
+   "ref": "877",
+   "text": "As soon as he spoke of it to the bishop,"
+  },
+  {
+   "ref": "878",
+   "text": "because he was full of goodness,"
+  },
+  {
+   "ref": "879",
+   "text": "he was well delivered by him."
+  },
+  {
+   "ref": "880",
+   "text": "In those same times"
+  },
+  {
+   "ref": "881",
+   "text": "there wished to ride against each other in battle"
+  },
+  {
+   "ref": "882",
+   "text": "Emperor Otto and his son."
+  },
+  {
+   "ref": "883",
+   "text": "Then St Ulrich made the reconciliation."
+  },
+  {
+   "ref": "884",
+   "text": "In this Bishop Hartbert helped him,"
+  },
+  {
+   "ref": "885",
+   "text": "of Chur, a true servant of God."
+  },
+  {
+   "ref": "886",
+   "text": "He knew well that they are children of God,"
+  },
+  {
+   "ref": "887",
+   "text": "those who are peacemakers."
+  },
+  {
+   "ref": "888",
+   "text": "For the Holy Spirit taught them it,"
+  },
+  {
+   "ref": "889",
+   "text": "who turned it to good."
+  },
+  {
+   "ref": "890",
+   "text": "For true love"
+  },
+  {
+   "ref": "891",
+   "text": "came into the lords' minds."
+  },
+  {
+   "ref": "892",
+   "text": "The son surrendered willingly"
+  },
+  {
+   "ref": "893",
+   "text": "to the mighty Emperor Otto."
+  },
+  {
+   "ref": "894",
+   "text": "Then he received his son."
+  },
+  {
+   "ref": "895",
+   "text": "This story fits very well"
+  },
+  {
+   "ref": "896",
+   "text": "with what stands in the Gospel:"
+  },
+  {
+   "ref": "897",
+   "text": "the father rejoiced over the son."
+  },
+  {
+   "ref": "898",
+   "text": "Each son was as good as dead,"
+  },
+  {
+   "ref": "899",
+   "text": "for they were in great distress."
+  },
+  {
+   "ref": "900",
+   "text": "Here there was joy everywhere,"
+  },
+  {
+   "ref": "901",
+   "text": "a great sound of God's praise."
+  },
+  {
+   "ref": "902",
+   "text": "The people rightly praised God"
+  },
+  {
+   "ref": "903",
+   "text": "that they were delivered by His servant."
+  },
+  {
+   "ref": "904",
+   "text": "After that it happened, a year later,"
+  },
+  {
+   "ref": "905",
+   "text": "when from God's birth there were in truth"
+  },
+  {
+   "ref": "906",
+   "text": "nine hundred and fifty-five years,"
+  },
+  {
+   "ref": "907",
+   "text": "that he was sorely troubled,"
+  },
+  {
+   "ref": "908",
+   "text": "for the host of the Hungarians went out."
+  },
+  {
+   "ref": "909",
+   "text": "From the Danube they occupied entirely"
+  },
+  {
+   "ref": "910",
+   "text": "the land as far as the Black Forest,"
+  },
+  {
+   "ref": "911",
+   "text": "and the mountains suffered sorely from them,"
+  },
+  {
+   "ref": "912",
+   "text": "from plundering and from burning,"
+  },
+  {
+   "ref": "913",
+   "text": "the people in the German land."
+  },
+  {
+   "ref": "914",
+   "text": "St Afra's church was burnt."
+  },
+  {
+   "ref": "915",
+   "text": "They besieged Augsburg straightaway."
+  },
+  {
+   "ref": "916",
+   "text": "Then the renowned bishop acted"
+  },
+  {
+   "ref": "917",
+   "text": "not like a hireling"
+  },
+  {
+   "ref": "918",
+   "text": "who flees at once"
+  },
+  {
+   "ref": "919",
+   "text": "when the wolf draws near."
+  },
+  {
+   "ref": "920",
+   "text": "He did not forget his sheep,"
+  },
+  {
+   "ref": "921",
+   "text": "however beyond measure the wolves were."
+  },
+  {
+   "ref": "922",
+   "text": "He set himself against them like a warrior;"
+  },
+  {
+   "ref": "923",
+   "text": "he asked God to take charge of the matter."
+  },
+  {
+   "ref": "924",
+   "text": "When the knights at the gates"
+  },
+  {
+   "ref": "925",
+   "text": "fought with the points of swords,"
+  },
+  {
+   "ref": "926",
+   "text": "and missiles thick as rain"
+  },
+  {
+   "ref": "927",
+   "text": "flew at the gleaming shields,"
+  },
+  {
+   "ref": "928",
+   "text": "he sat upon a horse;"
+  },
+  {
+   "ref": "929",
+   "text": "shield and helmet he forgot;"
+  },
+  {
+   "ref": "930",
+   "text": "he put a stole on himself;"
+  },
+  {
+   "ref": "931",
+   "text": "through the midst he rode secure."
+  },
+  {
+   "ref": "932",
+   "text": "See here the new Joshua,"
+  },
+  {
+   "ref": "933",
+   "text": "who in the Old Law had the ark"
+  },
+  {
+   "ref": "934",
+   "text": "carried around Jericho"
+  },
+  {
+   "ref": "935",
+   "text": "and had the trumpets blown."
+  },
+  {
+   "ref": "936",
+   "text": "Joshua was outside the wall;"
+  },
+  {
+   "ref": "937",
+   "text": "inside, this gentle man"
+  },
+  {
+   "ref": "938",
+   "text": "cared for the people faithfully."
+  },
+  {
+   "ref": "939",
+   "text": "It well befitted the new Joshua"
+  },
+  {
+   "ref": "940",
+   "text": "that he should be inside,"
+  },
+  {
+   "ref": "941",
+   "text": "like Rahab the renowned,"
+  },
+  {
+   "ref": "942",
+   "text": "for she signifies Christendom,"
+  },
+  {
+   "ref": "943",
+   "text": "which God has prepared with His grace."
+  },
+  {
+   "ref": "944",
+   "text": "Rightly he rode in the city,"
+  },
+  {
+   "ref": "945",
+   "text": "that is, in Christendom,"
+  },
+  {
+   "ref": "946",
+   "text": "and outside fought against the devil."
+  },
+  {
+   "ref": "947",
+   "text": "Joshua commanded the priests"
+  },
+  {
+   "ref": "948",
+   "text": "to persist in carrying"
+  },
+  {
+   "ref": "949",
+   "text": "the ark, with trumpets sounding,"
+  },
+  {
+   "ref": "950",
+   "text": "the people with shouting crying out."
+  },
+  {
+   "ref": "951",
+   "text": "Then the strong wall fell down."
+  },
+  {
+   "ref": "952",
+   "text": "So St Ulrich bore God's ark"
+  },
+  {
+   "ref": "953",
+   "text": "in his pure heart."
+  },
+  {
+   "ref": "954",
+   "text": "The priests all together"
+  },
+  {
+   "ref": "955",
+   "text": "sang psalms and hymns;"
+  },
+  {
+   "ref": "956",
+   "text": "the people rang out with prayer"
+  },
+  {
+   "ref": "957",
+   "text": "to God and His pure Mother,"
+  },
+  {
+   "ref": "958",
+   "text": "that He might deliver them all"
+  },
+  {
+   "ref": "959",
+   "text": "from the power of the Hungarians."
+  },
+  {
+   "ref": "960",
+   "text": "At once He struck the Hungarians down,"
+  },
+  {
+   "ref": "961",
+   "text": "for very soon it was reported"
+  },
+  {
+   "ref": "962",
+   "text": "that Emperor Otto was riding against them."
+  },
+  {
+   "ref": "963",
+   "text": "They set themselves against him in battle;"
+  },
+  {
+   "ref": "964",
+   "text": "very soon their glory fell."
+  },
+  {
+   "ref": "965",
+   "text": "They all began to flee,"
+  },
+  {
+   "ref": "966",
+   "text": "the Germans pursuing them."
+  },
+  {
+   "ref": "967",
+   "text": "The princes were never in such haste;"
+  },
+  {
+   "ref": "968",
+   "text": "the emperor kept hunting them"
+  },
+  {
+   "ref": "969",
+   "text": "until they were captured"
+  },
+  {
+   "ref": "970",
+   "text": "[and] hanged at Regensburg."
+  },
+  {
+   "ref": "971",
+   "text": "When the Hungarians were driven off,"
+  },
+  {
+   "ref": "972",
+   "text": "he gave thanks to God."
+  },
+  {
+   "ref": "973",
+   "text": "Because of the occurrence of these matters"
+  },
+  {
+   "ref": "974",
+   "text": "he began to humble himself with lowliness."
+  },
+  {
+   "ref": "975",
+   "text": "For the need of his subjects"
+  },
+  {
+   "ref": "976",
+   "text": "he began to deprive himself of plenty;"
+  },
+  {
+   "ref": "977",
+   "text": "he did not seek his own comfort."
+  },
+  {
+   "ref": "978",
+   "text": "St Paul's word was shown in him:"
+  },
+  {
+   "ref": "979",
+   "text": "whoever has no care for his people,"
+  },
+  {
+   "ref": "980",
+   "text": "let him be held in a heathen's place."
+  },
+  {
+   "ref": "981",
+   "text": "Because of this he invited his clergy,"
+  },
+  {
+   "ref": "982",
+   "text": "whose goods had been taken from them before;"
+  },
+  {
+   "ref": "983",
+   "text": "with them he shared whatever he had."
+  },
+  {
+   "ref": "984",
+   "text": "The same he did for all people."
+  },
+  {
+   "ref": "985",
+   "text": "To the poor he offered his hand,"
+  },
+  {
+   "ref": "986",
+   "text": "as God had admonished him before:"
+  },
+  {
+   "ref": "987",
+   "text": "give yourself and your own goods;"
+  },
+  {
+   "ref": "988",
+   "text": "the one without the other does little."
+  },
+  {
+   "ref": "989",
+   "text": "At that time he was urged,"
+  },
+  {
+   "ref": "990",
+   "text": "concerning St Afra's church, which had been burnt"
+  },
+  {
+   "ref": "991",
+   "text": "by the heathens,"
+  },
+  {
+   "ref": "992",
+   "text": "the reckless Hungarians,"
+  },
+  {
+   "ref": "993",
+   "text": "that he should have it rebuilt,"
+  },
+  {
+   "ref": "994",
+   "text": "and not leave Bishop Simpert"
+  },
+  {
+   "ref": "995",
+   "text": "lying by the steps of the choir;"
+  },
+  {
+   "ref": "996",
+   "text": "he should make a roof above him."
+  },
+  {
+   "ref": "997",
+   "text": "St Ulrich began to think about this,"
+  },
+  {
+   "ref": "998",
+   "text": "to weaken himself severely with fasting,"
+  },
+  {
+   "ref": "999",
+   "text": "with other good people."
+  },
+  {
+   "ref": "1000",
+   "text": "They began earnestly to ask of God"
+  },
+  {
+   "ref": "1001",
+   "text": "that he should make them aware"
+  },
+  {
+   "ref": "1002",
+   "text": "where his martyr lay,"
+  },
+  {
+   "ref": "1003",
+   "text": "and whether the place was good for the crypt,"
+  },
+  {
+   "ref": "1004",
+   "text": "as his mind told him."
+  },
+  {
+   "ref": "1005",
+   "text": "There God showed the truth"
+  },
+  {
+   "ref": "1006",
+   "text": "of what his prophet had spoken:"
+  },
+  {
+   "ref": "1007",
+   "text": "God's eyes are open"
+  },
+  {
+   "ref": "1008",
+   "text": "at all times over the righteous man."
+  },
+  {
+   "ref": "1009",
+   "text": "Elsewhere we find:"
+  },
+  {
+   "ref": "1010",
+   "text": "God does their will"
+  },
+  {
+   "ref": "1011",
+   "text": "who fear him, and hears their prayer,"
+  },
+  {
+   "ref": "1012",
+   "text": "as he did for this holy man,"
+  },
+  {
+   "ref": "1013",
+   "text": "for St Afra appeared to him one night"
+  },
+  {
+   "ref": "1014",
+   "text": "and showed her holy bones."
+  },
+  {
+   "ref": "1015",
+   "text": "She also commanded him to make the crypt"
+  },
+  {
+   "ref": "1016",
+   "text": "elsewhere, because there"
+  },
+  {
+   "ref": "1017",
+   "text": "lay the relics of very many great lords,"
+  },
+  {
+   "ref": "1018",
+   "text": "and shall lie there until Judgement Day."
+  },
+  {
+   "ref": "1019",
+   "text": "As soon as he woke,"
+  },
+  {
+   "ref": "1020",
+   "text": "he made the crypt again."
+  },
+  {
+   "ref": "1021",
+   "text": "Now we shall tell of the place"
+  },
+  {
+   "ref": "1022",
+   "text": "that St Afra asked him to avoid."
+  },
+  {
+   "ref": "1023",
+   "text": "There was a gardener; he found a hollow"
+  },
+  {
+   "ref": "1024",
+   "text": "and in it a chamber well walled."
+  },
+  {
+   "ref": "1025",
+   "text": "He told the bishop this,"
+  },
+  {
+   "ref": "1026",
+   "text": "and asked him how it would please him"
+  },
+  {
+   "ref": "1027",
+   "text": "if he sowed his herbs in there"
+  },
+  {
+   "ref": "1028",
+   "text": "and also kept in there whatever he had."
+  },
+  {
+   "ref": "1029",
+   "text": "In the spirit the bishop answered him at once:"
+  },
+  {
+   "ref": "1030",
+   "text": "If you do that, foolish man,"
+  },
+  {
+   "ref": "1031",
+   "text": "you will lose your wits and also your sight."
+  },
+  {
+   "ref": "1032",
+   "text": "The fool paid no heed to the words;"
+  },
+  {
+   "ref": "1033",
+   "text": "he gathered all his things in there."
+  },
+  {
+   "ref": "1034",
+   "text": "Then he also lost his wits."
+  },
+  {
+   "ref": "1035",
+   "text": "Afterwards he was brought to the bishop,"
+  },
+  {
+   "ref": "1036",
+   "text": "who helped him back to health."
+  },
+  {
+   "ref": "1037",
+   "text": "Now I must tell you a wonder:"
+  },
+  {
+   "ref": "1038",
+   "text": "after he was cured of the sickness,"
+  },
+  {
+   "ref": "1039",
+   "text": "never again could he come"
+  },
+  {
+   "ref": "1040",
+   "text": "to where he might find the hollow."
+  },
+  {
+   "ref": "1041",
+   "text": "St Ulrich came to love"
+  },
+  {
+   "ref": "1042",
+   "text": "the place more, because he"
+  },
+  {
+   "ref": "1043",
+   "text": "intended to be buried in that place."
+  },
+  {
+   "ref": "1044",
+   "text": "On Fridays he brought the offering"
+  },
+  {
+   "ref": "1045",
+   "text": "there too, whenever he stayed at home."
+  },
+  {
+   "ref": "1046",
+   "text": "Afterwards his wish drove him to Rome."
+  },
+  {
+   "ref": "1047",
+   "text": "There he obtained St Abundus' head,"
+  },
+  {
+   "ref": "1048",
+   "text": "which he soon brought to Augsburg."
+  },
+  {
+   "ref": "1049",
+   "text": "He often visited many holy places;"
+  },
+  {
+   "ref": "1050",
+   "text": "he did so most at St Gall,"
+  },
+  {
+   "ref": "1051",
+   "text": "because he had been taught there"
+  },
+  {
+   "ref": "1052",
+   "text": "and increased in virtues."
+  },
+  {
+   "ref": "1053",
+   "text": "After that the swift man went"
+  },
+  {
+   "ref": "1054",
+   "text": "to St Meinrad's cell."
+  },
+  {
+   "ref": "1055",
+   "text": "There was a child of God, Eberhard."
+  },
+  {
+   "ref": "1056",
+   "text": "Between them there was very sweet talk."
+  },
+  {
+   "ref": "1057",
+   "text": "When they parted with kisses,"
+  },
+  {
+   "ref": "1058",
+   "text": "then St Ulrich supposed,"
+  },
+  {
+   "ref": "1059",
+   "text": "because he wanted to leave,"
+  },
+  {
+   "ref": "1060",
+   "text": "that he would not see him again."
+  },
+  {
+   "ref": "1061",
+   "text": "Weeping bitterly, he ran up"
+  },
+  {
+   "ref": "1062",
+   "text": "to Bishop Ulrich; thus he spoke:"
+  },
+  {
+   "ref": "1063",
+   "text": "We shall not see each other again in this life."
+  },
+  {
+   "ref": "1064",
+   "text": "To this Bishop Ulrich answered him:"
+  },
+  {
+   "ref": "1065",
+   "text": "Venerable father, hear me:"
+  },
+  {
+   "ref": "1066",
+   "text": "do you know my time for certain,"
+  },
+  {
+   "ref": "1067",
+   "text": "whether I shall soon depart this life?"
+  },
+  {
+   "ref": "1068",
+   "text": "Eberhard answered him thus:"
+  },
+  {
+   "ref": "1069",
+   "text": "it is not yet your departure;"
+  },
+  {
+   "ref": "1070",
+   "text": "but whether we tell you the truth,"
+  },
+  {
+   "ref": "1071",
+   "text": "you will learn within a few days."
+  },
+  {
+   "ref": "1072",
+   "text": "With these words the holy man went away"
+  },
+  {
+   "ref": "1073",
+   "text": "from the cell."
+  },
+  {
+   "ref": "1074",
+   "text": "Before he came back again,"
+  },
+  {
+   "ref": "1075",
+   "text": "Eberhard, pleasing to God, died."
+  },
+  {
+   "ref": "1076",
+   "text": "After this he planned a journey"
+  },
+  {
+   "ref": "1077",
+   "text": "to where St Maurice with his company"
+  },
+  {
+   "ref": "1078",
+   "text": "rests; of the relics he obtained plenty,"
+  },
+  {
+   "ref": "1079",
+   "text": "which he carried home with honour,"
+  },
+  {
+   "ref": "1080",
+   "text": "and laid it to rest with psalmody"
+  },
+  {
+   "ref": "1081",
+   "text": "in [the church of] our Lady, St Mary."
+  },
+  {
+   "ref": "1082",
+   "text": "In those days he travelled further on"
+  },
+  {
+   "ref": "1083",
+   "text": "to an island that is called Augia."
+  },
+  {
+   "ref": "1084",
+   "text": "There Alewich held the office of abbot;"
+  },
+  {
+   "ref": "1085",
+   "text": "he received the virtuous lord"
+  },
+  {
+   "ref": "1086",
+   "text": "with honour, for he desired"
+  },
+  {
+   "ref": "1087",
+   "text": "relics, [and] he granted him them."
+  },
+  {
+   "ref": "1088",
+   "text": "After this place I will not keep silent;"
+  },
+  {
+   "ref": "1089",
+   "text": "I wish, for his sake, to tell"
+  },
+  {
+   "ref": "1090",
+   "text": "how, though there was no measure to the sick,"
+  },
+  {
+   "ref": "1091",
+   "text": "he forgot hardly any one of them."
+  },
+  {
+   "ref": "1092",
+   "text": "Most of all those who had the falling sickness,"
+  },
+  {
+   "ref": "1093",
+   "text": "they took great refuge with him."
+  },
+  {
+   "ref": "1094",
+   "text": "And a great part of other sick people"
+  },
+  {
+   "ref": "1095",
+   "text": "he made whole with God's help."
+  },
+  {
+   "ref": "1096",
+   "text": "Out of humility he concealed [it] closely."
+  },
+  {
+   "ref": "1097",
+   "text": "The wise, shrewd man refused [to claim] his blessing;"
+  },
+  {
+   "ref": "1098",
+   "text": "he ascribed the blessing to the pope."
+  },
+  {
+   "ref": "1099",
+   "text": "He thought himself too weak for that honour."
+  },
+  {
+   "ref": "1100",
+   "text": "From the oil to which he gave the blessing"
+  },
+  {
+   "ref": "1101",
+   "text": "on Maundy Thursday, whomever any affliction"
+  },
+  {
+   "ref": "1102",
+   "text": "of the body seized, he was cured of it."
+  },
+  {
+   "ref": "1103",
+   "text": "Of necessity I must now tell"
+  },
+  {
+   "ref": "1104",
+   "text": "what happened to him there in Campania."
+  },
+  {
+   "ref": "1105",
+   "text": "He suffered distress from sickness:"
+  },
+  {
+   "ref": "1106",
+   "text": "he did not eat, nor could he lift his foot."
+  },
+  {
+   "ref": "1107",
+   "text": "They brought the oil; at once he was cured."
+  },
+  {
+   "ref": "1108",
+   "text": "On the eve of Pentecost at midday"
+  },
+  {
+   "ref": "1109",
+   "text": "he was anointed; without any complaint of sickness"
+  },
+  {
+   "ref": "1110",
+   "text": "he refreshed himself [with food], and vespers"
+  },
+  {
+   "ref": "1111",
+   "text": "he sang with the brothers afterwards."
+  },
+  {
+   "ref": "1112",
+   "text": "Thus they became wondrously glad."
+  },
+  {
+   "ref": "1113",
+   "text": "Healthy he then returned home to his land."
+  },
+  {
+   "ref": "1114",
+   "text": "He also had, at one time,"
+  },
+  {
+   "ref": "1115",
+   "text": "to ride over a deep water."
+  },
+  {
+   "ref": "1116",
+   "text": "No one dared to go into it there"
+  },
+  {
+   "ref": "1117",
+   "text": "except him and his chaplain."
+  },
+  {
+   "ref": "1118",
+   "text": "The priest rode a tall horse,"
+  },
+  {
+   "ref": "1119",
+   "text": "and yet his clothing became wet all over."
+  },
+  {
+   "ref": "1120",
+   "text": "The lord's sock did not become wet."
+  },
+  {
+   "ref": "1121",
+   "text": "He also forbade the priest"
+  },
+  {
+   "ref": "1122",
+   "text": "[and told him] to keep it silent during his lifetime."
+  },
+  {
+   "ref": "1123",
+   "text": "Thus he wished to strive after the Master"
+  },
+  {
+   "ref": "1124",
+   "text": "who also counselled his disciples,"
+  },
+  {
+   "ref": "1125",
+   "text": "when he departed from the mountain,"
+  },
+  {
+   "ref": "1126",
+   "text": "that they should tell no one"
+  },
+  {
+   "ref": "1127",
+   "text": "of the event until they found"
+  },
+  {
+   "ref": "1128",
+   "text": "his true resurrection"
+  },
+  {
+   "ref": "1129",
+   "text": "in the side and in the hands."
+  },
+  {
+   "ref": "1130",
+   "text": "Lord Christ, your works"
+  },
+  {
+   "ref": "1131",
+   "text": "make for you a shrine full of grace,"
+  },
+  {
+   "ref": "1132",
+   "text": "which you have done here before"
+  },
+  {
+   "ref": "1133",
+   "text": "in the saints, and now begin [anew]."
+  },
+  {
+   "ref": "1134",
+   "text": "For as you led the Hebrew host"
+  },
+  {
+   "ref": "1135",
+   "text": "dry through the sea,"
+  },
+  {
+   "ref": "1136",
+   "text": "so have you over the water"
+  },
+  {
+   "ref": "1137",
+   "text": "led your servant; no wetter"
+  },
+  {
+   "ref": "1138",
+   "text": "became his sock nor his clothing,"
+  },
+  {
+   "ref": "1139",
+   "text": "though he rode upon the water."
+  },
+  {
+   "ref": "1140",
+   "text": "The water was a wall to those;"
+  },
+  {
+   "ref": "1141",
+   "text": "this man was preserved by you upon the water."
+  },
+  {
+   "ref": "1142",
+   "text": "Later he wished to be at Regensburg."
+  },
+  {
+   "ref": "1143",
+   "text": "The little boat ran onto a timber."
+  },
+  {
+   "ref": "1144",
+   "text": "Then the boatmen began to hurry"
+  },
+  {
+   "ref": "1145",
+   "text": "to get very near to the bank."
+  },
+  {
+   "ref": "1146",
+   "text": "When they carried out their little things,"
+  },
+  {
+   "ref": "1147",
+   "text": "they forgot him in the boat."
+  },
+  {
+   "ref": "1148",
+   "text": "Then a priest, his chaplain, spoke:"
+  },
+  {
+   "ref": "1149",
+   "text": "\"Woe to us wretches, what have we done?"
+  },
+  {
+   "ref": "1150",
+   "text": "The old man has stayed inside.\""
+  },
+  {
+   "ref": "1151",
+   "text": "With that word he ran there"
+  },
+  {
+   "ref": "1152",
+   "text": "and carried his lord out."
+  },
+  {
+   "ref": "1153",
+   "text": "As soon as the bank received him,"
+  },
+  {
+   "ref": "1154",
+   "text": "the boat sank behind them."
+  },
+  {
+   "ref": "1155",
+   "text": "Now you may well hear a wonder:"
+  },
+  {
+   "ref": "1156",
+   "text": "when the boat was full of load,"
+  },
+  {
+   "ref": "1157",
+   "text": "then it floated on the water;"
+  },
+  {
+   "ref": "1158",
+   "text": "as soon as the lord bishop came out,"
+  },
+  {
+   "ref": "1159",
+   "text": "it went under straightaway."
+  },
+  {
+   "ref": "1160",
+   "text": "Because of him the wonder happened."
+  },
+  {
+   "ref": "1161",
+   "text": "Later he planned a journey to Rome"
+  },
+  {
+   "ref": "1162",
+   "text": "and came to a river that was called Târ."
+  },
+  {
+   "ref": "1163",
+   "text": "It was so great from storm"
+  },
+  {
+   "ref": "1164",
+   "text": "that no horse nor raft dared go onto it."
+  },
+  {
+   "ref": "1165",
+   "text": "Because he trusted God, he sang a mass"
+  },
+  {
+   "ref": "1166",
+   "text": "and came safely over; for that he gave him thanks."
+  },
+  {
+   "ref": "1167",
+   "text": "Meanwhile his mind became"
+  },
+  {
+   "ref": "1168",
+   "text": "kindled to spiritual love,"
+  },
+  {
+   "ref": "1169",
+   "text": "for he had built outside the wall"
+  },
+  {
+   "ref": "1170",
+   "text": "a convent, into which he put women,"
+  },
+  {
+   "ref": "1171",
+   "text": "so that they, to God and St Stephen there,"
+  },
+  {
+   "ref": "1172",
+   "text": "might be serving, free from people."
+  },
+  {
+   "ref": "1173",
+   "text": "To it a good woman gave herself;"
+  },
+  {
+   "ref": "1174",
+   "text": "she made herself ready to serve God."
+  },
+  {
+   "ref": "1175",
+   "text": "Though she was unlettered,"
+  },
+  {
+   "ref": "1176",
+   "text": "she was reliable in management."
+  },
+  {
+   "ref": "1177",
+   "text": "Therefore the sisters all together"
+  },
+  {
+   "ref": "1178",
+   "text": "entrusted her with the office of cellarer."
+  },
+  {
+   "ref": "1179",
+   "text": "She did not want it; it came before the bishop,"
+  },
+  {
+   "ref": "1180",
+   "text": "who commanded it of her by obedience."
+  },
+  {
+   "ref": "1181",
+   "text": "She did not obey that. At night, as she slept,"
+  },
+  {
+   "ref": "1182",
+   "text": "a voice, rebuking her, called out thus:"
+  },
+  {
+   "ref": "1183",
+   "text": "\"Because you are not obedient,"
+  },
+  {
+   "ref": "1184",
+   "text": "you will lack your power to walk until the time"
+  },
+  {
+   "ref": "1185",
+   "text": "when Bishop Ulrich comes."
+  },
+  {
+   "ref": "1186",
+   "text": "If you deserve it, he will surely set you free.\""
+  },
+  {
+   "ref": "1187",
+   "text": "At once she woke from sleep in terror;"
+  },
+  {
+   "ref": "1188",
+   "text": "she lay sick in body and crippled."
+  },
+  {
+   "ref": "1189",
+   "text": "When the bishop came to the place,"
+  },
+  {
+   "ref": "1190",
+   "text": "she asked to be brought before him."
+  },
+  {
+   "ref": "1191",
+   "text": "The bishop rebuked her severely"
+  },
+  {
+   "ref": "1192",
+   "text": "and made her free in her body."
+  },
+  {
+   "ref": "1193",
+   "text": "When she realised that she was healed,"
+  },
+  {
+   "ref": "1194",
+   "text": "she ran and stood before the lord."
+  },
+  {
+   "ref": "1195",
+   "text": "Well might she leap for joy"
+  },
+  {
+   "ref": "1196",
+   "text": "and loudly sing God's praise."
+  },
+  {
+   "ref": "1197",
+   "text": "Once he was to travel to a synod,"
+  },
+  {
+   "ref": "1198",
+   "text": "to Gelenheim; there a poor man met him,"
+  },
+  {
+   "ref": "1199",
+   "text": "Ruphret, who carried his entrails"
+  },
+  {
+   "ref": "1200",
+   "text": "before him; he made him whole."
+  },
+  {
+   "ref": "1201",
+   "text": "He said, \"Go in peace; and you, take"
+  },
+  {
+   "ref": "1202",
+   "text": "the penny in God's name.\" It was given to him."
+  },
+  {
+   "ref": "1203",
+   "text": "That same man, when St Ulrich died,"
+  },
+  {
+   "ref": "1204",
+   "text": "because he had obtained it for him from God,"
+  },
+  {
+   "ref": "1205",
+   "text": "was healed of many an illness."
+  },
+  {
+   "ref": "1206",
+   "text": "This will be made known to the reader further on."
+  },
+  {
+   "ref": "1207",
+   "text": "Then he began to weary of the world"
+  },
+  {
+   "ref": "1208",
+   "text": "and to strive hard for the kingdom of heaven."
+  },
+  {
+   "ref": "1209",
+   "text": "He was counted among those"
+  },
+  {
+   "ref": "1210",
+   "text": "who say with St Paul:"
+  },
+  {
+   "ref": "1211",
+   "text": "\"Our dwelling is in the kingdom of heaven.\""
+  },
+  {
+   "ref": "1212",
+   "text": "However unwisely [it was done],"
+  },
+  {
+   "ref": "1213",
+   "text": "yet he had the love of God,"
+  },
+  {
+   "ref": "1214",
+   "text": "for he was set in his mind"
+  },
+  {
+   "ref": "1215",
+   "text": "that his sister's son Adalbero"
+  },
+  {
+   "ref": "1216",
+   "text": "should become bishop after him, for he"
+  },
+  {
+   "ref": "1217",
+   "text": "wished to give himself to the monastic life"
+  },
+  {
+   "ref": "1218",
+   "text": "and live there for God alone."
+  },
+  {
+   "ref": "1219",
+   "text": "Then foolish Adalbero aspired"
+  },
+  {
+   "ref": "1220",
+   "text": "far too eagerly after the bishopric."
+  },
+  {
+   "ref": "1221",
+   "text": "Perhaps he had not"
+  },
+  {
+   "ref": "1222",
+   "text": "read or heard Solomon's words:"
+  },
+  {
+   "ref": "1223",
+   "text": "\"Whoever is too hasty after the inheritance"
+  },
+  {
+   "ref": "1224",
+   "text": "will likely lack the blessing afterwards.\""
+  },
+  {
+   "ref": "1225",
+   "text": "He made the household subject to himself;"
+  },
+  {
+   "ref": "1226",
+   "text": "he wished to hold the staff openly."
+  },
+  {
+   "ref": "1227",
+   "text": "When the bishops learned"
+  },
+  {
+   "ref": "1228",
+   "text": "that Adalbero had taken possession"
+  },
+  {
+   "ref": "1229",
+   "text": "of the bishopric so completely,"
+  },
+  {
+   "ref": "1230",
+   "text": "they held a synod and summoned him there"
+  },
+  {
+   "ref": "1231",
+   "text": "and charged him with the presumption"
+  },
+  {
+   "ref": "1232",
+   "text": "that, while the man was living,"
+  },
+  {
+   "ref": "1233",
+   "text": "he had taken over the bishopric."
+  },
+  {
+   "ref": "1234",
+   "text": "For that he at once offered his oath."
+  },
+  {
+   "ref": "1235",
+   "text": "At once a judgement was found for him:"
+  },
+  {
+   "ref": "1236",
+   "text": "that he should swear on the Gospel"
+  },
+  {
+   "ref": "1237",
+   "text": "that he had never learned"
+  },
+  {
+   "ref": "1238",
+   "text": "that the thing was of heretical kind,"
+  },
+  {
+   "ref": "1239",
+   "text": "that he received the bishopric so."
+  },
+  {
+   "ref": "1240",
+   "text": "When all that had happened,"
+  },
+  {
+   "ref": "1241",
+   "text": "the bishop went to his lodging,"
+  },
+  {
+   "ref": "1242",
+   "text": "and Adalbero, who was given assurance,"
+  },
+  {
+   "ref": "1243",
+   "text": "before he set off from the lords,"
+  },
+  {
+   "ref": "1244",
+   "text": "that if St Ulrich came free of the burden"
+  },
+  {
+   "ref": "1245",
+   "text": "of the body, he would become bishop."
+  },
+  {
+   "ref": "1246",
+   "text": "Yet there is no counsel nor wisdom"
+  },
+  {
+   "ref": "1247",
+   "text": "against God, as Scripture tells us."
+  },
+  {
+   "ref": "1248",
+   "text": "For in that same year"
+  },
+  {
+   "ref": "1249",
+   "text": "the cleric truly died."
+  },
+  {
+   "ref": "1250",
+   "text": "For after the bloodletting"
+  },
+  {
+   "ref": "1251",
+   "text": "he sat where the people were eating."
+  },
+  {
+   "ref": "1252",
+   "text": "Out of grief he went from the table"
+  },
+  {
+   "ref": "1253",
+   "text": "one step; at once death took him."
+  },
+  {
+   "ref": "1254",
+   "text": "Meanwhile the bishop was staying at Dillingen."
+  },
+  {
+   "ref": "1255",
+   "text": "In the spirit he knew it,"
+  },
+  {
+   "ref": "1256",
+   "text": "for before the messenger told him,"
+  },
+  {
+   "ref": "1257",
+   "text": "he said, \"Adalbero is dead.\""
+  },
+  {
+   "ref": "1258",
+   "text": "He had a sledge made ready;"
+  },
+  {
+   "ref": "1259",
+   "text": "the body was laid at St Afra's."
+  },
+  {
+   "ref": "1260",
+   "text": "St Ulrich, as a further good deed,"
+  },
+  {
+   "ref": "1261",
+   "text": "made as a provision for [his] soul"
+  },
+  {
+   "ref": "1262",
+   "text": "the abbey of Ottobeuren"
+  },
+  {
+   "ref": "1263",
+   "text": "free by privilege,"
+  },
+  {
+   "ref": "1264",
+   "text": "which had been given to Adalbero as a fief"
+  },
+  {
+   "ref": "1265",
+   "text": "while he was alive."
+  },
+  {
+   "ref": "1266",
+   "text": "One day he was on a journey"
+  },
+  {
+   "ref": "1267",
+   "text": "when a lie was told him,"
+  },
+  {
+   "ref": "1268",
+   "text": "that Conrad of Constance,"
+  },
+  {
+   "ref": "1269",
+   "text": "who was bishop in that same city,"
+  },
+  {
+   "ref": "1270",
+   "text": "was most truly dead."
+  },
+  {
+   "ref": "1271",
+   "text": "Then some expected"
+  },
+  {
+   "ref": "1272",
+   "text": "that he would make ready for Mass,"
+  },
+  {
+   "ref": "1273",
+   "text": "as was his custom."
+  },
+  {
+   "ref": "1274",
+   "text": "Then he said to his messenger:"
+  },
+  {
+   "ref": "1275",
+   "text": "\"Have the old ones stay here."
+  },
+  {
+   "ref": "1276",
+   "text": "We will surely be told tomorrow"
+  },
+  {
+   "ref": "1277",
+   "text": "whether it is true.\""
+  },
+  {
+   "ref": "1278",
+   "text": "The next day it was made known to them"
+  },
+  {
+   "ref": "1279",
+   "text": "that Bishop Conrad was well."
+  },
+  {
+   "ref": "1280",
+   "text": "Though the servant of God perceived"
+  },
+  {
+   "ref": "1281",
+   "text": "that death was very near him,"
+  },
+  {
+   "ref": "1282",
+   "text": "he never stopped preaching while he could."
+  },
+  {
+   "ref": "1283",
+   "text": "He had himself carried on a sledge."
+  },
+  {
+   "ref": "1284",
+   "text": "While he was healthy, the custom"
+  },
+  {
+   "ref": "1285",
+   "text": "he had was that he rode on a wagon."
+  },
+  {
+   "ref": "1286",
+   "text": "He and his chaplain sat alone,"
+  },
+  {
+   "ref": "1287",
+   "text": "so that they might serve God the better."
+  },
+  {
+   "ref": "1288",
+   "text": "They began to hurry hard to Augsburg;"
+  },
+  {
+   "ref": "1289",
+   "text": "his desire was set firmly on a good end."
+  },
+  {
+   "ref": "1290",
+   "text": "He heard Mass daily."
+  },
+  {
+   "ref": "1291",
+   "text": "He did very many good works."
+  },
+  {
+   "ref": "1292",
+   "text": "He offered the saving sacrifice outwardly;"
+  },
+  {
+   "ref": "1293",
+   "text": "the sacrifice of his heart he let lie hidden."
+  },
+  {
+   "ref": "1294",
+   "text": "He sat at table with the others,"
+  },
+  {
+   "ref": "1295",
+   "text": "yet he did not drink, and he ate little."
+  },
+  {
+   "ref": "1296",
+   "text": "The psalms were his sweet food,"
+  },
+  {
+   "ref": "1297",
+   "text": "after that the greeting of the holy readings."
+  },
+  {
+   "ref": "1298",
+   "text": "He read the Dialogues of Gregory,"
+  },
+  {
+   "ref": "1299",
+   "text": "the fourth book, for he found there"
+  },
+  {
+   "ref": "1300",
+   "text": "how they were snatched away in the spirit"
+  },
+  {
+   "ref": "1301",
+   "text": "and then brought back to life again."
+  },
+  {
+   "ref": "1302",
+   "text": "He also commanded his stewards,"
+  },
+  {
+   "ref": "1303",
+   "text": "wherever his revenues were,"
+  },
+  {
+   "ref": "1304",
+   "text": "that they should make three parts of them:"
+  },
+  {
+   "ref": "1305",
+   "text": "the one for the poor, for the sake of his salvation;"
+  },
+  {
+   "ref": "1306",
+   "text": "the second he ordered to be given to priests;"
+  },
+  {
+   "ref": "1307",
+   "text": "on the third he wished to live himself."
+  },
+  {
+   "ref": "1308",
+   "text": "One day he had himself brought"
+  },
+  {
+   "ref": "1309",
+   "text": "to where a Mass was to be sung."
+  },
+  {
+   "ref": "1310",
+   "text": "After it a carpet was laid down;"
+  },
+  {
+   "ref": "1311",
+   "text": "before the holy cross he stretched himself out."
+  },
+  {
+   "ref": "1312",
+   "text": "He lay half an hour at prayer."
+  },
+  {
+   "ref": "1313",
+   "text": "After that they brought him whatever he had,"
+  },
+  {
+   "ref": "1314",
+   "text": "except what belonged"
+  },
+  {
+   "ref": "1315",
+   "text": "to the furnishing of a house; that was not brought."
+  },
+  {
+   "ref": "1316",
+   "text": "A coverlet too was not brought;"
+  },
+  {
+   "ref": "1317",
+   "text": "he had intended that for his successor."
+  },
+  {
+   "ref": "1318",
+   "text": "When he saw the little stuff,"
+  },
+  {
+   "ref": "1319",
+   "text": "with a sighing heart he then said:"
+  },
+  {
+   "ref": "1320",
+   "text": "\"Alas, what use was this to me?\""
+  },
+  {
+   "ref": "1321",
+   "text": "The count of it was not forgotten there:"
+  },
+  {
+   "ref": "1322",
+   "text": "a few shirts, with eight tablecloths"
+  },
+  {
+   "ref": "1323",
+   "text": "or seven, with two poor garments;"
+  },
+  {
+   "ref": "1324",
+   "text": "in silver pennies"
+  },
+  {
+   "ref": "1325",
+   "text": "ten shillings."
+  },
+  {
+   "ref": "1326",
+   "text": "He ordered that given to clerics and to the poor."
+  },
+  {
+   "ref": "1327",
+   "text": "After that he ordered his life"
+  },
+  {
+   "ref": "1328",
+   "text": "so that he would be ready"
+  },
+  {
+   "ref": "1329",
+   "text": "to open to the one who knocks."
+  },
+  {
+   "ref": "1330",
+   "text": "He also began to think most of all"
+  },
+  {
+   "ref": "1331",
+   "text": "how the spirit at times snatched him away,"
+  },
+  {
+   "ref": "1332",
+   "text": "for he heard and saw certain things"
+  },
+  {
+   "ref": "1333",
+   "text": "which he confessed to his people."
+  },
+  {
+   "ref": "1334",
+   "text": "He told Abbot Werner of Fulda"
+  },
+  {
+   "ref": "1335",
+   "text": "that if he had the favour of two"
+  },
+  {
+   "ref": "1336",
+   "text": "who would agree with him in the election,"
+  },
+  {
+   "ref": "1337",
+   "text": "he would obtain the whole bishopric after him."
+  },
+  {
+   "ref": "1338",
+   "text": "At times when he fell asleep,"
+  },
+  {
+   "ref": "1339",
+   "text": "from the heavy dream he cried out:"
+  },
+  {
+   "ref": "1340",
+   "text": "\"Woe is me, Adalbero, that I ever saw you!"
+  },
+  {
+   "ref": "1341",
+   "text": "Because of you I must suffer distress,"
+  },
+  {
+   "ref": "1342",
+   "text": "for they will not take me without punishment"
+  },
+  {
+   "ref": "1343",
+   "text": "into their number, because I indulged you.\""
+  },
+  {
+   "ref": "1344",
+   "text": "We have from St Gregory"
+  },
+  {
+   "ref": "1345",
+   "text": "what he writes in the Dialogues:"
+  },
+  {
+   "ref": "1346",
+   "text": "a holy deacon, Paschasius,"
+  },
+  {
+   "ref": "1347",
+   "text": "of the pope at Rome, it happened thus to him:"
+  },
+  {
+   "ref": "1348",
+   "text": "when he died, a possessed man"
+  },
+  {
+   "ref": "1349",
+   "text": "touched his garment and went away healed."
+  },
+  {
+   "ref": "1350",
+   "text": "He had to go into punishment,"
+  },
+  {
+   "ref": "1351",
+   "text": "because with all zeal"
+  },
+  {
+   "ref": "1352",
+   "text": "he was against Pope Symmachus;"
+  },
+  {
+   "ref": "1353",
+   "text": "he had chosen Laurentius."
+  },
+  {
+   "ref": "1354",
+   "text": "When all together came over to Symmachus,"
+  },
+  {
+   "ref": "1355",
+   "text": "he stood by Laurentius all alone."
+  },
+  {
+   "ref": "1356",
+   "text": "Bishops were obedient to him;"
+  },
+  {
+   "ref": "1357",
+   "text": "until his death he never came over to him."
+  },
+  {
+   "ref": "1358",
+   "text": "Because their faults were alike,"
+  },
+  {
+   "ref": "1359",
+   "text": "so their punishments were very just,"
+  },
+  {
+   "ref": "1360",
+   "text": "for he held Laurentius before the one"
+  },
+  {
+   "ref": "1361",
+   "text": "who is consecrated in God's place."
+  },
+  {
+   "ref": "1362",
+   "text": "So St Ulrich was"
+  },
+  {
+   "ref": "1363",
+   "text": "in simplicity against himself:"
+  },
+  {
+   "ref": "1364",
+   "text": "he wanted Adalbero to be bishop"
+  },
+  {
+   "ref": "1365",
+   "text": "while he himself was still living,"
+  },
+  {
+   "ref": "1366",
+   "text": "contrary to the old law"
+  },
+  {
+   "ref": "1367",
+   "text": "that the servants of God established."
+  },
+  {
+   "ref": "1368",
+   "text": "Therefore we may expect"
+  },
+  {
+   "ref": "1369",
+   "text": "of this man what he (Gregory) has declared"
+  },
+  {
+   "ref": "1370",
+   "text": "about St Paschasius."
+  },
+  {
+   "ref": "1371",
+   "text": "For Peter, his disciple, asked him then:"
+  },
+  {
+   "ref": "1372",
+   "text": "\"How did it happen that, through the garment,"
+  },
+  {
+   "ref": "1373",
+   "text": "the devil had to leave the person,"
+  },
+  {
+   "ref": "1374",
+   "text": "and the holy man was led away"
+  },
+  {
+   "ref": "1375",
+   "text": "so that punishment touched him?\""
+  },
+  {
+   "ref": "1376",
+   "text": "In this matter one should perceive"
+  },
+  {
+   "ref": "1377",
+   "text": "that God's counsel is full of perfection,"
+  },
+  {
+   "ref": "1378",
+   "text": "and that at times his judgement does not turn out"
+  },
+  {
+   "ref": "1379",
+   "text": "as the opinion of people stands;"
+  },
+  {
+   "ref": "1380",
+   "text": "for people credited him"
+  },
+  {
+   "ref": "1381",
+   "text": "with good works, which they saw."
+  },
+  {
+   "ref": "1382",
+   "text": "By this they would become aware"
+  },
+  {
+   "ref": "1383",
+   "text": "that there was gain in it:"
+  },
+  {
+   "ref": "1384",
+   "text": "if any good comes from the body,"
+  },
+  {
+   "ref": "1385",
+   "text": "God acknowledges it to him with the sign."
+  },
+  {
+   "ref": "1386",
+   "text": "The guilt, too, that was within,"
+  },
+  {
+   "ref": "1387",
+   "text": "since God read it in the heart,"
+  },
+  {
+   "ref": "1388",
+   "text": "because he did not hold it for guilt"
+  },
+  {
+   "ref": "1389",
+   "text": "[and] therefore did no penance for it,"
+  },
+  {
+   "ref": "1390",
+   "text": "God would not forget it for him,"
+  },
+  {
+   "ref": "1391",
+   "text": "without his having to measure it out with pain."
+  },
+  {
+   "ref": "1392",
+   "text": "He did the same to Moses,"
+  },
+  {
+   "ref": "1393",
+   "text": "however kindly he heard his words,"
+  },
+  {
+   "ref": "1394",
+   "text": "and to his brother Aaron."
+  },
+  {
+   "ref": "1395",
+   "text": "God was angry with the two of them for this,"
+  },
+  {
+   "ref": "1396",
+   "text": "because their faith was not firm."
+  },
+  {
+   "ref": "1397",
+   "text": "With these words he reproached him for it:"
+  },
+  {
+   "ref": "1398",
+   "text": "\"Because you would not believe"
+  },
+  {
+   "ref": "1399",
+   "text": "nor honour [me] as you should,"
+  },
+  {
+   "ref": "1400",
+   "text": "for that reason you shall not lead into the land"
+  },
+  {
+   "ref": "1401",
+   "text": "the people, [the land] that I will give them soon.\""
+  },
+  {
+   "ref": "1402",
+   "text": "Since God punishes his children thus,"
+  },
+  {
+   "ref": "1403",
+   "text": "who are far dearer to him,"
+  },
+  {
+   "ref": "1404",
+   "text": "because he has counted them among the number"
+  },
+  {
+   "ref": "1405",
+   "text": "where they will never suffer torment,"
+  },
+  {
+   "ref": "1406",
+   "text": "then for the sinner"
+  },
+  {
+   "ref": "1407",
+   "text": "the penance will without doubt be heavy."
+  },
+  {
+   "ref": "1408",
+   "text": "Afterwards St John's day fell"
+  },
+  {
+   "ref": "1409",
+   "text": "when St Ulrich lay sick,"
+  },
+  {
+   "ref": "1410",
+   "text": "quite weakened in his body."
+  },
+  {
+   "ref": "1411",
+   "text": "He had woken from a dream."
+  },
+  {
+   "ref": "1412",
+   "text": "He told them to put his clothes on him;"
+  },
+  {
+   "ref": "1413",
+   "text": "they were ready to do it,"
+  },
+  {
+   "ref": "1414",
+   "text": "although it was in their opinion"
+  },
+  {
+   "ref": "1415",
+   "text": "that he was out of his senses."
+  },
+  {
+   "ref": "1416",
+   "text": "They also put his bishop's vestments on him,"
+  },
+  {
+   "ref": "1417",
+   "text": "and he went to where he found the church"
+  },
+  {
+   "ref": "1418",
+   "text": "of St John the Baptist,"
+  },
+  {
+   "ref": "1419",
+   "text": "and stood without help for as long a time"
+  },
+  {
+   "ref": "1420",
+   "text": "as it took for two masses to be sung."
+  },
+  {
+   "ref": "1421",
+   "text": "He said to the old and young,"
+  },
+  {
+   "ref": "1422",
+   "text": "to the priests who stood by:"
+  },
+  {
+   "ref": "1423",
+   "text": "\"However sick I am in body,"
+  },
+  {
+   "ref": "1424",
+   "text": "yet today I have performed this office."
+  },
+  {
+   "ref": "1425",
+   "text": "That must rest greatly with God,"
+  },
+  {
+   "ref": "1426",
+   "text": "for his messenger bade me do it,"
+  },
+  {
+   "ref": "1427",
+   "text": "who did not let me rest today,"
+  },
+  {
+   "ref": "1428",
+   "text": "when I saw two handsome men"
+  },
+  {
+   "ref": "1429",
+   "text": "standing before my little bed."
+  },
+  {
+   "ref": "1430",
+   "text": "The one spoke thus to me:"
+  },
+  {
+   "ref": "1431",
+   "text": "'Why do you not get up from your rest?"
+  },
+  {
+   "ref": "1432",
+   "text": "You must get up quickly"
+  },
+  {
+   "ref": "1433",
+   "text": "and go to sing at St John's.'"
+  },
+  {
+   "ref": "1434",
+   "text": "The other answered him: 'How shall that"
+  },
+  {
+   "ref": "1435",
+   "text": "happen, since he is weak in body,"
+  },
+  {
+   "ref": "1436",
+   "text": "so that he has not yet said prime?'"
+  },
+  {
+   "ref": "1437",
+   "text": "The other said: 'Get up from that place"
+  },
+  {
+   "ref": "1438",
+   "text": "and do what I bade you accomplish;"
+  },
+  {
+   "ref": "1439",
+   "text": "without you no one shall sing today.'\""
+  },
+  {
+   "ref": "1440",
+   "text": "After that he went to his chamber"
+  },
+  {
+   "ref": "1441",
+   "text": "and waited for when he would be summoned."
+  },
+  {
+   "ref": "1442",
+   "text": "Often he spoke these words:"
+  },
+  {
+   "ref": "1443",
+   "text": "\"When shall I come to God and see him there?\""
+  },
+  {
+   "ref": "1444",
+   "text": "The one who was reader at the time"
+  },
+  {
+   "ref": "1445",
+   "text": "asked him whether the time had come"
+  },
+  {
+   "ref": "1446",
+   "text": "that he should change the state of the body."
+  },
+  {
+   "ref": "1447",
+   "text": "He said, as I have read it:"
+  },
+  {
+   "ref": "1448",
+   "text": "\"I know quite certainly"
+  },
+  {
+   "ref": "1449",
+   "text": "that I shall soon depart from here.\""
+  },
+  {
+   "ref": "1450",
+   "text": "Then he asked him which bishop he wanted"
+  },
+  {
+   "ref": "1451",
+   "text": "to bury him,"
+  },
+  {
+   "ref": "1452",
+   "text": "for they were in the land of the Franks,"
+  },
+  {
+   "ref": "1453",
+   "text": "all of them alike at the assembly."
+  },
+  {
+   "ref": "1454",
+   "text": "Then St Ulrich answered him:"
+  },
+  {
+   "ref": "1455",
+   "text": "\"If you can bury a corpse,"
+  },
+  {
+   "ref": "1456",
+   "text": "do what you are to do;"
+  },
+  {
+   "ref": "1457",
+   "text": "God is gracious in his help for it.\""
+  },
+  {
+   "ref": "1458",
+   "text": "After that, within very few days,"
+  },
+  {
+   "ref": "1459",
+   "text": "when one is to lament God's passion,"
+  },
+  {
+   "ref": "1460",
+   "text": "on that day St Peter's eve fell."
+  },
+  {
+   "ref": "1461",
+   "text": "Then he expected that it was his end."
+  },
+  {
+   "ref": "1462",
+   "text": "He did not mention it in words,"
+  },
+  {
+   "ref": "1463",
+   "text": "[but] he showed signs enough."
+  },
+  {
+   "ref": "1464",
+   "text": "When they began to ring vespers,"
+  },
+  {
+   "ref": "1465",
+   "text": "then he bathed and dressed himself"
+  },
+  {
+   "ref": "1466",
+   "text": "in clothes as were prepared there."
+  },
+  {
+   "ref": "1467",
+   "text": "He then laid himself on the ground."
+  },
+  {
+   "ref": "1468",
+   "text": "He thought his time had come."
+  },
+  {
+   "ref": "1469",
+   "text": "When vespers had been sung afterwards,"
+  },
+  {
+   "ref": "1470",
+   "text": "they began to lift him from the ground."
+  },
+  {
+   "ref": "1471",
+   "text": "He began to use words of this kind:"
+  },
+  {
+   "ref": "1472",
+   "text": "\"O St Peter, my hope"
+  },
+  {
+   "ref": "1473",
+   "text": "you have not yet fulfilled.\""
+  },
+  {
+   "ref": "1474",
+   "text": "Ah, what a man, worthy of praise!"
+  },
+  {
+   "ref": "1475",
+   "text": "However weak the flesh, yet he desired"
+  },
+  {
+   "ref": "1476",
+   "text": "to live alone with Christ"
+  },
+  {
+   "ref": "1477",
+   "text": "and for Christ to give himself up to death."
+  },
+  {
+   "ref": "1478",
+   "text": "The time of the body's heaviness"
+  },
+  {
+   "ref": "1479",
+   "text": "was a prison to him."
+  },
+  {
+   "ref": "1480",
+   "text": "He wanted to be freed here from the bond"
+  },
+  {
+   "ref": "1481",
+   "text": "and to be alone with Christ."
+  },
+  {
+   "ref": "1482",
+   "text": "But afterwards he recovered;"
+  },
+  {
+   "ref": "1483",
+   "text": "he took rest steadily for five days."
+  },
+  {
+   "ref": "1484",
+   "text": "He asked forgiveness of all,"
+  },
+  {
+   "ref": "1485",
+   "text": "and also granted them the same."
+  },
+  {
+   "ref": "1486",
+   "text": "He had given up [all hope] of his life."
+  },
+  {
+   "ref": "1487",
+   "text": "On Thursday he gave his blessing."
+  },
+  {
+   "ref": "1488",
+   "text": "On Friday, when the evening red"
+  },
+  {
+   "ref": "1489",
+   "text": "offered its light far and wide to the earth,"
+  },
+  {
+   "ref": "1490",
+   "text": "the priests sang earnestly."
+  },
+  {
+   "ref": "1491",
+   "text": "The tears pressed upon one another."
+  },
+  {
+   "ref": "1492",
+   "text": "He commended his spirit into God's hand,"
+  },
+  {
+   "ref": "1493",
+   "text": "when he had appealed to Him for His grace."
+  },
+  {
+   "ref": "1494",
+   "text": "With so good an end"
+  },
+  {
+   "ref": "1495",
+   "text": "he departed from this exile."
+  },
+  {
+   "ref": "1496",
+   "text": "Since God's birth there were then, in truth,"
+  },
+  {
+   "ref": "1497",
+   "text": "nine hundred and eighty and three years,"
+  },
+  {
+   "ref": "1498",
+   "text": "three and eighty of his age;"
+  },
+  {
+   "ref": "1499",
+   "text": "fifty from his consecration he counted."
+  },
+  {
+   "ref": "1500",
+   "text": "That was in the year of jubilee."
+  },
+  {
+   "ref": "1501",
+   "text": "He departed joyfully from this world,"
+  },
+  {
+   "ref": "1502",
+   "text": "as the Hebrew people"
+  },
+  {
+   "ref": "1503",
+   "text": "departed from the land of Egypt."
+  },
+  {
+   "ref": "1504",
+   "text": "He lives with God eternally"
+  },
+  {
+   "ref": "1505",
+   "text": "in the kingdom of heaven."
+  },
+  {
+   "ref": "1506",
+   "text": "He passed away on the fourth day before the Nones of July,"
+  },
+  {
+   "ref": "1507",
+   "text": "in the time of Otto Augustus."
+  },
+  {
+   "ref": "1508",
+   "text": "When they unclothed the body,"
+  },
+  {
+   "ref": "1509",
+   "text": "which they were busy washing,"
+  },
+  {
+   "ref": "1510",
+   "text": "after a time the devil possessed her."
+  },
+  {
+   "ref": "1511",
+   "text": "For help she travelled into many lands;"
+  },
+  {
+   "ref": "1512",
+   "text": "at last she came to St Ulrich's grave"
+  },
+  {
+   "ref": "1513",
+   "text": "and was there rid of the devil."
+  },
+  {
+   "ref": "1514",
+   "text": "A man lived by the Danube"
+  },
+  {
+   "ref": "1515",
+   "text": "who forgot himself regarding his feast day."
+  },
+  {
+   "ref": "1516",
+   "text": "He raked the hay together."
+  },
+  {
+   "ref": "1517",
+   "text": "When he then hauled it home"
+  },
+  {
+   "ref": "1518",
+   "text": "and struck the fork into it,"
+  },
+  {
+   "ref": "1519",
+   "text": "it carried fire out against him."
+  },
+  {
+   "ref": "1520",
+   "text": "When he saw that the hay lay in fire,"
+  },
+  {
+   "ref": "1521",
+   "text": "from then on he kept St Ulrich's day."
+  },
+  {
+   "ref": "1522",
+   "text": "A young lord was a count's child;"
+  },
+  {
+   "ref": "1523",
+   "text": "sickness had so taken hold of him"
+  },
+  {
+   "ref": "1524",
+   "text": "that he could not stand."
+  },
+  {
+   "ref": "1525",
+   "text": "Nor was he able to walk."
+  },
+  {
+   "ref": "1526",
+   "text": "With poor food he kept himself alive."
+  },
+  {
+   "ref": "1527",
+   "text": "He asked to be carried to St Ulrich."
+  },
+  {
+   "ref": "1528",
+   "text": "When they came to the middle of the road,"
+  },
+  {
+   "ref": "1529",
+   "text": "he asked to be let down."
+  },
+  {
+   "ref": "1530",
+   "text": "They did not do as he asked; he seemed weak to them."
+  },
+  {
+   "ref": "1531",
+   "text": "At length they came to the gate."
+  },
+  {
+   "ref": "1532",
+   "text": "He asked them to let him walk."
+  },
+  {
+   "ref": "1533",
+   "text": "Even then they did not dare to allow it."
+  },
+  {
+   "ref": "1534",
+   "text": "When they came to the steps,"
+  },
+  {
+   "ref": "1535",
+   "text": "they did not heed his request,"
+  },
+  {
+   "ref": "1536",
+   "text": "for then he well perceived"
+  },
+  {
+   "ref": "1537",
+   "text": "that he had become healthy."
+  },
+  {
+   "ref": "1538",
+   "text": "Without his companions' consent"
+  },
+  {
+   "ref": "1539",
+   "text": "he quickly sprang from the bed,"
+  },
+  {
+   "ref": "1540",
+   "text": "for he had received his health."
+  },
+  {
+   "ref": "1541",
+   "text": "With joy he went into the minster,"
+  },
+  {
+   "ref": "1542",
+   "text": "praising God and the holy man."
+  },
+  {
+   "ref": "1543",
+   "text": "He brought his offering and went away."
+  },
+  {
+   "ref": "1544",
+   "text": "He who has made this book"
+  },
+  {
+   "ref": "1545",
+   "text": "in German, sends greetings to all"
+  },
+  {
+   "ref": "1546",
+   "text": "who shall ever hear it read."
+  },
+  {
+   "ref": "1547",
+   "text": "He would wish to be in their hearts,"
+  },
+  {
+   "ref": "1548",
+   "text": "if he could bring it about"
+  },
+  {
+   "ref": "1549",
+   "text": "with virtuous deeds"
+  },
+  {
+   "ref": "1550",
+   "text": "that he were dear to them."
+  },
+  {
+   "ref": "1551",
+   "text": "Then he would trust to be rid of his burden"
+  },
+  {
+   "ref": "1552",
+   "text": "with God's help,"
+  },
+  {
+   "ref": "1553",
+   "text": "whatever sin has taken from him"
+  },
+  {
+   "ref": "1554",
+   "text": "of time, of while, of hour."
+  },
+  {
+   "ref": "1555",
+   "text": "With their sweet mouth"
+  },
+  {
+   "ref": "1556",
+   "text": "they can well set that aside,"
+  },
+  {
+   "ref": "1557",
+   "text": "if love would move them to it."
+  },
+  {
+   "ref": "1558",
+   "text": "If you ask what he is called,"
+  },
+  {
+   "ref": "1559",
+   "text": "I myself know him well."
+  },
+  {
+   "ref": "1560",
+   "text": "He is a vessel empty of virtue."
+  },
+  {
+   "ref": "1561",
+   "text": "If he were not so,"
+  },
+  {
+   "ref": "1562",
+   "text": "what then could he ask of you?"
+  },
+  {
+   "ref": "1563",
+   "text": "Wickedness has long ridden him."
+  },
+  {
+   "ref": "1564",
+   "text": "It is becoming settled in him,"
+  },
+  {
+   "ref": "1565",
+   "text": "unless the power of your prayer drives it out."
+  },
+  {
+   "ref": "1566",
+   "text": "Let your goodness shine on him."
+  },
+  {
+   "ref": "1567",
+   "text": "Send him, of the strong glow"
+  },
+  {
+   "ref": "1568",
+   "text": "of your love, a coal;"
+  },
+  {
+   "ref": "1569",
+   "text": "then he can recover from the frost."
+  },
+  {
+   "ref": "1570",
+   "text": "With paternosters as alms"
+  },
+  {
+   "ref": "1571",
+   "text": "thrust [them] into his bosom;"
+  },
+  {
+   "ref": "1572",
+   "text": "show him whether you are generous."
+  },
+  {
+   "ref": "1573",
+   "text": "God himself gives you the reward."
+  },
+  {
+   "ref": "1574",
+   "text": "Whoever wishes to know his name"
+  },
+  {
+   "ref": "1575",
+   "text": "shall put together"
+  },
+  {
+   "ref": "1576",
+   "text": "on the first leaf the letters"
+  },
+  {
+   "ref": "1577",
+   "text": "that have the red colour."
+  },
+  {
+   "ref": "1578",
+   "text": "If anything is faulty,"
+  },
+  {
+   "ref": "1579",
+   "text": "the poem, or void of art,"
+  },
+  {
+   "ref": "1580",
+   "text": "let him who can do so improve it,"
+  },
+  {
+   "ref": "1581",
+   "text": "and let him grant me a part of the reward."
+  },
+  {
+   "ref": "1582",
+   "text": "Let him also have a share with me."
+  },
+  {
+   "ref": "1583",
+   "text": "Thus the salvation of blessedness grows for us."
+  },
+  {
+   "ref": "1584",
+   "text": "May we find grace"
+  },
+  {
+   "ref": "1585",
+   "text": "with our Lady, whom we thus greet:"
+  },
+  {
+   "ref": "1586",
+   "text": "Mary, chaste mother,"
+  },
+  {
+   "ref": "1587",
+   "text": "share with us the food of the soul,"
+  },
+  {
+   "ref": "1588",
+   "text": "by which we on earth"
+  },
+  {
+   "ref": "1589",
+   "text": "may become so strong"
+  },
+  {
+   "ref": "1590",
+   "text": "that we conquer the enemies"
+  },
+  {
+   "ref": "1591",
+   "text": "and prevail in the battle."
+  },
+  {
+   "ref": "1592",
+   "text": "Teach us to climb the ridge of virtues"
+  },
+  {
+   "ref": "1593",
+   "text": "which your son has climbed before us."
+  },
+  {
+   "ref": "1594",
+   "text": "Offer help to those who honour you."
+  },
+  {
+   "ref": "1595",
+   "text": "Open your grace, the full shrine;"
+  },
+  {
+   "ref": "1596",
+   "text": "pour out, for He poured it into you"
+  },
+  {
+   "ref": "1597",
+   "text": "who overflowed entirely with mercy."
+  },
+  {
+   "ref": "1598",
+   "text": "Blot out sin, make us pure."
+  },
+  {
+   "ref": "1599",
+   "text": "He who appeared born of you,"
+  },
+  {
+   "ref": "1600",
+   "text": "true God and very frail man,"
+  },
+  {
+   "ref": "1601",
+   "text": "drank wine with gall for us."
+  },
+  {
+   "ref": "1602",
+   "text": "Draw us after Him, even against our will,"
+  },
+  {
+   "ref": "1603",
+   "text": "until we sing the angels' song."
+  },
+  {
+   "ref": "1604",
+   "text": "Here my hands rest;"
+  },
+  {
+   "ref": "1605",
+   "text": "of the book there is an end."
+  }
+ ]
+}

@@ -1,0 +1,970 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg4102.tlg041",
+ "edition_urn": "urn:cts:greekLit:tlg4102.tlg041.ai-claude",
+ "source_edition": "tlg4102.tlg041.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Catena in epistulam Petri i (catena Andreae) (e cod. Oxon. coll. nov. 58): AI translation (Claude)",
+  "author": "Catenae (Novum Testamentum)",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg4102.tlg041.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: many of its comments, in Gerald Bray, James, 1-2 Peter, 1-3 John, Jude (Ancient Christian Commentary on Scripture, New Testament 11, 2000). The shorter commentary under Oecumenius's name shares some of them and is in English: John Litteral, Oecumenius Commentary on the Catholic Epistles (archive.org, 2025).",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.praef.head": "1.3: ὅτι δεῖ ... διαδέξεται is ungrammatical; read as ὅτι δή (\"since\"); Ἰουδαίους read as Ἰουδαίοις. 1.9: ἀλλ’ οὐ νῦν ὑφεστηκόσιν αὐτοῖς is obscure, perhaps corrupt; the sense seems to be that the elect were addressed as foreknown, not because they pre-existed, against a doctrine of fixed natures ('the myth about nature'). 1.11: ἐχαρίσατο Υἱοῦ read as ἐχαρίσατο διὰ Υἱοῦ. 1.24: εἰς ἃ (\"into which\") seems a slip; rendered as a relative. 1.25: ἢ (\"or\") possibly for ὡς (\"as\"). 1.29: οὐ γὰρ προκριτέον ποιεῖ is defective (subject missing); rendered by sense.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.30": "1.30: οὐκ ἀποφαίνει is odd; rendered as if 'does not prevent' (perhaps for οὐκ ἀποκωλύει or similar). 2.4: προπρότερον read as πρότερον. 2.11: the duplicated γεννησας γεννήσας is treated as one word. 2.14: Θεή read as Θεός; a stray 'c' omitted; the sentence on God's own is punctuated so the condition attaches to 'do not suppose'. 2.20: ῥευστῆς καὶ φύσεως read as ῥευστῆς φύσεως. 2.19: ἐπισιτείων taken as 'spongers for food'.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.head": "3.4: the syntax of the Severus extract is broken in the text as printed; the construal given is tentative. 3.17: προσχῶσι is obscure, perhaps corrupt (for προσσχοῦσι or προσκόψασι?); rendered as 'for those who cling to'. 3.23: the scanned footnote marks b, c, d are omitted; the phrase ἐπὶ τὸ ἅγιοι ἔσεσθε οἱ αὐτοὶ πρὸς τὸ ἅγιον ἔθνος ὑπάρχειν seems corrupt, and the rendering is tentative. 3.24: κη is evidently a scanning error, perhaps for λαὸς; rendered as '[people]'. 3.25: εἰς ἀποχήν ('for abstention/setting apart') is an odd gloss on περιποίησιν and may be corrupt.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.head": "4.4: the quotation (Rom. 13:2) is garbled in the scan; translated as Romans reads. 4.5: 'ἄρχουσιν, ὅτι οὐκ ἄρχουσιν' looks corrupt or abridged; the bracketed words give the probable sense. 4.9: ἐν αὐλίσματι ('in a dwelling') is odd; the source (Irenaeus) has the laws 'as a garment of justice', so read perhaps ἐνδύματι. 4.12: 'ὑπομενεἶτικὸν μενεῖτε' read as ὑπομενεῖτε. 4.14: δυσμένεια ('hostility') read as δυσγένεια ('low birth'), set against εὐγένεια; repeated 'πάλιν πάλιν' and 'Μὴ Μῆ' are dittographies, and 'σάρκα' lacks κατὰ. 4.16: λέγε read as λέγει; αὐτόνομοι is corrupt, read as αὐτὸν (μόνον) 'the Master himself'. 4.23: τιμήν ('price, honour') read as τομήν ('cut'), which the contrast with healing requires.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.5.3": "5.3: τέκνα αὐτῆς γενέσθαι is clipped; rendered as relative to the Petrine phrase. 5.5: κατὰ τὸν Ἀβραάμ seems corrupt; probably κατὰ τὸν Ἀπόστολον (Gal 4:22) or simply 'Abraham'; translated as 'According to [the Apostle]'. ἐμρλέψατε is a dittography of ἐμβλέψατε; ὑμῖν read as ὑμῶν. The sentence 'ἃς προετρέψατο...' is loosely joined. 6.3: 'Σευήου' read as Σευήρου (Severus); ὁμόφρῶν φρῶν and 7.4 ευχάς, 7.13 Ψεύδους δους are scanning duplications. 6.4: ἣ read as ἤ. 7.13: ἀρπαγημαῖα presumably ἁρπάγματα 'plunder'; sentence seems defective, 'choosing' supplied. 7.21: grammar broken (accusatives after Ἄξιοι); trailing 'g' is a footnote mark, omitted. 7.19: τὸ δίκαιον may be a corruption.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.23": "7.23: 'σαν' is a broken ἀνέβησαν (Acts 10:4), translated 'have gone up'. 7.27 concerns marriage and seems displaced from the comment on 1 Pet 3:1–7. 7.28: the text as printed lacks a subject; 'no one' is supplied after Chrysostom's theme that no one is harmed except by himself. 7.31: 'ὡσαύτὸ τὸ τῆς δόξης εἰδὼς εἰς αὐτὸν δοξάζει ἑαυτόν' is corrupt; rendered by sense. 7.37: 'ἐπαλείφων' taken as anointing for the contest (athletic image). 7.39: Κυίλλου read as Κυρίλλου (Cyril). 7.41–42 largely repeat each other; in 7.42 the passage after 'And a little after' is no longer Ignatius. Stray letters i, k, l are footnote marks and are omitted.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.43": "7.46: the printed οὐ τύπος (“was not a type”) contradicts the sense; read οὗ τύπος, “of which that water was a type”. 7.43: Ammonius, presumably the Alexandrian exegete; Caesarius the scholasticus not otherwise identified. 7.46 closing ἢ taken as ἢ (= “except”) in a rhetorical question. 8.5: ὁρῶν read as ὅρων “bounds”; ὑποκείμένον for ὑποκείμενον. 8.6–8.7: Αὐυοῦ is a misprint for Αὐτοῦ; Κοινβιάρχην for Κοινοβιάρχην.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.9": "8.10: the closing 'n' is taken as a printed footnote mark; 'the people that lusted' alludes to Numbers 11. 8.16: κἀς read as καθ' (cf. 8.22). 8.20: the text is disturbed at 'the future as past, as future· ο'; something like 'and the past as future' seems lost. ἐπικεκρουμμένως read as ἐπικεκρυμμένως, 'covertly'. The final sentence ('ἔτι μᾶλλον ὄψει τὸ τέλος χρηματίζει τῶν μετὰ Θεὸν λόγων') appears corrupt; the rendering is tentative. 8.21: 'Καὶ μετ’' is a truncated 'and after [a little]' marking an omission. 8.22: ἑαυτῶν read as ἑαυτόν.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.23": "8.27: τίη read as the numeral τιη' (318), Abraham's household servants (Gen. 14:14). 8.28, 8.29, 10.3, 10.4: stray footnote letters omitted; 10.4 Περ read as Περὶ. 8.29: συντυχίαι read as συντυχίαις; ξένον τοῦτον as ξένον τοῦτο. 9.7: χοὴ read as χρὴ. 9.10: κτιστῇ read as κτίστῃ (Creator). 10.8: κατ' αὐτοὺς taken as 'your affairs', as the address requires.",
+  "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.11": "10.11: Κηίου read as Κυρίου. τῷ ἐκτικότι is evidently corrupt; translated as τῷ κτίσαντι (\"the one who created him\"); the stray \"t\" after ἀποκαλεῖ is a footnote mark and is omitted. ἀποκαλεῖ here seems to mean \"imputes\"; perhaps read ἀνακαλεῖ/ἀνατίθησι. 10.12: the sentence beginning καὶ ὅτι πάντας lacks a governing verb; \"[must]\" is supplied. 11.3: ἐκεῖ refers to the opening of the epistle (1 Pet 1:3)."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.praef.head",
+   "text": "FIRST EPISTLE OF PETER. ARGUMENT."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.praef.1",
+   "text": "Peter himself writes this Epistle, a teaching one, to the Jews who were in the dispersion and had become Christians. For since they came to believe from among the Jews, he strengthens them. First he explains and demonstrates that faith in Christ was proclaimed beforehand by the prophets, and that through them the redemption through his blood was made known; and that all things were announced as good news to them and to the gentiles, “into which angels long to look.” Then, having counselled them to live in a way worthy of the one who called them, he urges them also to honour kings, and he enjoins on wives and husbands to be of one mind. Having given a little exhortation on conduct, he indicates that the preaching of salvation and resurrection was also brought by the Lord to Hades, so that those who had died before might also rise, and might be judged in the body, but abide by the grace of the resurrection; and that the end of all things has now drawn near, and all ought to be ready, as those who will render account to the judge. And so he completes the Epistle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.head",
+   "text": "CHAPTER 1."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.1",
+   "text": "On rebirth in Christ, and on endurance of trials, and on the saving faith proclaimed beforehand by the prophets."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.2",
+   "text": "Peter, an apostle of Jesus Christ, to the elect sojourners of the dispersion in Pontus, Galatia, Cappadocia, Asia and Bithynia."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.3",
+   "text": "This Apostle too, having been appointed to preach to those of the circumcision, fittingly calls to the Gospel not only those living in Judaea, but by a circular Epistle he is eager to preach to the Jews scattered everywhere as well, [telling them] that they must contend for the faith they received, since great goods, imperishable and heavenly, will await those who have kept it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.4",
+   "text": "According to the foreknowledge of God the Father, in sanctification of the Spirit, for obedience and sprinkling of the blood of Jesus Christ: grace to you and peace be multiplied."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.5",
+   "text": "See, he has named himself Apostle of Christ according to the foreknowledge of God the Father. And explaining to us the manner of the apostleship, he says it was accomplished “in sanctification of the Spirit, for obedience and sprinkling of the blood of Jesus Christ.” Since, then, we who have believed in him are sanctified through the Spirit, and he also sprinkles us with his blood for cleansing, how could he not be understood as God, sanctifying believers by his own Spirit and cleansing them by his own blood? “For God was in the flesh.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.6",
+   "text": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy has begotten us again to a living hope, through the resurrection of Jesus Christ from the dead,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.7",
+   "text": "Since he says that they have obtained incorruption, and hope of life, and good things in the heavens, and these are greater than accords with human worth, for this reason he blesses God the Father and brings in his great mercy, so as to make the matter credible; for when it is God who gives, even the greater things are credible. The saying also carries a contrast with the first covenant, since that covenant gave believers as their hopes the land of the Canaanites."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.8",
+   "text": "to an inheritance imperishable and undefiled and unfading,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.9",
+   "text": "Of Origen, from the commentary on “according to the foreknowledge of God.” For God, having foreseen the faith and conduct of men, accomplished in them through the teaching of the Gospel, by foreknowledge also chose them in Christ before the foundation of the world; then he predestined them to be sons by participation in the Spirit of adoption. For foreknowledge must be held to be nothing other than the seeing of things that will be; and it is no longer foreknowledge but knowledge once the things foreseen have come into reality. So even if those to whom Peter writes were elect according to foreknowledge, yet the address is made to them not [as] now existing; the underlying sense therefore also casts out the myth about nature."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.10",
+   "text": "kept in the heavens for you, who are guarded by the power of God through faith."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.11",
+   "text": "Having said what great things God has granted you, and granted through the Son, he will also say who are those who received them, and who are those guarded by the power of God; for so he himself also prayed, “Holy Father, keep them.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.12",
+   "text": "If the inheritance has been kept in the heavens for the faithful, some are talking nonsense who suppose they will receive it in the Jerusalem below, supposing that for a full thousand years they will receive luxury as the prizes of the kingdom. They must also be asked what they have to say of bodily luxury as imperishable and above all unfading, since they even set a limit to it when the thousandth year ends. Besides this, one should adduce the texts that show the inheritance is in the kingdom of the heavens, and that, because it is intelligible, it does not fall under the perception of mortals."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.13",
+   "text": "for a salvation ready to be revealed in the last time, in which you rejoice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.14",
+   "text": "Having assured everyone that we shall receive such great things, by saying that it is the Father himself who gives them, he also assures [them] by another point, that he has granted them to us through his own Son; and not simply through the Son, but through the resurrection of the Son. For if through him he grants us all things, what does he say the things given are? An inheritance imperishable and undefiled; and what is greater still, that this inheritance is not even on earth, but in the heavens."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.15",
+   "text": "This is [the language] of one showing that the toil on behalf of the preaching must be endured, since the reward is near the sweat."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.16",
+   "text": "though now for a little while, if need be, you have been grieved by various trials, so that the testing of your faith, far more precious than gold that perishes, though tested by fire, may be found to praise and glory and honour at the revelation of Jesus Christ; whom, not having known, you love."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.17",
+   "text": "Of Chrysostom. The righteous are afflicted so that they may be crowned; sinners, so that they may pay the penalty for their sins. But not all sinners pay the penalty here, so that the many may not disbelieve in the resurrection; not all the righteous are afflicted, so that you may not think vice praiseworthy and hate virtue."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.18",
+   "text": "in whom, though not seeing now, but believing, you rejoice with joy unspeakable and glorified, receiving the end of your faith, the salvation of souls."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.19",
+   "text": "Of Cyril. Unbelief, then, is a terrible and grievous thing, but faith is the greatest good, being the source of all salvation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.20",
+   "text": "Concerning this salvation the prophets sought and searched, who prophesied of the grace that was to come to you, searching what or what manner of time the Spirit of Christ in them was indicating, when it testified beforehand the sufferings destined for Christ and the glories after these."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.21",
+   "text": "It should be observed that the Apostle calls the Holy Spirit who spoke in the prophets [the Spirit] of Christ. Christ, then, is not a mere man, as the heretics say, but also God made flesh, of one substance with the Father. “For Christ is the power of God and the wisdom of God.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.22",
+   "text": "Through Isaiah he says, “He was led as a sheep”; and through Jeremiah, “Come, let us put wood into his bread”; and through Moses, “You will see your life hanging upon wood before your eyes.” For this reason the Saviour said, “Many prophets and righteous men longed to see what you see, and did not see it.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.23",
+   "text": "To them it was revealed that not for themselves but for you they were ministering these things, which have now been announced to you through those who preached the good news to you in the Holy Spirit sent from heaven."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.24",
+   "text": "The divine mysteries, which you eat mystically."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.25",
+   "text": "Of Theodoret. Texts set out: “The heaven of heaven is the Lord's.” Into this heaven “no one has ascended except the one who came down from heaven”; since he came, sent from there, saying, “I have come down from heaven.” Or [as] Peter says, “which have now been announced to you through those who preached the good news to you in the Holy Spirit sent from heaven.” For there are the Father, and the Son, and the Holy Spirit. But attend carefully: do not bring down your understanding of these things to the things of sense, supposing a heaven in a place, and a passing from there and a descent taking place; for the name of the heaven described signifies the pre-eminent, so to speak, superiority and condition of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.26",
+   "text": "When on the day of Pentecost it sat upon each one of them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.27",
+   "text": "into which angels long to look."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.28",
+   "text": "Whose outcome angels longed to see."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.29",
+   "text": "Since some rank lower the promise and salvation of the saints before the coming of the Saviour, supposing that those after it have something more by having seen the Lord with the senses, and the signs he performed, it must be shown that their assumption is mistaken. For how is Abraham, who saw the day of the Lord, less than anyone after the coming, when all who are made perfect according to the Lord depart into his bosom? And how are Moses and Elijah less, who appeared in glory together with the Lord when he was transfigured, because they did not see the Lord with the senses? For [it] does not make the one who saw the coming according to the flesh preferable to those who had the intelligible coming. Many of the heterodox, at any rate, agree with this mistaken opinion, having a desire to slander the Old Testament by every means. And this too shall be said: that even if they did not see or hear with the senses what the Lord said, yet they had a divine longing for it; “for many prophets and righteous men longed to see.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.1.30",
+   "text": "If someone should take the salvation sought by the prophets to be that which pertains to the end, which is what is desired above all things (for all other things come to be for its sake, but it for the sake of nothing), it does not prevent [one] from taking what is set before us as concerning the holy angels and simply all the blessed rational beings, since all have a longing to look into the things pertaining to the end."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.head",
+   "text": "CHAP. 2."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.1",
+   "text": "On hope and sanctification, and the steadfast conduct owed in view of adoption as sons."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.2",
+   "text": "Therefore, girding up the loins of your mind, being sober, set your hope fully on the grace that is being brought to you at the revelation of Jesus Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.3",
+   "text": "Having spoken of the greatness of the good things of the Father's gift, the sufferings of Christ, the Holy Spirit's foretelling concerning him, the preaching of the prophets, the longing of the angels, having spoken of all these, he urges [them] to hold nobly to the faith."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.4",
+   "text": "As children of obedience, not conforming yourselves to the desires of former times in your ignorance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.5",
+   "text": "He says this as though the Lord himself reveals and makes himself manifest to those who believe in him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.6",
+   "text": "But as the one who called you is holy, be holy yourselves also in all conduct."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.7",
+   "text": "For it is fitting that those who are eager to cleave to the holy God be holy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.8",
+   "text": "Because it is written, “You shall be holy, because I am holy.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.9",
+   "text": "He demands kinship with himself, for this saves; therefore [they are] also truly holy now through Christ, for the true life."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.10",
+   "text": "And if you call on as Father the one who judges impartially according to each one's work, conduct yourselves in fear during the time of your sojourning."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.11",
+   "text": "If the Father judges no one, but has given all judgement to the Son, what must one understand about the present passage? For if it is the Father who is meant, how is he a judge judging according to each one's work? But if the Son judges, having received all judgement, how is he Father? To this it must be said: if there is one Godhead of Father and Son, when the Son judges, the Father is the one judging. But the Son too can be father of those he has begotten by participation in holiness; at any rate, he often called his own disciples “little children”, and said to others, to one, “Child, your sins are forgiven,” and to another, “Daughter, your faith has saved you.” And these things refute those who divide the Godhead."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.12",
+   "text": "Knowing that you were redeemed from your futile conduct handed down from your fathers not with perishable things, silver or gold, but with the precious blood of Christ, as of a lamb without blemish and without spot, foreknown before the foundation of the world, but made manifest at the last of the times for your sake, who through him believe in God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.13",
+   "text": "See by how many means he prepares them to be spotless: first, by the scriptural [saying]; second, by what is necessary, since they call on God as Father and must do things worthy of adoption as sons; third, by the cause through which we received countless good things, and this is that the precious blood of Christ was given for them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.14",
+   "text": "Of Chrysostom. We are God's creation, but through sin we have become the devil's. Then, when we had become the devil's, the Saviour buys us back with his own blood; that is the saying, “You were bought with a price.” For we were bought with precious blood. For just as a dignified and good master of a house, judging a wicked servant who has many sins unworthy of his own fine house and of his own household life, might sell him to someone so as to discipline him; then, if he sees him punished under a wicked master and saying, “I will go to my former master, because it was better for me then than now,” he gives the price for him again and buys him back, so that he may become a people of his own possession: so, then, God also recovers us. And how are we his own and not his own? As works of his making, his own; but as having become estranged through having sinned, not his own. Do not suppose that you are God's own if you are a sinner; for the devil acquires you; you are his possession. The man of sin, the son of perdition, he buys you, not with precious blood but with worthless; for he buys with sin; he buys with fornication, for he is unclean; he buys with murder, for he is bloodstained: “for he was a murderer from the beginning, and did not stand in the truth”; and these are his coins."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.15",
+   "text": "who raised him from the dead and gave him glory, so that your faith and hope are in God. Having purified your souls in obedience to the truth through the Spirit for unfeigned brotherly love, love one another earnestly from a pure heart."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.16",
+   "text": "Having mentioned the death of Christ, he did not keep silent, but at once added the resurrection too. And if you hear of the Father raising the Son, do not be troubled, as though he could not raise himself. For listen to Christ saying, “Destroy this temple, and in three days I will raise it up.” And again Luke about him: how “he presented himself alive.” And again Christ: “I have authority to lay down my life, and I have authority to take it up again.” So the Apostle says this so that we may learn that the things of the Father and of the Son are common."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.17",
+   "text": "having been born again, not of perishable seed but of imperishable, through the word that lives and abides for ever, as the Gospel says, “Heaven and earth will pass away, but my words will not pass away,” says the Lord Jesus Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.18",
+   "text": "For all flesh is grass, and all its glory like the flower of grass. The grass withered, and its flower fell."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.19",
+   "text": "Of Saint Basil. I want the wonder of creation to be settled in you more firmly, so that wherever you find yourself and whatever kind of growing thing you stand beside, you may receive a vivid reminder of the one who made it. First, when you see a blade of grass and a flower, come to the thought of human nature, remembering the image of the wise Isaiah, “that all flesh is as grass and all the glory of man as the flower of grass.” For the shortness of life, and the brief gladness and cheerfulness of human prosperity, have met with a most apt image in the prophet. Today [a man is] flourishing in body, fleshed out by luxury, with a fresh complexion blooming from the prime of his age, vigorous and taut and irresistible in his drive; tomorrow the same man is pitiable, or withered by time. So-and-so is conspicuous for abundance of wealth, and [has] a crowd of flatterers around him, a bodyguard of pretended friends courting favour from him, a host of kinsfolk, and that too a feigned one; a countless swarm of followers, both of those who sponge on him for food and of those who attend on him for his other needs; dragging these along both when he goes out and when he comes back again, he is an object of envy to those who meet him. Add to his wealth some political power too, or honours from emperors, or the charge of provinces, or the command of armies; the herald shouting loudly before him; the rod-bearers on this side and that casting the heaviest terror into those under rule; the floggings, the confiscations, the arrests, the prisons, from which an unbearable fear is gathered among his subjects. And what after this? One night, or one fever, a pleurisy or pneumonia, carrying the man off, snatched from among men, is gone, having suddenly stripped bare his whole stage; and that glory has been exposed as a dream. So the prophet has succeeded in the comparison of human glory to the feeblest flower."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.20",
+   "text": "Of Eusebius of Caesarea. This, then, is the nature of all flesh, and of the man who bears the image of the earthy, I mean the one who loves the body and lives according to the flesh. Like the grass of the earth and the lovely flowers, he flourishes and is beautiful for a short time; then before long he withers away through his transient nature, which the scripture also teaches when it says, “And the grass withered, and its flower fell.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.21",
+   "text": "Of Theodoret. Truly the people is like grass: “the grass withered, and the flower fell.” Having foretold the salvation of all the nations, he also foretells the unfruitfulness of the Jews. For the race of men, he says, is by nature like grass, and the glory and power that come upon it are the flowers of the grass; and just as when the grass withers the flower falls, so when death comes upon men, both power and arrogance are quenched."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.22",
+   "text": "But the word of the Lord abides for ever. And this is the word that was proclaimed as good news to you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.2.23",
+   "text": "From of old he both foreknew and foretold these things; but nevertheless, even seeing this disobedience, the God of all persists in urging [them] towards salvation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.head",
+   "text": "CHAPTER 3."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.1",
+   "text": "On living in Christ in a manner worthy of the adoption as sons, for the benefit also of those outside, to the glory of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.2",
+   "text": "Putting away therefore all malice and all guile and hypocrisies and envies and all evil speakings,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.3",
+   "text": "After speaking of the power of the preaching, he also teaches what sort of people those who receive it ought to be."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.4",
+   "text": "Of Severus. For unless the Word, remaining in what he was (for as God he is above change), being united from the womb itself to flesh according to hypostasis, [flesh] having a rational soul, had also blessed the pangs of my birth and the very passage into being through his own gestation, and [the pangs] of birth according to the flesh, the “in sorrows you shall bear children”, the penalty for the bitter tasting, would not have been undone; unless he had submitted to being nursed with milk, we would not, like “newborn babes”, have longed for “the rational, pure milk”, as the divine Peter says."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.5",
+   "text": "As newborn babes, long for the rational, pure milk, that by it you may grow up to salvation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.6",
+   "text": "Even though the divine law wants us to be perfect, yet [it is] by ascent and progress towards perfection, having first been given milk to drink “as newborn babes” and growing by it to salvation. For to this also looks what was said by Paul: “Do not become children in your minds, but in malice be infants, and in your minds become perfect.” For it is not possible, it is not, without scouring off malice and becoming infants, to come to purity, or to be made perfect in mind, or to rise up to a perfect man, a workman who need not be ashamed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.7",
+   "text": "He means the elementary teaching of the oracles of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.8",
+   "text": "If indeed you have tasted that the Lord is good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.9",
+   "text": "Of Saint Basil. Everywhere we have observed that the powers of the soul are called by the same names as the outward members. Since our Lord is the true bread, and his flesh is true food, it must be that the pleasure of the delight of the bread comes to us through an intelligible taste. As one cannot so well present the nature of honey in words to those without experience of it, as from the very perception of tasting it, so neither can the goodness of the heavenly bread be clearly handed on by teachings, unless, having examined the doctrines of the truth more fully, we are able to grasp the goodness of the Lord by our own experience."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.10",
+   "text": "Coming to him, a living stone, rejected indeed by men, but with God chosen, precious."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.11",
+   "text": "[Rejected] by the scribes and Pharisees and their whole council, of whom it was said: “The stone which the builders rejected, this has become the head of the corner.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.12",
+   "text": "You also, as living stones, are built up, a spiritual house, into a holy priesthood, to offer up spiritual sacrifices acceptable to God through Jesus Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.13",
+   "text": "Of Theodoret. In this way he calls those who are taken up into the building of the Church of God; for through their growing together and fitting with one another, and through thinking the same things and saying the same things, and walking in the same mind and the same judgement, they make one house for God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.14",
+   "text": "Because it is contained in the scripture: Behold, I lay in Zion a corner-stone, chosen, precious; and he who believes in him shall not be put to shame. To you therefore who believe [he is] the honour."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.15",
+   "text": "Of Cyril. He calls our Lord Jesus Christ a chosen stone, costly and precious, as excelling in the glory and pre-eminence of the Godhead; and he says corner-stone, as binding together through one faith into spiritual unity the two peoples, the one from Israel and the one from the nations. But “he who believes,” he says, “in him shall not be put to shame.” And observe how he grants freedom to the afflicted, and says: “I lay the chosen stone in the foundations of Zion.” And what is the benefit from this? “He who believes in him shall not be put to shame.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.16",
+   "text": "But for those who disobey, the stone which the builders rejected, this has become the head of the corner, and a stone of stumbling and a rock of offence."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.17",
+   "text": "Just as the Lord, being the true light, has come into the world for judgement, so that he might give sight to those who before his coming were blind, and blind those who see wrongly, so also, being a chosen, precious stone, he gives honour to those who are built upon him through faith, being shown to be their firm foundation; but for those who disobey him through unbelief he is not precious, but is reckoned a stone of stumbling and a rock of offence, for those who cling to the builders who despised him; and these are the scribes and Pharisees."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.18",
+   "text": "Of Chrysostom. This saying refers to Christ; for he himself in the Gospels brings forward this prophecy, saying: “Have you never read: The stone which the builders rejected, this has become the head of the corner?” And a little after: “The stone which the builders rejected”: he means the Jews, the scribes, the Pharisees, because they rejected him, saying, “You are a Samaritan and have a demon,” and again, “This man is not from God, but leads the crowd astray.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.19",
+   "text": "Of Didymus. He who for your sake became a rejected stone, “which the builders rejected”, after their casting [him] off, has become the head of another corner. And a little after: Isaiah named him corner-stone, and a chosen and precious stone, because he joins two buildings under one corner. And the Son of God would truly be a living, chosen stone, binding together the whole building that is according to God, and joining under one corner the two corners, both of the old building of those of the circumcision and of the new one from the nations. This stone, then, those of the circumcision who formerly built, the scribes and teachers of the law and high priests, cast out from among them and rejected; but he has become the beginning and head of another corner, the Church from the nations, and has become the greatest gift graciously given to it by Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.20",
+   "text": "All who stumble at the stone, being disobedient, to which they were also appointed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.21",
+   "text": "[Appointed] from their own wicked judgement and base choice; for this brought them into that very portion."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.22",
+   "text": "But you are a chosen race, a royal priesthood, a holy nation, a people for [God's] possession, that you may proclaim the excellences of him who called you out of darkness into his marvellous light; you who once were not a people, but now are the people of God; who had not received mercy, but now have received mercy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.23",
+   "text": "But you are a chosen race. Under the old ordinance of the law the royal race was one, and the priestly race was another. After that ordinance the Gospel succeeded, teaching one and the same priest and king; for Christ is both. These things being so built, it is necessary that those sown by him, since he is at once king and priest, should be a chosen race that is at once royal and a priesthood. For since he who begot [them] holds both offices, it is necessary that they too should be, as from a king, royal, and as from a priest, a priesthood. Therefore they are also a holy nation, being called by him who calls, who is holy, with regard to “You shall be holy”, the same people being a holy nation; and they are a people for possession, having been placed beyond all destruction. For possession belongs to those who are taken to oneself, not to those who are banished. For since those called from different nations and customs have cast off all diversity in taking up one judgement, attending to one faith and teaching, through which soul and heart become one, they are one holy nation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.24",
+   "text": "Of Severus. That is, a [people] chosen out, reckoned as a special treasure and possession. For all men are creatures of the one who made them; but [his] possessions are those who have been adopted by God through knowledge, and who do what is worthy of his lordship, and are lorded over by nothing, whether passion or sin or false god."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.25",
+   "text": "For we who believe in Christ have received this very thing that he [has]; for since he was both of the royal tribe and became high priest, for this reason we too have been enriched with the same things; and having these we have also become a holy nation, and a people for possession, that is, for setting apart; for we have entered into his rest."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.26",
+   "text": "Beloved, I exhort [you] as sojourners and strangers to abstain from fleshly desires, which wage war against the soul, keeping your conduct among the nations good, so that, wherein they speak against you as evildoers, they may, from observing your good works, glorify God in the day of visitation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.27",
+   "text": "Everywhere he brings in the moral [teaching] after the doctrinal; so after speaking of the good things that have come to be through Christ, he exhorts [them] to the duty of living rightly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.3.28",
+   "text": "Those who through piety are worthy of being obeyed are fittingly called beloved, [as distinct] from those loved who are desired for merely human reasons, but are not beloved. Since, then, I am so disposed towards you, to whom I write the letter, I exhort and urge [you] to abstain from the pleasures that spring from the flesh. And these wage war against the soul, having great enmity towards it, since the substance of the soul is one thing and that of the flesh another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.head",
+   "text": "CHAPTER 4."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.1",
+   "text": "On submission to rulers, and on brotherly love and piety."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.2",
+   "text": "Be subject, then, to every human institution for the Lord's sake: whether to the king, as supreme, or to governors, as sent by him for the punishment of evildoers and the praise of those who do good; for so is the will of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.3",
+   "text": "By \"human institution\" he means the offices appointed by the kings. To these, then, one must be subject \"for the Lord's sake\". But if we are subject for the sake of the Lord, who said, \"Render to Caesar the things that are Caesar's\", then when they command something outside the will of the Lord, we shall not obey."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.4",
+   "text": "Of Chrysostom. Texts set out: \"He who opposes the authority has resisted the ordinance of God.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.5",
+   "text": "For this submission does not overturn piety. And he did not simply say \"let him obey\", but \"let him be subject\". And a little later: For so that the faithful may not say, \"You demean us and make us contemptible, we who are going to receive the kingdom of heaven\", [he shows, in subjecting them] to rulers, that it is not to rulers [they are subject], but in doing this he again subjects [them] to God; for the one who is subject to the authorities obeys him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.6",
+   "text": "By doing good, to silence the ignorance of foolish men."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.7",
+   "text": "He says this because some, slandering, said that Christ had come to overthrow the commonwealth, teaching [men] to despise everything on earth. So when they see you, he says, subject to the rulers for conscience towards God, then they are silenced, knowing that they did not judge rightly in disparaging the way of life of Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.8",
+   "text": "As free, and not as having your freedom as a cover for wickedness, but as slaves of God. Honour all; love the brotherhood, fear God, honour the king."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.9",
+   "text": "For this reason the rulers themselves too, he says, have the laws as a dwelling of justice. For whatever they do justly and lawfully, for that they will not be examined; but whatever they carry out unjustly, lawlessly and tyrannically, in overturning of what is just, in these things they will also perish, since the righteous judgement of God reaches all alike. Earthly rule, then, was established for the benefit of the nations by God, and not by the devil, as some say, so that men, fearing it, might not devour one another like fish. Rather, through the establishing of laws they repel the great injustice of men; and in this respect also \"the authorities that exist, appointed by God, are ministers of God\", as Paul says. It is clear, then, that the devil was lying when he said, \"for it has been handed over to me, and I give them to whom I will\"; for it is not at his bidding that kings are appointed. For some of them come for the correction and benefit of their subjects and the preservation of justice, others for fear and punishment and chastening and rebuke, and others for mockery, outrage and arrogance, according as [the subjects] are deserving of the righteous judgement of God, as we said before. It belongs to wickedness to be disobedient and unheeding to rulers. So that, then, they may not say, \"We have been freed from the world; we have become citizens of heaven; and do you again urge us to obey the rulers of the earth?\", for this reason he says, Obey as free; that is, obeying the one who freed [you] and commanded [you] to do this. For in this way you will not seem to have freedom as a cloak for deliberate wickedness, that is, for disobedience and refusal to heed, by means of which you reject submission to the rulers."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.10",
+   "text": "And not sheep outwardly, but wolves inwardly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.11",
+   "text": "On the submission of slaves and on patient endurance of wrong for Christ's sake."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.12",
+   "text": "Household slaves, be subject in all fear to your masters, not only to the good and gentle, but also to the crooked. For this is grace with God, if for a good conscience someone endures griefs, suffering unjustly. For what glory is it if, when you sin and are beaten, you endure? But if, when you do good and suffer, you endure, this is grace with God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.13",
+   "text": "He does not command household slaves to have towards their masters the fear that is a passion, for this is irrational and is found in irrational animals, but the fear that arises with knowledge and right reason, whose proper name is reverence. For the one who fears his master on account of Christ and his teaching is subject to him with reverence, [more] than one who fears his master on account of ill-treatment and other tortures, having the fear that is a passion. In this sense he has used [the word]. And after other things, speaking to the wives, [he says] \"observing\", that is, the husbands, \"your pure conduct in fear\"; for this is customary in many places of divine scripture."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.14",
+   "text": "Of Chrysostom. The apostle Paul says, \"Slaves, obey your masters according to the flesh.\" He says this continually. What are you saying, blessed Paul? He is a brother, or rather he has become a brother; he has enjoyed the same things; he belongs to the same body; he has become a brother not of his master only, but also of the Son of God; he enjoys all the same things. And you say, \"Obey your masters [according to the] flesh with fear and trembling\"? For this very reason I say it: for if I bid the free to be subject to one another for the fear of God, as he said above, \"being subject to one another in the fear of Christ\"; if I command the wife to fear her husband, although she is of equal honour, much more [do I command] the household slave. For the thing is not low birth, but the first nobility: to know how to take the lesser place and be modest, and to yield to one's neighbour. And free men served free men with fear and trembling. And again: Do not be grieved, he says, that you have less than the wife and the children. It is only a name, slavery; mastery is according to the flesh, temporary and brief; for whatever is fleshly is perishable. And again: For do not, because you are a believer, think yourself free. This is freedom: to serve the more. For the unbeliever, if he sees [you] behaving insolently on account of the faith, will blaspheme much, as though the teaching produced sedition; but when he sees [you] obedient, he will be the more persuaded, will pay the more attention to what is said. For [otherwise] both God and the preaching are going to be blasphemed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.15",
+   "text": "For to this you were called, because Christ also died for us, leaving you an example, that you should follow in his footsteps."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.16",
+   "text": "Having laid a great command on the household slaves, to endure suffering unjustly, see from where he consoles them: from the long-suffering of Christ. It is as if he said: I do not persuade you by words to endure being wronged; look at the Master himself, and you will have consolation for the matter."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.17",
+   "text": "Who committed no sin, nor was deceit found in his mouth; who, when reviled, did not revile in return, when suffering did not threaten, but committed [himself] to him who judges justly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.18",
+   "text": "I mean his being sinless and blameless in word and deed through the whole course of his life. For no one has been clean from filth, not even if his life were one day, except he alone."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.19",
+   "text": "Who himself bore our sins in his body upon the tree, so that, having died to sins, we might live to righteousness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.20",
+   "text": "Of Severus. And very fittingly; for he who offers himself for sins has no sin of his own, but bears in himself the offences of those for whom he is brought as a sacrifice. The type in the law also shows this most clearly: for what sin of its own did the lamb or the goat have, which was sacrificed for sins and for this reason was called \"sin\"?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.21",
+   "text": "By whose wound you were healed. For you were like sheep going astray, but now you have returned to the shepherd and overseer of your souls."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.22",
+   "text": "Of Eusebius. Since it was likely that he bore wounds and injuries on his body, being struck and scourged and slapped in the face, and beaten on the head with a reed; yet these wounds were our saviours: \"for by his wound we were healed\". And who are we, but those who long ago went astray and did not take account of him, nor understood who he was?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.4.23",
+   "text": "Of Theodoret. A new and paradoxical manner of healing: the physician received the cut, and the sick man obtained the healing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.5.head",
+   "text": "CHAPTER 5."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.5.1",
+   "text": "On the obedience of wives and their concord with their husbands, for salvation in the Spirit, after the pattern of Sarah."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.5.2",
+   "text": "Likewise, wives, be subject to your own husbands, so that even if some disobey the word, they may be won without a word through the conduct of their wives, having observed your pure conduct in fear. Let your adornment be not the outward one of braiding of hair and putting on of gold, or wearing of garments, but the hidden person of the heart, in the imperishable [adornment] of a gentle and quiet spirit, which is very precious before God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.5.3",
+   "text": "Of Eusebius. He urges these two things on wives: to obey their husbands, and to become strangers to embellishment and over-elaboration; since the outward adornment is not even adornment but superfluity, while the adornment fitting for a wife is obedience towards her husband. And that the word is true he confirms from examples, from the holy women, from Sarah herself, whose children they have become. For just as those who imitate the faith of Abraham are enrolled with Abraham as father, so those who imitate the obedience of Sarah are registered as her daughters."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.5.4",
+   "text": "For so once also the holy women who hoped in God adorned themselves, being subject to their own husbands, as Sarah obeyed Abraham, calling him lord, whose children you have become, doing good and not fearing any terror."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.5.5",
+   "text": "He exhorts the wives to imitate the holy women, and above all Sarah, persuading them to be subject to their husbands as she was to Abraham; and he says they have become her children through doing good. For just as one who does the works of Abraham and has his faith becomes his child, so the faithful women who do good have Sarah as mother. But as for allegory, consider how one becomes a child of Abraham and of Sarah. According to [the Apostle], Abraham had two sons, one from the slave-girl and one from the free woman. Then, having referred them to the two covenants, after other things he says [the one] was born according to the Spirit, calling the free woman the Jerusalem above. This agrees: \"Look to Abraham your father, and to Sarah who was in labour with you.\" For these words cannot be referred to those persons; for how could she still be in labour with those living at the time of the prophet, she who many generations before had undergone the death owed to nature? Hence these words are to be taken of the mother of those born according to the Spirit, the Jerusalem above, [and so] he urged the women through good works to have Sarah as mother. Then \"Finally,\" he says, \"all of one mind, sympathetic\"; for if we suffer with [one another], we do not suffer; for love makes sufferings shared."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.6.head",
+   "text": "CHAPTER 6."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.6.1",
+   "text": "On the conduct of husbands towards wives."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.6.2",
+   "text": "Husbands, likewise, live with [them] according to knowledge, as with the weaker vessel, the female, assigning [them] honour, as also joint heirs of the grace of life, so that your prayers may not be hindered."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.6.3",
+   "text": "Of Severus. For when husband and wife are united, their pure and like-minded union rides more swiftly to the heavenly gates than towards shameful things. For if they bear the image of the union by which the Church is joined to Christ, at once bridally and mystically, then in praying they can achieve as much as the Church."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.6.4",
+   "text": "Having urged obedience on the wives, he urges the husbands also to have patience towards them, knowing that the vessel of the women is the weaker. And what is weaker? Either light, or easily led astray, and quickly falling into faint-heartedness. And he shows the patience to be necessary on other grounds too, in that the prayers are not hindered; for turmoil in the household is a hindrance to the works that are according to God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.head",
+   "text": "CHAPTER 7."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.1",
+   "text": "On gentle forbearance towards all, of which the type is God's love for mankind in the time of Noah, and for us the compassion [shown] through the baptism of Christ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.2",
+   "text": "Finally, all of one mind, sympathetic, loving the brethren, tender-hearted."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.3",
+   "text": "He no longer gives exhortation by husband and wife, but sets out for all in common the law of love, from which every virtue springs: sympathy, tender-heartedness, humility, and the others which he made plain next."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.4",
+   "text": "Kindly-minded; not returning evil for evil, or abuse for abuse, but on the contrary blessing, knowing that you were called to this, that you might inherit a blessing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.5",
+   "text": "And what is humility? To bear it when another reproaches [you]; to acknowledge the sin; to bear the accusations. And yet this would not be [a mark] of humility, but of good sense."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.6",
+   "text": "For he who wishes to love life and to see good days,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.7",
+   "text": "Of Saint Basil. If anyone, he says, wishes for life, not this common life which irrational animals also live, but the life that truly is, the life not cut off by death; for \"now,\" he says, \"you die, and your life is hidden with Christ in God; but when Christ, your life, is revealed\"; therefore the true life is Christ, and our way of living in him is true life."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.8",
+   "text": "Of Hesychius. Here the \"who\" is not set down as by a prophet at a loss, but as by one calling blessed, and rather exhorting, and perhaps also at a loss. For most do not wish for the true life, being enticed by the temporary one; nor do they love to see the good days of the age to come, attending to prosperity in the present life."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.9",
+   "text": "Of Saint Basil. Yet there are also other days, good ones, which the prophet sets forth in promise: \"Who is the man who wishes for life, loving to see good days?\" For the days of this age are evil, since this age too, being a part of the world, of which it is said that \"the whole world lies in the evil one,\" is measured along with the nature of the world; and these days are parts of this time. For this reason the Apostle says, \"redeeming the time, because the days are evil.\" Therefore now we are not in true life; but there is another life, to which the word calls us. And now our days are evil, but there are certain other good ones, which night does not interrupt; for God will be their everlasting light."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.10",
+   "text": "Let him stop his tongue from evil,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.11",
+   "text": "Of Cyril. Holy and saving is this teaching, and I say the instruction is worthy of every word. For it is written that \"death and life are in the power of the tongue, and those who master it will eat its fruits.\" And somewhere the disciple of Christ also said, \"If anyone does not stumble in word, he is a perfect man, able to bridle the whole body too.\" Great, then, is control of the tongue, just as, of course, not to be so is a most grievous disease."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.12",
+   "text": "and his lips from speaking deceit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.13",
+   "text": "Of Chrysostom. Deceit is falsehood, and fraud and false accusation, and slanders that have no truth in them. These things are somehow dear to the enemy of the truth, that is, to Satan, the father of the lie; for \"he is a liar,\" as the Saviour says, \"and did not stand in the truth.\" The saints must refuse his plunder, [choosing] rather the things of God, who is truth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.14",
+   "text": "Let him turn away from evil and do good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.15",
+   "text": "Of the same. For it is not in our power not to admit any such thing into the mind at all; for such thoughts somehow very often fall upon it. But if one is wise, he turns away from them, and gives his inclinations to better things that hold very great profit. This, I think, is to turn away from evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.16",
+   "text": "Of Saint Basil. Elementary are the exhortations and introductions to piety. One must turn aside from the impulse towards evil, and, having been freed as from an evil road from the habit of a wicked life, so lay hold of the good, having first wholly withdrawn and turned aside from evil; just as it is impossible to recover health without being freed from the disease."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.17",
+   "text": "Let him seek peace and pursue it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.18",
+   "text": "Of the same. Of this peace the Lord said, \"My peace I give to you; my peace I leave with you; not as the world gives peace to you do I also give to you.\" And you will pursue peace in no other way than by running towards the goal, for the prize of the upward calling. He who seeks peace seeks out Christ, because he himself is peace; who created the two into one new man, making peace, and having made peace through the blood of his cross, whether the things in the heavens or the things on the earth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.19",
+   "text": "So they pursue what is righteous, that having found it they may seize it; and these would be those who also seek the Lord himself, that is, Christ. For they find [him] through faith, God and the Father calling them to this."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.20",
+   "text": "For the eyes of the Lord are on the righteous, and his ears [open] to their prayer."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.21",
+   "text": "For worthy of [his] watchful care are not those held fast by sins, but those already cleansed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.22",
+   "text": "Since the powers of God that look upon the whole are figuratively called eyes, and they look upon the righteous, and his ears too are ready to receive their prayer, for this reason, he says, if you wish to enjoy these things, turn away from evil and do the good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.23",
+   "text": "So God at no time stands apart from the righteous. When the hand of the righteous man works almsgiving, it has the eye of God looking upon it; and when the tongue prays, it draws the Master's ear to listen, as it won Cornelius' prayer: “Your prayers and your alms have gone up as a memorial before God.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.24",
+   "text": "But the face of the Lord is against those who do evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.25",
+   "text": "Of Hesychius. So that he may either receive them when they repent, or punish them when they persist."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.26",
+   "text": "And who is there to harm you, if you become imitators of the good? But even if you should suffer for righteousness' sake, [you are] blessed. Do not fear their fear, and do not be troubled."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.27",
+   "text": "For the Saviour commanded that wives who transgress against the ordinance of marriage should be put away; but where this does not happen, he ordered that all the failings of wives be borne."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.28",
+   "text": "Of Chrysostom. For [no one] can harm the one who does not wrong himself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.29",
+   "text": "He shows that the trials coming from the Gentiles do them no harm as regards virtue, since they even make them blessed when they endure them with thanksgiving."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.30",
+   "text": "But sanctify the Lord God in your hearts."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.31",
+   "text": "“But sanctify the Lord God in your hearts.” Just as magnifying God does not mean bringing him an increase of greatness, and glorifying does not signify bringing him renown from outside, so sanctifying the Lord does not mean adding holiness to him; and this we are commanded to do in our heart. For if we have an exact conception of his holiness, we do not sanctify him once and for all, but in our heart, since by doing this holiness concerning God is added to our understanding. In the same way the one who magnifies him receives into himself a share in his greatness; hence it is said, “My soul magnifies the Lord,” and, “Magnify the Lord with me.” In the same way the one who knows what belongs to glory, [in glorifying] him, glorifies himself. These things do not seem paradoxical to one who understands exactly that God does not receive good things, but supplies them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.32",
+   "text": "The utterance is prophetic, and he says that there is no fear among you that will be able to compel us not to confess Christ as Lord in your hearts, but you will sanctify [him]; showing that this very confession is a sanctification of soul and body together."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.33",
+   "text": "Always ready to make a defence to everyone who asks you for an account of the hope that is in you, with gentleness and fear, having a good conscience, so that in that for which they speak against you as evildoers, those who abuse your good conduct in Christ may be put to shame."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.34",
+   "text": "Of Didymus. For we must be so prepared for knowledge of the faith that, when asked at any time for an account of it, we answer readily; and in answering, show gentleness and fear of God. For whoever speaks the word about God ought to speak as though God were present."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.35",
+   "text": "For it is better, if the will of God should so will, to suffer for doing good than for doing evil. For Christ also suffered once for sins on our behalf, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh, but made alive in the spirit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.36",
+   "text": "Since some wonder how the Saviour said, “Do not be anxious how or what you will say,” while the Apostle here [says], “ready to make a defence,” there is no contradiction. The one was said about martyrdom, the other about teaching. When the contest is in a gathering of friends, we are bidden not to be anxious, for it is absurd not to have what we profess to teach. But when there is a fearsome court, and raging mobs, and dread on every side, he promised to supply his own aid. For it was a very great thing that men who differed little from fish in their speechlessness, with tyrants seated, and everyone standing by, and swords bared, and everyone siding with those [tyrants], should come in bound and bowing to the ground and be able to break into speech. So it is fitting that the one group enjoy divine aid, while the other are taught not to surrender themselves to the sleep of ignorance. For those who are students of wisdom ought to be wise. For action too is praiseworthy when it is carried out with reasoning; for to seem to know something without understanding and examination brings blame: “For the knowledge of the unwise is unexamined words.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.37",
+   "text": "Again he urges them not to be grieved at what they suffer unjustly. And by saying, “if the will of God should so will,” he taught us that the afflictions we suffer come about by dispensation for our training, by God's permission, and in this he anoints us [for the contest]. Again he expounds Christ's death and resurrection. See how he proclaimed the mystery to us. For by saying, “put to death in the flesh, but made alive in the Spirit,” it is as if he said: having died on behalf of our flesh held fast by corruption, but raised as God. For he named the Godhead by “Spirit”: “For God is Spirit,” say the divine oracles. For nowhere does he divide the Word from his own flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.38",
+   "text": "In which also he went and preached to the spirits in prison, who once disobeyed, when the patience of God waited, in the days of Noah, while the ark was being prepared, in which a few, that is, eight souls were saved through water."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.39",
+   "text": "Of Cyril. Here he resolves that objection which some raise, saying: if the incarnation is beneficial, why did he not become man many ages before? For see: “he also went and preached to the spirits in prison,” in order to release those who would [have believed] if he had been made flesh at that time and visited those on earth. For these surely recognised him when he appeared even among those below the earth, and enjoyed his appearing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.40",
+   "text": "With his soul he went and preached to those in Hades, being seen as a soul among souls. When the gatekeepers of Hades saw him they cowered, and the bronze gates were shattered, and the iron bars were crushed; and the Only-begotten called with authority to the souls that shared his condition, in accordance with the plan of the dispensation, saying to those in bonds, “Come out,” and to those in darkness, “Be uncovered.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.41",
+   "text": "That is, he preached also to those in Hades, in order to release those who would have believed if he had been made flesh and come in the time of their life. For these surely recognised him even in Hades; for most things in the dispensation on our behalf are beyond nature and tradition. So just as Christ called equally to all on earth through his coming in the flesh, and those who believed were benefited, so too through his descent into Hades he freed from the bonds of death those who believed and recognised him. For the souls of those who lived in idolatries and lawless debaucheries, blinded as it were by fleshly passions, were not able to look at the rays of the divine manifestation; [this was] so that they too might faithfully recognise the one who appeared to those below the earth in order to free all, as far as lay with him, and who preached to all in common, and who showed justice together with his love for mankind; so that those who fell away from such a benefit might have themselves to blame, having abandoned the Creator and God of all, served man-hating demons, and lived as was pleasing to them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.42",
+   "text": "Of Severus. But he granted release not to all who were held there, but only to those who believed and recognised him. And those recognised him who had cleansed themselves of wickedness through good works during the time they lived in the flesh. For all, even those who had lived righteously, were held by the bonds of death before Christ appeared to those below the earth, and they awaited his coming there too, since the way to paradise had been shut to them through Adam's transgression. That not all who were in the underworld benefited from Christ's descent there, but only those who had believed, Gregory the Theologian shows in his Oration on Easter, putting the proposition forward as a question, as worth inquiry, but by what follows giving the truth the upper hand. For he spoke thus: “Even if he goes down into Hades, go down with him. Know also the mysteries there: what is the dispensation of the double descent, what its reason. Does he, by appearing, simply save all, or there too those who believe?” And Ignatius the God-bearer and martyr says this: “How shall we be able to live without him, whom even the prophets, being his disciples in the Spirit, awaited as their teacher? And for this reason he whom they rightly awaited, when he came, raised them from the dead.” And a little after: So just as Christ appeared equally to all on earth through his coming in the flesh, and those who believed were benefited, so too through his descent into Hades he freed from the bonds of death those who believed and recognised him. For the souls of those who lived in idolatries and revels and drunkenness and lawless debaucheries, blinded as it were by fleshly passions, are not strong enough [to look] at the rays of the divine manifestation; [this was] so that they might faithfully recognise the one who appeared to those below the earth in order to free all, as far as lay with him, and who preached to all in common, and showed justice together with his love for mankind; so that those who fell away from such a benefit might have themselves to blame, having abandoned the Creator and God of all, served man-hating demons, and lived as was pleasing to them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.43",
+   "text": "Of Ammonius. The scholasticus Caesarius asked me whether, when Jesus the Word of God went down into Hades, the bonds of all the souls were loosed; and I said, yes. Then he says, “So was Judas loosed too?” And I said, “Certainly. For it was not possible, when the King of all was present, for the tyrant, who was himself subdued (I mean death), still to hold the captives.” “What then did the Lord do?” he says. He preached, as on earth, so also to all those in Hades, the way that leads to eternal salvation, namely to believe in the Father, and in himself, who became man and died for us and went down into Hades, and in the Holy Spirit. And those who believed he brought up with himself; but those who disbelieved he left below again in their former state. Then again he said to me, “And how was it possible for those in Hades to be freed through repentance, when ‘in Hades who will confess to you?’” Perhaps confession has its place in the case of those who repent of what they have done and confess their own offences, which did not happen then; for bare faith saved those in Hades who believed. And there is indeed a clear reading in the Catholic [Epistles], that he preached in Hades to the people who had disobeyed; and he preached not in vain, but in order to redeem those who believed the preaching; just as, when he was on earth, he freed those who believed from their former sins through the divine rebirth, restoring them to the original pattern. Then again he said to me, “And did he preach to Judas too, and give him leave to go up with him by way of repentance?” And I said, “I do not think so. For it was superfluous to preach to one who knew, seeing that even for those about to be baptised the mystagogical catecheses are given once only. But Judas not only was instructed in the mystery and accepted it, but also himself preached to others, and was counted worthy of divine grace, so as even to cast out demons and work healings; but later, turned aside by the free choice of his own will, he ran aground. He was not ashamed even when he was reproved by the Lord, ‘You are going to betray me,’ nor, when his feet were washed by Jesus together with the eleven, was he moved by the reproof, but he held to his own purpose. And let no one tell me that he did the evil unwillingly; for no Christian will put up with saying this, and perhaps not even a man of another religion. Indeed not even Judas himself referred the cause of his fall to another, but to himself. At any rate, later, when he perceived the fall he had committed, he punished himself and hanged himself; and in this too he showed the murderous impulse of his soul; for he was not content with having murdered the Lord, but he also killed himself, not atoning for murder by murder, for he knew that one who murders himself is punished like one who murders another; but being full of suspicion, and not bearing to be reproached as a traitor, he resorted to the noose. For he was not unaware that persistent repentance moves God; but being proud he could not bear to do this, by doing which Paul too, who had murdered Stephen, was in effect shown mercy; and Peter, who denied Christ, was also forgiven through repentance and tears.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.44",
+   "text": "Having taught us that Christ died for our sins, he teaches that he also made the journey to Hades, to bring up from there the souls of those who had died long ago; for he said to those in bonds, “Come out”; and, as the Evangelist said, “many bodies of the saints who had fallen asleep arose and entered the holy city, and appeared to many.” Therefore Paul too, preaching Christ, says thus: “He who descended is the same who also ascended far above the heavens, that he might fill all things.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.45",
+   "text": "Baptism, which corresponds to this, now saves us too, not as a putting away of the filth of the flesh, but as the appeal of a good conscience to God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.46",
+   "text": "That is, [baptism,] of which that water was a type. For just as that [water] punished the wicked but preserved the good, so this too drowns the wicked demons but saves those who come to it. He shows also how great in power baptism is, since it is a washing away of the soul's sins; and he teaches how we need it. How, then, except by confessing the resurrection of the Lord?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.47",
+   "text": "Through the resurrection of Jesus Christ, who is at the right hand of God, having gone into heaven, angels and authorities and powers having been made subject to him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.7.48",
+   "text": "See again how clearly he sets out the dispensation for us: for having mentioned death and resurrection, he also mentions the ascent into heaven, and that he is at the right hand of the Father. For lest you think, on hearing that he became man and died, that he suffered and lost something of his glory, for this reason he speaks of the resurrection and the ascent into the heavens and the sitting at the right hand of the Father, and how the whole multitude of those above worships him. And “having been made subject” is again said on account of the dispensation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.head",
+   "text": "CHAPTER 8."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.1",
+   "text": "On putting away base deeds and taking up again the fruits in the Spirit, according to the diversity of the gifts."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.2",
+   "text": "Since therefore Christ suffered for us in the flesh, arm yourselves also with the same mind."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.3",
+   "text": "Of Saint Athanasius. For this reason the Apostle [said] not “Since therefore Christ suffered in the Godhead” but “for us in the flesh”, so that the sufferings might be recognised as proper by nature not to the Word himself but to the flesh itself. And a little after: If the body were another's, the sufferings too would be said to be his. But if the flesh is the Word's (“for the Word became flesh”), the sufferings of the flesh too must be said to be his whose flesh it is; and he to whom the sufferings are ascribed, such as being condemned, thirsting, the cross and death, and the other weaknesses of the body, his too is the achievement and the grace."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.4",
+   "text": "Of Cyril. We must therefore understand that the Word of God, having become as we are, suffered willingly in the flesh. “For thus we were baptised into his death,” since he is one Son, impassible according to the nature of the Godhead, but passible according to the flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.5",
+   "text": "Of Severus, from the Letter to Photius. By adding the qualification and saying “in the flesh”, he plainly shows that the same one was impassible in the Godhead and did not feel the torments together [with the flesh], in the way that the soul of a man like us naturally feels them together. For the divine is impassible, and subject to none of the things that naturally cause pain, and does not depart in any respect from the bounds of impassibility; but it itself becomes the suffering of sufferings and blunts the sting of death, even if this is joined through passible flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.6",
+   "text": "Of the same, from the Letter to Andronicus the Coenobiarch. “Since therefore Christ suffered for us in the flesh”, and likewise, “because Christ also died once for sins on our behalf, the just for the unjust, put to death in the flesh but made alive in the Spirit.” For in proclaiming that Christ suffered and was put to death in the flesh, he clearly showed that the same one was both passible in the flesh and impassible in the Godhead; and not divided, after the ineffable union, by the duality of the natures; but being one Lord and Christ and Son, and one person, and one hypostasis, the incarnate [hypostasis] of the Word himself; having suffered and died willingly in that he became man, but remaining impassible in that he was by essence God before the ages, and consubstantial with the Father and the Spirit; and having accepted, in truth and by will, being consubstantial with us and of like passions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.7",
+   "text": "Of the same, from the Letter to the Orthodox in Constantinople. “Since therefore Christ suffered for us in the flesh.” For this is not [the saying] of one who divides, after the frigid talk of the Docetists, but rather of one who knows the only-begotten Word, incarnate without change, to be one and undivided. For since he was speaking about God, impassible by nature, “having suffered for us”, for this reason he thought the qualification necessary, and proclaimed that he suffered in the flesh. Since the same Emmanuel is impassible and one out of both, I mean Godhead and manhood, he most usefully qualified the one who suffered, [so that we might] know him as impassible, but as having suffered in the flesh, which is by nature able to suffer."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.8",
+   "text": "Of the same. “Since therefore Christ suffered for us in the flesh”: for this reason Peter thought the qualification necessary, saying “having suffered in the flesh”, since he was speaking about one person, and one hypostasis, and one incarnate nature of God the Word. For if he had been divided into two, it would have been superfluous and utterly senseless, the word of a drunken mind and a deranged reasoning, to say that the passible one suffered in the flesh. But since he was impassible God, and for our sake became, without change, passible man, he proclaimed Christ to us as passible in the flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.9",
+   "text": "Of Cyril. For since Christ is God, the disciple wisely and prudently says that he suffered in the flesh, withdrawing from suffering the ineffable nature, to which suffering is foreign. So the Word who is from God suffered in his own flesh, although he is accustomed to have no share in suffering. Christ, then, is God: as God impassible, but passible according to the flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.10",
+   "text": "Because he who has suffered in the flesh has ceased from sin, so as no longer to be led by the desires of men, but to live the rest of his time in the flesh by the will of God. That is, by human or worldly [desires]. For those [desires] that are according to God are the salvation of the soul, as in “I have desired your commandments; in your righteousness give me life.” But those that are not such, but like those of the Jews, belong to lust, like the people that lusted."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.11",
+   "text": "For the time of life that is past suffices us for having done the will of the Gentiles, having walked in licentiousness, lusts, drunkenness, revels, carousals and lawless idolatries."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.12",
+   "text": "Of Severus. What he says, then, is this: one must keep away from the licentious deeds of the Gentile life, and not run back to the old ways, nor emulate those who spend their lives in revels and drunkenness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.13",
+   "text": "In which they are surprised that you do not run with them into the same flood of debauchery, and they blaspheme."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.14",
+   "text": "Of Severus. They are surprised and astonished, seeing you turned once for all to the good and not running with them “into the same flood of debauchery”; and not only do they not emulate the good, but they even turn aside to blasphemy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.15",
+   "text": "Who will give account to him who is ready to judge the living and the dead."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.16",
+   "text": "Some say that he called the souls “the living” and the bodies “the dead”, for it is impossible for a soul to come to judgement apart from its own body. Yet here he calls the righteous “the living”, because they have practised the deeds of the life to come; and “the dead” the sinners, who have been made dead by their trespasses and have died in dead works. For the Gospel was preached to the righteous, but most of all to sinners and to those made dead by their trespasses, so that they might judge themselves, passing sentence against themselves in a human way, and judging the flesh, and subduing it with the labours of repentance, and snatching themselves away from the divine judgement; so that they are judged in the flesh according to men, that is, as a man sparing himself judges himself, but live according to God in the spirit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.17",
+   "text": "Of Severus, from the [work] against Alexander. That is, to him who is going to judge, quicker than a word, and readily, and with all ease, since there is nothing to hinder, for all things will stand naked before him, the righteous and the sinners alike. For he will judge then and separate them from one another, as the Saviour himself says: “and he will set the sheep on his right hand, but the goats on the left.” For he calls the righteous “the living”, because they practised the deeds of the life to come and prepared themselves for it; and “the dead” the sinners, who have been made dead by their trespasses and have died in dead works. So too, somewhere, the prophet says: “Call upon the heaven above and the earth, to judge his people”, addressing as “heaven” those who have done things worthy of heaven, and naming as “earth” those nailed and fixed to the earth; and for this reason the ones are called “above” as lofty and high, while the others are weighed right down to the earth, and are judged apart in this way. And they will have no excuse, as though they had not received fitting providence: “for to this end”, he says, “the gospel was preached even to the dead”, and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.18",
+   "text": "For to this end the gospel was preached even to the dead, that they might be judged according to men in the flesh, but live according to God in the Spirit. But the end of all things is at hand."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.19",
+   "text": "Here he calls “dead” those among the Gentiles who have been made dead by the sins listed; whom the Apostle also prays, once converted, to give a blameless account “to him who is ready to judge the living and the dead”. And again by “the living and the dead” he means the righteous and the sinners, to whom the divine Word, at his coming, preached the gospel of the kingdom of heaven; and those sinners who have received his commandments judge themselves according to men in the flesh, that is, in this human life they condemn their own flesh with fasts and sleeping on the ground and tears and the rest of hardship, that they may live according to God in the spirit, keeping in mind the apostolic saying that declares: “Though our outward man is perishing, yet the inward is renewed day by day.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.20",
+   "text": "Question: What is “for to this end the gospel was preached even to the dead, that they might be judged according to man in the flesh, but live according to God in the Spirit”? How are the dead judged in the flesh? It is the custom of Scripture to change the tenses and to put them in place of others: the future as past, [the past] as future, and to express the present by the [tense] before it and after it, as is clear to those experienced in it. So some say that Scripture here calls “dead” the men who died before the coming of Christ, such as those in the Flood, those in the time of the tower-building, those in Sodom, those in Egypt, and the others who at various times and in various ways received manifold punishment and the extraordinary visitations of the divine judgements; who paid the penalty not so much for ignorance of God as for their outrage against one another. To them, he says, the great proclamation of salvation was preached as to those already judged in the flesh according to man, that is, having received the penalty for their offences against one another through their life in the flesh; that they might live according to God in the spirit, that is, receiving in the soul, while they were in Hades, the proclamation of the knowledge of God, believing in the Saviour who descended even into Hades to save the dead too. In order that the passage may be understood, let us take it thus: for to this end the gospel was preached even to the dead, who had been judged according to man in the flesh, that they might live according to God in the spirit. Or again, perhaps he covertly calls “dead” those who carry about in the body the dying of Jesus, to whom fittingly, in truth, the divine Gospel is given through their very works; and it introduces the denial of fleshly life and the confession of spiritual [life], [to] those who ever die according to man, I mean to the human life in the flesh in this age, but live according to God in the spirit alone, after the divine Apostle and those around him, who live no life of their own at all, but have Christ living in themselves according to the soul alone. In this way those who for God's sake are dead in this age are judged in the flesh, having many afflictions and torments and distresses, and enduring with joy persecutions and countless kinds of trials. Whether, then, God wishes us to remain [here], he says, let us take care to contend well; or to release us from here already, let us consider how to pass well and cheerfully and with a good conscience to the end laid up for the saints, Jesus; for he himself is the end. So that, concerning the end sought among the Greeks, whether it is pleasure, or knowledge, or contemplation, or virtue, or indifference, or whatever the sons of the philosophers say, we may say that the end is Christ. And if you change the name “Christ” into his powers, you will see still more that the end is designated by the names after God: both life and light, and righteousness, and the rest."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.21",
+   "text": "Of Severus. Holy Scripture is accustomed to call “dead” sinners and those whose soul has been made dead by sins, as where Paul, writing to the Ephesians, says: “and we were children of wrath, as the rest also; but God, being rich in mercy, because of his great love with which he loved us, even when we were dead in trespasses, made us alive together with Christ.” And after [a little]: And again, conversely, it is customary in the sacred writings to call “dead” those who through the works of righteousness make the body dead to the passions of sin and the desires of the flesh, as is said in the Letter to the Romans: “the body is dead because of sin, but the spirit is life because of righteousness.” And again: “always carrying about in the body the dying of Jesus.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.22",
+   "text": "Of the same. The Gospel was preached to the righteous, but most of all to sinners and to those made dead by their trespasses, so that they might judge themselves, passing sentence against themselves in a human way, and judging the flesh, and subduing it with the labours of repentance, and snatching themselves away from the divine judgement; since also “it is a fearful thing to fall into the hands of the living God.” So that they have been judged in the flesh according to men, as a man sparing himself judges himself, but live according to God in the spirit. For so Paul too says: “But if by the spirit you put to death the deeds of the body, you will live.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.23",
+   "text": "Since those who had departed earlier were impious, and the impious will not rise in the judgement, for this reason the Saviour preached there too, so that they also, having believed, might become worthy of standing before the judge at the time of the resurrection, when each will receive the things [done] through the body according to what he has done. So they live in the spirit, inasmuch as they have been pardoned and released from their bonds through faith in Jesus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.24",
+   "text": "Be sober-minded, then, and watchful in prayers; and above all have unfailing love for one another, because love covers a multitude of sins; [be] hospitable to one another without grumbling; each, as he has received a gift, serving it to one another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.25",
+   "text": "For not to do any of the things that lie in our power, and of which we are masters, is liable to the charge of every injustice. For not only in the possession of money and external things is the one who has more obliged to fill the need of those who lack; but also with natural advantages and the gifts of the Spirit, no one could say that what one has belongs to the one who has it more than to his neighbour, who stands in need and ought to share in it. “For if anyone serves,” he says, “as from the strength which God supplies,” and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.26",
+   "text": "As good stewards of the manifold grace of God. If anyone speaks, [let him speak] as the oracles of God; if anyone serves, as from the strength which God supplies; so that in all things God may be glorified through Jesus Christ, to whom belong the glory and the dominion for ever and ever. Amen."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.27",
+   "text": "Of Chrysostom. If you receive [him] as Christ, do not grumble at all, nor be ashamed, but rather take pride in the matter. But if you do not receive [him] as Christ, do not receive [him] at all. “He who receives you,” he says, “receives me.” If you do not receive [him] so, you have no reward either. Abraham received men passing by as travellers, as he supposed; and he did not give all the orders to the household slaves, but also ordered his wife to knead the meal, although he had three hundred and eighteen slaves born in his house. But he wished to have the reward himself together with his wife, not only for the expense but also for the service. So we must show hospitality, doing everything ourselves, so that we may be sanctified."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.28",
+   "text": "How great are the benefits that come from hospitality Lot teaches, since he alone of those dwelling in Sodom, because of his gentleness and hospitality, was counted worthy to escape destruction with his children."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.8.29",
+   "text": "Of Cyril. Let those who open their hearth wide meet [guests] cheerfully and eagerly, not as giving something but rather as themselves about to receive in a twofold way: first, they will delight in the company of those they entertain; then, besides this, they will also gain the reward of hospitality. But when they receive the brethren to their hearth, let them not be distracted about much serving, let them not seek what is beyond their means and need; for excess everywhere, in every matter, is grievous: it produces reluctance in those who wish to be hospitable, and it becomes a cause of weariness to those who are entertained. Do not think it strange that distresses and afflictions and bodily illnesses befall you; but in what seem hardships show your tested worth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.head",
+   "text": "CHAPTER 9."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.1",
+   "text": "That through fellowship with Christ one must master the natural passions, and in hope towards him bear the harms done by others."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.2",
+   "text": "Beloved, do not be surprised at the fiery ordeal among you, which has come upon you to test you, as though something strange were happening to you; but inasmuch as you share in the sufferings of Christ, rejoice, so that at the revelation of his glory you may also rejoice with exultation. If you are reproached in the name of Christ, [you are] blessed; because the [Spirit] of glory and of power, and the Spirit of God, rests upon you. On their part he is blasphemed, but on your part he is glorified."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.3",
+   "text": "He teaches them to endure persecutions for the faith and the other difficulties of life."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.4",
+   "text": "Of Saint Basil. For by nature we are most of all vexed with those closest to us, when they sin against us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.5",
+   "text": "That is, from the faithful, who make up the Church of God. For this is also what the Saviour said: “He will say first to those on the right.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.6",
+   "text": "For let none of you suffer as a murderer or a thief or an evildoer, or as a meddler in others' affairs; but if [one suffers] as a Christian, let him not be ashamed, but let him glorify God in this respect. For it is the time for judgement to begin from the house of God; and if [it begins] first from us, what will be the end of those who disobey the gospel of God?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.7",
+   "text": "When the time has come for the judgement of God to begin, it begins to pass from the greater to the lesser, that is, from the faithful who make up the Church of God. Therefore he also adds: if the examination of lives lived takes place first from us, who are houses of God, what end must one think [awaits] those who have disobeyed the Gospel of God? He creates great struggle and fear in the faithful, so that they may learn securely the judge to whom they must give account. Having roused these to the fear of him, he exhorts those who disobey the divine teaching, saying that inescapable punishment will meet such people, which he called their end, as bringing to a close the disobedience they had. Rousing these still more, he says: since the righteous man scarcely obtains salvation, what must one think about the impious, who because they are self-condemned are not raised to judgement, and about the sinners, who do not rise in the council of the righteous? For the righteous man is scarcely saved, being in anguish over how he has fulfilled the judgement concerning him; for even if he is conscious of nothing evil in himself, yet knowing that he is not justified by this, he is in anguish until the judge justifies him. Now the impious man may be one who is wholly outside God; and the sinner one who is held within God, but otherwise despises and transgresses his laws. But if in subject the same sinner should be impious, he will have the difference [only] in concept. And it is possible for one who sins to be at once also impious, by being impious towards God through contempt."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.8",
+   "text": "And if the righteous man is scarcely saved,"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.9",
+   "text": "It is an exhortation to zeal and diligence about being saved."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.10",
+   "text": "where will the impious and the sinner appear? So then let those also who suffer according to the will of God entrust their souls to a faithful Creator in doing good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.11",
+   "text": "Having no affliction nor sweat for the sake of virtue."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.9.12",
+   "text": "The righteous man is the one who does what is fitting in action, though it may happen that he does this by nature and not by knowledge; the impious is the one who does not worship the God who is; and the sinner is the one who is wicked in his actions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.head",
+   "text": "CHAPTER 10."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.1",
+   "text": "An exhortation to the elders about the oversight of the flock."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.2",
+   "text": "So I exhort the elders among you, I who am a fellow elder and a witness of the sufferings of Christ, and also a sharer in the glory that is to be revealed: shepherd the flock of God that is among you, overseeing [it] not under compulsion, but willingly; not for shameful gain, but eagerly; not as lording it over those allotted [to you], but becoming examples to the flock; and when the chief shepherd appears, you will receive the unfading crown of glory."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.3",
+   "text": "Of Chrysostom. For Christ says: “Whoever wishes to be first among you shall be your servant; for whoever humbles himself, he shall be exalted.” What are you saying? If I humble myself, shall I then be high? Yes, he says; for such is my power, to provide opposites through opposites. I am resourceful and inventive; do not fear. The nature of things follows my will; I do not follow nature."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.4",
+   "text": "On the common humility of all towards each, for victory over the devil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.5",
+   "text": "Likewise, you younger ones, be subject to the elders; and all of you, being subject to one another, clothe yourselves with humility; because God opposes the proud, but gives grace to the humble. Humble yourselves, then, under the mighty hand of God, so that he may exalt you in due time."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.6",
+   "text": "Of the same. He did not simply [say] “he will exalt,” but added “in due time,” teaching them to await that exaltation which is truly in the age to come."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.7",
+   "text": "Casting all your anxiety on him, because he cares about you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.8",
+   "text": "You have a helmsman, he says, and a charioteer; so hang your affairs upon that providence; for thus you will remain unshaken and immovable."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.9",
+   "text": "Be sober, be watchful; your adversary the devil walks about like a roaring lion, seeking someone to devour. Resist him, firm in the faith, knowing that the same sufferings are being accomplished in your brotherhood in the world."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.10",
+   "text": "It should be known that the truly dangerous beast leaps upon those who are accustomed to sleep in an intelligible sense; and the disciple of Christ teaches this, saying: “Be sober, be watchful,” and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.11",
+   "text": "Justin spoke well [when he said] “that before the coming of the Lord Satan never dared to blaspheme man in this way, since he did not yet know his own condemnation or sentence, because it lay in parables and allegories; but after the coming of the Lord, having learned openly from his words and those of the apostles that eternal fire has been prepared for him, who by his own choice revolted from God, and for all who have remained unrepentant in the revolt, he blasphemes through such men the Lord who brings on the judgement, as one already condemned, and he lays the sin of his own revolt upon the one who created him, and not upon his own self-chosen will; just as those too who transgress the laws, and then pay the penalty, blame the lawgivers and not themselves. For this reason he walks about like a roaring lion, striving to drag all into his own destruction.”"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.10.12",
+   "text": "Of Severus. From this we learned both the beastly and the insatiable nature of the antagonist; and that all who have been counted worthy to go down into this stadium [must] come through like [trials], according to the measure of the power that is in each. For the president of the games wishes to lead us all alike through all things, so that, gathering from all, as flowers from a meadow, he may weave and present to us the crown of incorruption."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.11.head",
+   "text": "CHAPTER 11."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.11.1",
+   "text": "A prayer for the perfecting of those who will believe."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.11.2",
+   "text": "And the God of all grace, who called you to his eternal glory in Christ Jesus, after you have suffered a little, will himself restore you, will establish, strengthen, ground [you]. To him be the glory and the dominion for ever. Amen."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.11.3",
+   "text": "See how he has made the beginning and the end the same: there he said that the Father had mercy on us through the Son, and again here that the Father himself called us to his eternal glory through Jesus Christ. For this is everywhere their aim, to proclaim the mystery, even if, taking care for our life, they also join to it hortatory discourse that is profitable to us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.11.4",
+   "text": "Through Silvanus, the faithful brother, as I reckon him, I have written to you briefly, exhorting and testifying that this is the true grace of God in which you stand. She who is in Babylon, chosen together [with you], greets you, and so does Mark my son. Greet one another with a kiss of love."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.11.5",
+   "text": "So he calls Rome, rather figuratively, Babylon; and by ‘chosen together’ [he means] the Church of Christ established in Rome itself; and by Mark he means the evangelist, whom he also calls his son in Christ; and whom he also entrusted with writing the Gospel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.11.6",
+   "text": "Peace to you all who are in Christ. Amen. Of Chrysostom. See how, whenever he prescribes what is to be done, he seals it with the prayer, setting peace like seals on things laid up in store."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg4102.tlg041.1st1K-grc1.11.7",
+   "text": "End of the first catholic epistle of Peter."
+  }
+ ]
+}

@@ -4,7 +4,7 @@ Every translation is licensed as its source requires, and its header (`header.av
 
 All 1,135 files in `testimonia/` are CC BY-SA 4.0. They come from Perseus and from Open Greek and Latin (First1KGreek, CSEL and the Patrologia Latina), the first two rows below. Each source edition's licence was checked: 1,038 by the edition's own header and 97 by its repository's statement.
 
-The 111 whole works in `translations/` are CC BY-SA 4.0 too, from the same two rows: 70 from the Patrologia Latina, 38 from First1KGreek, 2 from CSEL and 1 from Perseus. Each source edition's licence was checked: 110 by the edition's own header, and the Perseus text, which has no statement of its own, by its repository's statement.
+The 607 whole works in `translations/` are CC BY-SA 4.0 too: 258 from the Patrologia Latina, 194 from First1KGreek, 28 from CSEL and 4 from Perseus, the first two rows below, and 123 from the Referenzkorpus Mittelhochdeutsch. Each source edition's licence was checked: 606 by the edition's own header and 1, a Perseus text, by its repository's statement.
 
 | Source | Source licence | Translations | Files |
 |---|---|---|---:|
@@ -27,9 +27,13 @@ The 111 whole works in `translations/` are CC BY-SA 4.0 too, from the same two r
 - **CC BY-SA 4.0.** Credit the source edition and this AI translation, say what you changed, and share adaptations under the same licence. The full text is at https://creativecommons.org/licenses/by-sa/4.0/.
 - **CC BY 4.0.** Credit the source edition and this AI translation, and say what you changed. The full text is at https://creativecommons.org/licenses/by/4.0/.
 
-A suitable credit:
+A suitable credit for a cited passage in `translations/`:
 
 > AI translation by Claude (Anthropic), checked by Codex (OpenAI), from [source edition], Classica Codex AI translations, https://github.com/ClassicaCodex/ai-translations. Not reviewed by a specialist.
+
+And for a whole work, or a passage in `testimonia/`:
+
+> AI translation by Claude (Anthropic), checked only in samples by Codex (OpenAI), from [source edition], Classica Codex AI translations, https://github.com/ClassicaCodex/ai-translations. Not reviewed by a specialist.
 
 ## Sources left out
 

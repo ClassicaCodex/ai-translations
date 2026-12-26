@@ -5,21 +5,535 @@
  "language": "eng",
  "translator": "Claude (AI-generated)",
  "model": "claude-opus-5-5",
- "made": "2026-10-31",
- "updated": "2026-10-31",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
  "header": {
   "title": "Vorauer Novelle (Vorau, Stiftsbibl., Cod. 412 (früher CCCXXX)): AI translation (Claude)",
   "author": "Anonymous",
   "publisher": "Classica Codex AI translations",
   "date": "2026",
-  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m512:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. Only some passages are translated so far: those that the Atlas of Ancient Myth, Magic in the Ancient Texts and the demons-and-angels study cite.",
-  "statement": "An AI-generated translation. No specialist has reviewed it.",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m512:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of this copy is translated, but the copy is incomplete: it breaks off in the middle of a rhyming couplet, at line 649. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of all that the corpus holds of this copy. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
   "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
  },
  "notes": {
-  "126": "Line 147, 'bescheineiu bêâer*sire', is garbled French, read as 'bien soiez venu, beau sire', 'welcome, fair sir'. 'schehenten' (line 145) is uncertain; translated 'squinting'. In line 167 'im' is taken as 'him', the master."
+  "1": "Lines 56a–56b repeat lines 59–60 word for word and seem misplaced in the edition or manuscript; they are translated as they stand. Line 57 'in' (it) then refers back to the bow of 55–56. Line 12: the construction seems to need an understood 'I wish' ('daz ... würde'). Line 112: 'lâze' is taken as 'las' ('as I read it in the book'), as the rhyme with 'baz' requires. Line 116: 'tougene' taken as 'tougen', secret or mystery. Line 104: 'vramspuote' taken as success or advancement.",
+  "136": "137 'gesaht' read as gesagt. 147 'bescheineiu bêâer*sire' is garbled; taken as a French greeting, approximately 'bien venu, beau sire' (welcome, fair sir). 158 'kust' read as kür (choice); uncertain. 175 'in' taken as 'to them'. 184-187: the order of the English has been adjusted, so the line breaks fit the sense only loosely. 203 'minne' read as minien (minium, red lead), rhyming with 'linien'. 214 'entbâr' read as enbâren ('they lost'). 228-229 'verkêren' taken as 'turn', in the sense of pervert or lead astray.",
+  "264": "300: 'ûf dem zouberbuoche' is taken as 'over the book of sorcery', i.e. while engaged in sorcery; the sense of 'ûf' is uncertain. 324: 'waz welle' rendered 'what is the meaning of'. 386: 'toubest' taken as 'deafen' (from touben); 'stun, bewilder' is also possible. 388: 'rach' (for 'râche') stands in rhyme with 'sprâche'; read as 'vengeance'. 390: 'nîgen' rhymes imperfectly with 'erzeigen'; taken as 'sink'.",
+  "398": "411: 'qua hora ingemuerit' is a Latin tag (cf. Ezek. 33:12 as quoted in the liturgy, 'in whatever hour the sinner groans'); left in Latin as the text gives it, with the poet's own German paraphrase following. 407: 'ſaheilicgeistes' read as 'sant/des heilic geistes' (Holy Spirit). 475: punctuation inferred; 'der helfe dir' taken as a wish, 'may [he] help you'. 499: subject 'sîn vriunt' delayed to 501, kept in that order.",
+  "519": "615–616: 'wart er mit ganzer bîhte sich / jungen' is awkward and possibly corrupt; rendered as 'set about making himself young again'. 623: 'sêwes stamme' is uncertain; taken as 'the bed (base) of a lake'. 544: 'sînes herzen gaste' (the guest in his heart) presumably means the devil possessing him. 548: 'lâse' read as 'las'. 562a is a Latin section heading.",
+  "642": "Line 646: 'verbrennete unde besneit' is active, with 'er' (line 2) as subject and 'übervlüzzicheit' as object ('he entirely burned up and cut away'), following the eagle image of feathers burned at the sun. Line 647: 'sên' is read as 'sê' (lake, sea), the water into which the eagle falls to renew itself."
  },
  "nodes": [
+  {
+   "ref": "1",
+   "text": "I want to venture it once more,"
+  },
+  {
+   "ref": "2",
+   "text": "and want to ask myself"
+  },
+  {
+   "ref": "3",
+   "text": "whether I can rhyme at all,"
+  },
+  {
+   "ref": "4",
+   "text": "and glue word to word,"
+  },
+  {
+   "ref": "5",
+   "text": "and make known sense by sense,"
+  },
+  {
+   "ref": "6",
+   "text": "and get to the bottom of word by word,"
+  },
+  {
+   "ref": "7",
+   "text": "and speak art with art,"
+  },
+  {
+   "ref": "8",
+   "text": "and break up fine Latin,"
+  },
+  {
+   "ref": "9",
+   "text": "and skilfully take [it] apart,"
+  },
+  {
+   "ref": "10",
+   "text": "and run [it] back together again"
+  },
+  {
+   "ref": "11",
+   "text": "in the forge of my heart,"
+  },
+  {
+   "ref": "12",
+   "text": "and [wish] that my tongue might become so keen"
+  },
+  {
+   "ref": "13",
+   "text": "against hard words"
+  },
+  {
+   "ref": "14",
+   "text": "that I might on all sides"
+  },
+  {
+   "ref": "15",
+   "text": "cut, bend and pierce them,"
+  },
+  {
+   "ref": "16",
+   "text": "so that a sweet discourse"
+  },
+  {
+   "ref": "17",
+   "text": "I could compose from them"
+  },
+  {
+   "ref": "18",
+   "text": "and masterfully set [it]"
+  },
+  {
+   "ref": "19",
+   "text": "very swiftly on a German course,"
+  },
+  {
+   "ref": "20",
+   "text": "in such a way that the dripping of sweet words"
+  },
+  {
+   "ref": "21",
+   "text": "might unlock stone-hard hearts,"
+  },
+  {
+   "ref": "22",
+   "text": "so that I might pour into them"
+  },
+  {
+   "ref": "23",
+   "text": "the sweet fear of God,"
+  },
+  {
+   "ref": "24",
+   "text": "and that whoever had sinned"
+  },
+  {
+   "ref": "25",
+   "text": "might swiftly come"
+  },
+  {
+   "ref": "26",
+   "text": "and take example and teaching"
+  },
+  {
+   "ref": "27",
+   "text": "from two noble boys,"
+  },
+  {
+   "ref": "28",
+   "text": "as we find written."
+  },
+  {
+   "ref": "29",
+   "text": "They were, and had been,"
+  },
+  {
+   "ref": "30",
+   "text": "in their childhood years"
+  },
+  {
+   "ref": "31",
+   "text": "given to a monastery,"
+  },
+  {
+   "ref": "32",
+   "text": "into a spiritual life."
+  },
+  {
+   "ref": "33",
+   "text": "The little children were free of sin;"
+  },
+  {
+   "ref": "34",
+   "text": "the Holy Spirit dwelt with them."
+  },
+  {
+   "ref": "35",
+   "text": "Besides that, there was also given to them"
+  },
+  {
+   "ref": "36",
+   "text": "a master who led a pure life"
+  },
+  {
+   "ref": "37",
+   "text": "in word, in deed, in discipline."
+  },
+  {
+   "ref": "38",
+   "text": "For heavenly fruits"
+  },
+  {
+   "ref": "39",
+   "text": "he set about binding on the noble boys"
+  },
+  {
+   "ref": "40",
+   "text": "the yoke of God."
+  },
+  {
+   "ref": "41",
+   "text": "They bore it very gladly."
+  },
+  {
+   "ref": "42",
+   "text": "The two noble lanterns"
+  },
+  {
+   "ref": "43",
+   "text": "were very soon kindled;"
+  },
+  {
+   "ref": "44",
+   "text": "after that there was made known to them"
+  },
+  {
+   "ref": "45",
+   "text": "discipline, learning and honour,"
+  },
+  {
+   "ref": "46",
+   "text": "according to the master's teaching."
+  },
+  {
+   "ref": "47",
+   "text": "Now mark, all of you together:"
+  },
+  {
+   "ref": "48",
+   "text": "the two little noble boys"
+  },
+  {
+   "ref": "49",
+   "text": "grew very strongly"
+  },
+  {
+   "ref": "50",
+   "text": "on the branch of virtue."
+  },
+  {
+   "ref": "51",
+   "text": "The master beat them hard"
+  },
+  {
+   "ref": "52",
+   "text": "with spiritual teaching;"
+  },
+  {
+   "ref": "53",
+   "text": "he began to overburden the boys."
+  },
+  {
+   "ref": "54",
+   "text": "Through this he suffered harm to his soul."
+  },
+  {
+   "ref": "55",
+   "text": "For whoever wants to draw the bow"
+  },
+  {
+   "ref": "56",
+   "text": "too violently, beyond the limit of its strength,"
+  },
+  {
+   "ref": "56a",
+   "text": "he burns a black coal,"
+  },
+  {
+   "ref": "56b",
+   "text": "from which he seldom eats well."
+  },
+  {
+   "ref": "57",
+   "text": "he breaks it, as I well know."
+  },
+  {
+   "ref": "58",
+   "text": "And whoever heats the bread too much,"
+  },
+  {
+   "ref": "59",
+   "text": "he burns a black coal,"
+  },
+  {
+   "ref": "60",
+   "text": "from which he seldom eats well."
+  },
+  {
+   "ref": "61",
+   "text": "And whoever wants to trust the fattened hawk"
+  },
+  {
+   "ref": "62",
+   "text": "with a full crop,"
+  },
+  {
+   "ref": "63",
+   "text": "it may well fly away from him."
+  },
+  {
+   "ref": "64",
+   "text": "In this way the master was deceived by"
+  },
+  {
+   "ref": "65",
+   "text": "his teaching and also his mastery,"
+  },
+  {
+   "ref": "66",
+   "text": "which he, with excessive force,"
+  },
+  {
+   "ref": "67",
+   "text": "offered his young pupils,"
+  },
+  {
+   "ref": "68",
+   "text": "when with blows he made red"
+  },
+  {
+   "ref": "69",
+   "text": "their backs and their cheeks."
+  },
+  {
+   "ref": "70",
+   "text": "Then they thought very anxiously"
+  },
+  {
+   "ref": "71",
+   "text": "how they might escape"
+  },
+  {
+   "ref": "72",
+   "text": "and slip away from the blows,"
+  },
+  {
+   "ref": "73",
+   "text": "like the noble Jonah,"
+  },
+  {
+   "ref": "74",
+   "text": "who also was a fugitive from God"
+  },
+  {
+   "ref": "75",
+   "text": "to Tarshish in that land;"
+  },
+  {
+   "ref": "76",
+   "text": "he thought himself unknown"
+  },
+  {
+   "ref": "77",
+   "text": "to the clear eyes of God."
+  },
+  {
+   "ref": "78",
+   "text": "Thus fled, without a lie,"
+  },
+  {
+   "ref": "79",
+   "text": "the two monastery boys"
+  },
+  {
+   "ref": "80",
+   "text": "from their spiritual habit"
+  },
+  {
+   "ref": "81",
+   "text": "into the peril of the world."
+  },
+  {
+   "ref": "82",
+   "text": "A lamentable journey"
+  },
+  {
+   "ref": "83",
+   "text": "they then began to pursue,"
+  },
+  {
+   "ref": "84",
+   "text": "and to perish in their souls,"
+  },
+  {
+   "ref": "85",
+   "text": "following the sweetness of the world."
+  },
+  {
+   "ref": "86",
+   "text": "Its faithless greeting,"
+  },
+  {
+   "ref": "87",
+   "text": "with deceitful glances,"
+  },
+  {
+   "ref": "88",
+   "text": "it shows very often"
+  },
+  {
+   "ref": "89",
+   "text": "to all who follow after it."
+  },
+  {
+   "ref": "90",
+   "text": "Thus the young men were in haste"
+  },
+  {
+   "ref": "91",
+   "text": "after the joys of the world."
+  },
+  {
+   "ref": "92",
+   "text": "Away from the contemplation of God"
+  },
+  {
+   "ref": "93",
+   "text": "they bent themselves firmly;"
+  },
+  {
+   "ref": "94",
+   "text": "from the virtue-rich branch"
+  },
+  {
+   "ref": "95",
+   "text": "they had fallen deep."
+  },
+  {
+   "ref": "96",
+   "text": "Honey with gall"
+  },
+  {
+   "ref": "97",
+   "text": "they then had to swallow,"
+  },
+  {
+   "ref": "98",
+   "text": "and rejoice wantonly"
+  },
+  {
+   "ref": "99",
+   "text": "in worldly choice of mind."
+  },
+  {
+   "ref": "100",
+   "text": "From the heavenly door"
+  },
+  {
+   "ref": "101",
+   "text": "they had leapt"
+  },
+  {
+   "ref": "102",
+   "text": "and pressed into the road"
+  },
+  {
+   "ref": "103",
+   "text": "that leads to death."
+  },
+  {
+   "ref": "104",
+   "text": "The world offered them advancement"
+  },
+  {
+   "ref": "105",
+   "text": "toward sinful things;"
+  },
+  {
+   "ref": "106",
+   "text": "at this their hearts had to laugh"
+  },
+  {
+   "ref": "107",
+   "text": "with relish toward sins."
+  },
+  {
+   "ref": "108",
+   "text": "Then there began to be kindled"
+  },
+  {
+   "ref": "109",
+   "text": "their mind, their heart, their senses"
+  },
+  {
+   "ref": "110",
+   "text": "in worldly love,"
+  },
+  {
+   "ref": "111",
+   "text": "from day to day ever more and more,"
+  },
+  {
+   "ref": "112",
+   "text": "as I read it in the book."
+  },
+  {
+   "ref": "113",
+   "text": "Now mark, all of you together,"
+  },
+  {
+   "ref": "114",
+   "text": "[attend to] me for a little while,"
+  },
+  {
+   "ref": "115",
+   "text": "until before your eyes"
+  },
+  {
+   "ref": "116",
+   "text": "I uncover God's clear mystery"
+  },
+  {
+   "ref": "117",
+   "text": "to his praise,"
+  },
+  {
+   "ref": "118",
+   "text": "so that with it I may wake sinners"
+  },
+  {
+   "ref": "119",
+   "text": "to deep remorse for sin,"
+  },
+  {
+   "ref": "120",
+   "text": "and lamentably make known"
+  },
+  {
+   "ref": "121",
+   "text": "to your sight"
+  },
+  {
+   "ref": "122",
+   "text": "God's swift judgement:"
+  },
+  {
+   "ref": "123",
+   "text": "how it showed itself"
+  },
+  {
+   "ref": "124",
+   "text": "and wondrously inclined"
+  },
+  {
+   "ref": "125",
+   "text": "toward these young men,"
+  },
   {
    "ref": "126",
    "text": "who for sinful things"
@@ -34,19 +548,19 @@
   },
   {
    "ref": "129",
-   "text": "to a rich city"
+   "text": "to a rich city;"
   },
   {
    "ref": "130",
-   "text": "where people read openly"
+   "text": "there were read openly"
   },
   {
    "ref": "131",
-   "text": "the books of necromancy."
+   "text": "the books of necromancy,"
   },
   {
    "ref": "132",
-   "text": "That is [an art] of sorcery,"
+   "text": "that is, of sorcery,"
   },
   {
    "ref": "133",
@@ -54,23 +568,23 @@
   },
   {
    "ref": "134",
-   "text": "is deeply composed out of sorcery"
+   "text": "is deeply composed out of magic"
   },
   {
    "ref": "135",
-   "text": "to the soul's ruin."
+   "text": "to the ruin of the soul."
   },
   {
    "ref": "136",
-   "text": "So the sorcery was for sale [there],"
+   "text": "Thus the sorcery was for sale,"
   },
   {
    "ref": "137",
-   "text": "as a cleric had told them"
+   "text": "as a priest had told them,"
   },
   {
    "ref": "138",
-   "text": "who rode out of the city towards them."
+   "text": "who rode out of the city toward them."
   },
   {
    "ref": "139",
@@ -94,35 +608,35 @@
   },
   {
    "ref": "144",
-   "text": "When he, from far off,"
+   "text": "When he, from afar,"
   },
   {
    "ref": "145",
-   "text": "saw them with squinting eyes,"
+   "text": "saw them with glancing eyes,"
   },
   {
    "ref": "146",
-   "text": "laughing he spoke in French:"
+   "text": "laughing he said in the Romance tongue:"
   },
   {
    "ref": "147",
-   "text": "'Welcome, fair sir,"
+   "text": "\"Welcome, fair sir,"
   },
   {
    "ref": "148",
-   "text": "to my children and to me!'"
+   "text": "to my pupils and to me.\""
   },
   {
    "ref": "149",
-   "text": "For this they thanked him finely"
+   "text": "For this they thanked him courteously,"
   },
   {
    "ref": "150",
-   "text": "with 'May God reward [you]'"
+   "text": "with \"May God reward [you],\""
   },
   {
    "ref": "151",
-   "text": "and with courteous manners."
+   "text": "and with well-mannered bearing."
   },
   {
    "ref": "152",
@@ -130,15 +644,15 @@
   },
   {
    "ref": "153",
-   "text": "by his courtesy"
+   "text": "out of his courtesy"
   },
   {
    "ref": "154",
-   "text": "that he would have necromancy"
+   "text": "that he should have them quickly"
   },
   {
    "ref": "155",
-   "text": "taught to them quickly."
+   "text": "taught necromancy."
   },
   {
    "ref": "156",
@@ -146,11 +660,11 @@
   },
   {
    "ref": "157",
-   "text": "heart, mind and skill"
+   "text": "mind, wit and skill"
   },
   {
    "ref": "158",
-   "text": "to the art of necromancy."
+   "text": "to the choice of necromancy."
   },
   {
    "ref": "159",
@@ -162,31 +676,1967 @@
   },
   {
    "ref": "161",
-   "text": "and said: 'Yet you have been"
+   "text": "and said: \"Now you have, after all, been"
   },
   {
    "ref": "162",
-   "text": "in God's school and have studied."
+   "text": "in God's school and have read [there]:"
   },
   {
    "ref": "163",
-   "text": "Whoever wants to learn the books of sorcery"
+   "text": "whoever wishes to learn the books of sorcery"
   },
   {
    "ref": "164",
-   "text": "must take God's fierce curse"
+   "text": "must receive God's swift curse"
   },
   {
    "ref": "165",
-   "text": "upon his soul.'"
+   "text": "upon his soul.\""
   },
   {
    "ref": "166",
-   "text": "The students quickly declared"
+   "text": "The scholars quickly declared"
   },
   {
    "ref": "167",
-   "text": "it should not trouble him"
+   "text": "that it should not trouble him"
+  },
+  {
+   "ref": "168",
+   "text": "if young scholars,"
+  },
+  {
+   "ref": "169",
+   "text": "out of freedom of heart,"
+  },
+  {
+   "ref": "170",
+   "text": "sometimes received"
+  },
+  {
+   "ref": "171",
+   "text": "pain in the soul."
+  },
+  {
+   "ref": "172",
+   "text": "With joy they then went,"
+  },
+  {
+   "ref": "173",
+   "text": "on the master's advice,"
+  },
+  {
+   "ref": "174",
+   "text": "quickly to the school of sorcery."
+  },
+  {
+   "ref": "175",
+   "text": "Then there was swiftly carried to them"
+  },
+  {
+   "ref": "176",
+   "text": "a book that was well bound"
+  },
+  {
+   "ref": "177",
+   "text": "with gilded clasps."
+  },
+  {
+   "ref": "178",
+   "text": "They began to press"
+  },
+  {
+   "ref": "179",
+   "text": "toward the book, vying with each other."
+  },
+  {
+   "ref": "180",
+   "text": "The master said: \"The time will yet come"
+  },
+  {
+   "ref": "181",
+   "text": "when you will rue this day,"
+  },
+  {
+   "ref": "182",
+   "text": "when the blow of grim death"
+  },
+  {
+   "ref": "183",
+   "text": "drives you from the book,"
+  },
+  {
+   "ref": "184",
+   "text": "and when, with pitiful pain,"
+  },
+  {
+   "ref": "185",
+   "text": "Satan begins to lead the soul"
+  },
+  {
+   "ref": "186",
+   "text": "from your hard hearts"
+  },
+  {
+   "ref": "187",
+   "text": "away as his gain;"
+  },
+  {
+   "ref": "188",
+   "text": "then for the first time will touch you"
+  },
+  {
+   "ref": "189",
+   "text": "a remorse far too late."
+  },
+  {
+   "ref": "190",
+   "text": "This I firmly trust in God.\""
+  },
+  {
+   "ref": "191",
+   "text": "At this speech they became unhappy."
+  },
+  {
+   "ref": "192",
+   "text": "They said: \"Master, this threat"
+  },
+  {
+   "ref": "193",
+   "text": "would well befit old women."
+  },
+  {
+   "ref": "194",
+   "text": "You should let it be,"
+  },
+  {
+   "ref": "195",
+   "text": "for the courtliness of your good breeding,"
+  },
+  {
+   "ref": "196",
+   "text": "for the fruits of your art"
+  },
+  {
+   "ref": "197",
+   "text": "we wish to try.\""
+  },
+  {
+   "ref": "198",
+   "text": "The master bade his scholars"
+  },
+  {
+   "ref": "199",
+   "text": "go quickly for books."
+  },
+  {
+   "ref": "200",
+   "text": "The bound book was opened"
+  },
+  {
+   "ref": "201",
+   "text": "before the two of them on the spot."
+  },
+  {
+   "ref": "202",
+   "text": "They found on the first leaf,"
+  },
+  {
+   "ref": "203",
+   "text": "written well in red ink,"
+  },
+  {
+   "ref": "204",
+   "text": "down to the third line:"
+  },
+  {
+   "ref": "205",
+   "text": "\"Here begins the death of the soul,"
+  },
+  {
+   "ref": "206",
+   "text": "which with eternal distress"
+  },
+  {
+   "ref": "207",
+   "text": "is most grimly bound"
+  },
+  {
+   "ref": "208",
+   "text": "and shamefully found"
+  },
+  {
+   "ref": "209",
+   "text": "in the devil's jaws,"
+  },
+  {
+   "ref": "210",
+   "text": "from eternity to eternity.\""
+  },
+  {
+   "ref": "211",
+   "text": "When they heard the writing"
+  },
+  {
+   "ref": "212",
+   "text": "which with such sharp words"
+  },
+  {
+   "ref": "213",
+   "text": "had weighed down their hearts,"
+  },
+  {
+   "ref": "214",
+   "text": "they lost all joy"
+  },
+  {
+   "ref": "215",
+   "text": "from the terror of death."
+  },
+  {
+   "ref": "216",
+   "text": "With wide-wandering glance"
+  },
+  {
+   "ref": "217",
+   "text": "they looked at each other."
+  },
+  {
+   "ref": "218",
+   "text": "The master began to ask"
+  },
+  {
+   "ref": "219",
+   "text": "whether he should read further to them."
+  },
+  {
+   "ref": "220",
+   "text": "They said: \"Lord, yes; let us be"
+  },
+  {
+   "ref": "221",
+   "text": "forever your servants,"
+  },
+  {
+   "ref": "222",
+   "text": "so that you teach us rightly"
+  },
+  {
+   "ref": "223",
+   "text": "the art and also the high skill"
+  },
+  {
+   "ref": "224",
+   "text": "that is written in the book.\""
+  },
+  {
+   "ref": "225",
+   "text": "The master said: \"Now read there,"
+  },
+  {
+   "ref": "226",
+   "text": "and take wise note"
+  },
+  {
+   "ref": "227",
+   "text": "of what this and that means,"
+  },
+  {
+   "ref": "228",
+   "text": "and how one may"
+  },
+  {
+   "ref": "229",
+   "text": "turn wise people with sorcery."
+  },
+  {
+   "ref": "230",
+   "text": "After that I will teach you"
+  },
+  {
+   "ref": "231",
+   "text": "to deceive women and men,"
+  },
+  {
+   "ref": "232",
+   "text": "to lie to God and the world,"
+  },
+  {
+   "ref": "233",
+   "text": "to call on the devil and conjure [him];"
+  },
+  {
+   "ref": "234",
+   "text": "with that you can well sustain"
+  },
+  {
+   "ref": "235",
+   "text": "your life according to the heart's desire.\""
+  },
+  {
+   "ref": "236",
+   "text": "They said: \"Lord, we ask this"
+  },
+  {
+   "ref": "237",
+   "text": "for the courtliness of your virtue:"
+  },
+  {
+   "ref": "238",
+   "text": "do not look at our youth,"
+  },
+  {
+   "ref": "239",
+   "text": "if it is somewhat too weak."
+  },
+  {
+   "ref": "240",
+   "text": "Read to us; for this you shall have high thanks"
+  },
+  {
+   "ref": "241",
+   "text": "from us and from the world,"
+  },
+  {
+   "ref": "242",
+   "text": "unless our wit and our hearts' hope deceive us;"
+  },
+  {
+   "ref": "243",
+   "text": "you shall not regret it,"
+  },
+  {
+   "ref": "244",
+   "text": "this we firmly trust in God.\""
+  },
+  {
+   "ref": "245",
+   "text": "The master read to them on the spot."
+  },
+  {
+   "ref": "246",
+   "text": "With joy he turned over the leaf."
+  },
+  {
+   "ref": "247",
+   "text": "Thus they read and wrote on"
+  },
+  {
+   "ref": "248",
+   "text": "the body's curse, the soul's ban."
+  },
+  {
+   "ref": "249",
+   "text": "When they had received the art,"
+  },
+  {
+   "ref": "250",
+   "text": "how quickly they then took up,"
+  },
+  {
+   "ref": "251",
+   "text": "according to the book's testimony,"
+  },
+  {
+   "ref": "252",
+   "text": "the art of deep sin."
+  },
+  {
+   "ref": "253",
+   "text": "They then began to practise it,"
+  },
+  {
+   "ref": "254",
+   "text": "to trouble God and the world"
+  },
+  {
+   "ref": "255",
+   "text": "with many kinds of sin."
+  },
+  {
+   "ref": "256",
+   "text": "New devices of sorcery"
+  },
+  {
+   "ref": "257",
+   "text": "they then began to invent,"
+  },
+  {
+   "ref": "258",
+   "text": "to bind themselves fast"
+  },
+  {
+   "ref": "259",
+   "text": "to unchaste love,"
+  },
+  {
+   "ref": "260",
+   "text": "with which they took chaste minds"
+  },
+  {
+   "ref": "261",
+   "text": "from many a woman."
+  },
+  {
+   "ref": "262",
+   "text": "The seed of all sins"
+  },
+  {
+   "ref": "263",
+   "text": "they then began to sow,"
+  },
+  {
+   "ref": "264",
+   "text": "to reap and to mow,"
+  },
+  {
+   "ref": "265",
+   "text": "to use and to enjoy,"
+  },
+  {
+   "ref": "266",
+   "text": "and to float in sins"
+  },
+  {
+   "ref": "267",
+   "text": "like the fish in the waves."
+  },
+  {
+   "ref": "268",
+   "text": "They seldom asked"
+  },
+  {
+   "ref": "269",
+   "text": "how it would go with the soul,"
+  },
+  {
+   "ref": "270",
+   "text": "and who would then receive it"
+  },
+  {
+   "ref": "271",
+   "text": "when grim death, with force"
+  },
+  {
+   "ref": "272",
+   "text": "[and] with such lamentable distress,"
+  },
+  {
+   "ref": "273",
+   "text": "should drive it from the body"
+  },
+  {
+   "ref": "274",
+   "text": "and harshly compel it"
+  },
+  {
+   "ref": "275",
+   "text": "to the hard judgment of God."
+  },
+  {
+   "ref": "276",
+   "text": "That they counted as nothing."
+  },
+  {
+   "ref": "277",
+   "text": "Whoever began to speak to them of it"
+  },
+  {
+   "ref": "278",
+   "text": "had to be silent and hold his peace"
+  },
+  {
+   "ref": "279",
+   "text": "at that very hour."
+  },
+  {
+   "ref": "280",
+   "text": "To the black hound of hell"
+  },
+  {
+   "ref": "281",
+   "text": "they then began to call,"
+  },
+  {
+   "ref": "282",
+   "text": "to whisper and to wail,"
+  },
+  {
+   "ref": "283",
+   "text": "with many kinds of misconduct."
+  },
+  {
+   "ref": "284",
+   "text": "In excessive whoring"
+  },
+  {
+   "ref": "285",
+   "text": "they then began to grow old,"
+  },
+  {
+   "ref": "286",
+   "text": "with manifold sins,"
+  },
+  {
+   "ref": "287",
+   "text": "from day to day ever worse, ever worse,"
+  },
+  {
+   "ref": "288a",
+   "text": "as I read it in the book."
+  },
+  {
+   "ref": "288b",
+   "text": "Greed possessed their hearts;"
+  },
+  {
+   "ref": "289",
+   "text": "gluttony and drunkenness"
+  },
+  {
+   "ref": "290",
+   "text": "were their daily garment;"
+  },
+  {
+   "ref": "291",
+   "text": "pride was their looking-glass."
+  },
+  {
+   "ref": "292",
+   "text": "They never grew tired or weary"
+  },
+  {
+   "ref": "293",
+   "text": "of unchaste sins."
+  },
+  {
+   "ref": "294",
+   "text": "Now I will first get to the root of"
+  },
+  {
+   "ref": "295",
+   "text": "the very heavy wrath of God"
+  },
+  {
+   "ref": "296",
+   "text": "that they had both chosen"
+  },
+  {
+   "ref": "297",
+   "text": "to the ruin of the soul."
+  },
+  {
+   "ref": "298",
+   "text": "One of them received his share of it"
+  },
+  {
+   "ref": "299",
+   "text": "with the hard curse,"
+  },
+  {
+   "ref": "300",
+   "text": "for over the book of sorcery"
+  },
+  {
+   "ref": "301",
+   "text": "very grim death seized him,"
+  },
+  {
+   "ref": "302",
+   "text": "which, firmly and with lamentable distress,"
+  },
+  {
+   "ref": "303",
+   "text": "began to kill the body"
+  },
+  {
+   "ref": "304",
+   "text": "and to force the soul"
+  },
+  {
+   "ref": "305",
+   "text": "towards the fire of hell."
+  },
+  {
+   "ref": "306",
+   "text": "Wild and monstrous"
+  },
+  {
+   "ref": "307",
+   "text": "became the glances of his eyes."
+  },
+  {
+   "ref": "308",
+   "text": "The terror of grim death"
+  },
+  {
+   "ref": "309",
+   "text": "thrust his heart in two."
+  },
+  {
+   "ref": "310",
+   "text": "His body, his soul, limb and bone"
+  },
+  {
+   "ref": "311",
+   "text": "then began to cower"
+  },
+  {
+   "ref": "312",
+   "text": "and bend into one another"
+  },
+  {
+   "ref": "313",
+   "text": "and crack harshly."
+  },
+  {
+   "ref": "314",
+   "text": "Of such things"
+  },
+  {
+   "ref": "315",
+   "text": "his dear companion did not know,"
+  },
+  {
+   "ref": "316",
+   "text": "that the fire of hell"
+  },
+  {
+   "ref": "317",
+   "text": "meant so swiftly to swallow him."
+  },
+  {
+   "ref": "318",
+   "text": "Yet by two children"
+  },
+  {
+   "ref": "319",
+   "text": "it was quickly made known to him."
+  },
+  {
+   "ref": "320",
+   "text": "Then he began to run and go"
+  },
+  {
+   "ref": "321",
+   "text": "to where he found his companion lying."
+  },
+  {
+   "ref": "322",
+   "text": "He wrung his hands in lament."
+  },
+  {
+   "ref": "323",
+   "text": "He said, \"Very dear companion,"
+  },
+  {
+   "ref": "324",
+   "text": "I wonder greatly what is the meaning of"
+  },
+  {
+   "ref": "325",
+   "text": "your sickness and your lying so gravely ill.\""
+  },
+  {
+   "ref": "326",
+   "text": "The sick man said, \"Denied to me is"
+  },
+  {
+   "ref": "327",
+   "text": "the joy of this world."
+  },
+  {
+   "ref": "328",
+   "text": "Of the vision of God"
+  },
+  {
+   "ref": "329",
+   "text": "I shall never have a glimpse."
+  },
+  {
+   "ref": "330",
+   "text": "Satan shall win the victory"
+  },
+  {
+   "ref": "331",
+   "text": "over my soul;"
+  },
+  {
+   "ref": "332",
+   "text": "that I cannot escape.\""
+  },
+  {
+   "ref": "333",
+   "text": "To this he answered him quickly"
+  },
+  {
+   "ref": "334",
+   "text": "with the counsel of wisdom."
+  },
+  {
+   "ref": "335",
+   "text": "He said, \"Very dear friend,"
+  },
+  {
+   "ref": "336",
+   "text": "out of this school of sorcery"
+  },
+  {
+   "ref": "337",
+   "text": "you should have yourself carried at once."
+  },
+  {
+   "ref": "338",
+   "text": "We must not despair of God like this."
+  },
+  {
+   "ref": "339",
+   "text": "You know well that it is written"
+  },
+  {
+   "ref": "340",
+   "text": "that our Lord Jesus Christ"
+  },
+  {
+   "ref": "341",
+   "text": "was born for the sinner's sake"
+  },
+  {
+   "ref": "342",
+   "text": "and chose for himself"
+  },
+  {
+   "ref": "343",
+   "text": "a martyr's death,"
+  },
+  {
+   "ref": "344",
+   "text": "so that from eternal distress"
+  },
+  {
+   "ref": "345",
+   "text": "he might release the sinner;"
+  },
+  {
+   "ref": "346",
+   "text": "and that whoever wished to find mercy"
+  },
+  {
+   "ref": "347",
+   "text": "for his misdeed,"
+  },
+  {
+   "ref": "348",
+   "text": "he, with the counsel of scripture,"
+  },
+  {
+   "ref": "349",
+   "text": "should come with true contrition"
+  },
+  {
+   "ref": "350",
+   "text": "before God, and receive from him"
+  },
+  {
+   "ref": "351",
+   "text": "absolution of all sins,"
+  },
+  {
+   "ref": "352",
+   "text": "and mercifully find"
+  },
+  {
+   "ref": "353",
+   "text": "the sweet favour of God.\""
+  },
+  {
+   "ref": "354",
+   "text": "The sick man said, \"For my guilt"
+  },
+  {
+   "ref": "355",
+   "text": "I cannot find mercy,"
+  },
+  {
+   "ref": "356",
+   "text": "for the devil means to swallow me"
+  },
+  {
+   "ref": "357",
+   "text": "into his belly."
+  },
+  {
+   "ref": "358",
+   "text": "The hot flame of hell"
+  },
+  {
+   "ref": "359",
+   "text": "I cannot now escape;"
+  },
+  {
+   "ref": "360",
+   "text": "I must burn in it"
+  },
+  {
+   "ref": "361",
+   "text": "eternally, without end.\""
+  },
+  {
+   "ref": "362",
+   "text": "So, towards the wall, threw himself"
+  },
+  {
+   "ref": "363",
+   "text": "the sick man in great anguish."
+  },
+  {
+   "ref": "364",
+   "text": "So he began to choke"
+  },
+  {
+   "ref": "365",
+   "text": "in the terror of death."
+  },
+  {
+   "ref": "366",
+   "text": "With a dreadful look"
+  },
+  {
+   "ref": "367",
+   "text": "he gazed back at his companion."
+  },
+  {
+   "ref": "368",
+   "text": "He said, \"The heavy ban of God"
+  },
+  {
+   "ref": "369",
+   "text": "has now bound me"
+  },
+  {
+   "ref": "370",
+   "text": "to the hounds of hell.\""
+  },
+  {
+   "ref": "371",
+   "text": "To this the healthy one answered"
+  },
+  {
+   "ref": "372",
+   "text": "with wisdom, as best he could."
+  },
+  {
+   "ref": "373",
+   "text": "He said, \"Very dear companion,"
+  },
+  {
+   "ref": "374",
+   "text": "for bitter hell"
+  },
+  {
+   "ref": "375",
+   "text": "you were, God knows, not born."
+  },
+  {
+   "ref": "376",
+   "text": "God has sworn by himself"
+  },
+  {
+   "ref": "377",
+   "text": "that he does not desire the sinner's death."
+  },
+  {
+   "ref": "378",
+   "text": "No one ever sinned so much"
+  },
+  {
+   "ref": "379",
+   "text": "that he would not find God's favour"
+  },
+  {
+   "ref": "380",
+   "text": "if, for his guilt,"
+  },
+  {
+   "ref": "381",
+   "text": "he received true contrition."
+  },
+  {
+   "ref": "382",
+   "text": "God is indeed so faithful"
+  },
+  {
+   "ref": "383",
+   "text": "that he does not abandon his frail handiwork"
+  },
+  {
+   "ref": "384",
+   "text": "[when it is] in true contrition."
+  },
+  {
+   "ref": "385",
+   "text": "You know that yourself better than I.\""
+  },
+  {
+   "ref": "386",
+   "text": "The sick man said, \"You deafen me"
+  },
+  {
+   "ref": "387",
+   "text": "with excessive talk."
+  },
+  {
+   "ref": "388",
+   "text": "God must show his swift vengeance"
+  },
+  {
+   "ref": "389",
+   "text": "on me today."
+  },
+  {
+   "ref": "390",
+   "text": "My life must sink down"
+  },
+  {
+   "ref": "391",
+   "text": "into the abyss,"
+  },
+  {
+   "ref": "392",
+   "text": "for my heavy sins"
+  },
+  {
+   "ref": "393",
+   "text": "God will not forget."
+  },
+  {
+   "ref": "394",
+   "text": "A place has been measured out for me"
+  },
+  {
+   "ref": "395",
+   "text": "in the fire of hell,"
+  },
+  {
+   "ref": "396",
+   "text": "wild and monstrous.\""
+  },
+  {
+   "ref": "397",
+   "text": "Then the healthy one cried out loudly"
+  },
+  {
+   "ref": "398",
+   "text": "to his especially dear one,"
+  },
+  {
+   "ref": "399",
+   "text": "out of the fierce pain of a grieving heart,"
+  },
+  {
+   "ref": "400",
+   "text": "with a lamenting voice."
+  },
+  {
+   "ref": "401",
+   "text": "He said: \"My very dear friend,"
+  },
+  {
+   "ref": "402",
+   "text": "do not despair of your Creator;"
+  },
+  {
+   "ref": "403",
+   "text": "he can and will help you better."
+  },
+  {
+   "ref": "404",
+   "text": "And if your eye becomes wet with contrition,"
+  },
+  {
+   "ref": "405",
+   "text": "then you are saved in your soul."
+  },
+  {
+   "ref": "406",
+   "text": "You have read that many and many a time"
+  },
+  {
+   "ref": "407",
+   "text": "in the teaching of the Holy Spirit."
+  },
+  {
+   "ref": "408",
+   "text": "My companion, now turn"
+  },
+  {
+   "ref": "409",
+   "text": "yourself to God, that is my counsel."
+  },
+  {
+   "ref": "410",
+   "text": "Remember what he has said:"
+  },
+  {
+   "ref": "411",
+   "text": "'Qua hora ingemuerit.'"
+  },
+  {
+   "ref": "412",
+   "text": "That means in German: at whatever time"
+  },
+  {
+   "ref": "413",
+   "text": "the sinner lets himself repent"
+  },
+  {
+   "ref": "414",
+   "text": "his sin with complete faithfulness"
+  },
+  {
+   "ref": "415",
+   "text": "and from the bottom of his heart,"
+  },
+  {
+   "ref": "416",
+   "text": "[and] from a mouth coloured with contrition"
+  },
+  {
+   "ref": "417",
+   "text": "sends a sigh to God,"
+  },
+  {
+   "ref": "418",
+   "text": "the sigh becomes a high messenger"
+  },
+  {
+   "ref": "419",
+   "text": "to whom God cannot refuse,"
+  },
+  {
+   "ref": "420",
+   "text": "but must grant the sinner"
+  },
+  {
+   "ref": "421",
+   "text": "whatever he asks for in the sigh."
+  },
+  {
+   "ref": "422",
+   "text": "So too the thief was granted [his wish]"
+  },
+  {
+   "ref": "423",
+   "text": "on the cross where he hung"
+  },
+  {
+   "ref": "424",
+   "text": "at God's right hand, and received"
+  },
+  {
+   "ref": "425",
+   "text": "contrition from the bottom of his heart;"
+  },
+  {
+   "ref": "426",
+   "text": "then in that very hour"
+  },
+  {
+   "ref": "427",
+   "text": "paradise was unlocked for him."
+  },
+  {
+   "ref": "428",
+   "text": "Many a soul has benefited from that.\""
+  },
+  {
+   "ref": "429",
+   "text": "The sick one said: \"My companion,"
+  },
+  {
+   "ref": "430",
+   "text": "show me your faithfulness today"
+  },
+  {
+   "ref": "431",
+   "text": "and be silent about such things,"
+  },
+  {
+   "ref": "432",
+   "text": "and hear my heart crack"
+  },
+  {
+   "ref": "433",
+   "text": "in the fear of death,"
+  },
+  {
+   "ref": "434",
+   "text": "for I have forfeited"
+  },
+  {
+   "ref": "435",
+   "text": "God's grace and favour."
+  },
+  {
+   "ref": "436",
+   "text": "For my heavy guilt"
+  },
+  {
+   "ref": "437",
+   "text": "there can never be amends for me."
+  },
+  {
+   "ref": "438",
+   "text": "God's blessing and his greeting"
+  },
+  {
+   "ref": "439",
+   "text": "have hidden themselves from me.\""
+  },
+  {
+   "ref": "440",
+   "text": "To this, full of care, there answered him"
+  },
+  {
+   "ref": "441",
+   "text": "his friend, the healthy one."
+  },
+  {
+   "ref": "442",
+   "text": "He spoke from a wise mouth:"
+  },
+  {
+   "ref": "443",
+   "text": "\"My very dear friend of my heart,"
+  },
+  {
+   "ref": "444",
+   "text": "honour God and comfort your soul"
+  },
+  {
+   "ref": "445",
+   "text": "with a heavy sigh."
+  },
+  {
+   "ref": "446",
+   "text": "It will become so comforting"
+  },
+  {
+   "ref": "447",
+   "text": "to God and to your soul"
+  },
+  {
+   "ref": "448",
+   "text": "that Saint Gabriel will make you,"
+  },
+  {
+   "ref": "449",
+   "text": "before all the heavenly host,"
+  },
+  {
+   "ref": "450",
+   "text": "bare of all sins"
+  },
+  {
+   "ref": "451",
+   "text": "and free from wrongdoing."
+  },
+  {
+   "ref": "452",
+   "text": "See, friend, so your end will be"
+  },
+  {
+   "ref": "453",
+   "text": "good, sweet and pure;"
+  },
+  {
+   "ref": "454",
+   "text": "so your soul will gain in common"
+  },
+  {
+   "ref": "455",
+   "text": "joy with the Virgin's child."
+  },
+  {
+   "ref": "456",
+   "text": "Friend, look up and do not be blind;"
+  },
+  {
+   "ref": "457",
+   "text": "by God, you can still be saved."
+  },
+  {
+   "ref": "458",
+   "text": "Remember that you have read"
+  },
+  {
+   "ref": "459",
+   "text": "that no contrition was ever too late,"
+  },
+  {
+   "ref": "460",
+   "text": "except after the last departure."
+  },
+  {
+   "ref": "461",
+   "text": "So win favour with sighs"
+  },
+  {
+   "ref": "462",
+   "text": "from God for all the guilt"
+  },
+  {
+   "ref": "463",
+   "text": "that the body has committed."
+  },
+  {
+   "ref": "464",
+   "text": "We also find it written"
+  },
+  {
+   "ref": "465",
+   "text": "that God will have mercy"
+  },
+  {
+   "ref": "466",
+   "text": "on the poor sinner"
+  },
+  {
+   "ref": "467",
+   "text": "in the last breath."
+  },
+  {
+   "ref": "468",
+   "text": "That is all true and not a lie.\""
+  },
+  {
+   "ref": "469",
+   "text": "Then the sick one cried out bitterly"
+  },
+  {
+   "ref": "470",
+   "text": "against his friend's teaching,"
+  },
+  {
+   "ref": "471",
+   "text": "from the fierce pain of a sick heart,"
+  },
+  {
+   "ref": "472",
+   "text": "with an angry voice;"
+  },
+  {
+   "ref": "473",
+   "text": "he said: \"My very dear friend,"
+  },
+  {
+   "ref": "474",
+   "text": "may your merciful Creator"
+  },
+  {
+   "ref": "475",
+   "text": "help you! I have despaired"
+  },
+  {
+   "ref": "476",
+   "text": "of him and of the pure Virgin"
+  },
+  {
+   "ref": "477",
+   "text": "who bore him in complete chastity."
+  },
+  {
+   "ref": "478",
+   "text": "There comes a devilish throng;"
+  },
+  {
+   "ref": "479",
+   "text": "with it I must go hence,"
+  },
+  {
+   "ref": "480",
+   "text": "since I have despaired of God."
+  },
+  {
+   "ref": "481",
+   "text": "He must avenge himself today"
+  },
+  {
+   "ref": "482",
+   "text": "on me, and pronounce upon me"
+  },
+  {
+   "ref": "483",
+   "text": "a judgement so grim"
+  },
+  {
+   "ref": "484",
+   "text": "that with the voice of the curse"
+  },
+  {
+   "ref": "485",
+   "text": "it is so firmly mingled"
+  },
+  {
+   "ref": "486",
+   "text": "that from the burden of the curse"
+  },
+  {
+   "ref": "487",
+   "text": "my heart must be torn apart,"
+  },
+  {
+   "ref": "488",
+   "text": "and that there must open up"
+  },
+  {
+   "ref": "489",
+   "text": "hell against my soul.\""
+  },
+  {
+   "ref": "490",
+   "text": "To this his friend answered him"
+  },
+  {
+   "ref": "491",
+   "text": "with a heavy sigh."
+  },
+  {
+   "ref": "492",
+   "text": "He said: \"Much better tidings"
+  },
+  {
+   "ref": "493",
+   "text": "I will tell you, dear friend.\""
+  },
+  {
+   "ref": "494",
+   "text": "The sick one said: \"You should be silent"
+  },
+  {
+   "ref": "495",
+   "text": "and should shut your mouth,"
+  },
+  {
+   "ref": "496",
+   "text": "for in this doomed hour"
+  },
+  {
+   "ref": "497",
+   "text": "I have despaired of Jesus Christ;"
+  },
+  {
+   "ref": "498",
+   "text": "let that be told to you openly.\""
+  },
+  {
+   "ref": "499",
+   "text": "Then he struck himself on the heart"
+  },
+  {
+   "ref": "500",
+   "text": "with lamenting pain,"
+  },
+  {
+   "ref": "501",
+   "text": "his friend, the healthy one;"
+  },
+  {
+   "ref": "502",
+   "text": "from the bottom of a grieving heart"
+  },
+  {
+   "ref": "503",
+   "text": "he cried out very loudly and said:"
+  },
+  {
+   "ref": "504",
+   "text": "\"Woe is me today and ever, alas,"
+  },
+  {
+   "ref": "505",
+   "text": "that I ever had you as a friend!"
+  },
+  {
+   "ref": "506",
+   "text": "I see well that no one can"
+  },
+  {
+   "ref": "507",
+   "text": "guide or teach you."
+  },
+  {
+   "ref": "508",
+   "text": "God must turn your heart"
+  },
+  {
+   "ref": "509",
+   "text": "toward his praise; that I wish for you."
+  },
+  {
+   "ref": "510",
+   "text": "My very dear friend, now incline to me"
+  },
+  {
+   "ref": "511",
+   "text": "your ear and grant me one request."
+  },
+  {
+   "ref": "512",
+   "text": "Remember that I never did [anything]"
+  },
+  {
+   "ref": "513",
+   "text": "willingly against you.\""
+  },
+  {
+   "ref": "514",
+   "text": "The sick one said: \"Ask and speak"
+  },
+  {
+   "ref": "515",
+   "text": "before I depart.\""
+  },
+  {
+   "ref": "516",
+   "text": "Then with a grieving heart spoke"
+  },
+  {
+   "ref": "517",
+   "text": "his friend, the healthy one,"
+  },
+  {
+   "ref": "518",
+   "text": "from a friendly mouth:"
+  },
+  {
+   "ref": "519",
+   "text": "\"I ask you, friend, if you are able,"
+  },
+  {
+   "ref": "520",
+   "text": "that on the thirtieth night"
+  },
+  {
+   "ref": "521",
+   "text": "you appear on that mountain."
+  },
+  {
+   "ref": "522",
+   "text": "See, friend, that is my request.\""
+  },
+  {
+   "ref": "523",
+   "text": "So he pointed out to him very quickly,"
+  },
+  {
+   "ref": "524",
+   "text": "towards a dark forest,"
+  },
+  {
+   "ref": "525",
+   "text": "a mountain wild and high."
+  },
+  {
+   "ref": "526",
+   "text": "The sick man drew his breath heavily."
+  },
+  {
+   "ref": "527",
+   "text": "He said, \"I will do that if I can.\""
+  },
+  {
+   "ref": "528",
+   "text": "Then came the blow of grim death"
+  },
+  {
+   "ref": "529",
+   "text": "and tore his heart in two."
+  },
+  {
+   "ref": "530",
+   "text": "Strong limbs and hard bones"
+  },
+  {
+   "ref": "531",
+   "text": "then began to bend"
+  },
+  {
+   "ref": "532",
+   "text": "and press into one another"
+  },
+  {
+   "ref": "533",
+   "text": "and crack very hard"
+  },
+  {
+   "ref": "534",
+   "text": "under the burden of death."
+  },
+  {
+   "ref": "535",
+   "text": "He began to strain violently,"
+  },
+  {
+   "ref": "536",
+   "text": "to spread out hands and feet"
+  },
+  {
+   "ref": "537",
+   "text": "and jerk them back together"
+  },
+  {
+   "ref": "538",
+   "text": "and press them into one another,"
+  },
+  {
+   "ref": "539",
+   "text": "and quickly stretch them wide,"
+  },
+  {
+   "ref": "540",
+   "text": "to bend and stretch"
+  },
+  {
+   "ref": "541",
+   "text": "and writhe in upon himself."
+  },
+  {
+   "ref": "542",
+   "text": "To foam and roar"
+  },
+  {
+   "ref": "543",
+   "text": "the sick man violently began,"
+  },
+  {
+   "ref": "544",
+   "text": "because of the guest in his heart."
+  },
+  {
+   "ref": "545",
+   "text": "He was very sorely wounded,"
+  },
+  {
+   "ref": "546",
+   "text": "set bare of joy."
+  },
+  {
+   "ref": "547",
+   "text": "I will tell still further,"
+  },
+  {
+   "ref": "548",
+   "text": "as I read it in the book."
+  },
+  {
+   "ref": "549",
+   "text": "He began to grind his teeth,"
+  },
+  {
+   "ref": "550",
+   "text": "set them hard upon one another,"
+  },
+  {
+   "ref": "551",
+   "text": "and bite through his tongue."
+  },
+  {
+   "ref": "552",
+   "text": "His colour was seen to gleam"
+  },
+  {
+   "ref": "553",
+   "text": "in the yellowness of death."
+  },
+  {
+   "ref": "554",
+   "text": "A murky veil of cloud"
+  },
+  {
+   "ref": "555",
+   "text": "rose up before the sick man."
+  },
+  {
+   "ref": "556",
+   "text": "Sweating and reeking"
+  },
+  {
+   "ref": "557",
+   "text": "was the despairing brand of hell."
+  },
+  {
+   "ref": "558",
+   "text": "From him very quickly a high pledge was"
+  },
+  {
+   "ref": "559",
+   "text": "snatched from his heart:"
+  },
+  {
+   "ref": "560",
+   "text": "I mean the soul, which went away"
+  },
+  {
+   "ref": "561",
+   "text": "with the devilish host"
+  },
+  {
+   "ref": "562",
+   "text": "that had come there for the soul."
+  },
+  {
+   "ref": "562a",
+   "text": "Of the penitent companion"
+  },
+  {
+   "ref": "563",
+   "text": "What more shall I now say?"
+  },
+  {
+   "ref": "564",
+   "text": "The body was carried out to the field,"
+  },
+  {
+   "ref": "565",
+   "text": "unsprinkled and without blessing,"
+  },
+  {
+   "ref": "566",
+   "text": "for he had died in despair"
+  },
+  {
+   "ref": "567",
+   "text": "of Christian faith."
+  },
+  {
+   "ref": "568",
+   "text": "Therefore he had to be deprived"
+  },
+  {
+   "ref": "569",
+   "text": "of Christian fellowship."
+  },
+  {
+   "ref": "570",
+   "text": "So all alone remained"
+  },
+  {
+   "ref": "571",
+   "text": "his friend, the healthy one."
+  },
+  {
+   "ref": "572",
+   "text": "From the depth of a grieving heart"
+  },
+  {
+   "ref": "573",
+   "text": "he sought true contrition"
+  },
+  {
+   "ref": "574",
+   "text": "with Christian faithfulness."
+  },
+  {
+   "ref": "575",
+   "text": "He came to a good priest."
+  },
+  {
+   "ref": "576",
+   "text": "He said, \"Lord, the intent of my heart"
+  },
+  {
+   "ref": "577",
+   "text": "has directed me here to you,"
+  },
+  {
+   "ref": "578",
+   "text": "since God has distinguished you"
+  },
+  {
+   "ref": "579",
+   "text": "with such spiritual ways."
+  },
+  {
+   "ref": "580",
+   "text": "Besides, you have not been lacking in"
+  },
+  {
+   "ref": "581",
+   "text": "learning, good conduct and honour."
+  },
+  {
+   "ref": "582",
+   "text": "Therefore I wish to receive teaching"
+  },
+  {
+   "ref": "583",
+   "text": "from you today,"
+  },
+  {
+   "ref": "584",
+   "text": "and wish very quickly to hasten"
+  },
+  {
+   "ref": "585",
+   "text": "away from my great sins."
+  },
+  {
+   "ref": "586",
+   "text": "I wish to declare my wrongdoing"
+  },
+  {
+   "ref": "587",
+   "text": "with true contrition against myself.\""
+  },
+  {
+   "ref": "588",
+   "text": "The priest said, \"Then I will"
+  },
+  {
+   "ref": "589",
+   "text": "gladly hear you in God's stead.\""
+  },
+  {
+   "ref": "590",
+   "text": "The sinner then asked him to sit"
+  },
+  {
+   "ref": "591",
+   "text": "and knelt very reverently before him"
+  },
+  {
+   "ref": "592",
+   "text": "and said, \"My very dear lord,"
+  },
+  {
+   "ref": "593",
+   "text": "do not be startled at what I say"
+  },
+  {
+   "ref": "594",
+   "text": "and mark well the lament of my heart."
+  },
+  {
+   "ref": "595",
+   "text": "This I ask for the sake of high God,"
+  },
+  {
+   "ref": "596",
+   "text": "who great shame and harsh mockery"
+  },
+  {
+   "ref": "597",
+   "text": "suffered for me, a wretch.\""
+  },
+  {
+   "ref": "598",
+   "text": "The priest said kindly,"
+  },
+  {
+   "ref": "599",
+   "text": "\"Do not be afraid, very dear child."
+  },
+  {
+   "ref": "600",
+   "text": "However heavy and great your sins are,"
+  },
+  {
+   "ref": "601",
+   "text": "God must forget them today.\""
+  },
+  {
+   "ref": "602",
+   "text": "Then he began to measure out"
+  },
+  {
+   "ref": "603",
+   "text": "many long sighs."
+  },
+  {
+   "ref": "604",
+   "text": "Very wet grew his cheek"
+  },
+  {
+   "ref": "605",
+   "text": "from many large tears"
+  },
+  {
+   "ref": "606",
+   "text": "that he began to force"
+  },
+  {
+   "ref": "607",
+   "text": "with contrition from his eyes."
+  },
+  {
+   "ref": "608",
+   "text": "Then he told without denial,"
+  },
+  {
+   "ref": "609",
+   "text": "great and small,"
+  },
+  {
+   "ref": "610",
+   "text": "whatever he from childhood"
+  },
+  {
+   "ref": "611",
+   "text": "had committed in sins;"
+  },
+  {
+   "ref": "612",
+   "text": "all that he began to declare"
+  },
+  {
+   "ref": "613",
+   "text": "with true contrition of the heart,"
+  },
+  {
+   "ref": "614",
+   "text": "with lamentable pain."
+  },
+  {
+   "ref": "615",
+   "text": "With full confession he set about"
+  },
+  {
+   "ref": "616",
+   "text": "making himself young again, very wisely,"
+  },
+  {
+   "ref": "617",
+   "text": "just like the eagle:"
+  },
+  {
+   "ref": "618",
+   "text": "when its body is too heavy for it"
+  },
+  {
+   "ref": "619",
+   "text": "from excessive age,"
+  },
+  {
+   "ref": "620",
+   "text": "it becomes in a very short time"
+  },
+  {
+   "ref": "621",
+   "text": "young again, as I tell you."
+  },
+  {
+   "ref": "622",
+   "text": "It flies up high one day"
+  },
+  {
+   "ref": "623",
+   "text": "above the bed of a lake,"
+  },
+  {
+   "ref": "624",
+   "text": "up into the flame of the clouds;"
+  },
+  {
+   "ref": "625",
+   "text": "there it burns its feathers"
+  },
+  {
+   "ref": "626",
+   "text": "and then falls down"
+  },
+  {
+   "ref": "627",
+   "text": "all singed into the lake."
+  },
+  {
+   "ref": "628",
+   "text": "Thus it becomes young again as before,"
+  },
+  {
+   "ref": "629",
+   "text": "and its plumage"
+  },
+  {
+   "ref": "630",
+   "text": "soon grows back again,"
+  },
+  {
+   "ref": "631",
+   "text": "very beautiful and gleaming,"
+  },
+  {
+   "ref": "632",
+   "text": "well fitted and whole,"
+  },
+  {
+   "ref": "633",
+   "text": "and nobly interlaced;"
+  },
+  {
+   "ref": "634",
+   "text": "its beak well jointed,"
+  },
+  {
+   "ref": "635",
+   "text": "its eyes clear and round,"
+  },
+  {
+   "ref": "636",
+   "text": "its flight light and very swift,"
+  },
+  {
+   "ref": "637",
+   "text": "its talons wide and long besides,"
+  },
+  {
+   "ref": "638",
+   "text": "its heart bold and very strong."
+  },
+  {
+   "ref": "639",
+   "text": "This we find written of it."
+  },
+  {
+   "ref": "640",
+   "text": "Thus too the sinner had been driven"
+  },
+  {
+   "ref": "641",
+   "text": "by his heart's confession up on high"
+  },
+  {
+   "ref": "642",
+   "text": "right to the heavenly gate,"
+  },
+  {
+   "ref": "643",
+   "text": "where, in burning contrition,"
+  },
+  {
+   "ref": "644",
+   "text": "in Christian faith,"
+  },
+  {
+   "ref": "645",
+   "text": "his heart's superfluity"
+  },
+  {
+   "ref": "646",
+   "text": "he entirely burned up and cut away."
+  },
+  {
+   "ref": "647",
+   "text": "After that he fell into the lake:"
+  },
+  {
+   "ref": "648",
+   "text": "I mean the tears which I earlier"
+  },
+  {
+   "ref": "649",
+   "text": "said lay upon his cheek."
   }
  ]
 }
