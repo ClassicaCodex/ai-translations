@@ -1,0 +1,7280 @@
+{
+ "work_urn": "urn:rem:anonymous:m119",
+ "edition_urn": "urn:rem:anonymous:m119.ai-claude",
+ "source_edition": "urn:rem:anonymous:m119:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Die Jüngere Judith (Vorau, Stiftsbibl., Cod. 276): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m119:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: about 30 of some 1,800 lines, on Holofernes and his killing, by Stephanie Hallinger (Studia Universitatis Babeș-Bolyai, Sacra Scripta, 2026). The Elder Judith, a different and much shorter poem, is in English in James A. Schultz, Sovereignty and Salvation in the Vernacular, 1050-1150 (2000).",
+  "statement": "An AI-generated translation of the library's whole text of this work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1": "Line 21 is missing from the edition's numbering; the sense breaks between 20 and 22 (presumably a line saying how God dealt with the Hebrews). Line 47 names the king Artaxerses, line 110 Arfaxat (Arphaxad of Judith 1); both kept as the text gives them. Line 101: read 'sâ mite' (then with him). Line 107: '[ne]' is the edition's restoration. Lines 5–6: 'ir geniezen' may mean 'have the benefit of it' (the story) or 'enjoy them' (the listeners); uncertain. Line 70 'vilegereite' read as 'vile gereite', taken as 'fully, exactly'.",
+  "122": "The edition has no lines 187 and 210. 123 'Jadasan': cf. Vulgate Judith 1:6 'Iadason'. 129 'Elicorum': the Elymaeans (Vulgate 'rex Elicorum'). 143 'wentlîchen' is uncertain; it is taken as 'in disgrace', cf. 'wænlîchen' in the following line. 173 'Jesse' is probably Goshen (Vulgate 'Gessen'). 243 'Ôsterîche' is taken as 'the East' (the eastern realm), not Austria. 221 'vener' is a standard-bearer, i.e. the commander.",
+  "245": "257: zehenzic unde zweinzic tûsent, literally 'ten-ty and twenty thousand', taken as 120,000 (as in Judith 2:7 Vulgate). 282: iuht read as iht. 287: haberschrecken 'locusts' (Judith 2:11). 291: Augee corresponds to Ange in the Vulgate (Judith 2:12). 304: gat taken as 'match, equal'. 305: Meluht corresponds to Melothi. 318: Kelmon corresponds to Chelleon? (Vulgate Cellon). 325: Mamre corresponds to Mambre (Judith 2:14). 327: untedaz andaz read as unze daz an daz. 335: Jafet corresponds to Japheth in the Vulgate (Judith 2:15). 354: the sense of in 'them' or 'in' is uncertain; it may be corrupt (vehten does not rhyme well with snite).",
+  "365": "Refs 391 and 414 are absent from the stretch as given. 401 'êr' is obscure; rendered 'before' (perhaps 'thereby'). 404: the negative clause 'er ne bræche' is taken as 'without his breaking'. 413 'hierinerde' read as 'hie in erde'. 458 'bischolvrîche' read as the mighty bishop (Vulgate's priest Eliakim). 471: sense of 'daz man indaz erwerte' (that one should bar them, i.e. the enemy) is uncertain. 'gîgen' and 'rotten' are stringed instruments whose exact type is uncertain.",
+  "483": "597: the line seems corrupt; 'grunt' (ground, depth) has no verb, and 'swallowed' is supplied from the sense. 502–503: the sentence is broken across lines; 'an wolten vehten' completes it.",
+  "600": "608–610: 'sûre' (bitter) water made sweet, recalling Marah; 'daz' in 610 taken as the water. 614: 'siinden sic ane' is corrupt; read as 'si in den sic ane' (won the victory over them). 643: 'von den schulden' may mean 'for these reasons' rather than 'for these offences'. 658: wholly restored by the edition. 664: Holofernis taken as genitive, 'Holofernes''. 686–689: Holofernes boasted that Achior's prophesying would turn out to Achior's harm. 697: 'wittahe' read as withies (willow bonds).",
+  "712": "780: 'venden' taken as foot soldiers; 'zehenzic unde zweinzic tûsent' as 120,000 (Vulgate Judith 7:2: 120,000 foot). 782: 'garwer liute' (equipped men) corresponds to the Vulgate's 22,000 horsemen. 740: the Vulgate has 'praesumentes de se humilias' (you humble those who presume on themselves), which the German renders. 788: 'âne ir widerwinnen' read as 'without their opponents [resisting]'; it could also mean 'without opposition'. 795: Dotheim is evidently Dothaim (Vulgate). 798: Belma corresponds to the Vulgate's Belma/Belmen.",
+  "827": "829: 'der genuocsame' taken as 'enough of it' (the water). 857: 'zehenzic' read as a hundred (lit. 'ten-ty'). 865–866: sense somewhat uncertain; taken as rationing of supplies. 881: the bracketed '[erwerden]' (perish) is an editorial insertion, and the line duplicates 'ersterben' with 882; the text may be corrupt. 885: 'sînen' (his) refers to Holofernes, though the next line shifts to 'they'. 931: the syntax is awkward, with 'Ozias' standing inside the speech; the text may be corrupt. 935: 'neist' read as 'ne ist' (is not); the verb sense 'comes' is supplied.",
+  "937": "982: the line seems defective (no subject for 'mohte gesagen'); rendered by sense 'no one could say ill of her'. 1003: sense of 'daz sîn got geruochet daz ir in versuochet' rendered loosely; perhaps 'that God accepts your testing him'. 1013: 'zeahten' taken as 'ze ahten' (to think, consider); uncertain. 1014: the editorial supplements [zimet] [büezen] are translated as 'befits ... to do penance'. 1026–1027 shift to address God directly ('your goodness'), as in the text. 1029: 'beten' read as 'prayed' (past), though translated by present form of context; the sense is the fathers' worship of strange gods.",
+  "1055": "1068: 'zuoniene' read as 'zuo niene' (in it/to it, not at all). 1086–87: the rhyme schoene/zewâre is imperfect. 1099: Judith's request to watch for the time is given in indirect speech amid direct speech. 1101: the object of 'erloese' is unstated; '[you]' is supplied from context and could also be 'us'. 1132: 'myrto' is literally myrtle or myrrh; 'myrrh' follows the biblical anointing. 1146: 'wieren' is taken as gold ornaments or wire-work, here earrings.",
+  "1166": "1242: 'werden' is taken as 'worthy' (wert) qualifying the servants; the line is awkward and may be corrupt. 1267-1271: the passage is compressed and probably corrupt; it seems to allude to Achior's speech and the punishment Holofernes threatened him with ('im' = Achior, cf. Vulgate Judith 11:5-8). 'unverdeit' is read as 'unsaid, hidden'. 1271: the line repeats 'er seite dir die wârheit' twice, evidently by dittography; translated once.",
+  "1277": "1291 'ante' taken as ande/ant 'grievous, painful'. 1343 'iubrâht' looks corrupt; read as a form of 'mit mir brâht' / 'her brâht', with Judith saying she has brought her own provisions (as in the Vulgate); uncertain. 1348 'verbiderbet' taken as 'used up'. 1369 'angewunnen' taken as 'won from, taken from' the townspeople (the besiegers had seized the spring); uncertain. 1355 'ûz gânunde' read as 'ûz gân unde'.",
+  "1381": "1395: 'varen' does not rhyme with 'man'; text as given. 1419 is one line holding two half-verses. 1421: 'diuwe' (maid) taken as Abra. 1457: 'geburke' is obscure, perhaps corrupt; it seems to qualify the blow (possibly 'with force'), so it is left as [...]. 1460: 'sûlenden umbehanc' is read as the canopy or hanging from the bedposts (Judith 13:10, conopeum). 1463: 'iz' presumably refers to the head, though the text mentions only the hanging.",
+  "1494": "1510 bewollen: 'defiled, polluted'. 1546: the threat (death for Achior once Israel was captured) is implied; 'with death' supplied from the context of the Book of Judith. 1592: 'geloubete sich der heidenschefte' read as 'renounced heathendom' (sich gelouben + gen. 'give up').",
+  "1605": "1629: the 'mice' are the Israelites, as in Judith 14:12 (Vulgate 'mures'). 1646: 'cut the clothes' renders snîden, i.e. tearing his garments. 1684: 'niene vluhen' appears to mean the Jews did not shrink from pursuit; the subject is unclear. 1692–93: 'einzigen danne' and the townspeople line are slightly uncertain. 1719: Joachim is Eliakim of 4:5 (Vulgate Joakim), here named differently by the text.",
+  "1725": "1805: 'vünv unde zehenzic' is read as 105, matching Judith 16:28 (centum quinque annis). Taken literally the numeral could also mean 'five and ten', though that seems unlikely. 1806: 'Abram' is taken as the maid Abra, not Abraham. 1786: 'vluoche der vergezzenunge' renders the Vulgate 'anathema oblivionis' (Judith 16:23). 1815: 'ze vile mânôde' is read as 'for many months'; the Vulgate has 'many years'."
+ },
+ "nodes": [
+  {
+   "ref": "1",
+   "text": "Now listen, dear people."
+  },
+  {
+   "ref": "2",
+   "text": "I will gladly tell you plainly"
+  },
+  {
+   "ref": "3",
+   "text": "a very delightful story."
+  },
+  {
+   "ref": "4",
+   "text": "You may gladly think upon it."
+  },
+  {
+   "ref": "5",
+   "text": "I should not tire of it,"
+  },
+  {
+   "ref": "6",
+   "text": "if I could have the benefit of it"
+  },
+  {
+   "ref": "7",
+   "text": "despite the envious,"
+  },
+  {
+   "ref": "8",
+   "text": "who very often are wont to grieve"
+  },
+  {
+   "ref": "9",
+   "text": "the mind of the man"
+  },
+  {
+   "ref": "10",
+   "text": "who does the people any good"
+  },
+  {
+   "ref": "11",
+   "text": "with his good teaching."
+  },
+  {
+   "ref": "12",
+   "text": "Of that they are mockers,"
+  },
+  {
+   "ref": "13",
+   "text": "What they are wont to scold,"
+  },
+  {
+   "ref": "14",
+   "text": "that they can seldom achieve [themselves],"
+  },
+  {
+   "ref": "15",
+   "text": "and yet they do not leave it without envy."
+  },
+  {
+   "ref": "16",
+   "text": "For that they must lose the eternal light."
+  },
+  {
+   "ref": "17",
+   "text": "I will tell you of our Saviour,"
+  },
+  {
+   "ref": "18",
+   "text": "how many a teaching"
+  },
+  {
+   "ref": "19",
+   "text": "he has set before us,"
+  },
+  {
+   "ref": "20",
+   "text": "which may very well please us."
+  },
+  {
+   "ref": "22",
+   "text": "among the Hebrew people."
+  },
+  {
+   "ref": "23",
+   "text": "Then no harm could come to them."
+  },
+  {
+   "ref": "24",
+   "text": "Whoever wished to attack them with evil"
+  },
+  {
+   "ref": "25",
+   "text": "had, in all haste,"
+  },
+  {
+   "ref": "26",
+   "text": "to suffer very great harm."
+  },
+  {
+   "ref": "27",
+   "text": "So in this song"
+  },
+  {
+   "ref": "28",
+   "text": "it is very clearly shown"
+  },
+  {
+   "ref": "29",
+   "text": "how he protected them"
+  },
+  {
+   "ref": "30",
+   "text": "with a frail little woman,"
+  },
+  {
+   "ref": "31",
+   "text": "and with what shame"
+  },
+  {
+   "ref": "32",
+   "text": "he sent Nebuchadnezzar's army back home."
+  },
+  {
+   "ref": "33",
+   "text": "That will not be kept from you;"
+  },
+  {
+   "ref": "34",
+   "text": "it will all be told to you."
+  },
+  {
+   "ref": "35",
+   "text": "But whenever they turned away"
+  },
+  {
+   "ref": "36",
+   "text": "from their Lord,"
+  },
+  {
+   "ref": "37",
+   "text": "so that they were not subject to his command,"
+  },
+  {
+   "ref": "38",
+   "text": "that soon had to go to their harm."
+  },
+  {
+   "ref": "39",
+   "text": "Then they were soon by the heathen"
+  },
+  {
+   "ref": "40",
+   "text": "oppressed with many sufferings,"
+  },
+  {
+   "ref": "41",
+   "text": "until they then made a return"
+  },
+  {
+   "ref": "42",
+   "text": "to their true Creator."
+  },
+  {
+   "ref": "43",
+   "text": "Then he helped them quickly"
+  },
+  {
+   "ref": "44",
+   "text": "out of many kinds of distress."
+  },
+  {
+   "ref": "45",
+   "text": "Here we let this talk rest"
+  },
+  {
+   "ref": "46",
+   "text": "and take up the song."
+  },
+  {
+   "ref": "47",
+   "text": "Artaxerses, a king lordly and mighty,"
+  },
+  {
+   "ref": "48",
+   "text": "he ruled with power"
+  },
+  {
+   "ref": "49",
+   "text": "in Persia, in his kingdom."
+  },
+  {
+   "ref": "50",
+   "text": "There also served him a people"
+  },
+  {
+   "ref": "51",
+   "text": "who are called the Medes."
+  },
+  {
+   "ref": "52",
+   "text": "Besides that, he had subdued"
+  },
+  {
+   "ref": "53",
+   "text": "many heathen nations,"
+  },
+  {
+   "ref": "54",
+   "text": "so that they paid him tribute"
+  },
+  {
+   "ref": "55",
+   "text": "and acknowledged him as lord."
+  },
+  {
+   "ref": "56",
+   "text": "He also built a city"
+  },
+  {
+   "ref": "57",
+   "text": "according to his royal might."
+  },
+  {
+   "ref": "58",
+   "text": "It was so wondrously strong"
+  },
+  {
+   "ref": "59",
+   "text": "that there was none anywhere like it."
+  },
+  {
+   "ref": "60",
+   "text": "It was called Ecbatana."
+  },
+  {
+   "ref": "61",
+   "text": "Many a heathen man dwelt in it."
+  },
+  {
+   "ref": "62",
+   "text": "Around it ran a very broad city wall."
+  },
+  {
+   "ref": "63",
+   "text": "Many a squared stone was laid there."
+  },
+  {
+   "ref": "64",
+   "text": "Nor was this left undone:"
+  },
+  {
+   "ref": "65",
+   "text": "that on it there lay stones finely carved"
+  },
+  {
+   "ref": "66",
+   "text": "with many kinds of marvels."
+  },
+  {
+   "ref": "67",
+   "text": "He set the towers among them."
+  },
+  {
+   "ref": "68",
+   "text": "The wall was seventy fathoms high,"
+  },
+  {
+   "ref": "69",
+   "text": "as the books still tell us."
+  },
+  {
+   "ref": "70",
+   "text": "It was fully"
+  },
+  {
+   "ref": "71",
+   "text": "thirty fathoms wide."
+  },
+  {
+   "ref": "72",
+   "text": "On it stood very many battlements."
+  },
+  {
+   "ref": "73",
+   "text": "The towers in it,"
+  },
+  {
+   "ref": "74",
+   "text": "they were a hundred fathoms high,"
+  },
+  {
+   "ref": "75",
+   "text": "as the mighty king commanded."
+  },
+  {
+   "ref": "76",
+   "text": "Their walls were thick,"
+  },
+  {
+   "ref": "77",
+   "text": "twenty fathoms from the bottom up to the top."
+  },
+  {
+   "ref": "78",
+   "text": "There he dwelt in honour"
+  },
+  {
+   "ref": "79",
+   "text": "with many a heathen lord,"
+  },
+  {
+   "ref": "80",
+   "text": "who were all subject to him."
+  },
+  {
+   "ref": "81",
+   "text": "He had many a heathen man"
+  },
+  {
+   "ref": "82",
+   "text": "brought together at that time."
+  },
+  {
+   "ref": "83",
+   "text": "Very great was his might."
+  },
+  {
+   "ref": "84",
+   "text": "But all that had to come to nothing,"
+  },
+  {
+   "ref": "85",
+   "text": "since he would not look to his God,"
+  },
+  {
+   "ref": "86",
+   "text": "nor would he give praise to him"
+  },
+  {
+   "ref": "87",
+   "text": "from whom he had his life."
+  },
+  {
+   "ref": "88",
+   "text": "So it stood, truly,"
+  },
+  {
+   "ref": "89",
+   "text": "until the twelfth year"
+  },
+  {
+   "ref": "90",
+   "text": "that he had reigned thus royally."
+  },
+  {
+   "ref": "91",
+   "text": "Nor would he acknowledge"
+  },
+  {
+   "ref": "92",
+   "text": "that anyone was so powerful [as he]."
+  },
+  {
+   "ref": "93",
+   "text": "That I tell you truly."
+  },
+  {
+   "ref": "94",
+   "text": "Then there was a king reigning at Nineveh,"
+  },
+  {
+   "ref": "95",
+   "text": "who was called Nebuchadnezzar."
+  },
+  {
+   "ref": "96",
+   "text": "He too had wide power"
+  },
+  {
+   "ref": "97",
+   "text": "and led many a bold hero."
+  },
+  {
+   "ref": "98",
+   "text": "His land was called Assyria."
+  },
+  {
+   "ref": "99",
+   "text": "He had gathered there"
+  },
+  {
+   "ref": "100",
+   "text": "very many good warriors."
+  },
+  {
+   "ref": "101",
+   "text": "He meant to fight with him at once."
+  },
+  {
+   "ref": "102",
+   "text": "Now they rode against each other."
+  },
+  {
+   "ref": "103",
+   "text": "Great was their host,"
+  },
+  {
+   "ref": "104",
+   "text": "great was the bloodshed of battle."
+  },
+  {
+   "ref": "105",
+   "text": "There many a man lay dead"
+  },
+  {
+   "ref": "106",
+   "text": "who gained nothing from either of them,"
+  },
+  {
+   "ref": "107",
+   "text": "except that he lost his life there."
+  },
+  {
+   "ref": "108",
+   "text": "There died many a horse and man."
+  },
+  {
+   "ref": "109",
+   "text": "Nebuchadnezzar won the victory."
+  },
+  {
+   "ref": "110",
+   "text": "Arfaxat, the mighty king, at once"
+  },
+  {
+   "ref": "111",
+   "text": "lay dead there."
+  },
+  {
+   "ref": "112",
+   "text": "I will tell you truly"
+  },
+  {
+   "ref": "113",
+   "text": "where they came together."
+  },
+  {
+   "ref": "114",
+   "text": "Though you cannot know them,"
+  },
+  {
+   "ref": "115",
+   "text": "yet I will name you the places."
+  },
+  {
+   "ref": "116",
+   "text": "Ragau is the name of a great plain."
+  },
+  {
+   "ref": "117",
+   "text": "There they pitched their tents,"
+  },
+  {
+   "ref": "118",
+   "text": "between two great rivers."
+  },
+  {
+   "ref": "119",
+   "text": "The one is called the Euphrates,"
+  },
+  {
+   "ref": "120",
+   "text": "the other is called the Tigris."
+  },
+  {
+   "ref": "121",
+   "text": "There they fought indeed"
+  },
+  {
+   "ref": "122",
+   "text": "on a broad plain;"
+  },
+  {
+   "ref": "123",
+   "text": "that same [plain] is called Jadasan,"
+  },
+  {
+   "ref": "124",
+   "text": "on the border of another king,"
+  },
+  {
+   "ref": "125",
+   "text": "where the battle of the peoples was fought so fiercely."
+  },
+  {
+   "ref": "126",
+   "text": "He was called Erioch,"
+  },
+  {
+   "ref": "127",
+   "text": "as the books still tell us."
+  },
+  {
+   "ref": "128",
+   "text": "We tell you this in German:"
+  },
+  {
+   "ref": "129",
+   "text": "he was king of the people of the Elici."
+  },
+  {
+   "ref": "130",
+   "text": "When Nebuchadnezzar succeeded so well"
+  },
+  {
+   "ref": "131",
+   "text": "that he subdued all that king's realm,"
+  },
+  {
+   "ref": "132",
+   "text": "then he lifted up his heart"
+  },
+  {
+   "ref": "133",
+   "text": "with great arrogance."
+  },
+  {
+   "ref": "134",
+   "text": "He began to send messengers"
+  },
+  {
+   "ref": "135",
+   "text": "to all the lands"
+  },
+  {
+   "ref": "136",
+   "text": "that he could ride to,"
+  },
+  {
+   "ref": "137",
+   "text": "very wondrously far,"
+  },
+  {
+   "ref": "138",
+   "text": "that they should pay him tribute"
+  },
+  {
+   "ref": "139",
+   "text": "and acknowledge him as lord."
+  },
+  {
+   "ref": "140",
+   "text": "Lordly was his command:"
+  },
+  {
+   "ref": "141",
+   "text": "he wanted them to worship him as if he were God."
+  },
+  {
+   "ref": "142",
+   "text": "For that he was put to shame:"
+  },
+  {
+   "ref": "143",
+   "text": "they were all sent back to him again in disgrace."
+  },
+  {
+   "ref": "144",
+   "text": "Now I will name for you the cities and the lands"
+  },
+  {
+   "ref": "145",
+   "text": "to which he had sent his messengers."
+  },
+  {
+   "ref": "146",
+   "text": "Cilicia is the name of a land;"
+  },
+  {
+   "ref": "147",
+   "text": "there he had sent his messenger."
+  },
+  {
+   "ref": "148",
+   "text": "Damascus is the name of a land"
+  },
+  {
+   "ref": "149",
+   "text": "to which the messenger was sent too."
+  },
+  {
+   "ref": "150",
+   "text": "A mountain is called Lebanon;"
+  },
+  {
+   "ref": "151",
+   "text": "the embassy came there too, thus:"
+  },
+  {
+   "ref": "152",
+   "text": "those who were princes there"
+  },
+  {
+   "ref": "153",
+   "text": "should pay him tribute."
+  },
+  {
+   "ref": "154",
+   "text": "Those who live on Carmel,"
+  },
+  {
+   "ref": "155",
+   "text": "to them he sent likewise,"
+  },
+  {
+   "ref": "156",
+   "text": "that poor and rich"
+  },
+  {
+   "ref": "157",
+   "text": "should send him tribute alike."
+  },
+  {
+   "ref": "158",
+   "text": "His messengers came also"
+  },
+  {
+   "ref": "159",
+   "text": "to a city called Kedar."
+  },
+  {
+   "ref": "160",
+   "text": "In Galilee"
+  },
+  {
+   "ref": "161",
+   "text": "the same embassy was heard of;"
+  },
+  {
+   "ref": "162",
+   "text": "that is a mighty land."
+  },
+  {
+   "ref": "163",
+   "text": "The same embassy was sent there too."
+  },
+  {
+   "ref": "164",
+   "text": "Esdrelon is the name of a broad plain;"
+  },
+  {
+   "ref": "165",
+   "text": "the same embassy came there; it grieved [them] deeply."
+  },
+  {
+   "ref": "166",
+   "text": "A city is called Samaria;"
+  },
+  {
+   "ref": "167",
+   "text": "the embassy was learned of there too."
+  },
+  {
+   "ref": "168",
+   "text": "From Babylon"
+  },
+  {
+   "ref": "169",
+   "text": "as far as over the Jordan"
+  },
+  {
+   "ref": "170",
+   "text": "the king's embassy came straightway."
+  },
+  {
+   "ref": "171",
+   "text": "As far as Jerusalem was told"
+  },
+  {
+   "ref": "172",
+   "text": "the folly of the mighty king."
+  },
+  {
+   "ref": "173",
+   "text": "Jesse is the name of a land;"
+  },
+  {
+   "ref": "174",
+   "text": "the embassy was sent there,"
+  },
+  {
+   "ref": "175",
+   "text": "as far as Ethiopia."
+  },
+  {
+   "ref": "176",
+   "text": "The king's embassy was heard of."
+  },
+  {
+   "ref": "177",
+   "text": "To all of them it was very hateful,"
+  },
+  {
+   "ref": "178",
+   "text": "that same king's folly."
+  },
+  {
+   "ref": "179",
+   "text": "They sent him back with disgrace"
+  },
+  {
+   "ref": "180",
+   "text": "his messengers, home to his land,"
+  },
+  {
+   "ref": "181",
+   "text": "and without any honour at all."
+  },
+  {
+   "ref": "182",
+   "text": "For that they paid very dearly afterwards."
+  },
+  {
+   "ref": "183",
+   "text": "When the mighty king heard"
+  },
+  {
+   "ref": "184",
+   "text": "what answer had been sent back to him,"
+  },
+  {
+   "ref": "185",
+   "text": "it was most displeasing to him."
+  },
+  {
+   "ref": "186",
+   "text": "He said his sword must avenge it."
+  },
+  {
+   "ref": "188",
+   "text": "He swore by his kingdom."
+  },
+  {
+   "ref": "189",
+   "text": "In the thirteenth year"
+  },
+  {
+   "ref": "190",
+   "text": "that he had truly reigned,"
+  },
+  {
+   "ref": "191",
+   "text": "he then held his court."
+  },
+  {
+   "ref": "192",
+   "text": "To it he summoned the princes,"
+  },
+  {
+   "ref": "193",
+   "text": "dukes and counts,"
+  },
+  {
+   "ref": "194",
+   "text": "all who were in the realm,"
+  },
+  {
+   "ref": "195",
+   "text": "and many other heroes."
+  },
+  {
+   "ref": "196",
+   "text": "They came to the assembly,"
+  },
+  {
+   "ref": "197",
+   "text": "the poor and the princes too,"
+  },
+  {
+   "ref": "198",
+   "text": "who dared to fight well."
+  },
+  {
+   "ref": "199",
+   "text": "They were all taken into council."
+  },
+  {
+   "ref": "200",
+   "text": "The king asked them all together"
+  },
+  {
+   "ref": "201",
+   "text": "that his disgrace should grieve them;"
+  },
+  {
+   "ref": "202",
+   "text": "he would always be ready for them in return"
+  },
+  {
+   "ref": "203",
+   "text": "in all their needs."
+  },
+  {
+   "ref": "204",
+   "text": "They said they would gladly do it."
+  },
+  {
+   "ref": "205",
+   "text": "The king then made known to them"
+  },
+  {
+   "ref": "206",
+   "text": "what he had in mind:"
+  },
+  {
+   "ref": "207",
+   "text": "that all the lands"
+  },
+  {
+   "ref": "208",
+   "text": "[he] wanted to subdue to his power."
+  },
+  {
+   "ref": "209",
+   "text": "When the princes heard all his intent,"
+  },
+  {
+   "ref": "211",
+   "text": "it pleased them deeply."
+  },
+  {
+   "ref": "212",
+   "text": "They were all very ready"
+  },
+  {
+   "ref": "213",
+   "text": "to avenge the king's grievance"
+  },
+  {
+   "ref": "214",
+   "text": "and to subdue them"
+  },
+  {
+   "ref": "215",
+   "text": "entirely according to his will."
+  },
+  {
+   "ref": "216",
+   "text": "The speech pleased the king well."
+  },
+  {
+   "ref": "217",
+   "text": "Great was the uproar."
+  },
+  {
+   "ref": "218",
+   "text": "He gathered [his forces] in great numbers"
+  },
+  {
+   "ref": "219",
+   "text": "from all his realms."
+  },
+  {
+   "ref": "220",
+   "text": "They were all ready then."
+  },
+  {
+   "ref": "221",
+   "text": "He gave them a standard-bearer for it,"
+  },
+  {
+   "ref": "222",
+   "text": "who was to lead the army"
+  },
+  {
+   "ref": "223",
+   "text": "across the broad borderlands,"
+  },
+  {
+   "ref": "224",
+   "text": "whom they should all look to"
+  },
+  {
+   "ref": "225",
+   "text": "and grant command."
+  },
+  {
+   "ref": "226",
+   "text": "He was called Holofernes."
+  },
+  {
+   "ref": "227",
+   "text": "The king considered"
+  },
+  {
+   "ref": "228",
+   "text": "that in the land there was not"
+  },
+  {
+   "ref": "229",
+   "text": "a man so mighty or so lordly"
+  },
+  {
+   "ref": "230",
+   "text": "who could better lead the army"
+  },
+  {
+   "ref": "231",
+   "text": "and make the lands ready for him"
+  },
+  {
+   "ref": "232",
+   "text": "for his service."
+  },
+  {
+   "ref": "233",
+   "text": "He was also the dearest to him."
+  },
+  {
+   "ref": "234",
+   "text": "He was a very valiant hero."
+  },
+  {
+   "ref": "235",
+   "text": "He soon became king of the army."
+  },
+  {
+   "ref": "236",
+   "text": "They served him with honour"
+  },
+  {
+   "ref": "237",
+   "text": "and all called him their lord."
+  },
+  {
+   "ref": "238",
+   "text": "He was an honourable hero."
+  },
+  {
+   "ref": "239",
+   "text": "To him spoke the king, lordly and mighty:"
+  },
+  {
+   "ref": "240",
+   "text": "\"Holofernes, my very dear man,"
+  },
+  {
+   "ref": "241",
+   "text": "you shall go out into the realms;"
+  },
+  {
+   "ref": "242",
+   "text": "subdue them all alike"
+  },
+  {
+   "ref": "243",
+   "text": "toward the East,"
+  },
+  {
+   "ref": "244",
+   "text": "and yet above all the lands"
+  },
+  {
+   "ref": "245",
+   "text": "that boldly sent my messengers back to me."
+  },
+  {
+   "ref": "246",
+   "text": "And subdue both alike,"
+  },
+  {
+   "ref": "247",
+   "text": "the cities and the kingdoms.\""
+  },
+  {
+   "ref": "248",
+   "text": "When he heard these words,"
+  },
+  {
+   "ref": "249",
+   "text": "oh, how quickly he set out!"
+  },
+  {
+   "ref": "250",
+   "text": "He summoned the lords,"
+  },
+  {
+   "ref": "251",
+   "text": "that they should help him, to his lord's honour."
+  },
+  {
+   "ref": "252",
+   "text": "He gathered many a bold man,"
+  },
+  {
+   "ref": "253",
+   "text": "so that he became fearsome."
+  },
+  {
+   "ref": "254",
+   "text": "I will tell you truly"
+  },
+  {
+   "ref": "255",
+   "text": "how great it was reckoned:"
+  },
+  {
+   "ref": "256",
+   "text": "the book tells us he had at once gathered"
+  },
+  {
+   "ref": "257",
+   "text": "a hundred and twenty thousand foot-soldiers there."
+  },
+  {
+   "ref": "258",
+   "text": "They were all ready"
+  },
+  {
+   "ref": "259",
+   "text": "for the campaign"
+  },
+  {
+   "ref": "260",
+   "text": "with their war-gear,"
+  },
+  {
+   "ref": "261",
+   "text": "so that I do not lie to you."
+  },
+  {
+   "ref": "262",
+   "text": "He had yet more troops besides,"
+  },
+  {
+   "ref": "263",
+   "text": "to his lord's honour:"
+  },
+  {
+   "ref": "264",
+   "text": "twelve thousand good fighting men"
+  },
+  {
+   "ref": "265",
+   "text": "who well dared to fight,"
+  },
+  {
+   "ref": "266",
+   "text": "who all carried missile weapons"
+  },
+  {
+   "ref": "267",
+   "text": "and guarded the army."
+  },
+  {
+   "ref": "268",
+   "text": "Great was the din of the army."
+  },
+  {
+   "ref": "269",
+   "text": "He brought camels without number;"
+  },
+  {
+   "ref": "270",
+   "text": "they could scarcely find pasture."
+  },
+  {
+   "ref": "271",
+   "text": "They carried their provisions."
+  },
+  {
+   "ref": "272",
+   "text": "They brought many wagons"
+  },
+  {
+   "ref": "273",
+   "text": "loaded with food,"
+  },
+  {
+   "ref": "274",
+   "text": "harts and hinds;"
+  },
+  {
+   "ref": "275",
+   "text": "they brought many cattle,"
+  },
+  {
+   "ref": "276",
+   "text": "sheep and goats,"
+  },
+  {
+   "ref": "277",
+   "text": "spelt and wheat."
+  },
+  {
+   "ref": "278",
+   "text": "Of silver and of gold"
+  },
+  {
+   "ref": "279",
+   "text": "he took whatever he wished:"
+  },
+  {
+   "ref": "280",
+   "text": "the king gave it to him without measure."
+  },
+  {
+   "ref": "281",
+   "text": "He sent him out on the road,"
+  },
+  {
+   "ref": "282",
+   "text": "so that he should not turn back"
+  },
+  {
+   "ref": "283",
+   "text": "before he had won all the lands."
+  },
+  {
+   "ref": "284",
+   "text": "The fields were all covered"
+  },
+  {
+   "ref": "285",
+   "text": "by the might of the great army,"
+  },
+  {
+   "ref": "286",
+   "text": "I tell you this truly,"
+  },
+  {
+   "ref": "287",
+   "text": "as if it were all full of locusts."
+  },
+  {
+   "ref": "288",
+   "text": "When they had gone out of Assyria,"
+  },
+  {
+   "ref": "289",
+   "text": "they came at once"
+  },
+  {
+   "ref": "290",
+   "text": "to where they found the high mountains"
+  },
+  {
+   "ref": "291",
+   "text": "of the land of Augee."
+  },
+  {
+   "ref": "292",
+   "text": "There he turned them to the left hand,"
+  },
+  {
+   "ref": "293",
+   "text": "into the land of Cilicia."
+  },
+  {
+   "ref": "294",
+   "text": "They wrought plunder and burning;"
+  },
+  {
+   "ref": "295",
+   "text": "they took their castles,"
+  },
+  {
+   "ref": "296",
+   "text": "they subdued the cities,"
+  },
+  {
+   "ref": "297",
+   "text": "they broke down their strongholds."
+  },
+  {
+   "ref": "298",
+   "text": "They were grievous guests to them;"
+  },
+  {
+   "ref": "299",
+   "text": "they could not fight against them,"
+  },
+  {
+   "ref": "300",
+   "text": "they had to give way to them out of necessity."
+  },
+  {
+   "ref": "301",
+   "text": "They subdued them with a great force;"
+  },
+  {
+   "ref": "302",
+   "text": "they all became tributary."
+  },
+  {
+   "ref": "303",
+   "text": "They plundered a very rich city,"
+  },
+  {
+   "ref": "304",
+   "text": "such that they nowhere else found its equal."
+  },
+  {
+   "ref": "305",
+   "text": "Its name was Meluht."
+  },
+  {
+   "ref": "306",
+   "text": "They carried great plunder away from there."
+  },
+  {
+   "ref": "307",
+   "text": "The very great host"
+  },
+  {
+   "ref": "308",
+   "text": "turned against all the country"
+  },
+  {
+   "ref": "309",
+   "text": "that lay before them."
+  },
+  {
+   "ref": "310",
+   "text": "Truly I tell you this:"
+  },
+  {
+   "ref": "311",
+   "text": "these were all the lands"
+  },
+  {
+   "ref": "312",
+   "text": "that will now be named to you."
+  },
+  {
+   "ref": "313",
+   "text": "A kingdom is called Tharsis;"
+  },
+  {
+   "ref": "314",
+   "text": "they plundered it, for certain."
+  },
+  {
+   "ref": "315",
+   "text": "I believe that the children of Ishmael,"
+  },
+  {
+   "ref": "316",
+   "text": "who are settled facing the desert, they also plundered."
+  },
+  {
+   "ref": "317",
+   "text": "To the east of here they also plundered"
+  },
+  {
+   "ref": "318",
+   "text": "a people called Kelmon."
+  },
+  {
+   "ref": "319",
+   "text": "They crossed a river;"
+  },
+  {
+   "ref": "320",
+   "text": "it is called the Euphrates,"
+  },
+  {
+   "ref": "321",
+   "text": "and they plundered a land there"
+  },
+  {
+   "ref": "322",
+   "text": "which is called Mesopotamia."
+  },
+  {
+   "ref": "323",
+   "text": "They broke down their strongholds;"
+  },
+  {
+   "ref": "324",
+   "text": "they were grievous guests to them,"
+  },
+  {
+   "ref": "325",
+   "text": "as far as the river Mamre:"
+  },
+  {
+   "ref": "326",
+   "text": "never before had so great an army come there."
+  },
+  {
+   "ref": "327",
+   "text": "Until it reached the eastern sea"
+  },
+  {
+   "ref": "328",
+   "text": "the mighty army went on."
+  },
+  {
+   "ref": "329",
+   "text": "They subdued the lands there"
+  },
+  {
+   "ref": "330",
+   "text": "as far as the sea of Cilicia."
+  },
+  {
+   "ref": "331",
+   "text": "Holofernes, the mighty man,"
+  },
+  {
+   "ref": "332",
+   "text": "attacked all the kingdoms;"
+  },
+  {
+   "ref": "333",
+   "text": "they could not withstand him,"
+  },
+  {
+   "ref": "334",
+   "text": "they had to become subject to him."
+  },
+  {
+   "ref": "335",
+   "text": "Japheth, up to its end,"
+  },
+  {
+   "ref": "336",
+   "text": "he subdued with a great multitude."
+  },
+  {
+   "ref": "337",
+   "text": "That too lay to the east of here;"
+  },
+  {
+   "ref": "338",
+   "text": "they too had to pay tribute to his lord."
+  },
+  {
+   "ref": "339",
+   "text": "He led away from Midian"
+  },
+  {
+   "ref": "340",
+   "text": "very many women and men"
+  },
+  {
+   "ref": "341",
+   "text": "whom he had captured;"
+  },
+  {
+   "ref": "342",
+   "text": "he meant to lead them away."
+  },
+  {
+   "ref": "343",
+   "text": "He carried great plunder away."
+  },
+  {
+   "ref": "344",
+   "text": "Great slaughter was done among the people."
+  },
+  {
+   "ref": "345",
+   "text": "They defended themselves fiercely;"
+  },
+  {
+   "ref": "346",
+   "text": "he could win them only with difficulty."
+  },
+  {
+   "ref": "347",
+   "text": "So they all chose death,"
+  },
+  {
+   "ref": "348",
+   "text": "those who would not serve him unforced;"
+  },
+  {
+   "ref": "349",
+   "text": "those he won by battle"
+  },
+  {
+   "ref": "350",
+   "text": "had to suffer his wrath upon them."
+  },
+  {
+   "ref": "351",
+   "text": "Holofernes the lord"
+  },
+  {
+   "ref": "352",
+   "text": "ordered the army to turn toward Damascus."
+  },
+  {
+   "ref": "353",
+   "text": "That was at harvest time."
+  },
+  {
+   "ref": "354",
+   "text": "Then he meant to fight them."
+  },
+  {
+   "ref": "355",
+   "text": "He burned their grain for them;"
+  },
+  {
+   "ref": "356",
+   "text": "he wanted them soon to be ruined."
+  },
+  {
+   "ref": "357",
+   "text": "Then he burned their vineyards,"
+  },
+  {
+   "ref": "358",
+   "text": "before he rode up before the city."
+  },
+  {
+   "ref": "359",
+   "text": "He laid waste all the land;"
+  },
+  {
+   "ref": "360",
+   "text": "great was the burning by the army."
+  },
+  {
+   "ref": "361",
+   "text": "All the lands truly feared him"
+  },
+  {
+   "ref": "362",
+   "text": "that lay round about there."
+  },
+  {
+   "ref": "363",
+   "text": "They defended themselves fiercely;"
+  },
+  {
+   "ref": "364",
+   "text": "he could win them only with difficulty."
+  },
+  {
+   "ref": "365",
+   "text": "yet nothing could withstand him;"
+  },
+  {
+   "ref": "366",
+   "text": "they had to become subject to him."
+  },
+  {
+   "ref": "367",
+   "text": "People learned of it far and wide,"
+  },
+  {
+   "ref": "368",
+   "text": "that no one held out against him:"
+  },
+  {
+   "ref": "369",
+   "text": "they all alike had to"
+  },
+  {
+   "ref": "370",
+   "text": "give way to Holofernes."
+  },
+  {
+   "ref": "371",
+   "text": "He became renowned far and wide."
+  },
+  {
+   "ref": "372",
+   "text": "Out of necessity very many a warrior had to give way to him."
+  },
+  {
+   "ref": "373",
+   "text": "They sent him their embassy:"
+  },
+  {
+   "ref": "374",
+   "text": "they wished to be tributary to him,"
+  },
+  {
+   "ref": "375",
+   "text": "to him and to his lord,"
+  },
+  {
+   "ref": "376",
+   "text": "to serve forever more."
+  },
+  {
+   "ref": "377",
+   "text": "\"You should give way from your anger"
+  },
+  {
+   "ref": "378",
+   "text": "and spare our kingdoms;"
+  },
+  {
+   "ref": "379",
+   "text": "we will gladly serve King Nebuchadnezzar"
+  },
+  {
+   "ref": "380",
+   "text": "rather than lose our lives."
+  },
+  {
+   "ref": "381",
+   "text": "We will be subject to him;"
+  },
+  {
+   "ref": "382",
+   "text": "we will hold him as a god."
+  },
+  {
+   "ref": "383",
+   "text": "We offer you our service. Lord, now come to us in peace.\""
+  },
+  {
+   "ref": "384",
+   "text": "When he heard that,"
+  },
+  {
+   "ref": "385",
+   "text": "he began to leave the mountains"
+  },
+  {
+   "ref": "386",
+   "text": "where he had encamped with the army."
+  },
+  {
+   "ref": "387",
+   "text": "Truly I tell you this:"
+  },
+  {
+   "ref": "388",
+   "text": "then he went through the towns and the lands"
+  },
+  {
+   "ref": "389",
+   "text": "that had sent him their envoys,"
+  },
+  {
+   "ref": "390",
+   "text": "and held them for his lord."
+  },
+  {
+   "ref": "392",
+   "text": "They all went out to meet him"
+  },
+  {
+   "ref": "393",
+   "text": "with a great multitude,"
+  },
+  {
+   "ref": "394",
+   "text": "with silver and with gold;"
+  },
+  {
+   "ref": "395",
+   "text": "they won his favour."
+  },
+  {
+   "ref": "396",
+   "text": "With fiddles and with *gîgen* [bowed instruments],"
+  },
+  {
+   "ref": "397",
+   "text": "with *rotten* [psalteries] and with lyres,"
+  },
+  {
+   "ref": "398",
+   "text": "with harps and with leaping,"
+  },
+  {
+   "ref": "399",
+   "text": "with dancing and with singing"
+  },
+  {
+   "ref": "400",
+   "text": "they came to meet him,"
+  },
+  {
+   "ref": "401",
+   "text": "and so preserved their lives before."
+  },
+  {
+   "ref": "402",
+   "text": "However much wealth they gave him,"
+  },
+  {
+   "ref": "403",
+   "text": "they could not soften his mind,"
+  },
+  {
+   "ref": "404",
+   "text": "so that he would not break their towns and their temples."
+  },
+  {
+   "ref": "405",
+   "text": "He threw their idols out of them."
+  },
+  {
+   "ref": "406",
+   "text": "Now hear what he avenged in this,"
+  },
+  {
+   "ref": "407",
+   "text": "that he broke their temples:"
+  },
+  {
+   "ref": "408",
+   "text": "it was the king's command"
+  },
+  {
+   "ref": "409",
+   "text": "that he should all their gods"
+  },
+  {
+   "ref": "410",
+   "text": "utterly destroy,"
+  },
+  {
+   "ref": "411",
+   "text": "and turn them to himself,"
+  },
+  {
+   "ref": "412",
+   "text": "so that they had to pray to him,"
+  },
+  {
+   "ref": "413",
+   "text": "for he wished to be god here on earth."
+  },
+  {
+   "ref": "415",
+   "text": "Holofernes rode through the lands"
+  },
+  {
+   "ref": "416",
+   "text": "and forced them all into his lord's power."
+  },
+  {
+   "ref": "417",
+   "text": "He had subdued the lands everywhere there. Then he went into Syria Sobal;"
+  },
+  {
+   "ref": "418",
+   "text": "that is the name of a land that lies very far off."
+  },
+  {
+   "ref": "419",
+   "text": "Then he went into Apamia;"
+  },
+  {
+   "ref": "420",
+   "text": "that is the name of a land that also lies there;"
+  },
+  {
+   "ref": "421",
+   "text": "that too he subdued at once."
+  },
+  {
+   "ref": "422",
+   "text": "Then the hero came very far onward"
+  },
+  {
+   "ref": "423",
+   "text": "into the land of Mesopotamia;"
+  },
+  {
+   "ref": "424",
+   "text": "then he subdued Idumea too."
+  },
+  {
+   "ref": "425",
+   "text": "Then he came to a town there"
+  },
+  {
+   "ref": "426",
+   "text": "that was called Gabaa."
+  },
+  {
+   "ref": "427",
+   "text": "Truly I tell you this:"
+  },
+  {
+   "ref": "428",
+   "text": "Holofernes stayed there thirty days"
+  },
+  {
+   "ref": "429",
+   "text": "in his lordship."
+  },
+  {
+   "ref": "430",
+   "text": "There he united the army in its strength,"
+  },
+  {
+   "ref": "431",
+   "text": "for he had gained great support"
+  },
+  {
+   "ref": "432",
+   "text": "from the lands he had subdued."
+  },
+  {
+   "ref": "433",
+   "text": "Then they soon heard of it,"
+  },
+  {
+   "ref": "434",
+   "text": "the Israelites who were settled in Judea."
+  },
+  {
+   "ref": "435",
+   "text": "They were sorely anxious"
+  },
+  {
+   "ref": "436",
+   "text": "at his approach."
+  },
+  {
+   "ref": "437",
+   "text": "They were told of very great terror;"
+  },
+  {
+   "ref": "438",
+   "text": "they were in great peril."
+  },
+  {
+   "ref": "439",
+   "text": "They feared he would come straight to Jerusalem"
+  },
+  {
+   "ref": "440",
+   "text": "and break it as he had done everywhere else,"
+  },
+  {
+   "ref": "441",
+   "text": "and break their temple"
+  },
+  {
+   "ref": "442",
+   "text": "and take their holy things out of it,"
+  },
+  {
+   "ref": "443",
+   "text": "as he had done to the heathens."
+  },
+  {
+   "ref": "444",
+   "text": "They prayed earnestly to God"
+  },
+  {
+   "ref": "445",
+   "text": "that by his goodness"
+  },
+  {
+   "ref": "446",
+   "text": "he would protect his people from the heathens."
+  },
+  {
+   "ref": "447",
+   "text": "Then they sent their envoys at once"
+  },
+  {
+   "ref": "448",
+   "text": "into the city of Samaria;"
+  },
+  {
+   "ref": "449",
+   "text": "their embassy came also then"
+  },
+  {
+   "ref": "450",
+   "text": "into the city of Jericho."
+  },
+  {
+   "ref": "451",
+   "text": "They gathered against the hateful strangers;"
+  },
+  {
+   "ref": "452",
+   "text": "they began to fortify the mountains;"
+  },
+  {
+   "ref": "453",
+   "text": "they walled their great towns;"
+  },
+  {
+   "ref": "454",
+   "text": "they meant to defend themselves against their enemies."
+  },
+  {
+   "ref": "455",
+   "text": "They stocked them well with food;"
+  },
+  {
+   "ref": "456",
+   "text": "they had wise counsellors."
+  },
+  {
+   "ref": "457",
+   "text": "Eliakim the wise,"
+  },
+  {
+   "ref": "458",
+   "text": "the mighty bishop of the Jews,"
+  },
+  {
+   "ref": "459",
+   "text": "he sent many letters"
+  },
+  {
+   "ref": "460",
+   "text": "everywhere in the land then,"
+  },
+  {
+   "ref": "461",
+   "text": "to the great fortresses of the land,"
+  },
+  {
+   "ref": "462",
+   "text": "to their *hûsgenôzen* [members of the household or community]."
+  },
+  {
+   "ref": "463",
+   "text": "A town is called Esdrelon,"
+  },
+  {
+   "ref": "464",
+   "text": "to which the bishop's letter came;"
+  },
+  {
+   "ref": "465",
+   "text": "it stands facing a broad plain."
+  },
+  {
+   "ref": "466",
+   "text": "He bade them be ready"
+  },
+  {
+   "ref": "467",
+   "text": "to seize the mountains"
+  },
+  {
+   "ref": "468",
+   "text": "where the narrow ways passed through"
+  },
+  {
+   "ref": "469",
+   "text": "toward Jerusalem,"
+  },
+  {
+   "ref": "470",
+   "text": "wherever they could hold them,"
+  },
+  {
+   "ref": "471",
+   "text": "so that they might be prevented from that,"
+  },
+  {
+   "ref": "472",
+   "text": "wherever they could have any passage there."
+  },
+  {
+   "ref": "473",
+   "text": "The Jews did this,"
+  },
+  {
+   "ref": "474",
+   "text": "as they had been commanded from the court:"
+  },
+  {
+   "ref": "475",
+   "text": "they occupied the mountains;"
+  },
+  {
+   "ref": "476",
+   "text": "they wished gladly to defend themselves."
+  },
+  {
+   "ref": "477",
+   "text": "They all cried out alike"
+  },
+  {
+   "ref": "478",
+   "text": "that God mercifully"
+  },
+  {
+   "ref": "479",
+   "text": "in his [goodness] would comfort them"
+  },
+  {
+   "ref": "480",
+   "text": "and deliver them from the heathens."
+  },
+  {
+   "ref": "481",
+   "text": "They fasted all alike,"
+  },
+  {
+   "ref": "482",
+   "text": "poor and rich,"
+  },
+  {
+   "ref": "483",
+   "text": "both children and women,"
+  },
+  {
+   "ref": "484",
+   "text": "so that God would hear them in time,"
+  },
+  {
+   "ref": "485",
+   "text": "before they were carried off"
+  },
+  {
+   "ref": "486",
+   "text": "and their house of God destroyed,"
+  },
+  {
+   "ref": "487",
+   "text": "so that they would not have to serve"
+  },
+  {
+   "ref": "488",
+   "text": "the most wicked heathens,"
+  },
+  {
+   "ref": "489",
+   "text": "so that Jerusalem would not be laid waste"
+  },
+  {
+   "ref": "490",
+   "text": "nor their sanctuary destroyed."
+  },
+  {
+   "ref": "491",
+   "text": "They all prayed alike"
+  },
+  {
+   "ref": "492",
+   "text": "and went in wool, every one,"
+  },
+  {
+   "ref": "493",
+   "text": "that he would spare their lives,"
+  },
+  {
+   "ref": "494",
+   "text": "so that they would not be given up to the heathens' mockery."
+  },
+  {
+   "ref": "495",
+   "text": "Eliakim, God's priest,"
+  },
+  {
+   "ref": "496",
+   "text": "comforted them greatly."
+  },
+  {
+   "ref": "497",
+   "text": "He told them to stand fast in their prayer:"
+  },
+  {
+   "ref": "498",
+   "text": "if they called firmly upon God"
+  },
+  {
+   "ref": "499",
+   "text": "without any kind of doubt,"
+  },
+  {
+   "ref": "500",
+   "text": "so they would overcome the devil."
+  },
+  {
+   "ref": "501",
+   "text": "He reminded them of this:"
+  },
+  {
+   "ref": "502",
+   "text": "how the heathens [wished to fight] Moses, the holy man,"
+  },
+  {
+   "ref": "503",
+   "text": "wished to attack [him];"
+  },
+  {
+   "ref": "504",
+   "text": "then our Lord helped him,"
+  },
+  {
+   "ref": "505",
+   "text": "so that without shield and spear"
+  },
+  {
+   "ref": "506",
+   "text": "he overcame a very great army,"
+  },
+  {
+   "ref": "507",
+   "text": "only with the prayer"
+  },
+  {
+   "ref": "508",
+   "text": "that he made unceasingly,"
+  },
+  {
+   "ref": "509",
+   "text": "so that God sent fear upon them,"
+  },
+  {
+   "ref": "510",
+   "text": "so that they all fled away from there."
+  },
+  {
+   "ref": "511",
+   "text": "\"Think on that very well,"
+  },
+  {
+   "ref": "512",
+   "text": "and he will help you now in the same way.\""
+  },
+  {
+   "ref": "513",
+   "text": "They followed his counsel;"
+  },
+  {
+   "ref": "514",
+   "text": "their prayer to God was very steadfast."
+  },
+  {
+   "ref": "515",
+   "text": "Never had such fear been brought on them"
+  },
+  {
+   "ref": "516",
+   "text": "that the priests"
+  },
+  {
+   "ref": "517",
+   "text": "had put on garments of hair"
+  },
+  {
+   "ref": "518",
+   "text": "when they were to go to the service of God,"
+  },
+  {
+   "ref": "519",
+   "text": "until that same distress."
+  },
+  {
+   "ref": "520",
+   "text": "They feared death greatly."
+  },
+  {
+   "ref": "521",
+   "text": "Then it was quickly made known"
+  },
+  {
+   "ref": "522",
+   "text": "to Holofernes, the bold man,"
+  },
+  {
+   "ref": "523",
+   "text": "that the Jews meant to resist him;"
+  },
+  {
+   "ref": "524",
+   "text": "they would not become his subjects;"
+  },
+  {
+   "ref": "525",
+   "text": "they had seized the mountains,"
+  },
+  {
+   "ref": "526",
+   "text": "they had occupied the road,"
+  },
+  {
+   "ref": "527",
+   "text": "and had sworn boldly"
+  },
+  {
+   "ref": "528",
+   "text": "that as long as they had life"
+  },
+  {
+   "ref": "529",
+   "text": "they would never let him come into their land."
+  },
+  {
+   "ref": "530",
+   "text": "Then he began to rage fiercely,"
+  },
+  {
+   "ref": "531",
+   "text": "Holofernes the lord."
+  },
+  {
+   "ref": "532",
+   "text": "He summoned there his lord's men"
+  },
+  {
+   "ref": "533",
+   "text": "who bore the name of princes there,"
+  },
+  {
+   "ref": "534",
+   "text": "and made the matter known to them,"
+  },
+  {
+   "ref": "535",
+   "text": "and at that same hour also ordered"
+  },
+  {
+   "ref": "536",
+   "text": "the lords brought to him"
+  },
+  {
+   "ref": "537",
+   "text": "whom he had subdued,"
+  },
+  {
+   "ref": "538",
+   "text": "so that they might tell him truly"
+  },
+  {
+   "ref": "539",
+   "text": "who that people were,"
+  },
+  {
+   "ref": "540",
+   "text": "or how great their cities were."
+  },
+  {
+   "ref": "541",
+   "text": "He asked the lords this:"
+  },
+  {
+   "ref": "542",
+   "text": "whether they had any king,"
+  },
+  {
+   "ref": "543",
+   "text": "that they should tell him that;"
+  },
+  {
+   "ref": "544",
+   "text": "how they dared to scorn him so,"
+  },
+  {
+   "ref": "545",
+   "text": "that they would not receive him peaceably at all,"
+  },
+  {
+   "ref": "546",
+   "text": "more than all the lands"
+  },
+  {
+   "ref": "547",
+   "text": "that he had forced into his lord's power."
+  },
+  {
+   "ref": "548",
+   "text": "Then Achior answered,"
+  },
+  {
+   "ref": "549",
+   "text": "who was lord of a people called Ammon:"
+  },
+  {
+   "ref": "550",
+   "text": "\"If you will hear it, lord,"
+  },
+  {
+   "ref": "551",
+   "text": "I will tell you truly;"
+  },
+  {
+   "ref": "552",
+   "text": "I will not lie to you"
+  },
+  {
+   "ref": "553",
+   "text": "nor deceive [you] in it;"
+  },
+  {
+   "ref": "554",
+   "text": "I will tell you plainly"
+  },
+  {
+   "ref": "555",
+   "text": "about that same people."
+  },
+  {
+   "ref": "556",
+   "text": "Now do not let it anger you."
+  },
+  {
+   "ref": "557",
+   "text": "It is born of the Chaldeans;"
+  },
+  {
+   "ref": "558",
+   "text": "they were at first in Mesopotamia,"
+  },
+  {
+   "ref": "559",
+   "text": "until the Chaldeans drove them out of there,"
+  },
+  {
+   "ref": "560",
+   "text": "because they transgressed their command"
+  },
+  {
+   "ref": "561",
+   "text": "and would not pray to their idols."
+  },
+  {
+   "ref": "562",
+   "text": "They chose for themselves one God"
+  },
+  {
+   "ref": "563",
+   "text": "and kept his commandment,"
+  },
+  {
+   "ref": "564",
+   "text": "who has power over the heavens"
+  },
+  {
+   "ref": "565",
+   "text": "and over the earth here below."
+  },
+  {
+   "ref": "566",
+   "text": "I will tell you truly:"
+  },
+  {
+   "ref": "567",
+   "text": "then there came seven years of famine;"
+  },
+  {
+   "ref": "568",
+   "text": "then they went into Egypt;"
+  },
+  {
+   "ref": "569",
+   "text": "so their God told them to do."
+  },
+  {
+   "ref": "570",
+   "text": "There they were, truly,"
+  },
+  {
+   "ref": "571",
+   "text": "four hundred years;"
+  },
+  {
+   "ref": "572",
+   "text": "there they grew so mightily"
+  },
+  {
+   "ref": "573",
+   "text": "that no one could count them."
+  },
+  {
+   "ref": "574",
+   "text": "The proud king of Egypt"
+  },
+  {
+   "ref": "575",
+   "text": "did them many wrongs and griefs;"
+  },
+  {
+   "ref": "576",
+   "text": "great was their lamenting;"
+  },
+  {
+   "ref": "577",
+   "text": "they began to call upon their God;"
+  },
+  {
+   "ref": "578",
+   "text": "then he helped them quickly"
+  },
+  {
+   "ref": "579",
+   "text": "out of great distress."
+  },
+  {
+   "ref": "580",
+   "text": "Now hear me, very dear lord,"
+  },
+  {
+   "ref": "581",
+   "text": "I will tell you still more:"
+  },
+  {
+   "ref": "582",
+   "text": "then he struck the land of Egypt"
+  },
+  {
+   "ref": "583",
+   "text": "until they had to let them out of their power;"
+  },
+  {
+   "ref": "584",
+   "text": "then they went with a very great host"
+  },
+  {
+   "ref": "585",
+   "text": "through the Red Sea."
+  },
+  {
+   "ref": "586",
+   "text": "Then they [the Egyptians] wanted to overtake them"
+  },
+  {
+   "ref": "587",
+   "text": "and wanted to subdue them"
+  },
+  {
+   "ref": "588",
+   "text": "and bring them back into their service."
+  },
+  {
+   "ref": "589",
+   "text": "Then they began to flee;"
+  },
+  {
+   "ref": "590",
+   "text": "their God helped them swiftly:"
+  },
+  {
+   "ref": "591",
+   "text": "the sea was open to them,"
+  },
+  {
+   "ref": "592",
+   "text": "the way was laid open for them;"
+  },
+  {
+   "ref": "593",
+   "text": "they began to hurry through it."
+  },
+  {
+   "ref": "594",
+   "text": "The Egyptians wanted to seize them;"
+  },
+  {
+   "ref": "595",
+   "text": "they went through the sea"
+  },
+  {
+   "ref": "596",
+   "text": "[with] [the] [very] [great] [host],"
+  },
+  {
+   "ref": "597",
+   "text": "so that the deep [swallowed] their enemies,"
+  },
+  {
+   "ref": "598",
+   "text": "so that not one of them ever survived"
+  },
+  {
+   "ref": "599",
+   "text": "who might have told the news back home"
+  },
+  {
+   "ref": "600",
+   "text": "how it had gone with them."
+  },
+  {
+   "ref": "601",
+   "text": "Then that very great army"
+  },
+  {
+   "ref": "602",
+   "text": "came there through the Red Sea."
+  },
+  {
+   "ref": "603",
+   "text": "Then they found a wilderness there"
+  },
+  {
+   "ref": "604",
+   "text": "by Mount Sinai;"
+  },
+  {
+   "ref": "605",
+   "text": "it is so terrible"
+  },
+  {
+   "ref": "606",
+   "text": "that no man could ever get through it any more."
+  },
+  {
+   "ref": "607",
+   "text": "Water was scarce there;"
+  },
+  {
+   "ref": "608",
+   "text": "the very water that they found was bitter,"
+  },
+  {
+   "ref": "609",
+   "text": "so that no one could taste of it."
+  },
+  {
+   "ref": "610",
+   "text": "That [water] he soon began to sweeten for them."
+  },
+  {
+   "ref": "611",
+   "text": "They travelled through it for forty years;"
+  },
+  {
+   "ref": "612",
+   "text": "he gave them bread from heaven, that is true."
+  },
+  {
+   "ref": "613",
+   "text": "Whoever wished to attack them with evil,"
+  },
+  {
+   "ref": "614",
+   "text": "without fighting they won [victory] over them."
+  },
+  {
+   "ref": "615",
+   "text": "Truly I tell you this:"
+  },
+  {
+   "ref": "616",
+   "text": "their God fought for them;"
+  },
+  {
+   "ref": "617",
+   "text": "nothing could withstand him"
+  },
+  {
+   "ref": "618",
+   "text": "as long as they would look to him."
+  },
+  {
+   "ref": "619",
+   "text": "But whenever they turned away from him"
+  },
+  {
+   "ref": "620",
+   "text": "and honoured another god,"
+  },
+  {
+   "ref": "621",
+   "text": "then they were captured and slain;"
+  },
+  {
+   "ref": "622",
+   "text": "at once it had to go to their harm."
+  },
+  {
+   "ref": "623",
+   "text": "But as soon as they turned back to him,"
+  },
+  {
+   "ref": "624",
+   "text": "then nothing could be against them."
+  },
+  {
+   "ref": "625",
+   "text": "I will tell you more:"
+  },
+  {
+   "ref": "626",
+   "text": "five lordly kings"
+  },
+  {
+   "ref": "627",
+   "text": "they slew swiftly"
+  },
+  {
+   "ref": "628",
+   "text": "with their God's counsel,"
+  },
+  {
+   "ref": "629",
+   "text": "and all their followers"
+  },
+  {
+   "ref": "630",
+   "text": "they brought to the dust;"
+  },
+  {
+   "ref": "631",
+   "text": "their city and their land"
+  },
+  {
+   "ref": "632",
+   "text": "they won into their power."
+  },
+  {
+   "ref": "633",
+   "text": "Those, lord, are the lands"
+  },
+  {
+   "ref": "634",
+   "text": "which they now have occupied;"
+  },
+  {
+   "ref": "635",
+   "text": "their God won them for them"
+  },
+  {
+   "ref": "636",
+   "text": "as long as they kept his commandment."
+  },
+  {
+   "ref": "637",
+   "text": "Then nothing could go wrong for them,"
+  },
+  {
+   "ref": "638",
+   "text": "for their God will not love any wrong."
+  },
+  {
+   "ref": "639",
+   "text": "Yet it is not long ago, my lord,"
+  },
+  {
+   "ref": "640",
+   "text": "that they had abandoned his commandment;"
+  },
+  {
+   "ref": "641",
+   "text": "then they were scattered"
+  },
+  {
+   "ref": "642",
+   "text": "and their house of God destroyed."
+  },
+  {
+   "ref": "643",
+   "text": "Now, for these offences, they have"
+  },
+  {
+   "ref": "644",
+   "text": "come back into their God's favour;"
+  },
+  {
+   "ref": "645",
+   "text": "they have newly come back into their land"
+  },
+  {
+   "ref": "646",
+   "text": "out of the power of their enemies,"
+  },
+  {
+   "ref": "647",
+   "text": "and they occupy these mountains;"
+  },
+  {
+   "ref": "648",
+   "text": "there they have strong fortresses,"
+  },
+  {
+   "ref": "649",
+   "text": "and [have] taken Jerusalem again;"
+  },
+  {
+   "ref": "650",
+   "text": "their sanctuary is in it."
+  },
+  {
+   "ref": "651",
+   "text": "My very dear lord,"
+  },
+  {
+   "ref": "652",
+   "text": "now inquire very quickly"
+  },
+  {
+   "ref": "653",
+   "text": "whether they have done anything against his favour;"
+  },
+  {
+   "ref": "654",
+   "text": "then we shall attack them,"
+  },
+  {
+   "ref": "655",
+   "text": "then you can subdue them"
+  },
+  {
+   "ref": "656",
+   "text": "[and] bring [them] into your lord's power."
+  },
+  {
+   "ref": "657",
+   "text": "But if they have done nothing against his favour,"
+  },
+  {
+   "ref": "658",
+   "text": "then we cannot attack them;"
+  },
+  {
+   "ref": "659",
+   "text": "then we cannot fight"
+  },
+  {
+   "ref": "660",
+   "text": "against their mighty God,"
+  },
+  {
+   "ref": "661",
+   "text": "for he truly protects them;"
+  },
+  {
+   "ref": "662",
+   "text": "then we would be put to shame, dear lord.\""
+  },
+  {
+   "ref": "663",
+   "text": "When Achior had fallen quite silent,"
+  },
+  {
+   "ref": "664",
+   "text": "Holofernes' warriors all began to rage;"
+  },
+  {
+   "ref": "665",
+   "text": "they would gladly have slain him"
+  },
+  {
+   "ref": "666",
+   "text": "because he had to tell them the truth."
+  },
+  {
+   "ref": "667",
+   "text": "They said, who could this be"
+  },
+  {
+   "ref": "668",
+   "text": "who had declared"
+  },
+  {
+   "ref": "669",
+   "text": "that they could withstand King Nebuchadnezzar,"
+  },
+  {
+   "ref": "670",
+   "text": "a very feeble little people?"
+  },
+  {
+   "ref": "671",
+   "text": "\"That can be of no use in a fight."
+  },
+  {
+   "ref": "672",
+   "text": "But so that Achior may learn this:"
+  },
+  {
+   "ref": "673",
+   "text": "when we win their land from them"
+  },
+  {
+   "ref": "674",
+   "text": "and take the mountains from them"
+  },
+  {
+   "ref": "675",
+   "text": "and break down their fortresses"
+  },
+  {
+   "ref": "676",
+   "text": "and then capture them"
+  },
+  {
+   "ref": "677",
+   "text": "and carry [them] off home to [our] land,"
+  },
+  {
+   "ref": "678",
+   "text": "then without any trouble at all"
+  },
+  {
+   "ref": "679",
+   "text": "Achior must suffer death;"
+  },
+  {
+   "ref": "680",
+   "text": "then it must be heard far and wide"
+  },
+  {
+   "ref": "681",
+   "text": "that Nebuchadnezzar is god of the earth,"
+  },
+  {
+   "ref": "682",
+   "text": "and that without his command"
+  },
+  {
+   "ref": "683",
+   "text": "there can be no other god.\""
+  },
+  {
+   "ref": "684",
+   "text": "The lord Holofernes"
+  },
+  {
+   "ref": "685",
+   "text": "boasted of this:"
+  },
+  {
+   "ref": "686",
+   "text": "that this prophesying of his"
+  },
+  {
+   "ref": "687",
+   "text": "must turn out entirely to his harm;"
+  },
+  {
+   "ref": "688",
+   "text": "but if he was confident that it was the truth,"
+  },
+  {
+   "ref": "689",
+   "text": "he need not be sorry about it."
+  },
+  {
+   "ref": "690",
+   "text": "He ordered [them] to hurry hard"
+  },
+  {
+   "ref": "691",
+   "text": "to seize Achior;"
+  },
+  {
+   "ref": "692",
+   "text": "he ordered him taken to the mountain"
+  },
+  {
+   "ref": "693",
+   "text": "[and] bound before the Jews' city."
+  },
+  {
+   "ref": "694",
+   "text": "Then Holofernes' servants took him"
+  },
+  {
+   "ref": "695",
+   "text": "and led him across the plain, very surely,"
+  },
+  {
+   "ref": "696",
+   "text": "and bound him up on the mountain"
+  },
+  {
+   "ref": "697",
+   "text": "with withies before the Jews' city."
+  },
+  {
+   "ref": "698",
+   "text": "When they began to draw near there,"
+  },
+  {
+   "ref": "699",
+   "text": "out of the city came hurrying"
+  },
+  {
+   "ref": "700",
+   "text": "archers and slingers;"
+  },
+  {
+   "ref": "701",
+   "text": "they truly meant to capture them."
+  },
+  {
+   "ref": "702",
+   "text": "They left him there bound"
+  },
+  {
+   "ref": "703",
+   "text": "and turned back around"
+  },
+  {
+   "ref": "704",
+   "text": "and hurried very fast"
+  },
+  {
+   "ref": "705",
+   "text": "away back to their lord."
+  },
+  {
+   "ref": "706",
+   "text": "When the townspeople learned"
+  },
+  {
+   "ref": "707",
+   "text": "that a man was bound there,"
+  },
+  {
+   "ref": "708",
+   "text": "then they all hurried at once"
+  },
+  {
+   "ref": "709",
+   "text": "out of the city of Bethulia;"
+  },
+  {
+   "ref": "710",
+   "text": "they untied him very quickly"
+  },
+  {
+   "ref": "711",
+   "text": "and asked him why he had been bound there."
+  },
+  {
+   "ref": "712",
+   "text": "Then Achior told them"
+  },
+  {
+   "ref": "713",
+   "text": "why he had been bound there:"
+  },
+  {
+   "ref": "714",
+   "text": "\"The lord Holofernes"
+  },
+  {
+   "ref": "715",
+   "text": "asked this,"
+  },
+  {
+   "ref": "716",
+   "text": "who this people were."
+  },
+  {
+   "ref": "717",
+   "text": "Then I told him truly,"
+  },
+  {
+   "ref": "718",
+   "text": "without any kind of malice."
+  },
+  {
+   "ref": "719",
+   "text": "That grieved them all very much."
+  },
+  {
+   "ref": "720",
+   "text": "For that reason he ordered me to be seized"
+  },
+  {
+   "ref": "721",
+   "text": "and ordered me to be bound here,"
+  },
+  {
+   "ref": "722",
+   "text": "[so that] whenever he won this land,"
+  },
+  {
+   "ref": "723",
+   "text": "I should then die by his sword.\""
+  },
+  {
+   "ref": "724",
+   "text": "When Achior had told them"
+  },
+  {
+   "ref": "725",
+   "text": "how he had spoken to Holofernes there before,"
+  },
+  {
+   "ref": "726",
+   "text": "they all fell on their knees."
+  },
+  {
+   "ref": "727",
+   "text": "They kept putting their trust in God."
+  },
+  {
+   "ref": "728",
+   "text": "They began all together"
+  },
+  {
+   "ref": "729",
+   "text": "to lament and weep;"
+  },
+  {
+   "ref": "730",
+   "text": "with plaintive voices"
+  },
+  {
+   "ref": "731",
+   "text": "they begged him to lighten their distress,"
+  },
+  {
+   "ref": "732",
+   "text": "because he was very good."
+  },
+  {
+   "ref": "733",
+   "text": "They begged him to look upon the arrogance of the heathen"
+  },
+  {
+   "ref": "734",
+   "text": "\"and look upon our humility."
+  },
+  {
+   "ref": "735",
+   "text": "Lord God of Abraham,"
+  },
+  {
+   "ref": "736",
+   "text": "show the people this:"
+  },
+  {
+   "ref": "737",
+   "text": "that you never let out of your goodness"
+  },
+  {
+   "ref": "738",
+   "text": "whoever trusts in you"
+  },
+  {
+   "ref": "739",
+   "text": "and dwells in your commandment;"
+  },
+  {
+   "ref": "740",
+   "text": "those who put their trust in nothing but themselves,"
+  },
+  {
+   "ref": "741",
+   "text": "you humble them in a moment.\""
+  },
+  {
+   "ref": "742",
+   "text": "When the day had passed"
+  },
+  {
+   "ref": "743",
+   "text": "and the prayer had come to an end,"
+  },
+  {
+   "ref": "744",
+   "text": "they nevertheless began to comfort"
+  },
+  {
+   "ref": "745",
+   "text": "Achior the leader:"
+  },
+  {
+   "ref": "746",
+   "text": "\"The God whom we worship,"
+  },
+  {
+   "ref": "747",
+   "text": "whom you have made known to the heathen,"
+  },
+  {
+   "ref": "748",
+   "text": "will give you the grace"
+  },
+  {
+   "ref": "749",
+   "text": "that you will see them slain and captured"
+  },
+  {
+   "ref": "750",
+   "text": "before they see"
+  },
+  {
+   "ref": "751",
+   "text": "that any harm could happen to you from them."
+  },
+  {
+   "ref": "752",
+   "text": "And if God will give us the grace"
+  },
+  {
+   "ref": "753",
+   "text": "that we win the victory over them,"
+  },
+  {
+   "ref": "754",
+   "text": "then let him be your saviour too,"
+  },
+  {
+   "ref": "755",
+   "text": "if you will believe in him"
+  },
+  {
+   "ref": "756",
+   "text": "and turn to our way of life;"
+  },
+  {
+   "ref": "757",
+   "text": "then he will give you grace.\""
+  },
+  {
+   "ref": "758",
+   "text": "When the speech was ended,"
+  },
+  {
+   "ref": "759",
+   "text": "the priest took them,"
+  },
+  {
+   "ref": "760",
+   "text": "the good Ozias,"
+  },
+  {
+   "ref": "761",
+   "text": "who was the highest there,"
+  },
+  {
+   "ref": "762",
+   "text": "home into his house."
+  },
+  {
+   "ref": "763",
+   "text": "There he made a feast for them,"
+  },
+  {
+   "ref": "764",
+   "text": "for all the clergy and laity together,"
+  },
+  {
+   "ref": "765",
+   "text": "so that they might take comfort"
+  },
+  {
+   "ref": "766",
+   "text": "after the great lament."
+  },
+  {
+   "ref": "767",
+   "text": "When the meal was over,"
+  },
+  {
+   "ref": "768",
+   "text": "they began the prayer again."
+  },
+  {
+   "ref": "769",
+   "text": "They went back into the house of God;"
+  },
+  {
+   "ref": "770",
+   "text": "they seldom came out of it then."
+  },
+  {
+   "ref": "771",
+   "text": "They all prayed alike,"
+  },
+  {
+   "ref": "772",
+   "text": "poor and rich,"
+  },
+  {
+   "ref": "773",
+   "text": "that God would deliver them"
+  },
+  {
+   "ref": "774",
+   "text": "from such desolation."
+  },
+  {
+   "ref": "775",
+   "text": "When it dawned the next morning,"
+  },
+  {
+   "ref": "776",
+   "text": "Holofernes made ready;"
+  },
+  {
+   "ref": "777",
+   "text": "he ordered the army at once"
+  },
+  {
+   "ref": "778",
+   "text": "to advance before Bethulia."
+  },
+  {
+   "ref": "779",
+   "text": "I tell you this truly:"
+  },
+  {
+   "ref": "780",
+   "text": "there were a hundred and twenty thousand foot soldiers."
+  },
+  {
+   "ref": "781",
+   "text": "I tell you this plainly:"
+  },
+  {
+   "ref": "782",
+   "text": "he had twenty-two thousand equipped men,"
+  },
+  {
+   "ref": "783",
+   "text": "not counting those he had captured,"
+  },
+  {
+   "ref": "784",
+   "text": "whom they led out of the lands."
+  },
+  {
+   "ref": "785",
+   "text": "They all made ready alike;"
+  },
+  {
+   "ref": "786",
+   "text": "they meant to take the rich city"
+  },
+  {
+   "ref": "787",
+   "text": "at once,"
+  },
+  {
+   "ref": "788",
+   "text": "without their opponents [resisting]."
+  },
+  {
+   "ref": "789",
+   "text": "They hastened straight to the mountain,"
+  },
+  {
+   "ref": "790",
+   "text": "towards the city that is called Bethulia."
+  },
+  {
+   "ref": "791",
+   "text": "On the high mountains"
+  },
+  {
+   "ref": "792",
+   "text": "they began to make camp;"
+  },
+  {
+   "ref": "793",
+   "text": "they pitched their tents."
+  },
+  {
+   "ref": "794",
+   "text": "They surrounded a high mountain"
+  },
+  {
+   "ref": "795",
+   "text": "as far as Dotheim before the fortress."
+  },
+  {
+   "ref": "796",
+   "text": "On the other side"
+  },
+  {
+   "ref": "797",
+   "text": "the army lay spread wide,"
+  },
+  {
+   "ref": "798",
+   "text": "from a city called Belma"
+  },
+  {
+   "ref": "799",
+   "text": "as far as the mountain Kelmon, which stands facing Esdrelon."
+  },
+  {
+   "ref": "800",
+   "text": "At once, in all haste,"
+  },
+  {
+   "ref": "801",
+   "text": "when the Israelite people saw the army,"
+  },
+  {
+   "ref": "802",
+   "text": "they fell down to the earth."
+  },
+  {
+   "ref": "803",
+   "text": "They prayed to God most reverently;"
+  },
+  {
+   "ref": "804",
+   "text": "they were washed with weeping,"
+  },
+  {
+   "ref": "805",
+   "text": "they strewed ashes on their heads."
+  },
+  {
+   "ref": "806",
+   "text": "They all prayed with one mind"
+  },
+  {
+   "ref": "807",
+   "text": "that God would protect them"
+  },
+  {
+   "ref": "808",
+   "text": "through his goodness."
+  },
+  {
+   "ref": "809",
+   "text": "They took their battle gear,"
+  },
+  {
+   "ref": "810",
+   "text": "they occupied the strong mountains,"
+  },
+  {
+   "ref": "811",
+   "text": "they barred the road to them;"
+  },
+  {
+   "ref": "812",
+   "text": "they would not let them into the land."
+  },
+  {
+   "ref": "813",
+   "text": "They would not hurry beforehand"
+  },
+  {
+   "ref": "814",
+   "text": "until they saw help from heaven."
+  },
+  {
+   "ref": "815",
+   "text": "Now the great host had encamped."
+  },
+  {
+   "ref": "816",
+   "text": "Holofernes rode around the city with a few men;"
+  },
+  {
+   "ref": "817",
+   "text": "there he found the water"
+  },
+  {
+   "ref": "818",
+   "text": "which was skilfully conducted into it from the east,"
+  },
+  {
+   "ref": "819",
+   "text": "with which they meant to sustain the city."
+  },
+  {
+   "ref": "820",
+   "text": "Then he ordered [them] to make haste"
+  },
+  {
+   "ref": "821",
+   "text": "and ordered the channels to be cut,"
+  },
+  {
+   "ref": "822",
+   "text": "and denied them the water there."
+  },
+  {
+   "ref": "823",
+   "text": "Still they got it elsewhere;"
+  },
+  {
+   "ref": "824",
+   "text": "it became very scarce for them,"
+  },
+  {
+   "ref": "825",
+   "text": "except that before the city wall"
+  },
+  {
+   "ref": "826",
+   "text": "there were hidden springs."
+  },
+  {
+   "ref": "827",
+   "text": "these they drew in secret,"
+  },
+  {
+   "ref": "828",
+   "text": "with which they refreshed themselves,"
+  },
+  {
+   "ref": "829",
+   "text": "for they never had enough of it."
+  },
+  {
+   "ref": "830",
+   "text": "This I tell you truly:"
+  },
+  {
+   "ref": "831",
+   "text": "they were then very near to death from thirst."
+  },
+  {
+   "ref": "832",
+   "text": "Moab and the Ammonites,"
+  },
+  {
+   "ref": "833",
+   "text": "who are their nearest neighbours,"
+  },
+  {
+   "ref": "834",
+   "text": "knew well how matters stood with them."
+  },
+  {
+   "ref": "835",
+   "text": "They went to Holofernes at that same hour;"
+  },
+  {
+   "ref": "836",
+   "text": "they told him the ways of the people of Israel."
+  },
+  {
+   "ref": "837",
+   "text": "They said: 'Lord, they will not fight you on the field,"
+  },
+  {
+   "ref": "838",
+   "text": "but they will hold the mountains against you"
+  },
+  {
+   "ref": "839",
+   "text": "and the strong cities,"
+  },
+  {
+   "ref": "840",
+   "text": "so that you can hardly take them."
+  },
+  {
+   "ref": "841",
+   "text": "They have no other strength."
+  },
+  {
+   "ref": "842",
+   "text": "If you wish to take them"
+  },
+  {
+   "ref": "843",
+   "text": "and [subdue them] without a fight,"
+  },
+  {
+   "ref": "844",
+   "text": "Holofernes, dear lord,"
+  },
+  {
+   "ref": "845",
+   "text": "then follow our counsel"
+  },
+  {
+   "ref": "846",
+   "text": "and have the springs guarded;"
+  },
+  {
+   "ref": "847",
+   "text": "then you can take them"
+  },
+  {
+   "ref": "848",
+   "text": "without shield and without spear,"
+  },
+  {
+   "ref": "849",
+   "text": "however your heart desires:"
+  },
+  {
+   "ref": "850",
+   "text": "either they must die of thirst,"
+  },
+  {
+   "ref": "851",
+   "text": "or they will give you the city and withdraw from the mountains before you.'"
+  },
+  {
+   "ref": "852",
+   "text": "To Holofernes and all the princes"
+  },
+  {
+   "ref": "853",
+   "text": "the counsel was very pleasing."
+  },
+  {
+   "ref": "854",
+   "text": "He set a guard at the springs,"
+  },
+  {
+   "ref": "855",
+   "text": "so that the townspeople could get none of it:"
+  },
+  {
+   "ref": "856",
+   "text": "at each spring a prince of such rank"
+  },
+  {
+   "ref": "857",
+   "text": "as could have a hundred knights,"
+  },
+  {
+   "ref": "858",
+   "text": "all around at the springs;"
+  },
+  {
+   "ref": "859",
+   "text": "the city lay in the middle of them."
+  },
+  {
+   "ref": "860",
+   "text": "When they were thus besieged"
+  },
+  {
+   "ref": "861",
+   "text": "for twenty days long,"
+  },
+  {
+   "ref": "862",
+   "text": "the water began to run short,"
+  },
+  {
+   "ref": "863",
+   "text": "which they had gathered"
+  },
+  {
+   "ref": "864",
+   "text": "from the cisterns and from the springs,"
+  },
+  {
+   "ref": "865",
+   "text": "although it was given to the people in measure,"
+  },
+  {
+   "ref": "866",
+   "text": "whatever they had to drink and eat of it."
+  },
+  {
+   "ref": "867",
+   "text": "Yet their distress was very great;"
+  },
+  {
+   "ref": "868",
+   "text": "they were all very nearly dead of thirst."
+  },
+  {
+   "ref": "869",
+   "text": "They hurried very hard"
+  },
+  {
+   "ref": "870",
+   "text": "to Ozias the priest."
+  },
+  {
+   "ref": "871",
+   "text": "They all spoke alike,"
+  },
+  {
+   "ref": "872",
+   "text": "poor and rich,"
+  },
+  {
+   "ref": "873",
+   "text": "both children and women:"
+  },
+  {
+   "ref": "874",
+   "text": "'May God judge it upon your life"
+  },
+  {
+   "ref": "875",
+   "text": "that we live in such distress,"
+  },
+  {
+   "ref": "876",
+   "text": "for but for you we would have surrendered to the heathen;"
+  },
+  {
+   "ref": "877",
+   "text": "and for our sins"
+  },
+  {
+   "ref": "878",
+   "text": "God has given us into the hands of the heathen."
+  },
+  {
+   "ref": "879",
+   "text": "Now we have no help at all."
+  },
+  {
+   "ref": "880",
+   "text": "It will be very pleasing to the heathen"
+  },
+  {
+   "ref": "881",
+   "text": "that we must [perish and] die"
+  },
+  {
+   "ref": "882",
+   "text": "and die of thirst."
+  },
+  {
+   "ref": "883",
+   "text": "Now let us all gather alike,"
+  },
+  {
+   "ref": "884",
+   "text": "poor and rich,"
+  },
+  {
+   "ref": "885",
+   "text": "and come to his feet,"
+  },
+  {
+   "ref": "886",
+   "text": "so that they may leave us our lives."
+  },
+  {
+   "ref": "887",
+   "text": "It is better that we serve God in captivity"
+  },
+  {
+   "ref": "888",
+   "text": "than lose our lives through thirst"
+  },
+  {
+   "ref": "889",
+   "text": "and become a disgrace"
+  },
+  {
+   "ref": "890",
+   "text": "to all that lives on earth,"
+  },
+  {
+   "ref": "891",
+   "text": "when we see our children die before our eyes."
+  },
+  {
+   "ref": "892",
+   "text": "Heaven and earth"
+  },
+  {
+   "ref": "893",
+   "text": "are our witnesses"
+  },
+  {
+   "ref": "894",
+   "text": "that God has done this because of our sins."
+  },
+  {
+   "ref": "895",
+   "text": "This is now the best counsel for us:"
+  },
+  {
+   "ref": "896",
+   "text": "that we give Holofernes the city,"
+  },
+  {
+   "ref": "897",
+   "text": "that we fall swiftly by the sword"
+  },
+  {
+   "ref": "898",
+   "text": "rather than die slowly of thirst.'"
+  },
+  {
+   "ref": "899",
+   "text": "And when this speech had been made,"
+  },
+  {
+   "ref": "900",
+   "text": "I tell you this truly,"
+  },
+  {
+   "ref": "901",
+   "text": "they all together began"
+  },
+  {
+   "ref": "902",
+   "text": "to wail and weep."
+  },
+  {
+   "ref": "903",
+   "text": "They all spoke together:"
+  },
+  {
+   "ref": "904",
+   "text": "'Alas, Lord Saviour,"
+  },
+  {
+   "ref": "905",
+   "text": "we have sinned against you."
+  },
+  {
+   "ref": "906",
+   "text": "Lord God, hear us."
+  },
+  {
+   "ref": "907",
+   "text": "Lord, we will confess it to you;"
+  },
+  {
+   "ref": "908",
+   "text": "we pray you not to look upon our wrongdoing,"
+  },
+  {
+   "ref": "909",
+   "text": "for you, Lord, are very good."
+  },
+  {
+   "ref": "910",
+   "text": "Now help us, Lord, out of this very great distress,"
+  },
+  {
+   "ref": "911",
+   "text": "and do not give us to the heathen"
+  },
+  {
+   "ref": "912",
+   "text": "for manifold sufferings,"
+  },
+  {
+   "ref": "913",
+   "text": "who will not acknowledge you;"
+  },
+  {
+   "ref": "914",
+   "text": "then they will mock us."
+  },
+  {
+   "ref": "915",
+   "text": "That mockery hurts us very much,"
+  },
+  {
+   "ref": "916",
+   "text": "when they say: \"Where now is their God,"
+  },
+  {
+   "ref": "917",
+   "text": "who should have been their help?\""
+  },
+  {
+   "ref": "918",
+   "text": "They do not acknowledge you at all.'"
+  },
+  {
+   "ref": "919",
+   "text": "When they had cried out enough,"
+  },
+  {
+   "ref": "920",
+   "text": "until they grew weary,"
+  },
+  {
+   "ref": "921",
+   "text": "Ozias then stood up,"
+  },
+  {
+   "ref": "922",
+   "text": "who was their priest;"
+  },
+  {
+   "ref": "923",
+   "text": "with a sorrowful heart"
+  },
+  {
+   "ref": "924",
+   "text": "the good man said:"
+  },
+  {
+   "ref": "925",
+   "text": "'You should keep up your spirits gladly"
+  },
+  {
+   "ref": "926",
+   "text": "until past the fifth day;"
+  },
+  {
+   "ref": "927",
+   "text": "then the power of God will come to us"
+  },
+  {
+   "ref": "928",
+   "text": "and comfort our hearts"
+  },
+  {
+   "ref": "929",
+   "text": "and help us out of this distress"
+  },
+  {
+   "ref": "930",
+   "text": "and take away the disgrace from his name,"
+  },
+  {
+   "ref": "931",
+   "text": "so that we, [says] Ozias, shall never be ashamed of him,"
+  },
+  {
+   "ref": "932",
+   "text": "and will free us from the arrogance"
+  },
+  {
+   "ref": "933",
+   "text": "of the heathen people."
+  },
+  {
+   "ref": "934",
+   "text": "But if within that time"
+  },
+  {
+   "ref": "935",
+   "text": "no help comes to us from God,"
+  },
+  {
+   "ref": "936",
+   "text": "when the appointed time has passed,"
+  },
+  {
+   "ref": "937",
+   "text": "then let men and women come"
+  },
+  {
+   "ref": "938",
+   "text": "to the heathens' mercy,"
+  },
+  {
+   "ref": "939",
+   "text": "if they will receive us with kindness."
+  },
+  {
+   "ref": "940",
+   "text": "All were glad to send word of this."
+  },
+  {
+   "ref": "941",
+   "text": "A lady heard this same lament."
+  },
+  {
+   "ref": "942",
+   "text": "Judith was her name,"
+  },
+  {
+   "ref": "943",
+   "text": "a very noble woman;"
+  },
+  {
+   "ref": "944",
+   "text": "her person was beautiful."
+  },
+  {
+   "ref": "945",
+   "text": "Merari was her father's name."
+  },
+  {
+   "ref": "946",
+   "text": "Manasses was her husband called."
+  },
+  {
+   "ref": "947",
+   "text": "He died at a harvest"
+  },
+  {
+   "ref": "948",
+   "text": "when he was with the reapers"
+  },
+  {
+   "ref": "949",
+   "text": "where they were binding the grain;"
+  },
+  {
+   "ref": "950",
+   "text": "from the hot sun"
+  },
+  {
+   "ref": "951",
+   "text": "it shone through him so that he died."
+  },
+  {
+   "ref": "952",
+   "text": "Then he was in Bethulia"
+  },
+  {
+   "ref": "953",
+   "text": "laid in his father's grave."
+  },
+  {
+   "ref": "954",
+   "text": "Judith was then widowed,"
+  },
+  {
+   "ref": "955",
+   "text": "truly I tell you this,"
+  },
+  {
+   "ref": "956",
+   "text": "three years"
+  },
+  {
+   "ref": "957",
+   "text": "and six whole months."
+  },
+  {
+   "ref": "958",
+   "text": "She had built at the top of her house"
+  },
+  {
+   "ref": "959",
+   "text": "a chamber, in secret,"
+  },
+  {
+   "ref": "960",
+   "text": "which was shut in on every side,"
+  },
+  {
+   "ref": "961",
+   "text": "where she sat within with her maidservants."
+  },
+  {
+   "ref": "962",
+   "text": "She wore clothing of hair"
+  },
+  {
+   "ref": "963",
+   "text": "since Manasses her husband died."
+  },
+  {
+   "ref": "964",
+   "text": "She fasted the whole week through"
+  },
+  {
+   "ref": "965",
+   "text": "except for the Sabbath alone"
+  },
+  {
+   "ref": "966",
+   "text": "and whenever their feast days were."
+  },
+  {
+   "ref": "967",
+   "text": "Alas, how her beautiful body suffered from it!"
+  },
+  {
+   "ref": "968",
+   "text": "For she was altogether"
+  },
+  {
+   "ref": "969",
+   "text": "of the most beautiful complexion"
+  },
+  {
+   "ref": "970",
+   "text": "that any woman ever had there."
+  },
+  {
+   "ref": "971",
+   "text": "Yet she did not adorn her person."
+  },
+  {
+   "ref": "972",
+   "text": "She had great riches"
+  },
+  {
+   "ref": "973",
+   "text": "which her husband had left,"
+  },
+  {
+   "ref": "974",
+   "text": "and many bondsfolk;"
+  },
+  {
+   "ref": "975",
+   "text": "she held them very dear"
+  },
+  {
+   "ref": "976",
+   "text": "and did them much good,"
+  },
+  {
+   "ref": "977",
+   "text": "as if she were their mother."
+  },
+  {
+   "ref": "978",
+   "text": "That was widely told,"
+  },
+  {
+   "ref": "979",
+   "text": "what a good woman she was,"
+  },
+  {
+   "ref": "980",
+   "text": "for she very greatly"
+  },
+  {
+   "ref": "981",
+   "text": "feared her Creator."
+  },
+  {
+   "ref": "982",
+   "text": "Therefore there was no one who could say [anything] ill [of her]."
+  },
+  {
+   "ref": "983",
+   "text": "When she heard"
+  },
+  {
+   "ref": "984",
+   "text": "that the good Ozias"
+  },
+  {
+   "ref": "985",
+   "text": "had promised the people"
+  },
+  {
+   "ref": "986",
+   "text": "that he would let them,"
+  },
+  {
+   "ref": "987",
+   "text": "after the fifth day,"
+  },
+  {
+   "ref": "988",
+   "text": "if God had not sent any mercy,"
+  },
+  {
+   "ref": "989",
+   "text": "surrender to Holofernes"
+  },
+  {
+   "ref": "990",
+   "text": "and save their lives,"
+  },
+  {
+   "ref": "991",
+   "text": "then she sent very quickly and had the priests fetched to her."
+  },
+  {
+   "ref": "992",
+   "text": "And when she saw the priests,"
+  },
+  {
+   "ref": "993",
+   "text": "how quickly she spoke to them:"
+  },
+  {
+   "ref": "994",
+   "text": "\"What is this word"
+  },
+  {
+   "ref": "995",
+   "text": "that Ozias has granted the people:"
+  },
+  {
+   "ref": "996",
+   "text": "if on the fifth day"
+  },
+  {
+   "ref": "997",
+   "text": "he has no help from God,"
+  },
+  {
+   "ref": "998",
+   "text": "he will surrender the city"
+  },
+  {
+   "ref": "999",
+   "text": "and save the people's lives?"
+  },
+  {
+   "ref": "1000",
+   "text": "Alas, who are you?"
+  },
+  {
+   "ref": "1001",
+   "text": "Why do you not tell me"
+  },
+  {
+   "ref": "1002",
+   "text": "that God deigns"
+  },
+  {
+   "ref": "1003",
+   "text": "[to let] you test him,"
+  },
+  {
+   "ref": "1004",
+   "text": "that you have set him a limit for this,"
+  },
+  {
+   "ref": "1005",
+   "text": "when he is to show you mercy?"
+  },
+  {
+   "ref": "1006",
+   "text": "This talk brings us no good,"
+  },
+  {
+   "ref": "1007",
+   "text": "only an angry mind"
+  },
+  {
+   "ref": "1008",
+   "text": "from our Lord,"
+  },
+  {
+   "ref": "1009",
+   "text": "who should hear us."
+  },
+  {
+   "ref": "1010",
+   "text": "Have you for his mercy"
+  },
+  {
+   "ref": "1011",
+   "text": "found a limit?"
+  },
+  {
+   "ref": "1012",
+   "text": "You senseless people,"
+  },
+  {
+   "ref": "1013",
+   "text": "it did us no good to think so;"
+  },
+  {
+   "ref": "1014",
+   "text": "rather it befits sinners to do penance"
+  },
+  {
+   "ref": "1015",
+   "text": "and seek mercy at his feet"
+  },
+  {
+   "ref": "1016",
+   "text": "and seek forgiveness from him,"
+  },
+  {
+   "ref": "1017",
+   "text": "for he knows our frailty well."
+  },
+  {
+   "ref": "1018",
+   "text": "We cannot extort anything from him by threats"
+  },
+  {
+   "ref": "1019",
+   "text": "as from an earthly man."
+  },
+  {
+   "ref": "1020",
+   "text": "Therefore let us humble our souls before him,"
+  },
+  {
+   "ref": "1021",
+   "text": "that he may hear us"
+  },
+  {
+   "ref": "1022",
+   "text": "entirely according to his will"
+  },
+  {
+   "ref": "1023",
+   "text": "and deign to ease this distress for us."
+  },
+  {
+   "ref": "1024",
+   "text": "And as we are troubled"
+  },
+  {
+   "ref": "1025",
+   "text": "by their arrogance,"
+  },
+  {
+   "ref": "1026",
+   "text": "so we shall through your goodness"
+  },
+  {
+   "ref": "1027",
+   "text": "be gladdened in our humility,"
+  },
+  {
+   "ref": "1028",
+   "text": "for we have not committed our fathers' sin,"
+  },
+  {
+   "ref": "1029",
+   "text": "that we pray to strange gods,"
+  },
+  {
+   "ref": "1030",
+   "text": "for which they were by the enemies"
+  },
+  {
+   "ref": "1031",
+   "text": "slain and scattered very far."
+  },
+  {
+   "ref": "1032",
+   "text": "But now we know no god"
+  },
+  {
+   "ref": "1033",
+   "text": "but him alone."
+  },
+  {
+   "ref": "1034",
+   "text": "Now let us wait for his goodness"
+  },
+  {
+   "ref": "1035",
+   "text": "that he may comfort our hearts,"
+  },
+  {
+   "ref": "1036",
+   "text": "for he will most surely avenge the distress"
+  },
+  {
+   "ref": "1037",
+   "text": "which the wicked heathens do us,"
+  },
+  {
+   "ref": "1038",
+   "text": "and humble our enemies"
+  },
+  {
+   "ref": "1039",
+   "text": "before our hands"
+  },
+  {
+   "ref": "1040",
+   "text": "and strip them of honour."
+  },
+  {
+   "ref": "1041",
+   "text": "In this we shall trust you, Lord God."
+  },
+  {
+   "ref": "1042",
+   "text": "Now, my dear lords,"
+  },
+  {
+   "ref": "1043",
+   "text": "you who are to teach the people"
+  },
+  {
+   "ref": "1044",
+   "text": "and to whom their souls are entrusted,"
+  },
+  {
+   "ref": "1045",
+   "text": "turn your skill to this,"
+  },
+  {
+   "ref": "1046",
+   "text": "that you strengthen their hearts,"
+  },
+  {
+   "ref": "1047",
+   "text": "and recount to them the goodness"
+  },
+  {
+   "ref": "1048",
+   "text": "that God did for our forefathers:"
+  },
+  {
+   "ref": "1049",
+   "text": "how often he ever helped them"
+  },
+  {
+   "ref": "1050",
+   "text": "out of many kinds of distress"
+  },
+  {
+   "ref": "1051",
+   "text": "with which he tested them,"
+  },
+  {
+   "ref": "1052",
+   "text": "whether they truly believed in him,"
+  },
+  {
+   "ref": "1053",
+   "text": "since he was to be God."
+  },
+  {
+   "ref": "1054",
+   "text": "Now remind them of Abraham,"
+  },
+  {
+   "ref": "1055",
+   "text": "his servant,"
+  },
+  {
+   "ref": "1056",
+   "text": "how often he deigned"
+  },
+  {
+   "ref": "1057",
+   "text": "to test [him]."
+  },
+  {
+   "ref": "1058",
+   "text": "Then he gave us that as an example,"
+  },
+  {
+   "ref": "1059",
+   "text": "because he was dear to him."
+  },
+  {
+   "ref": "1060",
+   "text": "So afterwards was tested"
+  },
+  {
+   "ref": "1061",
+   "text": "Abraham's son Isaac,"
+  },
+  {
+   "ref": "1062",
+   "text": "and if you will remember it,"
+  },
+  {
+   "ref": "1063",
+   "text": "so were Jacob and Moses."
+  },
+  {
+   "ref": "1064",
+   "text": "With hardships and with sorrows"
+  },
+  {
+   "ref": "1065",
+   "text": "were they found to be God's faithful ones."
+  },
+  {
+   "ref": "1066",
+   "text": "You know well that those, however,"
+  },
+  {
+   "ref": "1067",
+   "text": "whom he left without temptation,"
+  },
+  {
+   "ref": "1068",
+   "text": "who would not be patient in it"
+  },
+  {
+   "ref": "1069",
+   "text": "and in their hardships murmured against him,"
+  },
+  {
+   "ref": "1070",
+   "text": "they had to perish"
+  },
+  {
+   "ref": "1071",
+   "text": "and die wretchedly."
+  },
+  {
+   "ref": "1072",
+   "text": "From this we should take an example"
+  },
+  {
+   "ref": "1073",
+   "text": "and believe that it has come from our sins;"
+  },
+  {
+   "ref": "1074",
+   "text": "therefore he rightly"
+  },
+  {
+   "ref": "1075",
+   "text": "wishes to chastise us as his servants"
+  },
+  {
+   "ref": "1076",
+   "text": "and to redeem us."
+  },
+  {
+   "ref": "1077",
+   "text": "He does not want to lose us.\""
+  },
+  {
+   "ref": "1078",
+   "text": "Then spoke the good Ozias,"
+  },
+  {
+   "ref": "1079",
+   "text": "who was the highest there,"
+  },
+  {
+   "ref": "1080",
+   "text": "and all the priesthood of the Jews:"
+  },
+  {
+   "ref": "1081",
+   "text": "she had told them the truth."
+  },
+  {
+   "ref": "1082",
+   "text": "They all asked God's handmaid"
+  },
+  {
+   "ref": "1083",
+   "text": "to pray for them,"
+  },
+  {
+   "ref": "1084",
+   "text": "because she was a holy woman;"
+  },
+  {
+   "ref": "1085",
+   "text": "God would hear her all the better."
+  },
+  {
+   "ref": "1086",
+   "text": "Then Judith the fair answered again:"
+  },
+  {
+   "ref": "1087",
+   "text": "\"Now know this truly,"
+  },
+  {
+   "ref": "1088",
+   "text": "that it does not come from my own mind,"
+  },
+  {
+   "ref": "1089",
+   "text": "what I have told you there."
+  },
+  {
+   "ref": "1090",
+   "text": "Just as little does that come"
+  },
+  {
+   "ref": "1091",
+   "text": "from me which I now intend to do."
+  },
+  {
+   "ref": "1092",
+   "text": "Observe this well, lords,"
+  },
+  {
+   "ref": "1093",
+   "text": "whether it was from God."
+  },
+  {
+   "ref": "1094",
+   "text": "Then pray to him in his goodness"
+  },
+  {
+   "ref": "1095",
+   "text": "that he strengthen my heart,"
+  },
+  {
+   "ref": "1096",
+   "text": "and stand at the gate straight away"
+  },
+  {
+   "ref": "1097",
+   "text": "when I go out there with my Abra\""
+  },
+  {
+   "ref": "1098",
+   "text": "(that was the name of her chambermaid);"
+  },
+  {
+   "ref": "1099",
+   "text": "she asked them to keep watch for the time,"
+  },
+  {
+   "ref": "1100",
+   "text": "\"and pray to the good God"
+  },
+  {
+   "ref": "1101",
+   "text": "that he redeem [you] from this distress within these five days,"
+  },
+  {
+   "ref": "1102",
+   "text": "as you have given that term."
+  },
+  {
+   "ref": "1103",
+   "text": "But you shall not ask me anything;"
+  },
+  {
+   "ref": "1104",
+   "text": "this I want to tell you:"
+  },
+  {
+   "ref": "1105",
+   "text": "let your prayer be single-minded"
+  },
+  {
+   "ref": "1106",
+   "text": "to our Lord for me.\""
+  },
+  {
+   "ref": "1107",
+   "text": "Then spoke the good Ozias,"
+  },
+  {
+   "ref": "1108",
+   "text": "who was prince of the Jews:"
+  },
+  {
+   "ref": "1109",
+   "text": "\"Now go in peace."
+  },
+  {
+   "ref": "1110",
+   "text": "May our Lord be with you"
+  },
+  {
+   "ref": "1111",
+   "text": "and redeem us from our perils.\""
+  },
+  {
+   "ref": "1112",
+   "text": "With that they began to part."
+  },
+  {
+   "ref": "1113",
+   "text": "When the lords had all gone out,"
+  },
+  {
+   "ref": "1114",
+   "text": "the lady went into her house of prayer."
+  },
+  {
+   "ref": "1115",
+   "text": "Her prayer was very great;"
+  },
+  {
+   "ref": "1116",
+   "text": "she drenched herself with tears,"
+  },
+  {
+   "ref": "1117",
+   "text": "she strewed herself with dust."
+  },
+  {
+   "ref": "1118",
+   "text": "With great sorrow the lady prayed"
+  },
+  {
+   "ref": "1119",
+   "text": "that he for his goodness"
+  },
+  {
+   "ref": "1120",
+   "text": "would deign to protect her:"
+  },
+  {
+   "ref": "1121",
+   "text": "\"for there is no god but you."
+  },
+  {
+   "ref": "1122",
+   "text": "Lord God, now hear me.\""
+  },
+  {
+   "ref": "1123",
+   "text": "When she then turned from prayer,"
+  },
+  {
+   "ref": "1124",
+   "text": "I tell you what she did then."
+  },
+  {
+   "ref": "1125",
+   "text": "She at once summoned her handmaid,"
+  },
+  {
+   "ref": "1126",
+   "text": "who is called Abra."
+  },
+  {
+   "ref": "1127",
+   "text": "Into her house she then went;"
+  },
+  {
+   "ref": "1128",
+   "text": "her widow's clothing she left there"
+  },
+  {
+   "ref": "1129",
+   "text": "and bathed herself in there,"
+  },
+  {
+   "ref": "1130",
+   "text": "and had her ointments brought to her,"
+  },
+  {
+   "ref": "1131",
+   "text": "and anointed herself then"
+  },
+  {
+   "ref": "1132",
+   "text": "with the very best myrrh"
+  },
+  {
+   "ref": "1133",
+   "text": "that anyone could ever see there,"
+  },
+  {
+   "ref": "1134",
+   "text": "as we hear the book say."
+  },
+  {
+   "ref": "1135",
+   "text": "And she put on her bridal clothes;"
+  },
+  {
+   "ref": "1136",
+   "text": "they were richly set with gold."
+  },
+  {
+   "ref": "1137",
+   "text": "And she combed her hair"
+  },
+  {
+   "ref": "1138",
+   "text": "and wound it in a silken cap,"
+  },
+  {
+   "ref": "1139",
+   "text": "and put on her best clothing."
+  },
+  {
+   "ref": "1140",
+   "text": "Then she was very beautiful."
+  },
+  {
+   "ref": "1141",
+   "text": "Then the lady put on"
+  },
+  {
+   "ref": "1142",
+   "text": "her golden armbands,"
+  },
+  {
+   "ref": "1143",
+   "text": "and took also her neck-gold;"
+  },
+  {
+   "ref": "1144",
+   "text": "one could readily be fond of her."
+  },
+  {
+   "ref": "1145",
+   "text": "Then she hung in her ears"
+  },
+  {
+   "ref": "1146",
+   "text": "the golden ornaments."
+  },
+  {
+   "ref": "1147",
+   "text": "Then the beautiful woman adorned"
+  },
+  {
+   "ref": "1148",
+   "text": "her body with great finery."
+  },
+  {
+   "ref": "1149",
+   "text": "And my Lord knows this,"
+  },
+  {
+   "ref": "1150",
+   "text": "that she was wondrously beautiful,"
+  },
+  {
+   "ref": "1151",
+   "text": "for it was not from youthful arrogance,"
+  },
+  {
+   "ref": "1152",
+   "text": "but from her very good virtue."
+  },
+  {
+   "ref": "1153",
+   "text": "The very wise lady"
+  },
+  {
+   "ref": "1154",
+   "text": "loaded her woman with food."
+  },
+  {
+   "ref": "1155",
+   "text": "Then they both began to set out;"
+  },
+  {
+   "ref": "1156",
+   "text": "they meant to go to the wicked heathens."
+  },
+  {
+   "ref": "1157",
+   "text": "When they came walking to the town gate,"
+  },
+  {
+   "ref": "1158",
+   "text": "there she found the good Ozias."
+  },
+  {
+   "ref": "1159",
+   "text": "He was waiting for her there at the gate"
+  },
+  {
+   "ref": "1160",
+   "text": "with the priests."
+  },
+  {
+   "ref": "1161",
+   "text": "When the lady came there,"
+  },
+  {
+   "ref": "1162",
+   "text": "they let her pass without questioning."
+  },
+  {
+   "ref": "1163",
+   "text": "She was so beautiful and so lovely"
+  },
+  {
+   "ref": "1164",
+   "text": "that they all marvelled at it."
+  },
+  {
+   "ref": "1165",
+   "text": "Then he prayed to the good God"
+  },
+  {
+   "ref": "1166",
+   "text": "that he might protect her"
+  },
+  {
+   "ref": "1167",
+   "text": "and grant her a prosperous journey,"
+  },
+  {
+   "ref": "1168",
+   "text": "so that she might deliver her people and her city,"
+  },
+  {
+   "ref": "1169",
+   "text": "all according to his mercy."
+  },
+  {
+   "ref": "1170",
+   "text": "Then they all said amen."
+  },
+  {
+   "ref": "1171",
+   "text": "Judith the wise,"
+  },
+  {
+   "ref": "1172",
+   "text": "she prayed to God earnestly"
+  },
+  {
+   "ref": "1173",
+   "text": "that he would give her an angel"
+  },
+  {
+   "ref": "1174",
+   "text": "to be her escort."
+  },
+  {
+   "ref": "1175",
+   "text": "At once she turned away from the town,"
+  },
+  {
+   "ref": "1176",
+   "text": "down the mountainside."
+  },
+  {
+   "ref": "1177",
+   "text": "There the watchmen seized her,"
+  },
+  {
+   "ref": "1178",
+   "text": "who had come out from the army."
+  },
+  {
+   "ref": "1179",
+   "text": "That was very early in the morning."
+  },
+  {
+   "ref": "1180",
+   "text": "Then they asked her"
+  },
+  {
+   "ref": "1181",
+   "text": "where she came from,"
+  },
+  {
+   "ref": "1182",
+   "text": "whether she was one of the townspeople,"
+  },
+  {
+   "ref": "1183",
+   "text": "or where she was going;"
+  },
+  {
+   "ref": "1184",
+   "text": "she was to tell them that."
+  },
+  {
+   "ref": "1185",
+   "text": "To this there answered them at once"
+  },
+  {
+   "ref": "1186",
+   "text": "Judith the renowned:"
+  },
+  {
+   "ref": "1187",
+   "text": "\"I will tell you truly:"
+  },
+  {
+   "ref": "1188",
+   "text": "I am one of the townspeople,"
+  },
+  {
+   "ref": "1189",
+   "text": "and I have fled from there for this reason,"
+  },
+  {
+   "ref": "1190",
+   "text": "because I have heard"
+  },
+  {
+   "ref": "1191",
+   "text": "that their wives and their children"
+  },
+  {
+   "ref": "1192",
+   "text": "are given into your power,"
+  },
+  {
+   "ref": "1193",
+   "text": "because they let themselves scorn this,"
+  },
+  {
+   "ref": "1194",
+   "text": "that they would not receive you peaceably."
+  },
+  {
+   "ref": "1195",
+   "text": "Then I truly thought to myself"
+  },
+  {
+   "ref": "1196",
+   "text": "that it would be better for me"
+  },
+  {
+   "ref": "1197",
+   "text": "to surrender,"
+  },
+  {
+   "ref": "1198",
+   "text": "if he were so kind"
+  },
+  {
+   "ref": "1199",
+   "text": "as to promise me"
+  },
+  {
+   "ref": "1200",
+   "text": "that he would spare my life."
+  },
+  {
+   "ref": "1201",
+   "text": "I will also teach your lord"
+  },
+  {
+   "ref": "1202",
+   "text": "very gladly"
+  },
+  {
+   "ref": "1203",
+   "text": "how he may win the city,"
+  },
+  {
+   "ref": "1204",
+   "text": "so that not one of you will ever die for it.\""
+  },
+  {
+   "ref": "1205",
+   "text": "When the heathens heard her speech,"
+  },
+  {
+   "ref": "1206",
+   "text": "they led her away very joyfully."
+  },
+  {
+   "ref": "1207",
+   "text": "They gazed at her intently;"
+  },
+  {
+   "ref": "1208",
+   "text": "she seemed to them so fair"
+  },
+  {
+   "ref": "1209",
+   "text": "that they marvelled at her beauty."
+  },
+  {
+   "ref": "1210",
+   "text": "Then the watchmen said to her:"
+  },
+  {
+   "ref": "1211",
+   "text": "\"You have acted very wisely"
+  },
+  {
+   "ref": "1212",
+   "text": "in wanting to surrender to our lord"
+  },
+  {
+   "ref": "1213",
+   "text": "and so preserve your life."
+  },
+  {
+   "ref": "1214",
+   "text": "Now know this truly:"
+  },
+  {
+   "ref": "1215",
+   "text": "when our lord sees you,"
+  },
+  {
+   "ref": "1216",
+   "text": "he will love you,"
+  },
+  {
+   "ref": "1217",
+   "text": "for you are a beautiful woman.\""
+  },
+  {
+   "ref": "1218",
+   "text": "They led her quickly across the field"
+  },
+  {
+   "ref": "1219",
+   "text": "to their lord's tent."
+  },
+  {
+   "ref": "1220",
+   "text": "When they came before Holofernes the lord,"
+  },
+  {
+   "ref": "1221",
+   "text": "he received her with honour."
+  },
+  {
+   "ref": "1222",
+   "text": "Then at once he began to burn"
+  },
+  {
+   "ref": "1223",
+   "text": "for her noble love."
+  },
+  {
+   "ref": "1224",
+   "text": "When his knights saw her,"
+  },
+  {
+   "ref": "1225",
+   "text": "they said: whoever would scorn the Hebrew people,"
+  },
+  {
+   "ref": "1226",
+   "text": "would he not stake his life"
+  },
+  {
+   "ref": "1227",
+   "text": "for such wondrously beautiful women?"
+  },
+  {
+   "ref": "1228",
+   "text": "They said they ought by every right"
+  },
+  {
+   "ref": "1229",
+   "text": "to fight with them for this."
+  },
+  {
+   "ref": "1230",
+   "text": "When Judith saw"
+  },
+  {
+   "ref": "1231",
+   "text": "where the lord Holofernes sat,"
+  },
+  {
+   "ref": "1232",
+   "text": "hung with silk brocade,"
+  },
+  {
+   "ref": "1233",
+   "text": "well studded with gold"
+  },
+  {
+   "ref": "1234",
+   "text": "and with precious stones,"
+  },
+  {
+   "ref": "1235",
+   "text": "large and small,"
+  },
+  {
+   "ref": "1236",
+   "text": "emeralds and sapphires,"
+  },
+  {
+   "ref": "1237",
+   "text": "which lay in the noble metalwork,"
+  },
+  {
+   "ref": "1238",
+   "text": "she quickly fell at his feet"
+  },
+  {
+   "ref": "1239",
+   "text": "and appealed to his mercy."
+  },
+  {
+   "ref": "1240",
+   "text": "She worshipped him"
+  },
+  {
+   "ref": "1241",
+   "text": "as if he were God."
+  },
+  {
+   "ref": "1242",
+   "text": "He ordered his worthy servants"
+  },
+  {
+   "ref": "1243",
+   "text": "to raise the lady from the ground."
+  },
+  {
+   "ref": "1244",
+   "text": "He said: \"Lady, now be calm,"
+  },
+  {
+   "ref": "1245",
+   "text": "for no one will do you any harm."
+  },
+  {
+   "ref": "1246",
+   "text": "I have never brought harm to anyone"
+  },
+  {
+   "ref": "1247",
+   "text": "who was willing to hold to King Nebuchadnezzar."
+  },
+  {
+   "ref": "1248",
+   "text": "And if your people had not acted rashly"
+  },
+  {
+   "ref": "1249",
+   "text": "and had not scorned my lord"
+  },
+  {
+   "ref": "1250",
+   "text": "and had received me peaceably,"
+  },
+  {
+   "ref": "1251",
+   "text": "it would not have turned to great harm for them."
+  },
+  {
+   "ref": "1252",
+   "text": "I would gladly hear from you"
+  },
+  {
+   "ref": "1253",
+   "text": "why you have come here to us.\""
+  },
+  {
+   "ref": "1254",
+   "text": "Then Judith the beautiful said:"
+  },
+  {
+   "ref": "1255",
+   "text": "\"Now hear, my dear lord,"
+  },
+  {
+   "ref": "1256",
+   "text": "for King Nebuchadnezzar's honour rests on you,"
+  },
+  {
+   "ref": "1257",
+   "text": "and no one has such prowess."
+  },
+  {
+   "ref": "1258",
+   "text": "Now hear my words, lord:"
+  },
+  {
+   "ref": "1259",
+   "text": "you have subdued all the lands"
+  },
+  {
+   "ref": "1260",
+   "text": "into his power."
+  },
+  {
+   "ref": "1261",
+   "text": "Not only do the people serve him,"
+  },
+  {
+   "ref": "1262",
+   "text": "the beasts, all together,"
+  },
+  {
+   "ref": "1263",
+   "text": "they must be in his service;"
+  },
+  {
+   "ref": "1264",
+   "text": "all that comes from your prowess."
+  },
+  {
+   "ref": "1265",
+   "text": "Your discipline and your power"
+  },
+  {
+   "ref": "1266",
+   "text": "are known throughout all the lands."
+  },
+  {
+   "ref": "1267",
+   "text": "That too is not left unsaid,"
+  },
+  {
+   "ref": "1268",
+   "text": "it is also known"
+  },
+  {
+   "ref": "1269",
+   "text": "what you ordered to be done to him for that,"
+  },
+  {
+   "ref": "1270",
+   "text": "though it grieved you, lord:"
+  },
+  {
+   "ref": "1271",
+   "text": "he told you the truth."
+  },
+  {
+   "ref": "1272",
+   "text": "But I will make this known to you, lord:"
+  },
+  {
+   "ref": "1273",
+   "text": "our God is so angered by the sins"
+  },
+  {
+   "ref": "1274",
+   "text": "that he has made known to them through his prophets"
+  },
+  {
+   "ref": "1275",
+   "text": "that he will forsake them for their misdeeds."
+  },
+  {
+   "ref": "1276",
+   "text": "Because they have heard that,"
+  },
+  {
+   "ref": "1277",
+   "text": "then fear of you has come over them,"
+  },
+  {
+   "ref": "1278",
+   "text": "because you have subdued them"
+  },
+  {
+   "ref": "1279",
+   "text": "with thirst and with hunger."
+  },
+  {
+   "ref": "1280",
+   "text": "From such distress"
+  },
+  {
+   "ref": "1281",
+   "text": "they are now counted among the dead."
+  },
+  {
+   "ref": "1282",
+   "text": "It has come to such need for them"
+  },
+  {
+   "ref": "1283",
+   "text": "that they must drink the blood of the cattle,"
+  },
+  {
+   "ref": "1284",
+   "text": "and the holy bread"
+  },
+  {
+   "ref": "1285",
+   "text": "which God forbade them,"
+  },
+  {
+   "ref": "1286",
+   "text": "that they must now eat."
+  },
+  {
+   "ref": "1287",
+   "text": "For that reason he has forgotten them."
+  },
+  {
+   "ref": "1288",
+   "text": "No hand should ever touch it"
+  },
+  {
+   "ref": "1289",
+   "text": "except their priest's."
+  },
+  {
+   "ref": "1290",
+   "text": "And when I learned that,"
+  },
+  {
+   "ref": "1291",
+   "text": "it grieved me."
+  },
+  {
+   "ref": "1292",
+   "text": "Then I thought to myself"
+  },
+  {
+   "ref": "1293",
+   "text": "I would make it known to you,"
+  },
+  {
+   "ref": "1294",
+   "text": "and began in all haste"
+  },
+  {
+   "ref": "1295",
+   "text": "to flee here to you."
+  },
+  {
+   "ref": "1296",
+   "text": "Lord, I ask that I have your leave"
+  },
+  {
+   "ref": "1297",
+   "text": "to pray to my God,"
+  },
+  {
+   "ref": "1298",
+   "text": "so that he may make it known to me"
+  },
+  {
+   "ref": "1299",
+   "text": "when he means, for their sins,"
+  },
+  {
+   "ref": "1300",
+   "text": "to punish them,"
+  },
+  {
+   "ref": "1301",
+   "text": "so that I may then make it known to you."
+  },
+  {
+   "ref": "1302",
+   "text": "I will lead you through all that land"
+  },
+  {
+   "ref": "1303",
+   "text": "and give it, lord, into your power,"
+  },
+  {
+   "ref": "1304",
+   "text": "and lead you into the city of Jerusalem,"
+  },
+  {
+   "ref": "1305",
+   "text": "so that they cannot withstand you at all."
+  },
+  {
+   "ref": "1306",
+   "text": "That was commanded me by God,"
+  },
+  {
+   "ref": "1307",
+   "text": "that I must tell you this."
+  },
+  {
+   "ref": "1308",
+   "text": "The speech pleased the lords well"
+  },
+  {
+   "ref": "1309",
+   "text": "who were with Holofernes."
+  },
+  {
+   "ref": "1310",
+   "text": "They began to take close note of her,"
+  },
+  {
+   "ref": "1311",
+   "text": "of where she had such wisdom from."
+  },
+  {
+   "ref": "1312",
+   "text": "At that they greatly marvelled."
+  },
+  {
+   "ref": "1313",
+   "text": "They said, each and every one,"
+  },
+  {
+   "ref": "1314",
+   "text": "that nowhere on [earth] would they find"
+  },
+  {
+   "ref": "1315",
+   "text": "any woman so beautiful or so well-spoken."
+  },
+  {
+   "ref": "1316",
+   "text": "Holofernes spoke to the lady,"
+  },
+  {
+   "ref": "1317",
+   "text": "for she pleased his eyes well:"
+  },
+  {
+   "ref": "1318",
+   "text": "\"God has done well by you"
+  },
+  {
+   "ref": "1319",
+   "text": "in sending you here to me"
+  },
+  {
+   "ref": "1320",
+   "text": "from your people,"
+  },
+  {
+   "ref": "1321",
+   "text": "who mean to be rebellious against me,"
+  },
+  {
+   "ref": "1322",
+   "text": "so that you give them into my power"
+  },
+  {
+   "ref": "1323",
+   "text": "and open their land to me."
+  },
+  {
+   "ref": "1324",
+   "text": "And if your God, for your sake, does"
+  },
+  {
+   "ref": "1325",
+   "text": "so much good toward me,"
+  },
+  {
+   "ref": "1326",
+   "text": "then he shall also be my god,"
+  },
+  {
+   "ref": "1327",
+   "text": "and I will always be well disposed to you."
+  },
+  {
+   "ref": "1328",
+   "text": "Before King Nebuchadnezzar you will become renowned;"
+  },
+  {
+   "ref": "1329",
+   "text": "over all the earth your name will become known.\""
+  },
+  {
+   "ref": "1330",
+   "text": "When the speech was ended,"
+  },
+  {
+   "ref": "1331",
+   "text": "he ordered the lady to go into a chamber"
+  },
+  {
+   "ref": "1332",
+   "text": "in which his treasure lay."
+  },
+  {
+   "ref": "1333",
+   "text": "Vagao was the name of the one who kept the chamber there."
+  },
+  {
+   "ref": "1334",
+   "text": "There he ordered her to stay,"
+  },
+  {
+   "ref": "1335",
+   "text": "and arranged with the household"
+  },
+  {
+   "ref": "1336",
+   "text": "that they should serve her well"
+  },
+  {
+   "ref": "1337",
+   "text": "from his own table."
+  },
+  {
+   "ref": "1338",
+   "text": "Then Judith the beautiful spoke:"
+  },
+  {
+   "ref": "1339",
+   "text": "\"No, my dear lord,"
+  },
+  {
+   "ref": "1340",
+   "text": "I should never dare to eat of it;"
+  },
+  {
+   "ref": "1341",
+   "text": "I would be sorely reproached for it by God."
+  },
+  {
+   "ref": "1342",
+   "text": "I have considered this in my mind beforehand, lord,"
+  },
+  {
+   "ref": "1343",
+   "text": "and have since, lord, brought [my own] with me.\""
+  },
+  {
+   "ref": "1344",
+   "text": "Then the lord Holofernes spoke:"
+  },
+  {
+   "ref": "1345",
+   "text": "\"What shall we do for you when you run short of it now?\""
+  },
+  {
+   "ref": "1346",
+   "text": "Then Judith the glorious spoke:"
+  },
+  {
+   "ref": "1347",
+   "text": "\"I tell you truly"
+  },
+  {
+   "ref": "1348",
+   "text": "that I shall not have used it up"
+  },
+  {
+   "ref": "1349",
+   "text": "before my purpose is accomplished.\""
+  },
+  {
+   "ref": "1350",
+   "text": "Then his servants quickly took her"
+  },
+  {
+   "ref": "1351",
+   "text": "and led her to the chamber."
+  },
+  {
+   "ref": "1352",
+   "text": "Before she turned away from the lord,"
+  },
+  {
+   "ref": "1353",
+   "text": "she asked him of his grace"
+  },
+  {
+   "ref": "1354",
+   "text": "that she might have his leave"
+  },
+  {
+   "ref": "1355",
+   "text": "to go out for three nights and pray to her God."
+  },
+  {
+   "ref": "1356",
+   "text": "\"I and my chambermaid,\" said Judith the beautiful,"
+  },
+  {
+   "ref": "1357",
+   "text": "\"will come back here before day, very dear lord.\""
+  },
+  {
+   "ref": "1358",
+   "text": "Then he commanded the chamberlains"
+  },
+  {
+   "ref": "1359",
+   "text": "who attended the lady"
+  },
+  {
+   "ref": "1360",
+   "text": "that she might go out"
+  },
+  {
+   "ref": "1361",
+   "text": "whichever way she pleased,"
+  },
+  {
+   "ref": "1362",
+   "text": "and pray to her God;"
+  },
+  {
+   "ref": "1363",
+   "text": "for that she should have three nights' leave."
+  },
+  {
+   "ref": "1364",
+   "text": "When that leave was given her,"
+  },
+  {
+   "ref": "1365",
+   "text": "that very night she set out on her way"
+  },
+  {
+   "ref": "1366",
+   "text": "and went up onto the mountain"
+  },
+  {
+   "ref": "1367",
+   "text": "before the stronghold at Bethulia,"
+  },
+  {
+   "ref": "1368",
+   "text": "and bathed in the spring"
+  },
+  {
+   "ref": "1369",
+   "text": "which had been taken from the townspeople there."
+  },
+  {
+   "ref": "1370",
+   "text": "She prayed to God earnestly"
+  },
+  {
+   "ref": "1371",
+   "text": "that he would instruct her"
+  },
+  {
+   "ref": "1372",
+   "text": "how he willed"
+  },
+  {
+   "ref": "1373",
+   "text": "that she should deliver her people,"
+  },
+  {
+   "ref": "1374",
+   "text": "and that he would be her help;"
+  },
+  {
+   "ref": "1375",
+   "text": "so they would be delivered very soon."
+  },
+  {
+   "ref": "1376",
+   "text": "She went without fear"
+  },
+  {
+   "ref": "1377",
+   "text": "in the morning back to the camp."
+  },
+  {
+   "ref": "1378",
+   "text": "There the lady stayed with propriety"
+  },
+  {
+   "ref": "1379",
+   "text": "until at night she wished to eat."
+  },
+  {
+   "ref": "1380",
+   "text": "Now the third day had passed"
+  },
+  {
+   "ref": "1381",
+   "text": "and the fourth had come after it."
+  },
+  {
+   "ref": "1382",
+   "text": "Holofernes the lord,"
+  },
+  {
+   "ref": "1383",
+   "text": "he held a great feast"
+  },
+  {
+   "ref": "1384",
+   "text": "for all his followers"
+  },
+  {
+   "ref": "1385",
+   "text": "who were to serve him."
+  },
+  {
+   "ref": "1386",
+   "text": "Then he spoke thus to his chamberlain,"
+  },
+  {
+   "ref": "1387",
+   "text": "who was called Vagao:"
+  },
+  {
+   "ref": "1388",
+   "text": "\"Now go at once"
+  },
+  {
+   "ref": "1389",
+   "text": "and urge the Hebrew woman"
+  },
+  {
+   "ref": "1390",
+   "text": "that she consent to you"
+  },
+  {
+   "ref": "1391",
+   "text": "that she lie with me."
+  },
+  {
+   "ref": "1392",
+   "text": "It would be a great disgrace"
+  },
+  {
+   "ref": "1393",
+   "text": "in our land"
+  },
+  {
+   "ref": "1394",
+   "text": "that a woman should mock a man in this way,"
+  },
+  {
+   "ref": "1395",
+   "text": "that she should go away from him so for nothing.\""
+  },
+  {
+   "ref": "1396",
+   "text": "Then Vagao went in there"
+  },
+  {
+   "ref": "1397",
+   "text": "and spoke thus to Judith:"
+  },
+  {
+   "ref": "1398",
+   "text": "\"Lady, now have no shame about it:"
+  },
+  {
+   "ref": "1399",
+   "text": "you are to go before my lord,"
+  },
+  {
+   "ref": "1400",
+   "text": "so that you may be honoured,"
+  },
+  {
+   "ref": "1401",
+   "text": "and also drink with him and eat,"
+  },
+  {
+   "ref": "1402",
+   "text": "so that you forget yourself.\""
+  },
+  {
+   "ref": "1403",
+   "text": "Judith answered then"
+  },
+  {
+   "ref": "1404",
+   "text": "the chamberlain thus:"
+  },
+  {
+   "ref": "1405",
+   "text": "\"How would I dare be against"
+  },
+  {
+   "ref": "1406",
+   "text": "what my lord commands me?"
+  },
+  {
+   "ref": "1407",
+   "text": "As he commands me,"
+  },
+  {
+   "ref": "1408",
+   "text": "so will I always be.\""
+  },
+  {
+   "ref": "1409",
+   "text": "Then she adorned herself with honour"
+  },
+  {
+   "ref": "1410",
+   "text": "and went before Holofernes the lord."
+  },
+  {
+   "ref": "1411",
+   "text": "Then his spirit was quickened"
+  },
+  {
+   "ref": "1412",
+   "text": "by the lady's excellence."
+  },
+  {
+   "ref": "1413",
+   "text": "He began to burn hard"
+  },
+  {
+   "ref": "1414",
+   "text": "with noble love for her."
+  },
+  {
+   "ref": "1415",
+   "text": "He said, \"Now drink joyfully at this hour,"
+  },
+  {
+   "ref": "1416",
+   "text": "for you have found favour here with me.\""
+  },
+  {
+   "ref": "1417",
+   "text": "Then Judith the beautiful said:"
+  },
+  {
+   "ref": "1418",
+   "text": "\"I drink gladly, lord,"
+  },
+  {
+   "ref": "1419",
+   "text": "for I am gladdened more than in all my life.\""
+  },
+  {
+   "ref": "1420",
+   "text": "Then the lady drank and ate"
+  },
+  {
+   "ref": "1421",
+   "text": "what her maid had prepared for her."
+  },
+  {
+   "ref": "1422",
+   "text": "He became so glad of the beautiful woman"
+  },
+  {
+   "ref": "1423",
+   "text": "that he drank more then,"
+  },
+  {
+   "ref": "1424",
+   "text": "of mead and of wine,"
+  },
+  {
+   "ref": "1425",
+   "text": "than he had ever drunk on any day in his life."
+  },
+  {
+   "ref": "1426",
+   "text": "Now it had grown late."
+  },
+  {
+   "ref": "1427",
+   "text": "The servants had quickly"
+  },
+  {
+   "ref": "1428",
+   "text": "gone to their quarters;"
+  },
+  {
+   "ref": "1429",
+   "text": "they had few cares,"
+  },
+  {
+   "ref": "1430",
+   "text": "they were drunk with drinking and with eating."
+  },
+  {
+   "ref": "1431",
+   "text": "The chamberlain had not forgotten either"
+  },
+  {
+   "ref": "1432",
+   "text": "to lock the chamber,"
+  },
+  {
+   "ref": "1433",
+   "text": "and he had gone to sleep."
+  },
+  {
+   "ref": "1434",
+   "text": "Judith the beautiful"
+  },
+  {
+   "ref": "1435",
+   "text": "was in the lordly chamber."
+  },
+  {
+   "ref": "1436",
+   "text": "Holofernes the lord"
+  },
+  {
+   "ref": "1437",
+   "text": "was, truly,"
+  },
+  {
+   "ref": "1438",
+   "text": "asleep on his bed,"
+  },
+  {
+   "ref": "1439",
+   "text": "for he had drunk a great deal of wine."
+  },
+  {
+   "ref": "1440",
+   "text": "Then Judith commanded her woman,"
+  },
+  {
+   "ref": "1441",
+   "text": "on her own life,"
+  },
+  {
+   "ref": "1442",
+   "text": "that she should stand before the chamber"
+  },
+  {
+   "ref": "1443",
+   "text": "and guard the door for her."
+  },
+  {
+   "ref": "1444",
+   "text": "The lady stood before the bed;"
+  },
+  {
+   "ref": "1445",
+   "text": "very earnestly she prayed to God"
+  },
+  {
+   "ref": "1446",
+   "text": "that he, in his goodness,"
+  },
+  {
+   "ref": "1447",
+   "text": "would strengthen her spirit"
+  },
+  {
+   "ref": "1448",
+   "text": "so that she might deliver her people"
+  },
+  {
+   "ref": "1449",
+   "text": "from the wicked heathens."
+  },
+  {
+   "ref": "1450",
+   "text": "When the lady had prayed this very earnestly,"
+  },
+  {
+   "ref": "1451",
+   "text": "she stepped to the post"
+  },
+  {
+   "ref": "1452",
+   "text": "that stood at his head."
+  },
+  {
+   "ref": "1453",
+   "text": "There she took his sword,"
+  },
+  {
+   "ref": "1454",
+   "text": "wholly to the lord's harm."
+  },
+  {
+   "ref": "1455",
+   "text": "I tell you this truly:"
+  },
+  {
+   "ref": "1456",
+   "text": "she seized him by the hair"
+  },
+  {
+   "ref": "1457",
+   "text": "and struck so [...]"
+  },
+  {
+   "ref": "1458",
+   "text": "the head from the trunk."
+  },
+  {
+   "ref": "1459",
+   "text": "When she had succeeded so well,"
+  },
+  {
+   "ref": "1460",
+   "text": "she took the hanging from the posts"
+  },
+  {
+   "ref": "1461",
+   "text": "and went very quickly"
+  },
+  {
+   "ref": "1462",
+   "text": "out of the chamber."
+  },
+  {
+   "ref": "1463",
+   "text": "She meant to give it to her maid,"
+  },
+  {
+   "ref": "1464",
+   "text": "and told her to put it in her bag."
+  },
+  {
+   "ref": "1465",
+   "text": "Then they both went without escort,"
+  },
+  {
+   "ref": "1466",
+   "text": "according to their accustomed habit,"
+  },
+  {
+   "ref": "1467",
+   "text": "as if they meant to go to their prayers."
+  },
+  {
+   "ref": "1468",
+   "text": "They hurried very quickly to the town."
+  },
+  {
+   "ref": "1469",
+   "text": "Now they had gone through the army,"
+  },
+  {
+   "ref": "1470",
+   "text": "so that they saw the town;"
+  },
+  {
+   "ref": "1471",
+   "text": "now they had gone over the ditches."
+  },
+  {
+   "ref": "1472",
+   "text": "Then they saw the watchmen standing on the battlements."
+  },
+  {
+   "ref": "1473",
+   "text": "She began to call softly to them"
+  },
+  {
+   "ref": "1474",
+   "text": "and bade them unlock the gate for her,"
+  },
+  {
+   "ref": "1475",
+   "text": "that they should let them in,"
+  },
+  {
+   "ref": "1476",
+   "text": "for God was with her,"
+  },
+  {
+   "ref": "1477",
+   "text": "he had given them grace."
+  },
+  {
+   "ref": "1478",
+   "text": "When the watchmen heard"
+  },
+  {
+   "ref": "1479",
+   "text": "that the lady had come,"
+  },
+  {
+   "ref": "1480",
+   "text": "they hurried very hard"
+  },
+  {
+   "ref": "1481",
+   "text": "and told the priests. Then all came together,"
+  },
+  {
+   "ref": "1482",
+   "text": "great and small,"
+  },
+  {
+   "ref": "1483",
+   "text": "who were in the town,"
+  },
+  {
+   "ref": "1484",
+   "text": "so that they might see them,"
+  },
+  {
+   "ref": "1485",
+   "text": "for they had not believed that she would come."
+  },
+  {
+   "ref": "1486",
+   "text": "They brought there many a burning light;"
+  },
+  {
+   "ref": "1487",
+   "text": "they surrounded them in a ring,"
+  },
+  {
+   "ref": "1488",
+   "text": "for they were all glad to see them."
+  },
+  {
+   "ref": "1489",
+   "text": "Judith the beautiful"
+  },
+  {
+   "ref": "1490",
+   "text": "stepped up onto a height"
+  },
+  {
+   "ref": "1491",
+   "text": "so that she could see over them all."
+  },
+  {
+   "ref": "1492",
+   "text": "She spoke these words kindly:"
+  },
+  {
+   "ref": "1493",
+   "text": "\"Now praise our Lord,"
+  },
+  {
+   "ref": "1494",
+   "text": "who has never forsaken those"
+  },
+  {
+   "ref": "1495",
+   "text": "who have ever trusted in him,"
+  },
+  {
+   "ref": "1496",
+   "text": "and now also in his maid"
+  },
+  {
+   "ref": "1497",
+   "text": "has shown his mercy"
+  },
+  {
+   "ref": "1498",
+   "text": "because of his people's sorrow,"
+  },
+  {
+   "ref": "1499",
+   "text": "and has slain with my hand,"
+  },
+  {
+   "ref": "1500",
+   "text": "this past night, the enemy of his people.\""
+  },
+  {
+   "ref": "1501",
+   "text": "Then she showed them, quite plainly,"
+  },
+  {
+   "ref": "1502",
+   "text": "the head of Holofernes:"
+  },
+  {
+   "ref": "1503",
+   "text": "\"Now see your enemy's head,"
+  },
+  {
+   "ref": "1504",
+   "text": "how God has struck him senseless."
+  },
+  {
+   "ref": "1505",
+   "text": "This is the hanging"
+  },
+  {
+   "ref": "1506",
+   "text": "under which he lay in his drunkenness."
+  },
+  {
+   "ref": "1507",
+   "text": "He has also, in his goodness,"
+  },
+  {
+   "ref": "1508",
+   "text": "guarded me very well,"
+  },
+  {
+   "ref": "1509",
+   "text": "so that I am not defiled"
+  },
+  {
+   "ref": "1510",
+   "text": "with any sins,"
+  },
+  {
+   "ref": "1511",
+   "text": "though I went there and back again"
+  },
+  {
+   "ref": "1512",
+   "text": "and was there.\""
+  },
+  {
+   "ref": "1513",
+   "text": "Then the people truly praised her"
+  },
+  {
+   "ref": "1514",
+   "text": "and gave her great thanks"
+  },
+  {
+   "ref": "1515",
+   "text": "that God had deigned for her sake to have mercy"
+  },
+  {
+   "ref": "1516",
+   "text": "on them, the very wretched."
+  },
+  {
+   "ref": "1517",
+   "text": "Then spoke the good Ozias,"
+  },
+  {
+   "ref": "1518",
+   "text": "who was prince of the Jews:"
+  },
+  {
+   "ref": "1519",
+   "text": "\"Blessed are you above all women;"
+  },
+  {
+   "ref": "1520",
+   "text": "blessed be your person."
+  },
+  {
+   "ref": "1521",
+   "text": "Blessed be God the good,"
+  },
+  {
+   "ref": "1522",
+   "text": "who has directed your mind"
+  },
+  {
+   "ref": "1523",
+   "text": "against our enemy,"
+  },
+  {
+   "ref": "1524",
+   "text": "so that you have brought us vengeance,"
+  },
+  {
+   "ref": "1525",
+   "text": "and has increased your name"
+  },
+  {
+   "ref": "1526",
+   "text": "and has honoured you by it,"
+  },
+  {
+   "ref": "1527",
+   "text": "for you did not spare"
+  },
+  {
+   "ref": "1528",
+   "text": "your frail body;"
+  },
+  {
+   "ref": "1529",
+   "text": "you went into death"
+  },
+  {
+   "ref": "1530",
+   "text": "for the need of us all."
+  },
+  {
+   "ref": "1531",
+   "text": "For this may God be gracious to you.\""
+  },
+  {
+   "ref": "1532",
+   "text": "Then they all said, \"Amen.\""
+  },
+  {
+   "ref": "1533",
+   "text": "Straight away came the heathen Achior,"
+  },
+  {
+   "ref": "1534",
+   "text": "who was named to you before."
+  },
+  {
+   "ref": "1535",
+   "text": "Then the lady said to him:"
+  },
+  {
+   "ref": "1536",
+   "text": "\"Lord Achior, now hear:"
+  },
+  {
+   "ref": "1537",
+   "text": "God, to whom you bore witness"
+  },
+  {
+   "ref": "1538",
+   "text": "that he would take vengeance on his enemies,"
+  },
+  {
+   "ref": "1539",
+   "text": "has tonight struck off the heathens' head."
+  },
+  {
+   "ref": "1540",
+   "text": "With my hand I have carried it here."
+  },
+  {
+   "ref": "1541",
+   "text": "And so that you may prove my cunning,"
+  },
+  {
+   "ref": "1542",
+   "text": "now see where Holofernes' head is,"
+  },
+  {
+   "ref": "1543",
+   "text": "who in his arrogance"
+  },
+  {
+   "ref": "1544",
+   "text": "scorned the goodness of our God"
+  },
+  {
+   "ref": "1545",
+   "text": "and threatened you then"
+  },
+  {
+   "ref": "1546",
+   "text": "[with death] when the people of Israel should be captured.\""
+  },
+  {
+   "ref": "1547",
+   "text": "When Achior saw the head,"
+  },
+  {
+   "ref": "1548",
+   "text": "he declared it a great wonder."
+  },
+  {
+   "ref": "1549",
+   "text": "He sank down to the ground;"
+  },
+  {
+   "ref": "1550",
+   "text": "he grew hot with fear,"
+  },
+  {
+   "ref": "1551",
+   "text": "for he was greatly astonished"
+  },
+  {
+   "ref": "1552",
+   "text": "that God had done such a wonder through a woman,"
+  },
+  {
+   "ref": "1553",
+   "text": "that she should dare to slay so mighty a man"
+  },
+  {
+   "ref": "1554",
+   "text": "with his own sword."
+  },
+  {
+   "ref": "1555",
+   "text": "When Achior, the heathen man,"
+  },
+  {
+   "ref": "1556",
+   "text": "came back to his senses,"
+  },
+  {
+   "ref": "1557",
+   "text": "he cast himself, so gently,"
+  },
+  {
+   "ref": "1558",
+   "text": "at the lady's feet:"
+  },
+  {
+   "ref": "1559",
+   "text": "\"Blessed are you above all women,"
+  },
+  {
+   "ref": "1560",
+   "text": "for you have saved our lives"
+  },
+  {
+   "ref": "1561",
+   "text": "from grim death."
+  },
+  {
+   "ref": "1562",
+   "text": "For this may God reward you with his reward."
+  },
+  {
+   "ref": "1563",
+   "text": "Wherever your name is ever heard,"
+  },
+  {
+   "ref": "1564",
+   "text": "there your praise will be increased.\""
+  },
+  {
+   "ref": "1565",
+   "text": "Then Judith said to the lords:"
+  },
+  {
+   "ref": "1566",
+   "text": "\"Now hear something more from me."
+  },
+  {
+   "ref": "1567",
+   "text": "Now set the head"
+  },
+  {
+   "ref": "1568",
+   "text": "up high on the wall."
+  },
+  {
+   "ref": "1569",
+   "text": "When it begins to grow light,"
+  },
+  {
+   "ref": "1570",
+   "text": "be all ready at once"
+  },
+  {
+   "ref": "1571",
+   "text": "with your weapons of war,"
+  },
+  {
+   "ref": "1572",
+   "text": "and have the town opened for you,"
+  },
+  {
+   "ref": "1573",
+   "text": "and go out from there in force,"
+  },
+  {
+   "ref": "1574",
+   "text": "very fast, straight ahead of you,"
+  },
+  {
+   "ref": "1575",
+   "text": "and you must not turn to either side."
+  },
+  {
+   "ref": "1576",
+   "text": "Then the watchmen will have to flee to their lord"
+  },
+  {
+   "ref": "1577",
+   "text": "to wake him"
+  },
+  {
+   "ref": "1578",
+   "text": "and make ready for the fight."
+  },
+  {
+   "ref": "1579",
+   "text": "When you then come onto the field,"
+  },
+  {
+   "ref": "1580",
+   "text": "the princes will come before the lord's tent"
+  },
+  {
+   "ref": "1581",
+   "text": "and find him lying dead in his blood."
+  },
+  {
+   "ref": "1582",
+   "text": "Then they will lose their warlike spirit;"
+  },
+  {
+   "ref": "1583",
+   "text": "they will throw their weapons from their hands"
+  },
+  {
+   "ref": "1584",
+   "text": "and quit the land in flight."
+  },
+  {
+   "ref": "1585",
+   "text": "As soon as you see them flee,"
+  },
+  {
+   "ref": "1586",
+   "text": "you must press hard after them."
+  },
+  {
+   "ref": "1587",
+   "text": "Now mark this, very bold heroes:"
+  },
+  {
+   "ref": "1588",
+   "text": "God will give them into your power;"
+  },
+  {
+   "ref": "1589",
+   "text": "they will be trampled under your feet."
+  },
+  {
+   "ref": "1590",
+   "text": "Then they will have to pay for their outrage.\""
+  },
+  {
+   "ref": "1591",
+   "text": "When Achior saw God's wonder there,"
+  },
+  {
+   "ref": "1592",
+   "text": "he at once renounced heathendom"
+  },
+  {
+   "ref": "1593",
+   "text": "and believed in God"
+  },
+  {
+   "ref": "1594",
+   "text": "and fulfilled his commandment"
+  },
+  {
+   "ref": "1595",
+   "text": "and was circumcised in the skin"
+  },
+  {
+   "ref": "1596",
+   "text": "and joined himself to the people of Israel,"
+  },
+  {
+   "ref": "1597",
+   "text": "and all his descendants"
+  },
+  {
+   "ref": "1598",
+   "text": "remained with the Jews ever until this hour."
+  },
+  {
+   "ref": "1599",
+   "text": "And when it was seen"
+  },
+  {
+   "ref": "1600",
+   "text": "that day was breaking,"
+  },
+  {
+   "ref": "1601",
+   "text": "they were all equipped"
+  },
+  {
+   "ref": "1602",
+   "text": "in their war-gear."
+  },
+  {
+   "ref": "1603",
+   "text": "The head was set up at once"
+  },
+  {
+   "ref": "1604",
+   "text": "on the town wall at Bethulia."
+  },
+  {
+   "ref": "1605",
+   "text": "They set out with a great din;"
+  },
+  {
+   "ref": "1606",
+   "text": "they were all well equipped"
+  },
+  {
+   "ref": "1607",
+   "text": "in their mail-coats."
+  },
+  {
+   "ref": "1608",
+   "text": "They hurried down from the mountain."
+  },
+  {
+   "ref": "1609",
+   "text": "When the watchmen saw that,"
+  },
+  {
+   "ref": "1610",
+   "text": "they began to hasten hard"
+  },
+  {
+   "ref": "1611",
+   "text": "down from the lookout across the field"
+  },
+  {
+   "ref": "1612",
+   "text": "to their lord's tent."
+  },
+  {
+   "ref": "1613",
+   "text": "When those saw [it]"
+  },
+  {
+   "ref": "1614",
+   "text": "who were there at the court,"
+  },
+  {
+   "ref": "1615",
+   "text": "they did not dare to wake"
+  },
+  {
+   "ref": "1616",
+   "text": "Holofernes their lord,"
+  },
+  {
+   "ref": "1617",
+   "text": "except that they rode and trod"
+  },
+  {
+   "ref": "1618",
+   "text": "very hard in front of the chamber,"
+  },
+  {
+   "ref": "1619",
+   "text": "[to see] whether they could wake him by that."
+  },
+  {
+   "ref": "1620",
+   "text": "No one dared to speak a word to him,"
+  },
+  {
+   "ref": "1621",
+   "text": "or to open the chamber,"
+  },
+  {
+   "ref": "1622",
+   "text": "or to wake [him] by knocking,"
+  },
+  {
+   "ref": "1623",
+   "text": "until the princes came"
+  },
+  {
+   "ref": "1624",
+   "text": "who dared to wake him,"
+  },
+  {
+   "ref": "1625",
+   "text": "dukes and counts"
+  },
+  {
+   "ref": "1626",
+   "text": "who were there with him."
+  },
+  {
+   "ref": "1627",
+   "text": "They ordered the chamberlains"
+  },
+  {
+   "ref": "1628",
+   "text": "to wake the lord,"
+  },
+  {
+   "ref": "1629",
+   "text": "because the mice had"
+  },
+  {
+   "ref": "1630",
+   "text": "come out of their holes"
+  },
+  {
+   "ref": "1631",
+   "text": "and meant to attack them."
+  },
+  {
+   "ref": "1632",
+   "text": "Vagao the chamberlain,"
+  },
+  {
+   "ref": "1633",
+   "text": "he went into the chamber to wake his lord."
+  },
+  {
+   "ref": "1634",
+   "text": "He stood before the hanging;"
+  },
+  {
+   "ref": "1635",
+   "text": "he clapped his hands hard together."
+  },
+  {
+   "ref": "1636",
+   "text": "He still truly believed"
+  },
+  {
+   "ref": "1637",
+   "text": "that he had fallen asleep beside the lady."
+  },
+  {
+   "ref": "1638",
+   "text": "When he then heard"
+  },
+  {
+   "ref": "1639",
+   "text": "that he did not stir at all,"
+  },
+  {
+   "ref": "1640",
+   "text": "he went nearer to the bed"
+  },
+  {
+   "ref": "1641",
+   "text": "and saw"
+  },
+  {
+   "ref": "1642",
+   "text": "that the body lay there without the head,"
+  },
+  {
+   "ref": "1643",
+   "text": "fouled in the blood."
+  },
+  {
+   "ref": "1644",
+   "text": "Then he was sorely frightened."
+  },
+  {
+   "ref": "1645",
+   "text": "Then he began to cry out loud"
+  },
+  {
+   "ref": "1646",
+   "text": "and to cut the clothes from himself for grief."
+  },
+  {
+   "ref": "1647",
+   "text": "Then he went all through the tent"
+  },
+  {
+   "ref": "1648",
+   "text": "and searched for the lady."
+  },
+  {
+   "ref": "1649",
+   "text": "When he found the lady nowhere there,"
+  },
+  {
+   "ref": "1650",
+   "text": "he went out of the tent at once."
+  },
+  {
+   "ref": "1651",
+   "text": "He said: \"Alas, the outrage"
+  },
+  {
+   "ref": "1652",
+   "text": "that a woman has committed in King Nebuchadnezzar's land!"
+  },
+  {
+   "ref": "1653",
+   "text": "She has slain my lord Holofernes"
+  },
+  {
+   "ref": "1654",
+   "text": "and has carried his head away."
+  },
+  {
+   "ref": "1655",
+   "text": "He lies on the ground,"
+  },
+  {
+   "ref": "1656",
+   "text": "fouled in the blood, shamefully.\""
+  },
+  {
+   "ref": "1657",
+   "text": "When the princes heard"
+  },
+  {
+   "ref": "1658",
+   "text": "that Holofernes was slain,"
+  },
+  {
+   "ref": "1659",
+   "text": "great was their lament."
+  },
+  {
+   "ref": "1660",
+   "text": "They began to fear sorely;"
+  },
+  {
+   "ref": "1661",
+   "text": "their spirits grew ever more and more troubled."
+  },
+  {
+   "ref": "1662",
+   "text": "When the whole army heard"
+  },
+  {
+   "ref": "1663",
+   "text": "that the lord was slain,"
+  },
+  {
+   "ref": "1664",
+   "text": "then they lost"
+  },
+  {
+   "ref": "1665",
+   "text": "both counsel and sense."
+  },
+  {
+   "ref": "1666",
+   "text": "They all lost heart together"
+  },
+  {
+   "ref": "1667",
+   "text": "from so great a grief."
+  },
+  {
+   "ref": "1668",
+   "text": "They wanted no help at all"
+  },
+  {
+   "ref": "1669",
+   "text": "but flight alone."
+  },
+  {
+   "ref": "1670",
+   "text": "They all took to it;"
+  },
+  {
+   "ref": "1671",
+   "text": "whoever escaped was well content."
+  },
+  {
+   "ref": "1672",
+   "text": "They all fled separately;"
+  },
+  {
+   "ref": "1673",
+   "text": "not one of them ever spoke a word to another."
+  },
+  {
+   "ref": "1674",
+   "text": "They all fled with bowed heads;"
+  },
+  {
+   "ref": "1675",
+   "text": "they were thoroughly scared into flight."
+  },
+  {
+   "ref": "1676",
+   "text": "When each of them saw"
+  },
+  {
+   "ref": "1677",
+   "text": "that the Jews were hurrying after them,"
+  },
+  {
+   "ref": "1678",
+   "text": "they left clothing and tents;"
+  },
+  {
+   "ref": "1679",
+   "text": "they fled over mountain [and] field,"
+  },
+  {
+   "ref": "1680",
+   "text": "wherever any of them could get to."
+  },
+  {
+   "ref": "1681",
+   "text": "They all fled out of their senses."
+  },
+  {
+   "ref": "1682",
+   "text": "When the townspeople saw"
+  },
+  {
+   "ref": "1683",
+   "text": "the heathens hurrying so fast,"
+  },
+  {
+   "ref": "1684",
+   "text": "and that they did not flee,"
+  },
+  {
+   "ref": "1685",
+   "text": "oh, how they drew on toward them!"
+  },
+  {
+   "ref": "1686",
+   "text": "They blew [horns] and shouted hard after them;"
+  },
+  {
+   "ref": "1687",
+   "text": "that utterly robbed them of their senses."
+  },
+  {
+   "ref": "1688",
+   "text": "Whoever came so near them"
+  },
+  {
+   "ref": "1689",
+   "text": "that they could overtake him"
+  },
+  {
+   "ref": "1690",
+   "text": "had to lose his life."
+  },
+  {
+   "ref": "1691",
+   "text": "A woman helped them to the victory."
+  },
+  {
+   "ref": "1692",
+   "text": "The heathens fled singly away,"
+  },
+  {
+   "ref": "1693",
+   "text": "but none of the townspeople left the others."
+  },
+  {
+   "ref": "1694",
+   "text": "The good Ozias,"
+  },
+  {
+   "ref": "1695",
+   "text": "who was the bishop of the Jews,"
+  },
+  {
+   "ref": "1696",
+   "text": "sent many messengers"
+  },
+  {
+   "ref": "1697",
+   "text": "everywhere throughout the land"
+  },
+  {
+   "ref": "1698",
+   "text": "to the great towns,"
+  },
+  {
+   "ref": "1699",
+   "text": "and made the news known to them."
+  },
+  {
+   "ref": "1700",
+   "text": "They were ready at once in that hour"
+  },
+  {
+   "ref": "1701",
+   "text": "and hunted them out of the land"
+  },
+  {
+   "ref": "1702",
+   "text": "with harm and also with shame."
+  },
+  {
+   "ref": "1703",
+   "text": "Those of the heathens they could hunt down"
+  },
+  {
+   "ref": "1704",
+   "text": "were all slain."
+  },
+  {
+   "ref": "1705",
+   "text": "They avenged their wrongs hard."
+  },
+  {
+   "ref": "1706",
+   "text": "But those who had remained in the town,"
+  },
+  {
+   "ref": "1707",
+   "text": "there at Bethulia,"
+  },
+  {
+   "ref": "1708",
+   "text": "fell upon the plunder at once."
+  },
+  {
+   "ref": "1709",
+   "text": "The townspeople made their way back"
+  },
+  {
+   "ref": "1710",
+   "text": "when they had won the victory"
+  },
+  {
+   "ref": "1711",
+   "text": "and had beaten them out of the land,"
+  },
+  {
+   "ref": "1712",
+   "text": "the bold warriors."
+  },
+  {
+   "ref": "1713",
+   "text": "They then took everything"
+  },
+  {
+   "ref": "1714",
+   "text": "that had belonged to the heathens."
+  },
+  {
+   "ref": "1715",
+   "text": "They took cattle everywhere,"
+  },
+  {
+   "ref": "1716",
+   "text": "so that no one could know their number."
+  },
+  {
+   "ref": "1717",
+   "text": "The plunder was so great"
+  },
+  {
+   "ref": "1718",
+   "text": "that they all became rich from it."
+  },
+  {
+   "ref": "1719",
+   "text": "When Joachim learned of this,"
+  },
+  {
+   "ref": "1720",
+   "text": "who was their archbishop,"
+  },
+  {
+   "ref": "1721",
+   "text": "then he went at once"
+  },
+  {
+   "ref": "1722",
+   "text": "from Jerusalem to Bethulia"
+  },
+  {
+   "ref": "1723",
+   "text": "with all his priesthood,"
+  },
+  {
+   "ref": "1724",
+   "text": "because of the wonder that had been told them."
+  },
+  {
+   "ref": "1725",
+   "text": "He wished to see the lady"
+  },
+  {
+   "ref": "1726",
+   "text": "very much."
+  },
+  {
+   "ref": "1727",
+   "text": "When Judith came before the lords,"
+  },
+  {
+   "ref": "1728",
+   "text": "they received her with honour."
+  },
+  {
+   "ref": "1729",
+   "text": "They all said together:"
+  },
+  {
+   "ref": "1730",
+   "text": "\"Blessed are you alone"
+  },
+  {
+   "ref": "1731",
+   "text": "above all women,"
+  },
+  {
+   "ref": "1732",
+   "text": "for you have preserved for us both goods and life."
+  },
+  {
+   "ref": "1733",
+   "text": "As long as Jerusalem stands,"
+  },
+  {
+   "ref": "1734",
+   "text": "your praise shall never pass away."
+  },
+  {
+   "ref": "1735",
+   "text": "You are a joy of Israel,"
+  },
+  {
+   "ref": "1736",
+   "text": "you are the honour of the land for evermore,"
+  },
+  {
+   "ref": "1737",
+   "text": "for you have acted so manfully"
+  },
+  {
+   "ref": "1738",
+   "text": "[that] no man could ever have accomplished it."
+  },
+  {
+   "ref": "1739",
+   "text": "Because you kept chastity,"
+  },
+  {
+   "ref": "1740",
+   "text": "therefore the power of God had strengthened your heart."
+  },
+  {
+   "ref": "1741",
+   "text": "For after Manasses died alone,"
+  },
+  {
+   "ref": "1742",
+   "text": "you never took any other husband."
+  },
+  {
+   "ref": "1743",
+   "text": "Therefore may you be blessed eternally,"
+  },
+  {
+   "ref": "1744",
+   "text": "so that the right hand of God may never fail you.\""
+  },
+  {
+   "ref": "1745",
+   "text": "The people who were there,"
+  },
+  {
+   "ref": "1746",
+   "text": "they all said, \"Amen.\""
+  },
+  {
+   "ref": "1747",
+   "text": "With great difficulty they brought together"
+  },
+  {
+   "ref": "1748",
+   "text": "the plunder within thirty days."
+  },
+  {
+   "ref": "1749",
+   "text": "When the very great hoard"
+  },
+  {
+   "ref": "1750",
+   "text": "had all been brought together,"
+  },
+  {
+   "ref": "1751",
+   "text": "then everything was picked out"
+  },
+  {
+   "ref": "1752",
+   "text": "that had belonged to the lord Holofernes,"
+  },
+  {
+   "ref": "1753",
+   "text": "both cattle and clothing."
+  },
+  {
+   "ref": "1754",
+   "text": "The lady took that into her hand."
+  },
+  {
+   "ref": "1755",
+   "text": "They gave her silver and gold;"
+  },
+  {
+   "ref": "1756",
+   "text": "the people were very devoted to her."
+  },
+  {
+   "ref": "1757",
+   "text": "All that was given to her"
+  },
+  {
+   "ref": "1758",
+   "text": "which had been the lord Holofernes's."
+  },
+  {
+   "ref": "1759",
+   "text": "They all cried out alike,"
+  },
+  {
+   "ref": "1760",
+   "text": "poor and rich,"
+  },
+  {
+   "ref": "1761",
+   "text": "both women and men,"
+  },
+  {
+   "ref": "1762",
+   "text": "to their creator;"
+  },
+  {
+   "ref": "1763",
+   "text": "old and young"
+  },
+  {
+   "ref": "1764",
+   "text": "sang praise to God"
+  },
+  {
+   "ref": "1765",
+   "text": "that he had deigned to redeem them"
+  },
+  {
+   "ref": "1766",
+   "text": "from the wicked heathens."
+  },
+  {
+   "ref": "1767",
+   "text": "Judith the lady,"
+  },
+  {
+   "ref": "1768",
+   "text": "she too sang faithfully"
+  },
+  {
+   "ref": "1769",
+   "text": "praise to her Lord,"
+  },
+  {
+   "ref": "1770",
+   "text": "that he had deigned to honour his maid so greatly."
+  },
+  {
+   "ref": "1771",
+   "text": "When the praise had been sung,"
+  },
+  {
+   "ref": "1772",
+   "text": "the people all came to Jerusalem into the city"
+  },
+  {
+   "ref": "1773",
+   "text": "after the news of the victory,"
+  },
+  {
+   "ref": "1774",
+   "text": "[and] worshipped their Lord."
+  },
+  {
+   "ref": "1775",
+   "text": "And when they had been purified that day,"
+  },
+  {
+   "ref": "1776",
+   "text": "they brought their offerings and their vows."
+  },
+  {
+   "ref": "1777",
+   "text": "Judith, she brought there entirely"
+  },
+  {
+   "ref": "1778",
+   "text": "all the war-gear"
+  },
+  {
+   "ref": "1779",
+   "text": "that had been the lord Holofernes's,"
+  },
+  {
+   "ref": "1780",
+   "text": "and offered it."
+  },
+  {
+   "ref": "1781",
+   "text": "The people had given that to her,"
+  },
+  {
+   "ref": "1782",
+   "text": "because she had preserved their lives."
+  },
+  {
+   "ref": "1783",
+   "text": "And the canopy that she carried away from there,"
+  },
+  {
+   "ref": "1784",
+   "text": "where she cut off his head,"
+  },
+  {
+   "ref": "1785",
+   "text": "that she had taken"
+  },
+  {
+   "ref": "1786",
+   "text": "as a curse of oblivion."
+  },
+  {
+   "ref": "1787",
+   "text": "The people were joyful"
+  },
+  {
+   "ref": "1788",
+   "text": "in God's service, I believe."
+  },
+  {
+   "ref": "1789",
+   "text": "For three full months"
+  },
+  {
+   "ref": "1790",
+   "text": "they all celebrated the victory with joy."
+  },
+  {
+   "ref": "1791",
+   "text": "When the feast days had all come to an end,"
+  },
+  {
+   "ref": "1792",
+   "text": "every man went home to his house."
+  },
+  {
+   "ref": "1793",
+   "text": "Judith, she went at once"
+  },
+  {
+   "ref": "1794",
+   "text": "home to Bethulia."
+  },
+  {
+   "ref": "1795",
+   "text": "There the lady was exalted"
+  },
+  {
+   "ref": "1796",
+   "text": "with honour for evermore,"
+  },
+  {
+   "ref": "1797",
+   "text": "so that she was the highest in honour"
+  },
+  {
+   "ref": "1798",
+   "text": "before all those who were in Judea."
+  },
+  {
+   "ref": "1799",
+   "text": "The lady remained ever after without a husband,"
+  },
+  {
+   "ref": "1800",
+   "text": "so that she took none in her lifetime"
+  },
+  {
+   "ref": "1801",
+   "text": "after Manasses her husband died."
+  },
+  {
+   "ref": "1802",
+   "text": "Whenever there were feast days,"
+  },
+  {
+   "ref": "1803",
+   "text": "she went forth with very great honour."
+  },
+  {
+   "ref": "1804",
+   "text": "The lady lived thus"
+  },
+  {
+   "ref": "1805",
+   "text": "a hundred and five years in [her] [house]."
+  },
+  {
+   "ref": "1806",
+   "text": "Then she set her Abra free;"
+  },
+  {
+   "ref": "1807",
+   "text": "she had well deserved that of her."
+  },
+  {
+   "ref": "1808",
+   "text": "Then the lady died soon after."
+  },
+  {
+   "ref": "1809",
+   "text": "She was laid beside her husband in Bethulia."
+  },
+  {
+   "ref": "1810",
+   "text": "Then all the people mourned her"
+  },
+  {
+   "ref": "1811",
+   "text": "for eight full days."
+  },
+  {
+   "ref": "1812",
+   "text": "In all the time"
+  },
+  {
+   "ref": "1813",
+   "text": "that the lady was alive,"
+  },
+  {
+   "ref": "1814",
+   "text": "the land stood at peace, truly,"
+  },
+  {
+   "ref": "1815",
+   "text": "and also after her death for many months."
+  }
+ ]
+}

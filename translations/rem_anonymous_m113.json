@@ -1,0 +1,5465 @@
+{
+ "work_urn": "urn:rem:anonymous:m113",
+ "edition_urn": "urn:rem:anonymous:m113.ai-claude",
+ "source_edition": "urn:rem:anonymous:m113:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "St. Trudperter Hohes Lied (A) (Wien, Österr. Nationalbibl., Cod. 2719): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m113:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of it is translated, but the corpus holds only extracts of this work. More extracts are in rem_anonymous_m113y.json. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: the second prologue and the beginning of the commentary, by Henrike Lähnemann (Medingen project, Oxford, 2025).",
+  "statement": "An AI-generated translation of all the extracts that the corpus holds. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1r.1": "1r.7–8 'liep' can mean love, joy or something dear. 1r.14–15 'alsein zandere' read as 'als ein zander', like a glowing coal. 1r.15 'valwische' is taken as ash or embers. 1r.21 is Habakkuk 2:6 as the text gives it. 2r.18: the text has 'zwein' (two), but three periods follow; 'drîn' (three) is probably intended. 2r.18–19 'in den zîten allen' and 'allevon' are taken as 'all' twice, the second with 'gâbe'. 2v.11 'ûz' is taken as 'at an end'. 3r.5 'virewitze' is curiosity or presumption. 3v.14 'gehiut' is unclear; it is taken as 'guards'. 3v.20–21: the reference of 'she' (Mary, per the following lines) is obscure; the clause may be corrupt.",
+  "4r.6": "4r.20 'meintæten' read as 'criminals' (meintæte); uncertain. 4v.1 'mandunge' = joy (mendunge). 5r.8-10 echo Song 1:7 / kids and camels; 'olbenden' = camels. 5r.11 'êrgenanten' read as 'so-called' (lit. 'aforenamed'); sense uncertain. 6r.19 'gehuht' taken as memory (gehügede). 6v.2 'entvindenes' = feeling (entvinden); 'dollîche' read as suffering (doln); uncertain. 6v.4 'entboten' taken as 'endured' (enbern?); uncertain. 6v.7 'beveigen' read as 'overcome' (begrîfen, John 1:5); uncertain. 6v.18 'vragênne' read as counsel/agreement; uncertain. 7r.15 Ps 61:12 (Vulgate), text has 'es' for 'est'. 7r.20 'quît' = Latin quod dicit / 'it says'; text has 'plenum gratia' (John 1:14). 7r.22 'mêre mêr' dittography.",
+  "7v.2": "8r.1–2: the sense of the three conditions (sun-blind, snow-blind, hoarse) is obscure; rendered literally. 8r.6 'brûtlouften' read as wedding. 8r.19 'seilicheit' taken as 'sælicheit' (blessedness). 8v.7 'mâlet' read as 'mahelet' (betroths). 9r.3 'geitiz' read as 'gêt ez'. 9r.7 'same kone karle' read as 'like wife to husband'. 9r.20 'riche' taken as 'rîche' (rich). 10r.5 'ensticlîcher' = gracious (from 'anst', grace, favour). 10r.7–8: 'ruowetestdû' read as 'ruochtest dû' (deigned). 10v.3 'stinket' = smells (not 'stinks'). 10v.12–13: divine names are garbled: 'alfa et oc' = alpha and omega; 'panthegrathon' = pantocrator; 'usygon' perhaps ousion/usion; 'effedon' unidentified, kept as in text. Latin 'Christus filius dei vivi' kept as in text (Christ, Son of the living God).",
+  "45v.2": "46r.1: 'ich az' at the end of the line seems to be a slip anticipating 'ich tranc'. It is translated as written. 46r.6: 'unsælige' (\"unhappy\") makes poor sense beside 'vröuwede' (joy). The text is probably corrupt, perhaps for a word meaning \"unspeakable\" or \"blessed\". 47v.4: 'ingilat' is read as 'vigilat'. 47v.11: 'wihtegelîcheme' is taken as 'wiht gelîcheme', \"every little thing\". 48r.1–3: the syntax of 'die sich erhôhten liehtes' is unclear, and the rendering is tentative. 48r.13: 'ſiu' is a duplicate of 'siu' and is left out. 49v.7: 'zevrumen' is uncertain. It is taken as \"outright\", \"in effect\".",
+  "49v.13": "49v.16–18: sense of 'summon my Lord to power' (vorderent ze deme gewalte) is obscure; possibly 'call on my Lord's power'. 50r.10: ellende rendered 'exile'. 50v.4, 51r.1: wasse = sharp. 50v.15 'allezane' read as 'alle zît' (all the time). 50v.17 'ein nieht' read as 'and nothing'; uncertain. 51r.9 'gesach in got' read as blessing formula 'God bless him'. 51r.19: 'wirserunge vaste tuont' is elliptical; '[away with]' supplied. 53r.11 lachen 'cloak' (Vulgate pallium); 53v.2 mandel 'cloak'. 53r.12 erdienet rendered 'stretched out'.",
+  "53v.12": "The stretch jumps from 55v.12 to 101r.6; the intervening leaves are not included here. 53v.21–54r.1: the first lîp is taken as liep 'beloved' (neuter, with daz … iz), the second as lîp 'body'; rendered 'beloved' then 'body'. 101v.4 dansunge: sense uncertain; rendered 'idle talk' as a guess. 101v.19 karles: taken as karl 'man, husband'. 102r.13 'eines ganges … unde wurden' is syntactically obscure; rendered loosely. 102v.8–9: the text reads 'kalt … oder heiz' without a negative; 'neither' is supplied from the sense of lukewarmness (cf. Rev. 3:15–16).",
+  "102v.18": "103r.10 'vore gênten minne' taken as prevenient love (grace going before). 104r.18 'uirteͮtem' read as virtutem (Ps 83:8). 106r.13–15 'gesach den got' read as 'gesæhe' (blessed) with 'ergaz' as 'vergaz' (forgot). 106r.20 'enthaftes' (= 'endehaftes', having an end) rendered as transitory. 105v.22–106r.1 'diu diu hant' dittography. 106v.7 'iet zearmuote werde' rendered as not coming to poverty; negation is implied rather than explicit, uncertain.",
+  "106v.9": "Commentary on Song 8:11–14. 107r.2 'lîphaft' rendered loosely. 107r.10 'tûsent zwire zehenzic' is unclear arithmetic; translated literally. 107v.7 'korenne' read as 'choosing/election'; uncertain. 107v.21 'hoericheit' taken as 'are listening' (Song 8:13 'amici auscultant'). 109r.16 'erzentuom' taken as 'medicine'. 110v.18 'indemezemelîchen' read as 'in mezemelîchen' (measured). 'fuge ame' = Latin 'fuge a me'.",
+  "111r.3": "111r.20 'gelîchesære' taken as 'hypocrites'. 111v.15 is a Latin ownership note ('Ite liber est Sancti Trudperti'); 'Ite' stands for 'Iste'; the final abbreviation 'inris' is for 'mris' (martyris), 'the martyr'. 111r.6 'gewîset' read as 'guided'."
+ },
+ "nodes": [
+  {
+   "ref": "1r.1",
+   "text": "Here begins the prologue to the Song of Songs."
+  },
+  {
+   "ref": "1r.2",
+   "text": "We want to speak of the highest love,"
+  },
+  {
+   "ref": "1r.3",
+   "text": "the greatest grace, the most restful sweetness:"
+  },
+  {
+   "ref": "1r.4",
+   "text": "that is the Holy Spirit. We spiritual"
+  },
+  {
+   "ref": "1r.5",
+   "text": "people rightly speak of the Spirit,"
+  },
+  {
+   "ref": "1r.6",
+   "text": "who is the source of our name. May he be the head"
+  },
+  {
+   "ref": "1r.7",
+   "text": "of our words. The Holy Spirit is a love;"
+  },
+  {
+   "ref": "1r.8",
+   "text": "the devil also shows you his love. The devil has delight,"
+  },
+  {
+   "ref": "1r.9",
+   "text": "comfort, love. The Holy Spirit is the fire;"
+  },
+  {
+   "ref": "1r.10",
+   "text": "the devil is likewise. But the Holy Spirit"
+  },
+  {
+   "ref": "1r.11",
+   "text": "kindles and heats, burns and melts the gold"
+  },
+  {
+   "ref": "1r.12",
+   "text": "or the silver. The devil kindles the sapless"
+  },
+  {
+   "ref": "1r.13",
+   "text": "wood, and blackens it first with suggestion;"
+  },
+  {
+   "ref": "1r.14",
+   "text": "then it burns from delight; then it glows"
+  },
+  {
+   "ref": "1r.15",
+   "text": "like a coal from consent; then it becomes ash from the deed."
+  },
+  {
+   "ref": "1r.16",
+   "text": "The ash is soaked by habit; then the person becomes"
+  },
+  {
+   "ref": "1r.17",
+   "text": "mere filth. The Holy Spirit burns"
+  },
+  {
+   "ref": "1r.18",
+   "text": "the memory, he sets the reason aglow, he melts the"
+  },
+  {
+   "ref": "1r.19",
+   "text": "will. Now let us offer ourselves to him, and not draw over"
+  },
+  {
+   "ref": "1r.20",
+   "text": "ourselves the heavy clay of which the prophet speaks:"
+  },
+  {
+   "ref": "1r.21",
+   "text": "\"Why do you weigh yourself down with the thick filth?\""
+  },
+  {
+   "ref": "1r.22",
+   "text": "Are you the sinner hidden in filth? The Holy"
+  },
+  {
+   "ref": "1v.1",
+   "text": "Spirit [comes] with thunder, which strikes off the clay, with fire, which"
+  },
+  {
+   "ref": "1v.2",
+   "text": "is to melt you: that is fear and love. Thunder"
+  },
+  {
+   "ref": "1v.3",
+   "text": "goes before; the heat is lasting. Trust the"
+  },
+  {
+   "ref": "1v.4",
+   "text": "Holy Spirit, love him, hold him dear. With him"
+  },
+  {
+   "ref": "1v.5",
+   "text": "you lack nothing. He is the finger of God who heals your"
+  },
+  {
+   "ref": "1v.6",
+   "text": "wounds. He is the finger, he is the anointing."
+  },
+  {
+   "ref": "1v.7",
+   "text": "He is the warrior, he is the armour. He binds"
+  },
+  {
+   "ref": "1v.8",
+   "text": "body and soul; he binds in heaven the Father and the Son."
+  },
+  {
+   "ref": "1v.9",
+   "text": "He joins heaven and earth, God and man. He purifies"
+  },
+  {
+   "ref": "1v.10",
+   "text": "the heart, he brings God into it, he makes it dear to God"
+  },
+  {
+   "ref": "1v.11",
+   "text": "therein. He teaches us to pray for the things that"
+  },
+  {
+   "ref": "1v.12",
+   "text": "rightly befit us. Love him: he is better to love"
+  },
+  {
+   "ref": "1v.13",
+   "text": "than love itself. You love him with"
+  },
+  {
+   "ref": "1v.14",
+   "text": "right: he was a cause in the beginning that you"
+  },
+  {
+   "ref": "1v.15",
+   "text": "were created. Power said: \"I need not be"
+  },
+  {
+   "ref": "1v.16",
+   "text": "extended.\" Wisdom said: \"I need not be"
+  },
+  {
+   "ref": "1v.17",
+   "text": "improved.\" Then Goodness said: \"Let us create"
+  },
+  {
+   "ref": "1v.18",
+   "text": "a creature with which we may share equally our power"
+  },
+  {
+   "ref": "1v.19",
+   "text": "and our wisdom.\" Then we were"
+  },
+  {
+   "ref": "1v.20",
+   "text": "created. He gave us an example in the devil, so that"
+  },
+  {
+   "ref": "1v.21",
+   "text": "we might stand firm; then we fell over it. Then he resolved"
+  },
+  {
+   "ref": "1v.22",
+   "text": "to help us. God created us unlike other"
+  },
+  {
+   "ref": "2r.1",
+   "text": "animals: we had on the body two feet,"
+  },
+  {
+   "ref": "2r.2",
+   "text": "two hands, straight, without claws, without hooks, smooth and beautiful."
+  },
+  {
+   "ref": "2r.3",
+   "text": "We had eyes directed upward, the head turned upward; that"
+  },
+  {
+   "ref": "2r.4",
+   "text": "was all a sign of how our soul was there. It had"
+  },
+  {
+   "ref": "2r.5",
+   "text": "the foot of fear, to shun: \"Turn away from evil.\""
+  },
+  {
+   "ref": "2r.6",
+   "text": "It had the foot of piety: \"Do good.\" The left"
+  },
+  {
+   "ref": "2r.7",
+   "text": "hand, knowledge, protected it; the right hand, fortitude,"
+  },
+  {
+   "ref": "2r.8",
+   "text": "fought for it. The left eye, counsel, looked to the neighbour;"
+  },
+  {
+   "ref": "2r.9",
+   "text": "the right eye, understanding, looked at itself;"
+  },
+  {
+   "ref": "2r.10",
+   "text": "the head, wisdom, looked always towards God."
+  },
+  {
+   "ref": "2r.11",
+   "text": "The devil took our feet into his hand, our hands"
+  },
+  {
+   "ref": "2r.12",
+   "text": "into his power; he put out our eyes; our head"
+  },
+  {
+   "ref": "2r.13",
+   "text": "he brought down to the earth. Pride, the arrogant, stood"
+  },
+  {
+   "ref": "2r.14",
+   "text": "against fear, envy against piety, wrath against knowledge,"
+  },
+  {
+   "ref": "2r.15",
+   "text": "sadness against fortitude, avarice against counsel,"
+  },
+  {
+   "ref": "2r.16",
+   "text": "gluttony against understanding, lust against wisdom."
+  },
+  {
+   "ref": "2r.17",
+   "text": "Then the Holy Spirit wished to help us, and attempted it"
+  },
+  {
+   "ref": "2r.18",
+   "text": "in two times: before the law, under the law, and [the time] of grace. In these"
+  },
+  {
+   "ref": "2r.19",
+   "text": "times all he bestowed all the gifts. From Adam"
+  },
+  {
+   "ref": "2r.20",
+   "text": "to Moses was the first time; from Moses to"
+  },
+  {
+   "ref": "2r.21",
+   "text": "Christ was the second time; from Christ until now was"
+  },
+  {
+   "ref": "2r.22",
+   "text": "the third time. Abel brought us fear with"
+  },
+  {
+   "ref": "2v.1",
+   "text": "his first death; Enoch brought us piety with"
+  },
+  {
+   "ref": "2v.2",
+   "text": "his gracious departure from other"
+  },
+  {
+   "ref": "2v.3",
+   "text": "sinners. Noah brought us knowledge in the"
+  },
+  {
+   "ref": "2v.4",
+   "text": "building of the ark. Abraham brought us fortitude"
+  },
+  {
+   "ref": "2v.5",
+   "text": "by fighting with five kings. Isaac brought counsel,"
+  },
+  {
+   "ref": "2v.6",
+   "text": "for he served God's counsel, not his own,"
+  },
+  {
+   "ref": "2v.7",
+   "text": "with the blessing, as he gave it to his son. Jacob"
+  },
+  {
+   "ref": "2v.8",
+   "text": "brought us understanding from the secret things that"
+  },
+  {
+   "ref": "2v.9",
+   "text": "he had with God. Joseph brought wisdom, who fed Egypt"
+  },
+  {
+   "ref": "2v.10",
+   "text": "against famine with his wisdom. Then"
+  },
+  {
+   "ref": "2v.11",
+   "text": "one age was at an end. Moses was born, who brought us"
+  },
+  {
+   "ref": "2v.12",
+   "text": "the law. There fear was the threat in the law; there piety was the"
+  },
+  {
+   "ref": "2v.13",
+   "text": "promise; there knowledge was the understanding which guided the people; there"
+  },
+  {
+   "ref": "2v.14",
+   "text": "fortitude was the earnestness they had to keep the law; there"
+  },
+  {
+   "ref": "2v.15",
+   "text": "counsel was in the priests, understanding in"
+  },
+  {
+   "ref": "2v.16",
+   "text": "the prophets, wisdom in the kings. Then came"
+  },
+  {
+   "ref": "2v.17",
+   "text": "the time of grace: then Wisdom itself was born. Understanding"
+  },
+  {
+   "ref": "2v.18",
+   "text": "was shown with the Holy Spirit in the"
+  },
+  {
+   "ref": "2v.19",
+   "text": "dove at the baptism. Counsel was fulfilled in"
+  },
+  {
+   "ref": "2v.20",
+   "text": "the passion, fortitude in the plundering of hell,"
+  },
+  {
+   "ref": "2v.21",
+   "text": "knowledge at the resurrection, for then he improved the"
+  },
+  {
+   "ref": "2v.22",
+   "text": "disciples' understanding. Piety showed itself at the ascension;"
+  },
+  {
+   "ref": "3r.1",
+   "text": "fear will be shown to us hereafter at the judgement."
+  },
+  {
+   "ref": "3r.2",
+   "text": "Now see how the Holy Spirit has brought us back."
+  },
+  {
+   "ref": "3r.3",
+   "text": "When we were created and fell, he made"
+  },
+  {
+   "ref": "3r.4",
+   "text": "us anew. He does the same today. Negligence draws"
+  },
+  {
+   "ref": "3r.5",
+   "text": "us from God; curiosity catches us; consent strikes"
+  },
+  {
+   "ref": "3r.6",
+   "text": "us down; habit buries us; contempt of God"
+  },
+  {
+   "ref": "3r.7",
+   "text": "rots us; malice turns us to dust. Then we have become"
+  },
+  {
+   "ref": "3r.8",
+   "text": "a nothing; then \"the earth is void, and darkness over the face"
+  },
+  {
+   "ref": "3r.9",
+   "text": "of the deep.\" Then God sends us fear: \"Let there be light.\""
+  },
+  {
+   "ref": "3r.10",
+   "text": "Then God separates us from wrong with piety; that was the"
+  },
+  {
+   "ref": "3r.11",
+   "text": "second day, when God divided water and earth. Then we learn"
+  },
+  {
+   "ref": "3r.12",
+   "text": "the good in blossoming knowledge; that is the third"
+  },
+  {
+   "ref": "3r.13",
+   "text": "day, when God created leaf and grass. Then he grants us that"
+  },
+  {
+   "ref": "3r.14",
+   "text": "we do right in fortitude, holding the good,"
+  },
+  {
+   "ref": "3r.15",
+   "text": "recognising the evil; that is the fourth day, when God created"
+  },
+  {
+   "ref": "3r.16",
+   "text": "the sun and the moon. Then we look in"
+  },
+  {
+   "ref": "3r.17",
+   "text": "counsel to our neighbour in bodily and spiritual"
+  },
+  {
+   "ref": "3r.18",
+   "text": "things: these are the birds in the air, the fish in the"
+  },
+  {
+   "ref": "3r.19",
+   "text": "water on the fifth day. Then we have become"
+  },
+  {
+   "ref": "3r.20",
+   "text": "human; then God gives us the life and the power of the"
+  },
+  {
+   "ref": "3r.21",
+   "text": "soul; that is the sixth day, when God created cattle and"
+  },
+  {
+   "ref": "3r.22",
+   "text": "man; that is understanding. Then we rest in"
+  },
+  {
+   "ref": "3v.1",
+   "text": "wisdom with God: \"The Lord shall rejoice in his works.\""
+  },
+  {
+   "ref": "3v.2",
+   "text": "What more shall we say, but that the Holy Spirit"
+  },
+  {
+   "ref": "3v.3",
+   "text": "brings us all good, and makes fear and piety"
+  },
+  {
+   "ref": "3v.4",
+   "text": "the two feet: fearful pain, kindly shame. They walk"
+  },
+  {
+   "ref": "3v.5",
+   "text": "on the earth, they wade in the mire of sin."
+  },
+  {
+   "ref": "3v.6",
+   "text": "Then the old and the new ass carry us: knowledge and"
+  },
+  {
+   "ref": "3v.7",
+   "text": "fortitude. Knowledge is old, fortitude is young: much is what"
+  },
+  {
+   "ref": "3v.8",
+   "text": "we know, little what we are fit for. Then we fly"
+  },
+  {
+   "ref": "3v.9",
+   "text": "with two feathers: that is love of the neighbour"
+  },
+  {
+   "ref": "3v.10",
+   "text": "and the care of the love of God; that is understanding and counsel,"
+  },
+  {
+   "ref": "3v.11",
+   "text": "and then we come to wisdom, which"
+  },
+  {
+   "ref": "3v.12",
+   "text": "is our life there. Now let us make our memory,"
+  },
+  {
+   "ref": "3v.13",
+   "text": "our reason, our will ready to receive"
+  },
+  {
+   "ref": "3v.14",
+   "text": "the Holy Spirit. Memory guards against sins,"
+  },
+  {
+   "ref": "3v.15",
+   "text": "in fear towards the Lord, in shame before the Father."
+  },
+  {
+   "ref": "3v.16",
+   "text": "Our reason draws us to God with true inwardness and"
+  },
+  {
+   "ref": "3v.17",
+   "text": "with right works; our will rests with"
+  },
+  {
+   "ref": "3v.18",
+   "text": "God in the person himself and in his neighbours."
+  },
+  {
+   "ref": "3v.19",
+   "text": "Then the person becomes one with God in"
+  },
+  {
+   "ref": "3v.20",
+   "text": "wisdom. Therefore he said that she should be strong"
+  },
+  {
+   "ref": "3v.21",
+   "text": "she who was kept in God, so that she should make good all the harm"
+  },
+  {
+   "ref": "3v.22",
+   "text": "that ever befell us. How she was to be so strong: in her"
+  },
+  {
+   "ref": "4r.1",
+   "text": "faith, that Adam's weakness would be made good; her hope"
+  },
+  {
+   "ref": "4r.2",
+   "text": "was to be so powerful that Eve's doubt would be repaid; she"
+  },
+  {
+   "ref": "4r.3",
+   "text": "was to love so ardently that even the devil's fall would"
+  },
+  {
+   "ref": "4r.4",
+   "text": "be atoned through her. She was to bear a man; that came about"
+  },
+  {
+   "ref": "4r.5",
+   "text": "thus, for she bore a man in whom alone dwelt together"
+  },
+  {
+   "ref": "4r.6",
+   "text": "the seven gifts of the Holy Spirit. Who was she? It was the"
+  },
+  {
+   "ref": "4r.7",
+   "text": "humble maiden Saint Mary, for he foresaw it all."
+  },
+  {
+   "ref": "4r.8",
+   "text": "Here begins the Song of Songs."
+  },
+  {
+   "ref": "4r.9",
+   "text": "We have heard of the Holy"
+  },
+  {
+   "ref": "4r.10",
+   "text": "Spirit, how he spoke through the wise"
+  },
+  {
+   "ref": "4r.11",
+   "text": "Solomon, that he wished us a"
+  },
+  {
+   "ref": "4r.12",
+   "text": "strong woman. After that he began to sing the Song"
+  },
+  {
+   "ref": "4r.13",
+   "text": "of Songs. Now let us see what that song is. It is the song of all"
+  },
+  {
+   "ref": "4r.14",
+   "text": "songs. It is also a seeing of the visible virtues. It is"
+  },
+  {
+   "ref": "4r.15",
+   "text": "a pasture of the inner senses. It is a rich chamber of the highest"
+  },
+  {
+   "ref": "4r.16",
+   "text": "wisdom. It is a nourishment of the hungry. It is a refreshment"
+  },
+  {
+   "ref": "4r.17",
+   "text": "of the converted sick. It is a breast-milk of the suckling children."
+  },
+  {
+   "ref": "4r.18",
+   "text": "It is a drink for the rotten entrails of the repentant sinners;"
+  },
+  {
+   "ref": "4r.19",
+   "text": "it is a sweet fragrance for the sick at heart. It is an ointment for the lepers"
+  },
+  {
+   "ref": "4r.20",
+   "text": "and for the paralysed criminals. It is a courage"
+  },
+  {
+   "ref": "4r.21",
+   "text": "of those who fight. It is a reward of the victorious. It is a recalling"
+  },
+  {
+   "ref": "4r.22",
+   "text": "of the defeated to the second battle. It is a cooling"
+  },
+  {
+   "ref": "4v.1",
+   "text": "of the weary. It is a joy of the weeping, of the"
+  },
+  {
+   "ref": "4v.2",
+   "text": "resting. It is an embrace of the loving kiss."
+  },
+  {
+   "ref": "4v.3",
+   "text": "It is an adornment of the chaste will. It is a worthy"
+  },
+  {
+   "ref": "4v.4",
+   "text": "crown of the virginal life."
+  },
+  {
+   "ref": "4v.5",
+   "text": "Ring out, clear voice, so that the busy"
+  },
+  {
+   "ref": "4v.6",
+   "text": "may hear. Come forth, sweet melody, so that those who"
+  },
+  {
+   "ref": "4v.7",
+   "text": "hear you may praise. Rise up, delightful sound, so that"
+  },
+  {
+   "ref": "4v.8",
+   "text": "you silence the clamour of the wretched world. Now rise"
+  },
+  {
+   "ref": "4v.9",
+   "text": "up, you holy notes of the delightful music."
+  },
+  {
+   "ref": "4v.10",
+   "text": "Begin, holy jubilation of the delightful bridal song."
+  },
+  {
+   "ref": "4v.11",
+   "text": "Come, abundant drop of the eternal dew, so that"
+  },
+  {
+   "ref": "4v.12",
+   "text": "you may moisten the dry land of my inner man."
+  },
+  {
+   "ref": "4v.13",
+   "text": "Go through the sense of the deaf fool. Come through"
+  },
+  {
+   "ref": "4v.14",
+   "text": "the mouth of the speechless mute. Come through the"
+  },
+  {
+   "ref": "4v.15",
+   "text": "mist of dark exile, so that your praise may be from there,"
+  },
+  {
+   "ref": "4v.16",
+   "text": "that the uncorrupted song may go through a corrupted mouth,"
+  },
+  {
+   "ref": "4v.17",
+   "text": "that I may speak praise to the highest bridegroom and to the holiest"
+  },
+  {
+   "ref": "4v.18",
+   "text": "bride, that I may rejoice in the kiss with"
+  },
+  {
+   "ref": "4v.19",
+   "text": "which the blessed world is reconciled, that I may"
+  },
+  {
+   "ref": "4v.20",
+   "text": "rejoice that the guilt of woman's fall is repaid, that"
+  },
+  {
+   "ref": "4v.21",
+   "text": "I may rejoice that the captive"
+  },
+  {
+   "ref": "4v.22",
+   "text": "heart of the lost soul is called back."
+  },
+  {
+   "ref": "5r.1",
+   "text": "Now rise, clear day; you rise up, bright"
+  },
+  {
+   "ref": "5r.2",
+   "text": "sun of eternal light. Shine into the dark"
+  },
+  {
+   "ref": "5r.3",
+   "text": "chamber of our exiled soul, so that we may come to believe"
+  },
+  {
+   "ref": "5r.4",
+   "text": "in the royal seat of your bridal throne, that"
+  },
+  {
+   "ref": "5r.5",
+   "text": "the humble virgin has reconciled you, Father,"
+  },
+  {
+   "ref": "5r.6",
+   "text": "with your children, there where the chastest bride is kissed,"
+  },
+  {
+   "ref": "5r.7",
+   "text": "there where the purest soul of the virgin mother is embraced."
+  },
+  {
+   "ref": "5r.8",
+   "text": "Let them flee away from here, the petty and the foolish"
+  },
+  {
+   "ref": "5r.9",
+   "text": "and the cold minds. Let the wanton kids"
+  },
+  {
+   "ref": "5r.10",
+   "text": "leap away from here. Let those run away from here who sit on the"
+  },
+  {
+   "ref": "5r.11",
+   "text": "camels. Here the so-called virgins are rebuked,"
+  },
+  {
+   "ref": "5r.12",
+   "text": "without the truth, who have given themselves in service to"
+  },
+  {
+   "ref": "5r.13",
+   "text": "the stinking love of worldly-wise wickedness. Here"
+  },
+  {
+   "ref": "5r.14",
+   "text": "let the cheeks begin to blush with inward shame,"
+  },
+  {
+   "ref": "5r.15",
+   "text": "those that are eager for outward beauty and not for"
+  },
+  {
+   "ref": "5r.16",
+   "text": "the inner. Let the children of the frost cower, lest the dew of the mild"
+  },
+  {
+   "ref": "5r.17",
+   "text": "night fall on them or the light of the hot"
+  },
+  {
+   "ref": "5r.18",
+   "text": "sun shine on them."
+  },
+  {
+   "ref": "5r.19",
+   "text": "Now let the carnal be silent, and let no one sing"
+  },
+  {
+   "ref": "5r.20",
+   "text": "this song without love of God, for it breaks him."
+  },
+  {
+   "ref": "5r.21",
+   "text": "Now let all come and rejoice together who have fled"
+  },
+  {
+   "ref": "5r.22",
+   "text": "the clamour of the world and have withdrawn"
+  },
+  {
+   "ref": "5v.1",
+   "text": "from the softness of pleasures, and who have"
+  },
+  {
+   "ref": "5v.2",
+   "text": "freed themselves from the care of worldly burden. Let them"
+  },
+  {
+   "ref": "5v.3",
+   "text": "rejoice with me in the lovely kiss by which"
+  },
+  {
+   "ref": "5v.4",
+   "text": "heaven and earth, angels and men were reconciled."
+  },
+  {
+   "ref": "5v.5",
+   "text": "We rightly give our gracious Lady the greatest"
+  },
+  {
+   "ref": "5v.6",
+   "text": "honour of this song, for she was the first and the most exalted"
+  },
+  {
+   "ref": "5v.7",
+   "text": "who was ever most faithfully kissed. Now let us see"
+  },
+  {
+   "ref": "5v.8",
+   "text": "what the kiss is."
+  },
+  {
+   "ref": "5v.9",
+   "text": "God did us that great good when he"
+  },
+  {
+   "ref": "5v.10",
+   "text": "created us without our desert; that was his goodness."
+  },
+  {
+   "ref": "5v.11",
+   "text": "He created us in his image and in his likeness,"
+  },
+  {
+   "ref": "5v.12",
+   "text": "so that our soul should be his seal. Had we"
+  },
+  {
+   "ref": "5v.13",
+   "text": "stood firm, the mouth of our will and"
+  },
+  {
+   "ref": "5v.14",
+   "text": "and of our love would never have been taken from his mouth,"
+  },
+  {
+   "ref": "5v.15",
+   "text": "which is his goodness and his grace. Then the seal was"
+  },
+  {
+   "ref": "5v.16",
+   "text": "broken by the first woman, and it went"
+  },
+  {
+   "ref": "5v.17",
+   "text": "on after that into all mankind, until our"
+  },
+  {
+   "ref": "5v.18",
+   "text": "gracious Lady. That was a special grace, that he"
+  },
+  {
+   "ref": "5v.19",
+   "text": "atoned for woman's fall with a woman's rising. She repaid"
+  },
+  {
+   "ref": "5v.20",
+   "text": "Eve's pride with her humility, and became so lowly"
+  },
+  {
+   "ref": "5v.21",
+   "text": "that the highest could reach her. She was so chaste"
+  },
+  {
+   "ref": "5v.22",
+   "text": "that the most beautiful could love her. She was so blessed"
+  },
+  {
+   "ref": "6r.1",
+   "text": "that the strongest could embrace her. She was so humble that"
+  },
+  {
+   "ref": "6r.2",
+   "text": "the highest could exalt her. Therefore never was"
+  },
+  {
+   "ref": "6r.3",
+   "text": "any soul so lovingly kissed. The mouth with which she"
+  },
+  {
+   "ref": "6r.4",
+   "text": "kissed, that was her will and her love; it was fixed"
+  },
+  {
+   "ref": "6r.5",
+   "text": "on his goodness and on his grace. The mouth is closed"
+  },
+  {
+   "ref": "6r.6",
+   "text": "in kissing; it is opened in speaking. He had kissed her"
+  },
+  {
+   "ref": "6r.7",
+   "text": "before he spoke to her. He was the one kissing, she the loving;"
+  },
+  {
+   "ref": "6r.8",
+   "text": "she was the one kissed, loving him. Therefore he spoke to her"
+  },
+  {
+   "ref": "6r.9",
+   "text": "a word that came from the heart of his mercy."
+  },
+  {
+   "ref": "6r.10",
+   "text": "Wisdom spoke it; it was the truth; it went forth"
+  },
+  {
+   "ref": "6r.11",
+   "text": "in loving power; it went through the mouth of his"
+  },
+  {
+   "ref": "6r.12",
+   "text": "goodness and of his grace, for it was itself goodness and"
+  },
+  {
+   "ref": "6r.13",
+   "text": "grace, for it was always with God, for the Holy"
+  },
+  {
+   "ref": "6r.14",
+   "text": "Spirit had ordered all things for him, and whatever is not his"
+  },
+  {
+   "ref": "6r.15",
+   "text": "is a nothing."
+  },
+  {
+   "ref": "6r.16",
+   "text": "This maiden opened the ears of her mind and of her devotion;"
+  },
+  {
+   "ref": "6r.17",
+   "text": "with them she had long listened. Then the Holy"
+  },
+  {
+   "ref": "6r.18",
+   "text": "Spirit was his escort through the closed body into the open"
+  },
+  {
+   "ref": "6r.19",
+   "text": "soul. Her understanding, her memory, her will, all her senses,"
+  },
+  {
+   "ref": "6r.20",
+   "text": "were open towards God; but her body was closed. Therefore"
+  },
+  {
+   "ref": "6r.21",
+   "text": "it fell to the Holy Spirit to be escort into the chamber"
+  },
+  {
+   "ref": "6r.22",
+   "text": "of the bridegroom, and to shoe [him] there within, and"
+  },
+  {
+   "ref": "6v.1",
+   "text": "to arm [him]. Sinful people arm themselves against weapons;"
+  },
+  {
+   "ref": "6v.2",
+   "text": "but he armed him in the cloak of feeling and of suffering."
+  },
+  {
+   "ref": "6v.3",
+   "text": "For had he come as he was, his youth would"
+  },
+  {
+   "ref": "6v.4",
+   "text": "not have endured [it]. When he had been armed nine months,"
+  },
+  {
+   "ref": "6v.5",
+   "text": "then the Holy Spirit led him out again. Then came the light and"
+  },
+  {
+   "ref": "6v.6",
+   "text": "the life, for he was the light which the darkness could not"
+  },
+  {
+   "ref": "6v.7",
+   "text": "overcome."
+  },
+  {
+   "ref": "6v.8",
+   "text": "Then it was right that one should go before the king"
+  },
+  {
+   "ref": "6v.9",
+   "text": "to carry his sword and his banner and his spear"
+  },
+  {
+   "ref": "6v.10",
+   "text": "and his cross, and to bear witness of his coming."
+  },
+  {
+   "ref": "6v.11",
+   "text": "That was John the Baptist. He carried his sword when he spoke his"
+  },
+  {
+   "ref": "6v.12",
+   "text": "word; he carried his banner when he pointed to him; he carried his"
+  },
+  {
+   "ref": "6v.13",
+   "text": "spear when he forcefully rebuked the princes of this world;"
+  },
+  {
+   "ref": "6v.14",
+   "text": "he carried his cross when he suffered martyrdom."
+  },
+  {
+   "ref": "6v.15",
+   "text": "So Christ came into this world. He was in this world, and"
+  },
+  {
+   "ref": "6v.16",
+   "text": "the world was made by him, and the world did not know"
+  },
+  {
+   "ref": "6v.17",
+   "text": "him. He came to his own place, and they did not receive him."
+  },
+  {
+   "ref": "6v.18",
+   "text": "Now hear how he came: with the common counsel"
+  },
+  {
+   "ref": "6v.19",
+   "text": "of the Holy Spirit and with equal being of the eternal"
+  },
+  {
+   "ref": "6v.20",
+   "text": "Father. Those who received him, to them he gave the power to become"
+  },
+  {
+   "ref": "6v.21",
+   "text": "children of God, those who believed in his name,"
+  },
+  {
+   "ref": "6v.22",
+   "text": "not according to the blood, nor according to the flesh, nor"
+  },
+  {
+   "ref": "7r.1",
+   "text": "according to the will of man, but we who in"
+  },
+  {
+   "ref": "7r.2",
+   "text": "faith are born of God. Those who believe this will"
+  },
+  {
+   "ref": "7r.3",
+   "text": "be reborn for ever of God, for the Word has become"
+  },
+  {
+   "ref": "7r.4",
+   "text": "flesh and dwells in us, and we have seen his"
+  },
+  {
+   "ref": "7r.5",
+   "text": "godhead, as the godhead from the Father, so that he is full"
+  },
+  {
+   "ref": "7r.6",
+   "text": "of truth and of grace."
+  },
+  {
+   "ref": "7r.7",
+   "text": "We have spoken of a kissing bridegroom"
+  },
+  {
+   "ref": "7r.8",
+   "text": "and of a kissed bride; but the"
+  },
+  {
+   "ref": "7r.9",
+   "text": "kiss of them both, that is Christ, who came from the highest"
+  },
+  {
+   "ref": "7r.10",
+   "text": "and took flesh and blood from the humblest."
+  },
+  {
+   "ref": "7r.11",
+   "text": "We have said that for her sake and"
+  },
+  {
+   "ref": "7r.12",
+   "text": "for the sake of us all he spoke a word that was"
+  },
+  {
+   "ref": "7r.13",
+   "text": "heard on earth and in heaven: one"
+  },
+  {
+   "ref": "7r.14",
+   "text": "spoken and two heard, as the prophet"
+  },
+  {
+   "ref": "7r.15",
+   "text": "said: Semel locutus est Deus, duo haec audivi. In this"
+  },
+  {
+   "ref": "7r.16",
+   "text": "we hear his power and his mercy;"
+  },
+  {
+   "ref": "7r.17",
+   "text": "on that falls all that there is: at the last"
+  },
+  {
+   "ref": "7r.18",
+   "text": "judgement, on the power of his vengeance or on"
+  },
+  {
+   "ref": "7r.19",
+   "text": "the merciful reward of his grace. That is what"
+  },
+  {
+   "ref": "7r.20",
+   "text": "is meant by plenum gratiae et veritatis. Now we should not"
+  },
+  {
+   "ref": "7r.21",
+   "text": "understand it thus, that he kissed her alone and"
+  },
+  {
+   "ref": "7r.22",
+   "text": "no one else. She has won favour for us all"
+  },
+  {
+   "ref": "7v.1",
+   "text": "to be kissed. She is surely set on the most exalted throne."
+  },
+  {
+   "ref": "7v.2",
+   "text": "She is also kissed the very best. She is also most lovingly"
+  },
+  {
+   "ref": "7v.3",
+   "text": "embraced. Her voice is also the clearest."
+  },
+  {
+   "ref": "7v.4",
+   "text": "Now come forward, you maidens, you who never with desire"
+  },
+  {
+   "ref": "7v.5",
+   "text": "ever kissed. Now you sing the most beautifully, you who to the world"
+  },
+  {
+   "ref": "7v.6",
+   "text": "never sang with zeal. Your breasts are embraced,"
+  },
+  {
+   "ref": "7v.7",
+   "text": "because no man ever touched them. Now you sing"
+  },
+  {
+   "ref": "7v.8",
+   "text": "the most dearly, for you never grew hoarse from worldly"
+  },
+  {
+   "ref": "7v.9",
+   "text": "singing. This voice does not sound"
+  },
+  {
+   "ref": "7v.10",
+   "text": "to the ears of men. It reaches into the kingdom"
+  },
+  {
+   "ref": "7v.11",
+   "text": "of the most high, and silences the clamour of the"
+  },
+  {
+   "ref": "7v.12",
+   "text": "mouth, and warms the hearts. It cleanses"
+  },
+  {
+   "ref": "7v.13",
+   "text": "the inner parts of desire. This kissing does not force"
+  },
+  {
+   "ref": "7v.14",
+   "text": "together the fleshly mouths, but"
+  },
+  {
+   "ref": "7v.15",
+   "text": "the spiritual wills. This embracing is not of the"
+  },
+  {
+   "ref": "7v.16",
+   "text": "encircling arms, but of the holy thoughts with which"
+  },
+  {
+   "ref": "7v.17",
+   "text": "one embraces God at all times."
+  },
+  {
+   "ref": "7v.18",
+   "text": "Now what becomes of us poor ones, we who have kissed and"
+  },
+  {
+   "ref": "7v.19",
+   "text": "embraced and sung, and who"
+  },
+  {
+   "ref": "7v.20",
+   "text": "have no virginity? Let them kiss boldly"
+  },
+  {
+   "ref": "7v.21",
+   "text": "if they are whole in spirit, and if they are not"
+  },
+  {
+   "ref": "7v.22",
+   "text": "sun-blind: that is the delight of the world; and"
+  },
+  {
+   "ref": "8r.1",
+   "text": "and if they are not snow-blind: that is the pain of the world;"
+  },
+  {
+   "ref": "8r.2",
+   "text": "and if they are not hoarse: that is the gladness"
+  },
+  {
+   "ref": "8r.3",
+   "text": "of the world. We are weary; we must first rest with"
+  },
+  {
+   "ref": "8r.4",
+   "text": "good works. We must with long earning"
+  },
+  {
+   "ref": "8r.5",
+   "text": "toil first, before we sing."
+  },
+  {
+   "ref": "8r.6",
+   "text": "We shall also speak of another wedding:"
+  },
+  {
+   "ref": "8r.7",
+   "text": "how the poor sinner's soul is joined to God"
+  },
+  {
+   "ref": "8r.8",
+   "text": "after thorough conversion and"
+  },
+  {
+   "ref": "8r.9",
+   "text": "after true repentance. Now hear: whoever loves any"
+  },
+  {
+   "ref": "8r.10",
+   "text": "gift more than the giver sins"
+  },
+  {
+   "ref": "8r.11",
+   "text": "either with greed, or with vainglory,"
+  },
+  {
+   "ref": "8r.12",
+   "text": "or with pride. Lucifer God created"
+  },
+  {
+   "ref": "8r.13",
+   "text": "in the highest blessedness, and in the highest"
+  },
+  {
+   "ref": "8r.14",
+   "text": "beauty, and in the highest wisdom,"
+  },
+  {
+   "ref": "8r.15",
+   "text": "after himself. Then he loved the gift more"
+  },
+  {
+   "ref": "8r.16",
+   "text": "than the giver. Thence he fell through"
+  },
+  {
+   "ref": "8r.17",
+   "text": "pride, and fled humility and"
+  },
+  {
+   "ref": "8r.18",
+   "text": "holy love. Through his wickedness he fled"
+  },
+  {
+   "ref": "8r.19",
+   "text": "blessedness; something of wisdom remained to him."
+  },
+  {
+   "ref": "8r.20",
+   "text": "To Adam God gave a woman, and other excellences."
+  },
+  {
+   "ref": "8r.21",
+   "text": "These too he loved before God, and believed"
+  },
+  {
+   "ref": "8r.22",
+   "text": "the woman. Thereby he fled obedience and"
+  },
+  {
+   "ref": "8v.1",
+   "text": "and holy faith, through vainglory."
+  },
+  {
+   "ref": "8v.2",
+   "text": "To Eve God gave the man and great riches."
+  },
+  {
+   "ref": "8v.3",
+   "text": "These she loved more than God. She dishonoured"
+  },
+  {
+   "ref": "8v.4",
+   "text": "the one commandment that had been given to her husband. Thereby fled"
+  },
+  {
+   "ref": "8v.5",
+   "text": "she patience and holy hope, through"
+  },
+  {
+   "ref": "8v.6",
+   "text": "greed. These we must win back."
+  },
+  {
+   "ref": "8v.7",
+   "text": "Wherever a rich man betroths a woman according to worldly"
+  },
+  {
+   "ref": "8v.8",
+   "text": "law, if she is poor and noble, he has pity on"
+  },
+  {
+   "ref": "8v.9",
+   "text": "her; he sends her his gifts. So does our spouse."
+  },
+  {
+   "ref": "8v.10",
+   "text": "He knows well how our soul is; he knows well how poor"
+  },
+  {
+   "ref": "8v.11",
+   "text": "she is. Therefore he has pity on her; he sends her the bridal gift."
+  },
+  {
+   "ref": "8v.12",
+   "text": "That is the good will. Without it there never comes about"
+  },
+  {
+   "ref": "8v.13",
+   "text": "any wedding, even by worldly law. The good"
+  },
+  {
+   "ref": "8v.14",
+   "text": "will he repays us with the virtues; the virtues"
+  },
+  {
+   "ref": "8v.15",
+   "text": "he repays with himself. Therefore he says 'my"
+  },
+  {
+   "ref": "8v.16",
+   "text": "gifts': these are my gifts."
+  },
+  {
+   "ref": "8v.17",
+   "text": "Now see what you lack. If you can have pure thoughts,"
+  },
+  {
+   "ref": "8v.18",
+   "text": "then you earn obedience and holy faith,"
+  },
+  {
+   "ref": "8v.19",
+   "text": "which Adam fled through vainglory. If you can"
+  },
+  {
+   "ref": "8v.20",
+   "text": "have gentle words, then you win back patience"
+  },
+  {
+   "ref": "8v.21",
+   "text": "and holy hope, which Eve lost through desire."
+  },
+  {
+   "ref": "8v.22",
+   "text": "If you can have good works, then you win"
+  },
+  {
+   "ref": "9r.1",
+   "text": "back humility and holy love, which the devil"
+  },
+  {
+   "ref": "9r.2",
+   "text": "lost through his pride."
+  },
+  {
+   "ref": "9r.3",
+   "text": "Now it goes to the wedding. Now raise your memory with"
+  },
+  {
+   "ref": "9r.4",
+   "text": "holy faith, toward the power of the creator:"
+  },
+  {
+   "ref": "9r.5",
+   "text": "it becomes joined to him as a bride. Raise up your reason"
+  },
+  {
+   "ref": "9r.6",
+   "text": "with hope toward the wisdom of your redeemer: it"
+  },
+  {
+   "ref": "9r.7",
+   "text": "becomes joined to him as wife to husband. Raise up your will"
+  },
+  {
+   "ref": "9r.8",
+   "text": "with holy love toward the highest goodness of the"
+  },
+  {
+   "ref": "9r.9",
+   "text": "Holy Spirit: to him your soul becomes joined in marital"
+  },
+  {
+   "ref": "9r.10",
+   "text": "and true friendship. There it is melted like wax"
+  },
+  {
+   "ref": "9r.11",
+   "text": "by the heat of the Holy Spirit. There draws your will"
+  },
+  {
+   "ref": "9r.12",
+   "text": "Seraphim; your reason Cherubim draws to wisdom;"
+  },
+  {
+   "ref": "9r.13",
+   "text": "your memory Thrones draw to the seat of the most high."
+  },
+  {
+   "ref": "9r.14",
+   "text": "This is the very best wedding. Whoever"
+  },
+  {
+   "ref": "9r.15",
+   "text": "has it, let him guard it, so that he never comes out of the garment"
+  },
+  {
+   "ref": "9r.16",
+   "text": "of the fear of God; then he can keep it. If he does not have"
+  },
+  {
+   "ref": "9r.17",
+   "text": "it, let him take holy hope; then it will come here"
+  },
+  {
+   "ref": "9r.18",
+   "text": "or hereafter."
+  },
+  {
+   "ref": "9r.19",
+   "text": "Now learn what the good will is. No good deed"
+  },
+  {
+   "ref": "9r.20",
+   "text": "refuses itself to it. Whatever the rich man does with his"
+  },
+  {
+   "ref": "9r.21",
+   "text": "works, that you, poor man, do with your will."
+  },
+  {
+   "ref": "9r.22",
+   "text": "It is the pen with which God writes your name,"
+  },
+  {
+   "ref": "9v.1",
+   "text": "as with your hand. Your will is the feet that"
+  },
+  {
+   "ref": "9v.2",
+   "text": "carry your memory. It is the eye with which your reason"
+  },
+  {
+   "ref": "9v.3",
+   "text": "sees. Your will is the mouth and the arms"
+  },
+  {
+   "ref": "9v.4",
+   "text": "with which you embrace and love your dearest"
+  },
+  {
+   "ref": "9v.5",
+   "text": "beloved. It is the feast; it is the seat that you"
+  },
+  {
+   "ref": "9v.6",
+   "text": "prepare for him in your heart. It is free for all good things."
+  },
+  {
+   "ref": "9v.7",
+   "text": "Therefore no one can have any excuse from this"
+  },
+  {
+   "ref": "9v.8",
+   "text": "wedding, for it leads the good into heaven;"
+  },
+  {
+   "ref": "9v.9",
+   "text": "it leads the wicked to the bottom of hell."
+  },
+  {
+   "ref": "9v.10",
+   "text": "Now let us say that your breast and your milk are better"
+  },
+  {
+   "ref": "9v.11",
+   "text": "than wine. Now let us speak first of your"
+  },
+  {
+   "ref": "9v.12",
+   "text": "holy mother: she was the first who was suckled by you."
+  },
+  {
+   "ref": "9v.13",
+   "text": "For your lawful threat and your fatherly fear"
+  },
+  {
+   "ref": "9v.14",
+   "text": "has become for us a motherly tenderness. You"
+  },
+  {
+   "ref": "9v.15",
+   "text": "visited her first spiritually, before bodily, when you guided"
+  },
+  {
+   "ref": "9v.16",
+   "text": "her heart and gave her drink of your grace and"
+  },
+  {
+   "ref": "9v.17",
+   "text": "of sweetest love. That was her milk, for it came"
+  },
+  {
+   "ref": "9v.18",
+   "text": "from the breasts of highest grace and of most holy"
+  },
+  {
+   "ref": "9v.19",
+   "text": "mercy."
+  },
+  {
+   "ref": "9v.20",
+   "text": "When she tasted it, she scorned all the"
+  },
+  {
+   "ref": "9v.21",
+   "text": "delight, also the riches, and marriage and"
+  },
+  {
+   "ref": "9v.22",
+   "text": "the care and burden of all this world, and"
+  },
+  {
+   "ref": "10r.1",
+   "text": "promised you her virginity. You repaid it with Christ: you"
+  },
+  {
+   "ref": "10r.2",
+   "text": "gave her your son as a son, and her to him as mother"
+  },
+  {
+   "ref": "10r.3",
+   "text": "and as nurse. She reared him lovingly and diligently with"
+  },
+  {
+   "ref": "10r.4",
+   "text": "motherly milk, for you had first joined [her to you] with"
+  },
+  {
+   "ref": "10r.5",
+   "text": "your gracious love. Then in her came to an end the sharpness"
+  },
+  {
+   "ref": "10r.6",
+   "text": "of the old law and of the bitter wine. Yet she drank of the wine"
+  },
+  {
+   "ref": "10r.7",
+   "text": "without thirst: that is, she served the law without guilt. You too"
+  },
+  {
+   "ref": "10r.8",
+   "text": "deigned to taste it in your tender childhood: that"
+  },
+  {
+   "ref": "10r.9",
+   "text": "was your circumcision, which you, gracious brother,"
+  },
+  {
+   "ref": "10r.10",
+   "text": "suffered for us. Now let us see how we are suckled"
+  },
+  {
+   "ref": "10r.11",
+   "text": "by the highest grace: that is, if we here put ourselves"
+  },
+  {
+   "ref": "10r.12",
+   "text": "into the lowest contempt of all perishable"
+  },
+  {
+   "ref": "10r.13",
+   "text": "things, and if we strive for a pure"
+  },
+  {
+   "ref": "10r.14",
+   "text": "and humble life, either with virginal purity"
+  },
+  {
+   "ref": "10r.15",
+   "text": "or with long chastity. For this God gives us"
+  },
+  {
+   "ref": "10r.16",
+   "text": "Christ to bear spiritually, and to rear him, and"
+  },
+  {
+   "ref": "10r.17",
+   "text": "to feed him with the holy virtues. Thus are"
+  },
+  {
+   "ref": "10r.18",
+   "text": "the blessed suckled, for Christ is the milk of the"
+  },
+  {
+   "ref": "10r.19",
+   "text": "new grace, as we are daily nourished"
+  },
+  {
+   "ref": "10r.20",
+   "text": "in Christendom with his flesh and"
+  },
+  {
+   "ref": "10r.21",
+   "text": "with his blood. You do to us as the very good"
+  },
+  {
+   "ref": "10r.22",
+   "text": "mother who suffers with her child in all its"
+  },
+  {
+   "ref": "10v.1",
+   "text": "pain: so she suffers with it. If its eyes hurt, she milks"
+  },
+  {
+   "ref": "10v.2",
+   "text": "the milk into them; if it has a sore, she salves it with the milk."
+  },
+  {
+   "ref": "10v.3",
+   "text": "Therefore it smells of the best ointment, for"
+  },
+  {
+   "ref": "10v.4",
+   "text": "with your grace you have cleared our eyes, with your"
+  },
+  {
+   "ref": "10v.5",
+   "text": "mercy you have healed our sore. Those are the breasts."
+  },
+  {
+   "ref": "10v.6",
+   "text": "Your name is an oil poured out. How was"
+  },
+  {
+   "ref": "10v.7",
+   "text": "it poured out? It was never contained in heaven"
+  },
+  {
+   "ref": "10v.8",
+   "text": "nor on earth, nor in the abyss; yet it was received somewhere:"
+  },
+  {
+   "ref": "10v.9",
+   "text": "in the purest body that God ever created."
+  },
+  {
+   "ref": "10v.10",
+   "text": "That was the maiden mother Mary; she received you,"
+  },
+  {
+   "ref": "10v.11",
+   "text": "Father, Son, Holy Spirit. Yet they name you in many"
+  },
+  {
+   "ref": "10v.12",
+   "text": "places; they call you alpha et o, pantocrator,"
+  },
+  {
+   "ref": "10v.13",
+   "text": "tetragrammaton, usion, effedon. These names are"
+  },
+  {
+   "ref": "10v.14",
+   "text": "all good; but one of yours my soul knows: that"
+  },
+  {
+   "ref": "10v.15",
+   "text": "you are Christus filius dei vivi [Christ, the Son of the living God]. That my heart"
+  },
+  {
+   "ref": "10v.16",
+   "text": "interprets. It was poured out and was seen on"
+  },
+  {
+   "ref": "10v.17",
+   "text": "earth, and in hell, and in heaven."
+  },
+  {
+   "ref": "45v.2",
+   "text": "He says: I came into my garden,"
+  },
+  {
+   "ref": "45v.3",
+   "text": "my sister, my spouse; I cut"
+  },
+  {
+   "ref": "45v.4",
+   "text": "myrrh there with my spices. I ate"
+  },
+  {
+   "ref": "45v.5",
+   "text": "the honeycomb there with my honey. I"
+  },
+  {
+   "ref": "45v.6",
+   "text": "drank my wine there with my milk."
+  },
+  {
+   "ref": "45v.7",
+   "text": "That means: when I came into my mother's womb,"
+  },
+  {
+   "ref": "45v.8",
+   "text": "that was the best garden. It was also Christendom."
+  },
+  {
+   "ref": "45v.9",
+   "text": "I cut myrrh there with my"
+  },
+  {
+   "ref": "45v.10",
+   "text": "spices: that was the bitter death that he"
+  },
+  {
+   "ref": "45v.11",
+   "text": "suffered for us. That he does not say 'my"
+  },
+  {
+   "ref": "45v.12",
+   "text": "myrrh' signifies that of death"
+  },
+  {
+   "ref": "45v.13",
+   "text": "nothing touched him except his simple grace."
+  },
+  {
+   "ref": "45v.14",
+   "text": "That he says 'with my spices'"
+  },
+  {
+   "ref": "45v.15",
+   "text": "signifies his many miracles, which"
+  },
+  {
+   "ref": "45v.16",
+   "text": "were his alone, for no one"
+  },
+  {
+   "ref": "45v.17",
+   "text": "could do them except God alone."
+  },
+  {
+   "ref": "45v.18",
+   "text": "He says: I ate the honeycomb with my"
+  },
+  {
+   "ref": "45v.19",
+   "text": "honey. The wax, which is unusual"
+  },
+  {
+   "ref": "45v.20",
+   "text": "to eat, signifies his resurrection,"
+  },
+  {
+   "ref": "45v.21",
+   "text": "which was [an act] of his divine power;"
+  },
+  {
+   "ref": "45v.22",
+   "text": "therefore he says: I ate the honeycomb"
+  },
+  {
+   "ref": "46r.1",
+   "text": "with my honey. Now he says: I ate."
+  },
+  {
+   "ref": "46r.2",
+   "text": "I drank my wine with my milk. There"
+  },
+  {
+   "ref": "46r.3",
+   "text": "both are his. The wine signifies his"
+  },
+  {
+   "ref": "46r.4",
+   "text": "ascension, which was joyful to all his own, as"
+  },
+  {
+   "ref": "46r.5",
+   "text": "those are gladdened who are gladdened with wine; so to us was"
+  },
+  {
+   "ref": "46r.6",
+   "text": "his ascension the unhappy joy of all the"
+  },
+  {
+   "ref": "46r.7",
+   "text": "world. That he says 'with my milk', that"
+  },
+  {
+   "ref": "46r.8",
+   "text": "is the humanity of our Lord; it is"
+  },
+  {
+   "ref": "46r.9",
+   "text": "recompensed by him there in heaven, milkily"
+  },
+  {
+   "ref": "46r.10",
+   "text": "and gently, for all the harm and all"
+  },
+  {
+   "ref": "46r.11",
+   "text": "the persecution that it suffered in this world."
+  },
+  {
+   "ref": "46r.12",
+   "text": "He also still cuts myrrh in his"
+  },
+  {
+   "ref": "46r.13",
+   "text": "garden: that means the wicked people"
+  },
+  {
+   "ref": "46r.14",
+   "text": "who are in the community and who"
+  },
+  {
+   "ref": "46r.15",
+   "text": "torment the others, as he too was tormented."
+  },
+  {
+   "ref": "46r.16",
+   "text": "Those he cuts wondrously: one"
+  },
+  {
+   "ref": "46r.17",
+   "text": "to repentance, the other to death,"
+  },
+  {
+   "ref": "46r.18",
+   "text": "the one who will not turn. Among them are"
+  },
+  {
+   "ref": "46r.19",
+   "text": "those whom he calls his spice: those are"
+  },
+  {
+   "ref": "46r.20",
+   "text": "the good, who are patient and endure,"
+  },
+  {
+   "ref": "46r.21",
+   "text": "as he too endured. In them he works"
+  },
+  {
+   "ref": "46r.22",
+   "text": "miracles, as he did then. He still eats the honeycomb"
+  },
+  {
+   "ref": "46v.1",
+   "text": "with his honey: that means he improves"
+  },
+  {
+   "ref": "46v.2",
+   "text": "all who are to be saved, and who nevertheless"
+  },
+  {
+   "ref": "46v.3",
+   "text": "are as hard to bear as"
+  },
+  {
+   "ref": "46v.4",
+   "text": "wax is to swallow. He also eats honey:"
+  },
+  {
+   "ref": "46v.5",
+   "text": "those are all who have turned all their desire"
+  },
+  {
+   "ref": "46v.6",
+   "text": "to the wisdom of his divinity;"
+  },
+  {
+   "ref": "46v.7",
+   "text": "they taste everything in him in the manner"
+  },
+  {
+   "ref": "46v.8",
+   "text": "of honey. Now there are many who have the noble mind"
+  },
+  {
+   "ref": "46v.9",
+   "text": "to seek such things, but they"
+  },
+  {
+   "ref": "46v.10",
+   "text": "give it up out of sloth; and many give it up"
+  },
+  {
+   "ref": "46v.11",
+   "text": "because evil things hinder them, and to them"
+  },
+  {
+   "ref": "46v.12",
+   "text": "their body's pleasure is dearer than wisdom. Now"
+  },
+  {
+   "ref": "46v.13",
+   "text": "there are also some who are his wine,"
+  },
+  {
+   "ref": "46v.14",
+   "text": "that is, his joy and his gladness;"
+  },
+  {
+   "ref": "46v.15",
+   "text": "those he drinks, for drinking is gentler"
+  },
+  {
+   "ref": "46v.16",
+   "text": "than eating. Those are"
+  },
+  {
+   "ref": "46v.17",
+   "text": "the ones who are good by nature and from"
+  },
+  {
+   "ref": "46v.18",
+   "text": "childhood; they are easy for those in authority."
+  },
+  {
+   "ref": "46v.19",
+   "text": "They are also easy and"
+  },
+  {
+   "ref": "46v.20",
+   "text": "dear to God, for they go without complaint"
+  },
+  {
+   "ref": "46v.21",
+   "text": "among people. They become"
+  },
+  {
+   "ref": "46v.22",
+   "text": "a great milk to him when they"
+  },
+  {
+   "ref": "47r.1",
+   "text": "die. For that is his joy, that"
+  },
+  {
+   "ref": "47r.2",
+   "text": "they go without punishment and without judgement to grace,"
+  },
+  {
+   "ref": "47r.3",
+   "text": "which is eternal, and he recompenses them"
+  },
+  {
+   "ref": "47r.4",
+   "text": "with his son for the heavy exile that"
+  },
+  {
+   "ref": "47r.5",
+   "text": "they have suffered here, for they repented"
+  },
+  {
+   "ref": "47r.6",
+   "text": "as if they were open sinners."
+  },
+  {
+   "ref": "47r.7",
+   "text": "Therefore he says afterwards: Eat,"
+  },
+  {
+   "ref": "47r.8",
+   "text": "my friends, and drink, and become"
+  },
+  {
+   "ref": "47r.9",
+   "text": "drunk, my dearest. This eating and"
+  },
+  {
+   "ref": "47r.10",
+   "text": "this drinking he has done for us; now"
+  },
+  {
+   "ref": "47r.11",
+   "text": "you too do it for him: that is the greatest"
+  },
+  {
+   "ref": "47r.12",
+   "text": "love. Eat, my friends, and refresh yourselves"
+  },
+  {
+   "ref": "47r.13",
+   "text": "on me. I am a food of the great and"
+  },
+  {
+   "ref": "47r.14",
+   "text": "the well-grown, as was said to Augustine:"
+  },
+  {
+   "ref": "47r.15",
+   "text": "Grow and eat me; not"
+  },
+  {
+   "ref": "47r.16",
+   "text": "that I should be changed into you, like"
+  },
+  {
+   "ref": "47r.17",
+   "text": "the food of the body, but you shall be changed"
+  },
+  {
+   "ref": "47r.18",
+   "text": "into me. Those who eat God in this way"
+  },
+  {
+   "ref": "47r.19",
+   "text": "are his friends. But the drunken are dearer"
+  },
+  {
+   "ref": "47r.20",
+   "text": "to him: those are the ones who have the good"
+  },
+  {
+   "ref": "47r.21",
+   "text": "things as their habit, so that they"
+  },
+  {
+   "ref": "47r.22",
+   "text": "are more easily good than bad."
+  },
+  {
+   "ref": "47v.1",
+   "text": "They are called his dearest, for they become"
+  },
+  {
+   "ref": "47v.2",
+   "text": "drunk with the immeasurable"
+  },
+  {
+   "ref": "47v.3",
+   "text": "sweetness that they have with God; therefore they answer"
+  },
+  {
+   "ref": "47v.4",
+   "text": "now: Ego dormio et cor meum vigilat."
+  },
+  {
+   "ref": "47v.5",
+   "text": "I sleep, my heart wakes. By my"
+  },
+  {
+   "ref": "47v.6",
+   "text": "spouse's grace I have rest."
+  },
+  {
+   "ref": "47v.7",
+   "text": "Whoever wishes to rest with God, let him sleep"
+  },
+  {
+   "ref": "47v.8",
+   "text": "without vices; his heart wakes with"
+  },
+  {
+   "ref": "47v.9",
+   "text": "God. Whoever wants to turn his curiosity toward"
+  },
+  {
+   "ref": "47v.10",
+   "text": "everything he desires, so that he gapes"
+  },
+  {
+   "ref": "47v.11",
+   "text": "after every little thing, and listens after every"
+  },
+  {
+   "ref": "47v.12",
+   "text": "kind of thing, and wants to smell"
+  },
+  {
+   "ref": "47v.13",
+   "text": "every kind of flower, and wants to taste"
+  },
+  {
+   "ref": "47v.14",
+   "text": "every kind of herb, and disobediently"
+  },
+  {
+   "ref": "47v.15",
+   "text": "grabs after every kind of thing, and his"
+  },
+  {
+   "ref": "47v.16",
+   "text": "feet wander into every corner, and"
+  },
+  {
+   "ref": "47v.17",
+   "text": "wants to love with his heart each and every"
+  },
+  {
+   "ref": "47v.18",
+   "text": "thing: these stretch their curiosity toward"
+  },
+  {
+   "ref": "47v.19",
+   "text": "every kind of thing. Such people are"
+  },
+  {
+   "ref": "47v.20",
+   "text": "yet not the worst in the spiritual"
+  },
+  {
+   "ref": "47v.21",
+   "text": "life, but the devil keeps them busy"
+  },
+  {
+   "ref": "47v.22",
+   "text": "and hinders them so that they do not"
+  },
+  {
+   "ref": "48r.1",
+   "text": "see. For such people lack the inner"
+  },
+  {
+   "ref": "48r.2",
+   "text": "eyes, [those] of the exalted"
+  },
+  {
+   "ref": "48r.3",
+   "text": "light and of the kingly light. Their inner"
+  },
+  {
+   "ref": "48r.4",
+   "text": "ears cannot perceive the"
+  },
+  {
+   "ref": "48r.5",
+   "text": "delightful bridal song and the"
+  },
+  {
+   "ref": "48r.6",
+   "text": "loving talk which God holds with the"
+  },
+  {
+   "ref": "48r.7",
+   "text": "pure hearts. Their mouth is not quickly"
+  },
+  {
+   "ref": "48r.8",
+   "text": "heard in their distress, for they"
+  },
+  {
+   "ref": "48r.9",
+   "text": "have forfeited [it] with their murmuring"
+  },
+  {
+   "ref": "48r.10",
+   "text": "and with idle chatter. Their heart"
+  },
+  {
+   "ref": "48r.11",
+   "text": "cannot have the whole gladness"
+  },
+  {
+   "ref": "48r.12",
+   "text": "and the perfect comfort, for they"
+  },
+  {
+   "ref": "48r.13",
+   "text": "have spent their merit on useless"
+  },
+  {
+   "ref": "48r.14",
+   "text": "things. They are not the worst;"
+  },
+  {
+   "ref": "48r.15",
+   "text": "yet they do not strive earnestly for"
+  },
+  {
+   "ref": "48r.16",
+   "text": "their improvement. Whoever sleeps in these things,"
+  },
+  {
+   "ref": "48r.17",
+   "text": "his heart can wake with God."
+  },
+  {
+   "ref": "48r.18",
+   "text": "But since no one knows who the"
+  },
+  {
+   "ref": "48r.19",
+   "text": "good are in the community except God"
+  },
+  {
+   "ref": "48r.20",
+   "text": "alone, one therefore recognises them by their curiosity"
+  },
+  {
+   "ref": "48r.21",
+   "text": "and by their disordered mind,"
+  },
+  {
+   "ref": "48r.22",
+   "text": "for if they are glad, it is without measure; if they are"
+  },
+  {
+   "ref": "48v.1",
+   "text": "sad, it is without restraint. Some"
+  },
+  {
+   "ref": "48v.2",
+   "text": "flourish in the holy virtues; some"
+  },
+  {
+   "ref": "48v.3",
+   "text": "flourish in fleshly desires,"
+  },
+  {
+   "ref": "48v.4",
+   "text": "and yet they are in one order."
+  },
+  {
+   "ref": "48v.5",
+   "text": "Therefore it is written here: Aperi mihi,"
+  },
+  {
+   "ref": "48v.6",
+   "text": "now open to me,"
+  },
+  {
+   "ref": "48v.7",
+   "text": "my sister, my friend, my"
+  },
+  {
+   "ref": "48v.8",
+   "text": "dove, my beautiful one, for my head is full"
+  },
+  {
+   "ref": "48v.9",
+   "text": "of dew, and my locks are full of the drops of the night."
+  },
+  {
+   "ref": "48v.10",
+   "text": "Who the dear spouse is, at whose door"
+  },
+  {
+   "ref": "48v.11",
+   "text": "God knocks thus, hear now."
+  },
+  {
+   "ref": "48v.12",
+   "text": "That he calls her sister means: you are heir"
+  },
+  {
+   "ref": "48v.13",
+   "text": "of my kingdom. That he calls her spouse,"
+  },
+  {
+   "ref": "48v.14",
+   "text": "that is the keeping of his body"
+  },
+  {
+   "ref": "48v.15",
+   "text": "and his blood, with which he had"
+  },
+  {
+   "ref": "48v.16",
+   "text": "betrothed her. My dove, because you are pure"
+  },
+  {
+   "ref": "48v.17",
+   "text": "and simple in all your"
+  },
+  {
+   "ref": "48v.18",
+   "text": "works; my beautiful one, because your heart at all"
+  },
+  {
+   "ref": "48v.19",
+   "text": "times is clean and pure. To those who are such"
+  },
+  {
+   "ref": "48v.20",
+   "text": "he laments his burden, and the drops of the night"
+  },
+  {
+   "ref": "48v.21",
+   "text": "on my locks. What are the locks"
+  },
+  {
+   "ref": "48v.22",
+   "text": "of his head? Those are the poor lovers"
+  },
+  {
+   "ref": "49r.1",
+   "text": "in their works, whom he bears out of his mercy"
+  },
+  {
+   "ref": "49r.2",
+   "text": "on his head. But he requires of his faithful"
+  },
+  {
+   "ref": "49r.3",
+   "text": "that they bear their weakness with them, both"
+  },
+  {
+   "ref": "49r.4",
+   "text": "rebuking and teaching, and improving in every way."
+  },
+  {
+   "ref": "49r.5",
+   "text": "For they are not God's friends"
+  },
+  {
+   "ref": "49r.6",
+   "text": "who tolerate worsening in their neighbours; and those"
+  },
+  {
+   "ref": "49r.7",
+   "text": "who moreover shield them and stand by them are"
+  },
+  {
+   "ref": "49r.8",
+   "text": "open enemies of God. For God says"
+  },
+  {
+   "ref": "49r.9",
+   "text": "in the Law: Love your neighbour as your-"
+  },
+  {
+   "ref": "49r.10",
+   "text": "self. If you gladly are good, apply yourself to the improvement"
+  },
+  {
+   "ref": "49r.11",
+   "text": "of your neighbour; so you dry for your"
+  },
+  {
+   "ref": "49r.12",
+   "text": "Christ his locks, which the night weather"
+  },
+  {
+   "ref": "49r.13",
+   "text": "and the frost have made cold and lukewarm."
+  },
+  {
+   "ref": "49r.14",
+   "text": "Those who are lukewarm in this way God carries"
+  },
+  {
+   "ref": "49r.15",
+   "text": "about long in the night, that is, in their decline,"
+  },
+  {
+   "ref": "49r.16",
+   "text": "while he waits for their improvement."
+  },
+  {
+   "ref": "49r.17",
+   "text": "Since they are neither cold nor warm, he spits"
+  },
+  {
+   "ref": "49r.18",
+   "text": "them out of his mouth at the last. Those are"
+  },
+  {
+   "ref": "49r.19",
+   "text": "the ones who are not cold, so that they fear God, nor"
+  },
+  {
+   "ref": "49r.20",
+   "text": "warm, so that they love him."
+  },
+  {
+   "ref": "49r.21",
+   "text": "This answer is heard from"
+  },
+  {
+   "ref": "49r.22",
+   "text": "the good and from the better. The"
+  },
+  {
+   "ref": "49v.1",
+   "text": "simple person says: I have"
+  },
+  {
+   "ref": "49v.2",
+   "text": "slipped out of my coat; that means I"
+  },
+  {
+   "ref": "49v.3",
+   "text": "have given up strife. I will"
+  },
+  {
+   "ref": "49v.4",
+   "text": "do harm to no one. What does reproving anyone concern"
+  },
+  {
+   "ref": "49v.5",
+   "text": "me? Let those do it to whom it is entrusted. I"
+  },
+  {
+   "ref": "49v.6",
+   "text": "will look after my soul. Those who speak thus"
+  },
+  {
+   "ref": "49v.7",
+   "text": "should know this: they are not outright"
+  },
+  {
+   "ref": "49v.8",
+   "text": "enemies of God; [but] as long as they do so, they will"
+  },
+  {
+   "ref": "49v.9",
+   "text": "never become his friends either. For wherever"
+  },
+  {
+   "ref": "49v.10",
+   "text": "a guest is at a lord's court, if he allows"
+  },
+  {
+   "ref": "49v.11",
+   "text": "harm to happen to the lord"
+  },
+  {
+   "ref": "49v.12",
+   "text": "which he can avert or warn of,"
+  },
+  {
+   "ref": "49v.13",
+   "text": "then he eats his goods very wickedly. But how [is it with]"
+  },
+  {
+   "ref": "49v.14",
+   "text": "us? We have sworn him allegiance when"
+  },
+  {
+   "ref": "49v.15",
+   "text": "we took his cross. Now the better ones are"
+  },
+  {
+   "ref": "49v.16",
+   "text": "also those who summon my Lord"
+  },
+  {
+   "ref": "49v.17",
+   "text": "to [his] power, who have very inwardly"
+  },
+  {
+   "ref": "49v.18",
+   "text": "given themselves over to eternal rest."
+  },
+  {
+   "ref": "49v.19",
+   "text": "They lament thus: I have freed myself"
+  },
+  {
+   "ref": "49v.20",
+   "text": "from every kind of care. Shall I now"
+  },
+  {
+   "ref": "49v.21",
+   "text": "take them up again? I have washed my"
+  },
+  {
+   "ref": "49v.22",
+   "text": "feet; how shall I soil them?"
+  },
+  {
+   "ref": "50r.1",
+   "text": "That is: I have chosen for myself that I"
+  },
+  {
+   "ref": "50r.2",
+   "text": "desire to gain nothing more except God; that"
+  },
+  {
+   "ref": "50r.3",
+   "text": "cannot stand [with it], whoever has to"
+  },
+  {
+   "ref": "50r.4",
+   "text": "look after anyone. Therefore it says next:"
+  },
+  {
+   "ref": "50r.5",
+   "text": "My beloved put his hand in through a"
+  },
+  {
+   "ref": "50r.6",
+   "text": "window, and my belly trembled"
+  },
+  {
+   "ref": "50r.7",
+   "text": "at his hand. That is:"
+  },
+  {
+   "ref": "50r.8",
+   "text": "there is a great separation between"
+  },
+  {
+   "ref": "50r.9",
+   "text": "us; that is, the wall of the great"
+  },
+  {
+   "ref": "50r.10",
+   "text": "exile and of our sin, which is"
+  },
+  {
+   "ref": "50r.11",
+   "text": "between us and God. But"
+  },
+  {
+   "ref": "50r.12",
+   "text": "the inward prayer and the sweet compunction,"
+  },
+  {
+   "ref": "50r.13",
+   "text": "those are the windows through which God"
+  },
+  {
+   "ref": "50r.14",
+   "text": "looks in when he leads us to his love,"
+  },
+  {
+   "ref": "50r.15",
+   "text": "and he reaches in there when he"
+  },
+  {
+   "ref": "50r.16",
+   "text": "summoned us to hardships and to harsh things,"
+  },
+  {
+   "ref": "50r.17",
+   "text": "that is, when he summoned the perfect"
+  },
+  {
+   "ref": "50r.18",
+   "text": "to power. For the belly"
+  },
+  {
+   "ref": "50r.19",
+   "text": "signifies the gentle mind, with"
+  },
+  {
+   "ref": "50r.20",
+   "text": "which the good receive God's commandment."
+  },
+  {
+   "ref": "50r.21",
+   "text": "But the hardened and the"
+  },
+  {
+   "ref": "50r.22",
+   "text": "harsh do not offer him"
+  },
+  {
+   "ref": "50v.1",
+   "text": "the gentle mind which the belly signifies,"
+  },
+  {
+   "ref": "50v.2",
+   "text": "but they offer him the back,"
+  },
+  {
+   "ref": "50v.3",
+   "text": "which is hard, or the jabbing elbow,"
+  },
+  {
+   "ref": "50v.4",
+   "text": "or the sharp jawbone."
+  },
+  {
+   "ref": "50v.5",
+   "text": "They offer the back when they flee the constraining"
+  },
+  {
+   "ref": "50v.6",
+   "text": "discipline of spiritual things, for"
+  },
+  {
+   "ref": "50v.7",
+   "text": "they seek their own advantage more"
+  },
+  {
+   "ref": "50v.8",
+   "text": "than God's will. Therefore the devil chases"
+  },
+  {
+   "ref": "50v.9",
+   "text": "them from one place to the"
+  },
+  {
+   "ref": "50v.10",
+   "text": "other, so that they cannot remain in the"
+  },
+  {
+   "ref": "50v.11",
+   "text": "first place where they ought to rest, that is,"
+  },
+  {
+   "ref": "50v.12",
+   "text": "in obedience, where the Holy Spirit"
+  },
+  {
+   "ref": "50v.13",
+   "text": "first made their bed. Such people one shall"
+  },
+  {
+   "ref": "50v.14",
+   "text": "recognise by their inconstancy, for they seek"
+  },
+  {
+   "ref": "50v.15",
+   "text": "constant salvation all the time, either"
+  },
+  {
+   "ref": "50v.16",
+   "text": "in a cell, or that they become"
+  },
+  {
+   "ref": "50v.17",
+   "text": "hermits; [and] they become nothing. They"
+  },
+  {
+   "ref": "50v.18",
+   "text": "take mastery before God"
+  },
+  {
+   "ref": "50v.19",
+   "text": "invites them to it. Those who jab at it with the arm,"
+  },
+  {
+   "ref": "50v.20",
+   "text": "those are the obedient, and what they"
+  },
+  {
+   "ref": "50v.21",
+   "text": "would gladly have done if it were not commanded them,"
+  },
+  {
+   "ref": "50v.22",
+   "text": "they refuse it because of the authority that commands it."
+  },
+  {
+   "ref": "51r.1",
+   "text": "The sharp bones, those are the ones who obey with"
+  },
+  {
+   "ref": "51r.2",
+   "text": "a grudging heart, who will never"
+  },
+  {
+   "ref": "51r.3",
+   "text": "bring [home] any crown."
+  },
+  {
+   "ref": "51r.4",
+   "text": "Now the gentle and the good say:"
+  },
+  {
+   "ref": "51r.5",
+   "text": "Surrexi ut aperirem. I rose up so that"
+  },
+  {
+   "ref": "51r.6",
+   "text": "I might open to my beloved, and my"
+  },
+  {
+   "ref": "51r.7",
+   "text": "hands dripped myrrh, and my"
+  },
+  {
+   "ref": "51r.8",
+   "text": "fingers became full of the living"
+  },
+  {
+   "ref": "51r.9",
+   "text": "myrrh. God bless him who rises up when"
+  },
+  {
+   "ref": "51r.10",
+   "text": "my Lord's hand begins to constrain him."
+  },
+  {
+   "ref": "51r.11",
+   "text": "I do not speak of their fleeing."
+  },
+  {
+   "ref": "51r.12",
+   "text": "Their hands drip myrrh: that is,"
+  },
+  {
+   "ref": "51r.13",
+   "text": "they are ready to suffer death. That [the text]"
+  },
+  {
+   "ref": "51r.14",
+   "text": "names the hands, those are their works, for which they"
+  },
+  {
+   "ref": "51r.15",
+   "text": "never seek any reward"
+  },
+  {
+   "ref": "51r.16",
+   "text": "except the eternal reward. That the fingers"
+  },
+  {
+   "ref": "51r.17",
+   "text": "are full of myrrh, that is: they do it with"
+  },
+  {
+   "ref": "51r.18",
+   "text": "discernment, so that they every kind of"
+  },
+  {
+   "ref": "51r.19",
+   "text": "corruption firmly do [away with], and guard [against it]."
+  },
+  {
+   "ref": "51r.20",
+   "text": "Discernment is the mother of all virtues,"
+  },
+  {
+   "ref": "51r.21",
+   "text": "and our fingers are"
+  },
+  {
+   "ref": "51r.22",
+   "text": "signified by it."
+  },
+  {
+   "ref": "51v.1",
+   "text": "The bolt of my door I took off,"
+  },
+  {
+   "ref": "51v.2",
+   "text": "so that I might let my spouse in."
+  },
+  {
+   "ref": "51v.3",
+   "text": "Then he had gone away. That happens"
+  },
+  {
+   "ref": "51v.4",
+   "text": "very often: when God first calls a person out of the"
+  },
+  {
+   "ref": "51v.5",
+   "text": "world, he becomes very sweet to him,"
+  },
+  {
+   "ref": "51v.6",
+   "text": "with sweet tears, with constant"
+  },
+  {
+   "ref": "51v.7",
+   "text": "compunction, and with holy"
+  },
+  {
+   "ref": "51v.8",
+   "text": "dreams; and when the person"
+  },
+  {
+   "ref": "51v.9",
+   "text": "then is converted and removes the bolt of all"
+  },
+  {
+   "ref": "51v.10",
+   "text": "resistance from his heart, then"
+  },
+  {
+   "ref": "51v.11",
+   "text": "he turns back again, for good reasons."
+  },
+  {
+   "ref": "51v.12",
+   "text": "If God wished that anyone should have full feasting"
+  },
+  {
+   "ref": "51v.13",
+   "text": "in exile, he would not have withdrawn his presence"
+  },
+  {
+   "ref": "51v.14",
+   "text": "from his disciples. For"
+  },
+  {
+   "ref": "51v.15",
+   "text": "when they opened to him, that is, when they first"
+  },
+  {
+   "ref": "51v.16",
+   "text": "rightly knew [him], he went to heaven"
+  },
+  {
+   "ref": "51v.17",
+   "text": "and left them the most blows and the"
+  },
+  {
+   "ref": "51v.18",
+   "text": "worst of times. Therefore you should understand, you"
+  },
+  {
+   "ref": "51v.19",
+   "text": "impatient person, you who want to have the reward"
+  },
+  {
+   "ref": "51v.20",
+   "text": "before you earn it: if you give God your"
+  },
+  {
+   "ref": "51v.21",
+   "text": "little good, you want to be treated"
+  },
+  {
+   "ref": "51v.22",
+   "text": "all the better for it; if God gives you virtues, you seek"
+  },
+  {
+   "ref": "52r.1",
+   "text": "again the stinking reward; if he has made you"
+  },
+  {
+   "ref": "52r.2",
+   "text": "noble, then again you want to be honoured. Ah,"
+  },
+  {
+   "ref": "52r.3",
+   "text": "ah, ah, ah, how unrestrained they are who seek the reward"
+  },
+  {
+   "ref": "52r.4",
+   "text": "in exile, by which one can"
+  },
+  {
+   "ref": "52r.5",
+   "text": "very easily lose it! Thus, they do this: when"
+  },
+  {
+   "ref": "52r.6",
+   "text": "God withdraws his constant tenderness from them,"
+  },
+  {
+   "ref": "52r.7",
+   "text": "they console themselves with frivolous people"
+  },
+  {
+   "ref": "52r.8",
+   "text": "for the exile and [for] God. If you want to love, that"
+  },
+  {
+   "ref": "52r.9",
+   "text": "you should do with good and steadfast people,"
+  },
+  {
+   "ref": "52r.10",
+   "text": "for from that the soul receives God"
+  },
+  {
+   "ref": "52r.11",
+   "text": "into the windows of her ears, when she often hears"
+  },
+  {
+   "ref": "52r.12",
+   "text": "talk of God, or when she herself speaks"
+  },
+  {
+   "ref": "52r.13",
+   "text": "or thinks of God. Therefore it says here"
+  },
+  {
+   "ref": "52r.14",
+   "text": "next of the good soul: anima mea liquefacta"
+  },
+  {
+   "ref": "52r.15",
+   "text": "est."
+  },
+  {
+   "ref": "52r.16",
+   "text": "When my beloved spoke to me, my"
+  },
+  {
+   "ref": "52r.17",
+   "text": "soul melted. Those are the souls that abstain"
+  },
+  {
+   "ref": "52r.18",
+   "text": "from frivolous praises; to them God"
+  },
+  {
+   "ref": "52r.19",
+   "text": "speaks inwardly at times. Now hear"
+  },
+  {
+   "ref": "52r.20",
+   "text": "who they are. Some are those whose heart is"
+  },
+  {
+   "ref": "52r.21",
+   "text": "warmed; with some it has melted away"
+  },
+  {
+   "ref": "52r.22",
+   "text": "in the love of God. Where one"
+  },
+  {
+   "ref": "52v.1",
+   "text": "holds wax to a fire, one can shape it"
+  },
+  {
+   "ref": "52v.2",
+   "text": "into every kind of thing; that is, when the"
+  },
+  {
+   "ref": "52v.3",
+   "text": "Holy Spirit begins to draw near to the hot"
+  },
+  {
+   "ref": "52v.4",
+   "text": "soul, it shapes itself into every kind of good deed,"
+  },
+  {
+   "ref": "52v.5",
+   "text": "and whatever she cannot do for"
+  },
+  {
+   "ref": "52v.6",
+   "text": "her weakness, that she has in good will."
+  },
+  {
+   "ref": "52v.7",
+   "text": "Then there is yet another soul, which melts"
+  },
+  {
+   "ref": "52v.8",
+   "text": "with the love of God; that is when the Holy"
+  },
+  {
+   "ref": "52v.9",
+   "text": "Spirit kindles and shines with his heat"
+  },
+  {
+   "ref": "52v.10",
+   "text": "into all our senses; then God has turned his grace"
+  },
+  {
+   "ref": "52v.11",
+   "text": "here wholly to the poor soul."
+  },
+  {
+   "ref": "52v.12",
+   "text": "Oh, how blessed they are who so melt!"
+  },
+  {
+   "ref": "52v.13",
+   "text": "Where do they flow? Back to his"
+  },
+  {
+   "ref": "52v.14",
+   "text": "Godhead, from which they were first created,"
+  },
+  {
+   "ref": "52v.15",
+   "text": "so that we should have his image in our souls."
+  },
+  {
+   "ref": "52v.16",
+   "text": "Though [we] cannot understand"
+  },
+  {
+   "ref": "52v.17",
+   "text": "perfectly in this life the glory"
+  },
+  {
+   "ref": "52v.18",
+   "text": "and the lordship of his Godhead, I"
+  },
+  {
+   "ref": "52v.19",
+   "text": "am nevertheless warmed by his love,"
+  },
+  {
+   "ref": "52v.20",
+   "text": "so that nothing pleases me except his"
+  },
+  {
+   "ref": "52v.21",
+   "text": "face."
+  },
+  {
+   "ref": "52v.22",
+   "text": "That I sought; I did not find it."
+  },
+  {
+   "ref": "53r.1",
+   "text": "I called him; he did not answer me. That is: I"
+  },
+  {
+   "ref": "53r.2",
+   "text": "sought him, that he should release me from this exile"
+  },
+  {
+   "ref": "53r.3",
+   "text": "into his kingdom; that he would not hear."
+  },
+  {
+   "ref": "53r.4",
+   "text": "When that could not be, I called to him"
+  },
+  {
+   "ref": "53r.5",
+   "text": "that he should come here into exile to me, so that I"
+  },
+  {
+   "ref": "53r.6",
+   "text": "might know him; that I could not obtain."
+  },
+  {
+   "ref": "53r.7",
+   "text": "Meanwhile, when I was in exile and"
+  },
+  {
+   "ref": "53r.8",
+   "text": "in anguish, the watchmen found me,"
+  },
+  {
+   "ref": "53r.9",
+   "text": "who go around the city; they struck me"
+  },
+  {
+   "ref": "53r.10",
+   "text": "and wounded me; they hurt me;"
+  },
+  {
+   "ref": "53r.11",
+   "text": "the townsmen took my cloak from me. That is:"
+  },
+  {
+   "ref": "53r.12",
+   "text": "when all my desire was stretched out in longing for him,"
+  },
+  {
+   "ref": "53r.13",
+   "text": "then the watchmen found me; that was holy"
+  },
+  {
+   "ref": "53r.14",
+   "text": "Scripture, which I always sought. There it found me"
+  },
+  {
+   "ref": "53r.15",
+   "text": "so that I understood it. In it I found words as sharp"
+  },
+  {
+   "ref": "53r.16",
+   "text": "as the arrow, and its answer"
+  },
+  {
+   "ref": "53r.17",
+   "text": "was as keen as a sword."
+  },
+  {
+   "ref": "53r.18",
+   "text": "This I found in this Scripture: the prophets"
+  },
+  {
+   "ref": "53r.19",
+   "text": "and the apostles, when they began to tell me"
+  },
+  {
+   "ref": "53r.20",
+   "text": "of my dear spouse,"
+  },
+  {
+   "ref": "53r.21",
+   "text": "then I was so sorely pierced that all my"
+  },
+  {
+   "ref": "53r.22",
+   "text": "longing was multiplied for my"
+  },
+  {
+   "ref": "53v.1",
+   "text": "Lord. From that I began to sicken. Then they advised"
+  },
+  {
+   "ref": "53v.2",
+   "text": "me that the body, that is the cloak"
+  },
+  {
+   "ref": "53v.3",
+   "text": "with which the soul is covered, that I"
+  },
+  {
+   "ref": "53v.4",
+   "text": "should despise it, and throw it away to every kind of"
+  },
+  {
+   "ref": "53v.5",
+   "text": "hardship for the sake of my sponsus [bridegroom], and"
+  },
+  {
+   "ref": "53v.6",
+   "text": "[that I should] put away every kind of busyness and every burden,"
+  },
+  {
+   "ref": "53v.7",
+   "text": "so that I might freely stretch out my heart"
+  },
+  {
+   "ref": "53v.8",
+   "text": "towards him."
+  },
+  {
+   "ref": "53v.9",
+   "text": "I adjure you, maidens of Jerusalem,"
+  },
+  {
+   "ref": "53v.10",
+   "text": "if you find my spouse anywhere, that"
+  },
+  {
+   "ref": "53v.11",
+   "text": "you tell him that I am sick with his love."
+  },
+  {
+   "ref": "53v.12",
+   "text": "no one need think that unfitting,"
+  },
+  {
+   "ref": "53v.13",
+   "text": "if someone sickens from longing. What the longing"
+  },
+  {
+   "ref": "53v.14",
+   "text": "and the sickness are, we shall know,"
+  },
+  {
+   "ref": "53v.15",
+   "text": "which the soul has for God. The sickness of the"
+  },
+  {
+   "ref": "53v.16",
+   "text": "body, that is well known: it is when the"
+  },
+  {
+   "ref": "53v.17",
+   "text": "person begins to long, and that"
+  },
+  {
+   "ref": "53v.18",
+   "text": "[he] does constantly and eagerly. From that"
+  },
+  {
+   "ref": "53v.19",
+   "text": "the body comes to yearn, and the"
+  },
+  {
+   "ref": "53v.20",
+   "text": "heart becomes kindly sad and very often sore,"
+  },
+  {
+   "ref": "53v.21",
+   "text": "because his beloved, that he has in hope [in spe]; he"
+  },
+  {
+   "ref": "53v.22",
+   "text": "does not have it in reality [in re]. Therefore his"
+  },
+  {
+   "ref": "54r.1",
+   "text": "body sickens, and grieves."
+  },
+  {
+   "ref": "54r.2",
+   "text": "Now we shall know what the sickness"
+  },
+  {
+   "ref": "54r.3",
+   "text": "is of the tender soul, which God has long"
+  },
+  {
+   "ref": "54r.4",
+   "text": "intimately cherished and loved."
+  },
+  {
+   "ref": "54r.5",
+   "text": "Now hear: wherever there were a man who"
+  },
+  {
+   "ref": "54r.6",
+   "text": "was good, and a good wife, in whose house"
+  },
+  {
+   "ref": "54r.7",
+   "text": "God is host with them, then the house is"
+  },
+  {
+   "ref": "54r.8",
+   "text": "well ordered. When he then wishes to reward them, he bids"
+  },
+  {
+   "ref": "54r.9",
+   "text": "them sicken until they die, and"
+  },
+  {
+   "ref": "54r.10",
+   "text": "the weaker they become in body"
+  },
+  {
+   "ref": "54r.11",
+   "text": "from the sickness, the nearer God and the reward"
+  },
+  {
+   "ref": "54r.12",
+   "text": "are to them. So it is with our body and our soul:"
+  },
+  {
+   "ref": "54r.13",
+   "text": "that, then, is the house. Therein holy"
+  },
+  {
+   "ref": "54r.14",
+   "text": "faith is the wife; our hope is the man;"
+  },
+  {
+   "ref": "54r.15",
+   "text": "our love signifies God. When God"
+  },
+  {
+   "ref": "54r.16",
+   "text": "then wishes to reward the person, faith"
+  },
+  {
+   "ref": "54r.17",
+   "text": "sickens, because then love grows; for"
+  },
+  {
+   "ref": "54r.18",
+   "text": "love brings it about that it knows as true what"
+  },
+  {
+   "ref": "54r.19",
+   "text": "has been told it by God. Then the man also sickens,"
+  },
+  {
+   "ref": "54r.20",
+   "text": "that is hope, because from the growing"
+  },
+  {
+   "ref": "54r.21",
+   "text": "love hope grows less;"
+  },
+  {
+   "ref": "54r.22",
+   "text": "that is, it becomes to him as though it were a reality,"
+  },
+  {
+   "ref": "54v.1",
+   "text": "and very nearly as though he had received it."
+  },
+  {
+   "ref": "54v.2",
+   "text": "The more love grows, the more severely"
+  },
+  {
+   "ref": "54v.3",
+   "text": "faith and hope sicken."
+  },
+  {
+   "ref": "54v.4",
+   "text": "Now let us see who may know this love."
+  },
+  {
+   "ref": "54v.5",
+   "text": "They must first, with their vices,"
+  },
+  {
+   "ref": "54v.6",
+   "text": "have fought long; they must also long have"
+  },
+  {
+   "ref": "54v.7",
+   "text": "constrained their body in spiritual discipline;"
+  },
+  {
+   "ref": "54v.8",
+   "text": "they must also have pastured in the"
+  },
+  {
+   "ref": "54v.9",
+   "text": "holy teaching with willing hearing; they must"
+  },
+  {
+   "ref": "54v.10",
+   "text": "very readily grant forgiveness to all persecutors; they"
+  },
+  {
+   "ref": "54v.11",
+   "text": "must also inquire very single-mindedly how the"
+  },
+  {
+   "ref": "54v.12",
+   "text": "saints lived; they must also know what"
+  },
+  {
+   "ref": "54v.13",
+   "text": "God suffered for them; they must strive"
+  },
+  {
+   "ref": "54v.14",
+   "text": "as much as they can after the seven gifts"
+  },
+  {
+   "ref": "54v.15",
+   "text": "of the Holy Spirit. Those who have this diligence"
+  },
+  {
+   "ref": "54v.16",
+   "text": "can also of this sickness"
+  },
+  {
+   "ref": "54v.17",
+   "text": "understand something. To them others say:"
+  },
+  {
+   "ref": "54v.18",
+   "text": "Who is your beloved beyond beloved, of all women"
+  },
+  {
+   "ref": "54v.19",
+   "text": "fairest? We know his nature in his"
+  },
+  {
+   "ref": "54v.20",
+   "text": "eternity, that he was chosen without beginning."
+  },
+  {
+   "ref": "54v.21",
+   "text": "Now tell us the nature of what he has done"
+  },
+  {
+   "ref": "54v.22",
+   "text": "in his going forth, since he created angels"
+  },
+  {
+   "ref": "55r.1",
+   "text": "and since he became man."
+  },
+  {
+   "ref": "55r.2",
+   "text": "He is white, he is red, he is chosen out of thousands."
+  },
+  {
+   "ref": "55r.3",
+   "text": "That is: he is a risen radiance"
+  },
+  {
+   "ref": "55r.4",
+   "text": "of eternal wisdom; he is the"
+  },
+  {
+   "ref": "55r.5",
+   "text": "circumscribed light of holy reason. These"
+  },
+  {
+   "ref": "55r.6",
+   "text": "two pertain to his whiteness. He is a messenger of the"
+  },
+  {
+   "ref": "55r.7",
+   "text": "heavenly counsel; that too is his whiteness, because"
+  },
+  {
+   "ref": "55r.8",
+   "text": "he was born of the pure virgin, without"
+  },
+  {
+   "ref": "55r.9",
+   "text": "sin conceived, born, grown up, so that"
+  },
+  {
+   "ref": "55r.10",
+   "text": "no deceit was found in his"
+  },
+  {
+   "ref": "55r.11",
+   "text": "mouth. Such is his whiteness and his beauty."
+  },
+  {
+   "ref": "55r.12",
+   "text": "He is a well-fighting champion of eternal"
+  },
+  {
+   "ref": "55r.13",
+   "text": "strength; he is a most diligent schoolmaster"
+  },
+  {
+   "ref": "55r.14",
+   "text": "of sweet knowledge; that pertains to his redness,"
+  },
+  {
+   "ref": "55r.15",
+   "text": "because he, white, was coloured red; the"
+  },
+  {
+   "ref": "55r.16",
+   "text": "more beautiful is he, because very many since have been coloured"
+  },
+  {
+   "ref": "55r.17",
+   "text": "red, but none of them was innocent."
+  },
+  {
+   "ref": "55r.18",
+   "text": "Therefore you are the fairest."
+  },
+  {
+   "ref": "55r.19",
+   "text": "He is a generous dispenser of immeasurable"
+  },
+  {
+   "ref": "55r.20",
+   "text": "goodness; it is such [as follows]. He is a"
+  },
+  {
+   "ref": "55r.21",
+   "text": "firm judge of the coming fear of God;"
+  },
+  {
+   "ref": "55r.22",
+   "text": "these two show that he is chosen out of"
+  },
+  {
+   "ref": "55v.1",
+   "text": "all [those]. The dispensing of his goodness is"
+  },
+  {
+   "ref": "55v.2",
+   "text": "such that no one drives another back"
+  },
+  {
+   "ref": "55v.3",
+   "text": "with words nor with any"
+  },
+  {
+   "ref": "55v.4",
+   "text": "harsh bearing, nor does he look at anyone"
+  },
+  {
+   "ref": "55v.5",
+   "text": "harshly who comes to him with remorse;"
+  },
+  {
+   "ref": "55v.6",
+   "text": "that is [when] the person is pleasing. But when"
+  },
+  {
+   "ref": "55v.7",
+   "text": "the time of his immeasurable mercy"
+  },
+  {
+   "ref": "55v.8",
+   "text": "has passed, that is at the judgement, when his"
+  },
+  {
+   "ref": "55v.9",
+   "text": "mighty judgement proceeds, that is the"
+  },
+  {
+   "ref": "55v.10",
+   "text": "fear. That also pertains to his being chosen"
+  },
+  {
+   "ref": "55v.11",
+   "text": "out of many, because there he does no one"
+  },
+  {
+   "ref": "55v.12",
+   "text": "wrong."
+  },
+  {
+   "ref": "101r.6",
+   "text": "Who is this who goes up through the desert"
+  },
+  {
+   "ref": "101r.7",
+   "text": "tenderly gladdened, and leans upon"
+  },
+  {
+   "ref": "101r.8",
+   "text": "her beloved? Who that is, is understood of the"
+  },
+  {
+   "ref": "101r.9",
+   "text": "perfect, whose mind rises at all times"
+  },
+  {
+   "ref": "101r.10",
+   "text": "into the height of heaven, through the desert of exile."
+  },
+  {
+   "ref": "101r.11",
+   "text": "When the evil spirits and the imperfect"
+  },
+  {
+   "ref": "101r.12",
+   "text": "people see that, they wonder at it, because"
+  },
+  {
+   "ref": "101r.13",
+   "text": "they previously knew them as imperfect. Who"
+  },
+  {
+   "ref": "101r.14",
+   "text": "are they? They are those who have killed the vices in themselves"
+  },
+  {
+   "ref": "101r.15",
+   "text": "or extinguished [them]. Whoever presses them down in the body"
+  },
+  {
+   "ref": "101r.16",
+   "text": "while they still trouble him in the mind,"
+  },
+  {
+   "ref": "101r.17",
+   "text": "and weeps over it, he kills"
+  },
+  {
+   "ref": "101r.18",
+   "text": "his vices, who denies them the tools with which"
+  },
+  {
+   "ref": "101r.19",
+   "text": "they work. How? When unchastity desires your"
+  },
+  {
+   "ref": "101r.20",
+   "text": "thoughts, deny it them; then it desires"
+  },
+  {
+   "ref": "101r.21",
+   "text": "neither words nor your body; then it is dead at once. When"
+  },
+  {
+   "ref": "101r.22",
+   "text": "anger desires your mouth, or your tongue for abuse,"
+  },
+  {
+   "ref": "101v.1",
+   "text": "or your hand for blows, deny it them; then it desires"
+  },
+  {
+   "ref": "101v.2",
+   "text": "the eyes at once, to cool itself; deny it that;"
+  },
+  {
+   "ref": "101v.3",
+   "text": "then you can weep to God. You should deny your eyes to frivolity"
+  },
+  {
+   "ref": "101v.4",
+   "text": "and your tongue to idle talk; then dies"
+  },
+  {
+   "ref": "101v.5",
+   "text": "grumbling along with error. These you can"
+  },
+  {
+   "ref": "101v.6",
+   "text": "kill if you deny them your tools. But"
+  },
+  {
+   "ref": "101v.7",
+   "text": "pride does not die before you do; therefore it"
+  },
+  {
+   "ref": "101v.8",
+   "text": "is to be feared. We must drive it from the mind,"
+  },
+  {
+   "ref": "101v.9",
+   "text": "where its dwelling is. Then God offers you his right hand"
+  },
+  {
+   "ref": "101v.10",
+   "text": "and leads you, when it is time, from this life"
+  },
+  {
+   "ref": "101v.11",
+   "text": "to the eternal life. O sanitatis anima [O soul of health]! Happy"
+  },
+  {
+   "ref": "101v.12",
+   "text": "are you, holy soul. Remember that you cannot escape"
+  },
+  {
+   "ref": "101v.13",
+   "text": "death. When the time comes, then comes"
+  },
+  {
+   "ref": "101v.14",
+   "text": "the accuser with very many oppressors;"
+  },
+  {
+   "ref": "101v.15",
+   "text": "when they see that your soul is surrounded"
+  },
+  {
+   "ref": "101v.16",
+   "text": "by the bright host of the holy angels"
+  },
+  {
+   "ref": "101v.17",
+   "text": "and is led tenderly gladdened"
+  },
+  {
+   "ref": "101v.18",
+   "text": "through the desert of exile into the kingdom of the father,"
+  },
+  {
+   "ref": "101v.19",
+   "text": "onto the inheritance of the brother, into the palace of the husband,"
+  },
+  {
+   "ref": "101v.20",
+   "text": "there you will be set in your father's lap;"
+  },
+  {
+   "ref": "101v.21",
+   "text": "there your brother embraces you with his right hand; there"
+  },
+  {
+   "ref": "101v.22",
+   "text": "your bridegroom loves you eternally. Because you"
+  },
+  {
+   "ref": "102r.1",
+   "text": "love him here, the evil spirits wonder"
+  },
+  {
+   "ref": "102r.2",
+   "text": "and say: Who is this who goes up through"
+  },
+  {
+   "ref": "102r.3",
+   "text": "the desert and leans upon her beloved? Who leans"
+  },
+  {
+   "ref": "102r.4",
+   "text": "upon his beloved, except one who has from God all"
+  },
+  {
+   "ref": "102r.5",
+   "text": "the good that he does? He can stand so that he does not fall."
+  },
+  {
+   "ref": "102r.6",
+   "text": "So do you, when you ascribe all your works"
+  },
+  {
+   "ref": "102r.7",
+   "text": "to him. Then follows what God says:"
+  },
+  {
+   "ref": "102r.8",
+   "text": "Under the apple tree, there I revived you;"
+  },
+  {
+   "ref": "102r.9",
+   "text": "there your mother was corrupted, and you were"
+  },
+  {
+   "ref": "102r.10",
+   "text": "revived. Here you should begin. That may be"
+  },
+  {
+   "ref": "102r.11",
+   "text": "said of the tree under which the first mother"
+  },
+  {
+   "ref": "102r.12",
+   "text": "was corrupted, in paradise. There"
+  },
+  {
+   "ref": "102r.13",
+   "text": "at one stroke was the holy providence, and there came about"
+  },
+  {
+   "ref": "102r.14",
+   "text": "under the tree: where Eve fell, there"
+  },
+  {
+   "ref": "102r.15",
+   "text": "Mary was foreseen and revived for the help of the"
+  },
+  {
+   "ref": "102r.16",
+   "text": "others; where Adam fell, there Christ was promised to us,"
+  },
+  {
+   "ref": "102r.17",
+   "text": "to redeem all those whom his heart had"
+  },
+  {
+   "ref": "102r.18",
+   "text": "foreseen for eternal life. The other"
+  },
+  {
+   "ref": "102r.19",
+   "text": "tree, that was the holy cross. There the synagogue"
+  },
+  {
+   "ref": "102r.20",
+   "text": "was rejected; there the church was redeemed. That is also"
+  },
+  {
+   "ref": "102r.21",
+   "text": "our body, which is made of the earth, which is also called our"
+  },
+  {
+   "ref": "102r.22",
+   "text": "mother; with what she was wounded, with that"
+  },
+  {
+   "ref": "102v.1",
+   "text": "the soul is redeemed. Therefore hope comes about. The pain of"
+  },
+  {
+   "ref": "102v.2",
+   "text": "death brings you the joy of eternal"
+  },
+  {
+   "ref": "102v.3",
+   "text": "life, if you keep for him brotherly love"
+  },
+  {
+   "ref": "102v.4",
+   "text": "and childlike loyalty. God rebukes"
+  },
+  {
+   "ref": "102v.5",
+   "text": "the maidens who long harden themselves and"
+  },
+  {
+   "ref": "102v.6",
+   "text": "put off their perfection against him; he invites them rebuking,"
+  },
+  {
+   "ref": "102v.7",
+   "text": "and yet rebukes lovingly. Those are the ones who from"
+  },
+  {
+   "ref": "102v.8",
+   "text": "childhood have been lukewarm, so that they are [neither] cold"
+  },
+  {
+   "ref": "102v.9",
+   "text": "in the fear of God nor hot in the love of God. Now they must"
+  },
+  {
+   "ref": "102v.10",
+   "text": "nevertheless at some time come to him."
+  },
+  {
+   "ref": "102v.11",
+   "text": "Make me a seal for you upon your heart,"
+  },
+  {
+   "ref": "102v.12",
+   "text": "and let me be a seal upon your arm,"
+  },
+  {
+   "ref": "102v.13",
+   "text": "for my love is as strong as death"
+  },
+  {
+   "ref": "102v.14",
+   "text": "towards you; but your jealousy is harsher than"
+  },
+  {
+   "ref": "102v.15",
+   "text": "hell towards me. That is: I created you unknowing"
+  },
+  {
+   "ref": "102v.16",
+   "text": "for an honour of the eternal kingdom, so that you, knowing,"
+  },
+  {
+   "ref": "102v.17",
+   "text": "might seek me out. I redeemed you with my death"
+  },
+  {
+   "ref": "102v.18",
+   "text": "when you fell into your desire, so that you might desire me lovingly."
+  },
+  {
+   "ref": "102v.19",
+   "text": "I drew you, young [and] unwilling, into my"
+  },
+  {
+   "ref": "102v.20",
+   "text": "chamber, onto the bed of spiritual rest, so that when"
+  },
+  {
+   "ref": "102v.21",
+   "text": "you come to your senses, you might love me before"
+  },
+  {
+   "ref": "102v.22",
+   "text": "all things and above all things. I have kept you"
+  },
+  {
+   "ref": "103r.1",
+   "text": "from crimes against your will, so that you might"
+  },
+  {
+   "ref": "103r.2",
+   "text": "serve me willingly. All this you have overlooked with ill will;"
+  },
+  {
+   "ref": "103r.3",
+   "text": "but I have loved you with all my heart,"
+  },
+  {
+   "ref": "103r.4",
+   "text": "as a child and as a spouse. Now it is time that you come,"
+  },
+  {
+   "ref": "103r.5",
+   "text": "whether you will in your youth, or else"
+  },
+  {
+   "ref": "103r.6",
+   "text": "in your old age. Set me as a seal"
+  },
+  {
+   "ref": "103r.7",
+   "text": "so that your heart is wholly taken up with useful things,"
+  },
+  {
+   "ref": "103r.8",
+   "text": "either holy thoughts or brotherly"
+  },
+  {
+   "ref": "103r.9",
+   "text": "benefit. When your heart grows warm with a"
+  },
+  {
+   "ref": "103r.10",
+   "text": "prevenient love, without your deserving, then set me"
+  },
+  {
+   "ref": "103r.11",
+   "text": "upon it, so that you come with desire to my"
+  },
+  {
+   "ref": "103r.12",
+   "text": "knowledge. Then your soul becomes like the seal,"
+  },
+  {
+   "ref": "103r.13",
+   "text": "like the wax. Then it is fearsome to my enemy; then"
+  },
+  {
+   "ref": "103r.14",
+   "text": "it is comforting to you yourself, and restful, as Ambrose"
+  },
+  {
+   "ref": "103r.15",
+   "text": "says: the wicked man is a torment to himself and"
+  },
+  {
+   "ref": "103r.16",
+   "text": "carries hell with him. So you have then here"
+  },
+  {
+   "ref": "103r.17",
+   "text": "in this life received eternal life; then your"
+  },
+  {
+   "ref": "103r.18",
+   "text": "soul has within it an unspeakable joy. So"
+  },
+  {
+   "ref": "103r.19",
+   "text": "you shall seal me upon your arm, so that"
+  },
+  {
+   "ref": "103r.20",
+   "text": "you ascribe all your good works to my"
+  },
+  {
+   "ref": "103r.21",
+   "text": "freely given grace, and intend me in all"
+  },
+  {
+   "ref": "103r.22",
+   "text": "your works. This sealing is the knowledge of God,"
+  },
+  {
+   "ref": "103v.1",
+   "text": "for the more you have of God's wisdom,"
+  },
+  {
+   "ref": "103v.2",
+   "text": "the better you are sealed, that is, like to God. Therefore"
+  },
+  {
+   "ref": "103v.3",
+   "text": "he says: the lamps of those who love burn"
+  },
+  {
+   "ref": "103v.4",
+   "text": "and blaze. As the worldly-greedy burn"
+  },
+  {
+   "ref": "103v.5",
+   "text": "for riches and for honour, so their heart burns"
+  },
+  {
+   "ref": "103v.6",
+   "text": "when they come into my presence, so that it"
+  },
+  {
+   "ref": "103v.7",
+   "text": "blazes for a time. Perhaps it often happens"
+  },
+  {
+   "ref": "103v.8",
+   "text": "that God's chosen are sometimes troubled"
+  },
+  {
+   "ref": "103v.9",
+   "text": "so that they keep their humility. That very thing is good for them, for"
+  },
+  {
+   "ref": "103v.10",
+   "text": "the more often the child falls, the more surely it afterwards"
+  },
+  {
+   "ref": "103v.11",
+   "text": "walks. Therefore it says hereafter:"
+  },
+  {
+   "ref": "103v.12",
+   "text": "the many waters could not quench the"
+  },
+  {
+   "ref": "103v.13",
+   "text": "love of my spouse. It often happens"
+  },
+  {
+   "ref": "103v.14",
+   "text": "that he who long delays becomes the very strongly loving one,"
+  },
+  {
+   "ref": "103v.15",
+   "text": "as the adulescentulae, the young maidens,"
+  },
+  {
+   "ref": "103v.16",
+   "text": "who hold back so long, become either"
+  },
+  {
+   "ref": "103v.17",
+   "text": "very perfect or else very worthless. The"
+  },
+  {
+   "ref": "103v.18",
+   "text": "good, the more the devil turns persecution on them, the"
+  },
+  {
+   "ref": "103v.19",
+   "text": "harder they burn in his love. What are"
+  },
+  {
+   "ref": "103v.20",
+   "text": "the waters but the temptations, which a good man"
+  },
+  {
+   "ref": "103v.21",
+   "text": "resists at all times, and so fights that he comes out purer"
+  },
+  {
+   "ref": "103v.22",
+   "text": "than he went in? He gives all his"
+  },
+  {
+   "ref": "104r.1",
+   "text": "goods for a pure life; he gladly gives his body for"
+  },
+  {
+   "ref": "104r.2",
+   "text": "a pure heart; he gladly gives his soul to win God,"
+  },
+  {
+   "ref": "104r.3",
+   "text": "as he boasts that we love him. If a man"
+  },
+  {
+   "ref": "104r.4",
+   "text": "gives all his goods, it is the least to him compared"
+  },
+  {
+   "ref": "104r.5",
+   "text": "with my love. Now see who these are: they are those"
+  },
+  {
+   "ref": "104r.6",
+   "text": "to whom the spiritual life tastes good. They gather"
+  },
+  {
+   "ref": "104r.7",
+   "text": "the virtues, which taste better to them than all they"
+  },
+  {
+   "ref": "104r.8",
+   "text": "left. Then there are others who count and consider what"
+  },
+  {
+   "ref": "104r.9",
+   "text": "they have given up, not what they are to gain;"
+  },
+  {
+   "ref": "104r.10",
+   "text": "to them poverty tastes bad, therefore"
+  },
+  {
+   "ref": "104r.11",
+   "text": "they do not gain many virtues, for they"
+  },
+  {
+   "ref": "104r.12",
+   "text": "strive backwards to the worldly things which they"
+  },
+  {
+   "ref": "104r.13",
+   "text": "have left. Then there are others who taste the"
+  },
+  {
+   "ref": "104r.14",
+   "text": "holy virtues so that it is dearer to them to be"
+  },
+  {
+   "ref": "104r.15",
+   "text": "poor and despised in this life"
+  },
+  {
+   "ref": "104r.16",
+   "text": "than all the alms they gave before."
+  },
+  {
+   "ref": "104r.17",
+   "text": "These please God; he increases their virtue from day"
+  },
+  {
+   "ref": "104r.18",
+   "text": "to day. That is: they go from virtue to virtue."
+  },
+  {
+   "ref": "104r.19",
+   "text": "So those others come from one vice to a greater"
+  },
+  {
+   "ref": "104r.20",
+   "text": "vice, for they are wearied by all the"
+  },
+  {
+   "ref": "104r.21",
+   "text": "good things they see. Therefore God says hereafter:"
+  },
+  {
+   "ref": "104r.22",
+   "text": "our sister is not grown; what shall we do with her"
+  },
+  {
+   "ref": "104v.1",
+   "text": "now we are to go forth to the bridal bed? Now she has no"
+  },
+  {
+   "ref": "104v.2",
+   "text": "breasts to raise a child, or milk"
+  },
+  {
+   "ref": "104v.3",
+   "text": "to suckle. That is: now we must take care"
+  },
+  {
+   "ref": "104v.4",
+   "text": "of the fruitful and entrust to them the barren,"
+  },
+  {
+   "ref": "104v.5",
+   "text": "until they all grow up, so that God may draw them with"
+  },
+  {
+   "ref": "104v.6",
+   "text": "love to his bridal bed. Now we must"
+  },
+  {
+   "ref": "104v.7",
+   "text": "take care what kind she is. If she is"
+  },
+  {
+   "ref": "104v.8",
+   "text": "so strong that one may call her a wall, then help her"
+  },
+  {
+   "ref": "104v.9",
+   "text": "to be built up a silver bulwark, that is,"
+  },
+  {
+   "ref": "104v.10",
+   "text": "teach her with words and with deeds, so that she"
+  },
+  {
+   "ref": "104v.11",
+   "text": "may be of benefit to others. If we find among them"
+  },
+  {
+   "ref": "104v.12",
+   "text": "any that may be called a door,"
+  },
+  {
+   "ref": "104v.13",
+   "text": "we join it together with cedar"
+  },
+  {
+   "ref": "104v.14",
+   "text": "boards. The door signifies those"
+  },
+  {
+   "ref": "104v.15",
+   "text": "who are not of unsteady mind, for the"
+  },
+  {
+   "ref": "104v.16",
+   "text": "cedar is steadfast and does not rot. But"
+  },
+  {
+   "ref": "104v.17",
+   "text": "strong faith, that is the door and an"
+  },
+  {
+   "ref": "104v.18",
+   "text": "entrance to eternal life. This God wants of"
+  },
+  {
+   "ref": "104v.19",
+   "text": "us with force: that our faith be greater"
+  },
+  {
+   "ref": "104v.20",
+   "text": "than that of worldly people. He called Peter one"
+  },
+  {
+   "ref": "104v.21",
+   "text": "of little faith, although his was greater"
+  },
+  {
+   "ref": "104v.22",
+   "text": "than the woman's, whom he called one of great"
+  },
+  {
+   "ref": "105r.1",
+   "text": "faith. Since God requires more of us than of"
+  },
+  {
+   "ref": "105r.2",
+   "text": "worldly people, so let us believe, for as we"
+  },
+  {
+   "ref": "105r.3",
+   "text": "believe, so it happens to us. The door of faith"
+  },
+  {
+   "ref": "105r.4",
+   "text": "shall be joined to the wall of"
+  },
+  {
+   "ref": "105r.5",
+   "text": "holy humility, which is a wall and a"
+  },
+  {
+   "ref": "105r.6",
+   "text": "guardian of God's castle. The silver bulwark"
+  },
+  {
+   "ref": "105r.7",
+   "text": "is Scripture, which is refined"
+  },
+  {
+   "ref": "105r.8",
+   "text": "in the fire with holy love. It"
+  },
+  {
+   "ref": "105r.9",
+   "text": "should be a bulwark for us against the weapons"
+  },
+  {
+   "ref": "105r.10",
+   "text": "of the enemies. Now the bride speaks, who"
+  },
+  {
+   "ref": "105r.11",
+   "text": "rejoices that she has come to his knowledge:"
+  },
+  {
+   "ref": "105r.12",
+   "text": "I am a wall and my breasts are"
+  },
+  {
+   "ref": "105r.13",
+   "text": "a tower. That is: I am a wall of"
+  },
+  {
+   "ref": "105r.14",
+   "text": "willing humility and of willing poverty."
+  },
+  {
+   "ref": "105r.15",
+   "text": "Therefore my milk, with which I raise your children,"
+  },
+  {
+   "ref": "105r.16",
+   "text": "is the love of God and of my neighbour."
+  },
+  {
+   "ref": "105r.17",
+   "text": "Now [let us] speak of the first and most blessed,"
+  },
+  {
+   "ref": "105r.18",
+   "text": "for whom this book was begun,"
+  },
+  {
+   "ref": "105r.19",
+   "text": "whose own this chapter is. She is a wall which the hand"
+  },
+  {
+   "ref": "105r.20",
+   "text": "of wisdom has built, which the finger"
+  },
+  {
+   "ref": "105r.21",
+   "text": "of holy goodness has smoothed, which the holy"
+  },
+  {
+   "ref": "105r.22",
+   "text": "power of the eternal Father has dried,"
+  },
+  {
+   "ref": "105v.1",
+   "text": "which is whitened with holy faith [and] chastity,"
+  },
+  {
+   "ref": "105v.2",
+   "text": "which is crenellated with the holy virtues,"
+  },
+  {
+   "ref": "105v.3",
+   "text": "which is founded on holy humility,"
+  },
+  {
+   "ref": "105v.4",
+   "text": "which is fortified with the strong silver"
+  },
+  {
+   "ref": "105v.5",
+   "text": "towers, that is, her innocent life and her"
+  },
+  {
+   "ref": "105v.6",
+   "text": "pure conscience. That is the mother of the Redeemer,"
+  },
+  {
+   "ref": "105v.7",
+   "text": "who was the first joy of human salvation."
+  },
+  {
+   "ref": "105v.8",
+   "text": "She is also a wall in which all are saved"
+  },
+  {
+   "ref": "105v.9",
+   "text": "whom his willing heart has foreseen"
+  },
+  {
+   "ref": "105v.10",
+   "text": "and marked for eternal life. Now"
+  },
+  {
+   "ref": "105v.11",
+   "text": "no one has breasts full of milk unless she were"
+  },
+  {
+   "ref": "105v.12",
+   "text": "fully grown; that was my gracious Lady. She"
+  },
+  {
+   "ref": "105v.13",
+   "text": "was fully grown in the holy virtues and"
+  },
+  {
+   "ref": "105v.14",
+   "text": "in every kind of holiness. Therefore the milk"
+  },
+  {
+   "ref": "105v.15",
+   "text": "is her holy chastity and her humility, for imitating"
+  },
+  {
+   "ref": "105v.16",
+   "text": "and for suckling the maidens who wish to come"
+  },
+  {
+   "ref": "105v.17",
+   "text": "to the royal bridal bed of his"
+  },
+  {
+   "ref": "105v.18",
+   "text": "full love. The Peacemaker has made a vineyard;"
+  },
+  {
+   "ref": "105v.19",
+   "text": "that is the vineyard which has"
+  },
+  {
+   "ref": "105v.20",
+   "text": "the multitude of the people; that is the vineyard of"
+  },
+  {
+   "ref": "105v.21",
+   "text": "holy Christendom, which is enclosed"
+  },
+  {
+   "ref": "105v.22",
+   "text": "by the wall of which we spoke before. It the"
+  },
+  {
+   "ref": "106r.1",
+   "text": "hand has planted, and has reconciled it by his"
+  },
+  {
+   "ref": "106r.2",
+   "text": "death, and has won peace for the penitent. Since"
+  },
+  {
+   "ref": "106r.3",
+   "text": "God's ascension it has been steadfast and growing,"
+  },
+  {
+   "ref": "106r.4",
+   "text": "for it is entrusted to the good vinedressers. As it"
+  },
+  {
+   "ref": "106r.5",
+   "text": "says: the Lord has entrusted his vineyard"
+  },
+  {
+   "ref": "106r.6",
+   "text": "to the patriarchs and the prophets, the apostles,"
+  },
+  {
+   "ref": "106r.7",
+   "text": "the martyrs, the teachers; these are the vinedressers"
+  },
+  {
+   "ref": "106r.8",
+   "text": "to whom the faithful God has entrusted his exiled"
+  },
+  {
+   "ref": "106r.9",
+   "text": "spouse and her children. These are the ungrown"
+  },
+  {
+   "ref": "106r.10",
+   "text": "orphans, who, still without virtue, are to be raised"
+  },
+  {
+   "ref": "106r.11",
+   "text": "toward his perfect love."
+  },
+  {
+   "ref": "106r.12",
+   "text": "These are the vintagers who"
+  },
+  {
+   "ref": "106r.13",
+   "text": "harvest the vineyard and press the berries. Blessed is he whom"
+  },
+  {
+   "ref": "106r.14",
+   "text": "God favours, who is then his wine, who is laid in his cellar;"
+  },
+  {
+   "ref": "106r.15",
+   "text": "blessed is he. God forgot him who"
+  },
+  {
+   "ref": "106r.16",
+   "text": "on that day is thrown before the swine, so"
+  },
+  {
+   "ref": "106r.17",
+   "text": "that he is called the husks. Whoever on that day"
+  },
+  {
+   "ref": "106r.18",
+   "text": "is honoured, to him shame never happened;"
+  },
+  {
+   "ref": "106r.19",
+   "text": "whoever on that day is put to shame, to him"
+  },
+  {
+   "ref": "106r.20",
+   "text": "no true honour ever happened. Therefore whatever transitory"
+  },
+  {
+   "ref": "106r.21",
+   "text": "sorrow befalls us, let it be light to us;"
+  },
+  {
+   "ref": "106r.22",
+   "text": "whatever transitory"
+  },
+  {
+   "ref": "106v.1",
+   "text": "pleasure befalls us, let it be indifferent to us. For this"
+  },
+  {
+   "ref": "106v.2",
+   "text": "God has created angelic guard for us besides Scripture, so that"
+  },
+  {
+   "ref": "106v.3",
+   "text": "we may keep ourselves. Now a man gladly gives a thousand"
+  },
+  {
+   "ref": "106v.4",
+   "text": "silver pennies to have a share in the"
+  },
+  {
+   "ref": "106v.5",
+   "text": "vintage. Who is called a man, except him who"
+  },
+  {
+   "ref": "106v.6",
+   "text": "has manly virtue? He gladly gives all earthly"
+  },
+  {
+   "ref": "106v.7",
+   "text": "riches so that on the last day he may not come to poverty"
+  },
+  {
+   "ref": "106v.8",
+   "text": "at all. The wise man, however, gives his body up,"
+  },
+  {
+   "ref": "106v.9",
+   "text": "so that after this life he may escape the harsh punishment."
+  },
+  {
+   "ref": "106v.10",
+   "text": "For whatever perishable things we give, that is like a"
+  },
+  {
+   "ref": "106v.11",
+   "text": "nothing compared to gold. The stamp on the penny"
+  },
+  {
+   "ref": "106v.12",
+   "text": "signifies God, to whom the soul is like. The"
+  },
+  {
+   "ref": "106v.13",
+   "text": "body is whole above, divided below. That means it"
+  },
+  {
+   "ref": "106v.14",
+   "text": "has above a head, below feet."
+  },
+  {
+   "ref": "106v.15",
+   "text": "So it is with our will: our legs and feet; the"
+  },
+  {
+   "ref": "106v.16",
+   "text": "head is our ratio, that is reason,"
+  },
+  {
+   "ref": "106v.17",
+   "text": "which governs the"
+  },
+  {
+   "ref": "106v.18",
+   "text": "two wills,"
+  },
+  {
+   "ref": "106v.19",
+   "text": "the one of the"
+  },
+  {
+   "ref": "106v.20",
+   "text": "needs of the body, the other"
+  },
+  {
+   "ref": "106v.21",
+   "text": "of the soul. Your memory is a book in which you"
+  },
+  {
+   "ref": "106v.22",
+   "text": "grind your thoughts and eat [them]. If"
+  },
+  {
+   "ref": "107r.1",
+   "text": "they are then useful and good, your soul becomes"
+  },
+  {
+   "ref": "107r.2",
+   "text": "fat and fruitful and full of life and bodily vigour with God."
+  },
+  {
+   "ref": "107r.3",
+   "text": "But if they are of the world, then you poison your soul, as it were"
+  },
+  {
+   "ref": "107r.4",
+   "text": "with venom. For just as much as the body can live"
+  },
+  {
+   "ref": "107r.5",
+   "text": "on venomous fare, just so much can"
+  },
+  {
+   "ref": "107r.6",
+   "text": "the soul live with worldly thoughts. God"
+  },
+  {
+   "ref": "107r.7",
+   "text": "departs from it: that is its death, as the body dies when"
+  },
+  {
+   "ref": "107r.8",
+   "text": "the soul departs from it. But to the good masters"
+  },
+  {
+   "ref": "107r.9",
+   "text": "two hundred pennies more will be given:"
+  },
+  {
+   "ref": "107r.10",
+   "text": "to them comes eternal life, that is a thousand, twice ten tens,"
+  },
+  {
+   "ref": "107r.11",
+   "text": "that is the bliss of body and soul which they have"
+  },
+  {
+   "ref": "107r.12",
+   "text": "in thoughts and in words."
+  },
+  {
+   "ref": "107r.13",
+   "text": "Although I have entrusted my vineyard"
+  },
+  {
+   "ref": "107r.14",
+   "text": "to good tenants, I keep watch over it myself"
+  },
+  {
+   "ref": "107r.15",
+   "text": "for the sake of my children who love, as I promised them:"
+  },
+  {
+   "ref": "107r.16",
+   "text": "I am with you all for the span of your life,"
+  },
+  {
+   "ref": "107r.17",
+   "text": "until the end of this world. I sometimes let them"
+  },
+  {
+   "ref": "107r.18",
+   "text": "be sorely tempted before my eyes"
+  },
+  {
+   "ref": "107r.19",
+   "text": "for their betterment; for if I did not watch over"
+  },
+  {
+   "ref": "107r.20",
+   "text": "them, they would be lost. As it says:"
+  },
+  {
+   "ref": "107r.21",
+   "text": "neither shall he sleep who keeps Israel."
+  },
+  {
+   "ref": "107r.22",
+   "text": "Your thousand pennies are kept for you,"
+  },
+  {
+   "ref": "107v.1",
+   "text": "that means: God will keep your reward for you after"
+  },
+  {
+   "ref": "107v.2",
+   "text": "this life. Whoever desires it sooner is"
+  },
+  {
+   "ref": "107v.3",
+   "text": "foolish; for it is a beginning of holy hope"
+  },
+  {
+   "ref": "107v.4",
+   "text": "that a person is cast down here and then"
+  },
+  {
+   "ref": "107v.5",
+   "text": "bears every kind of lowliness and want patiently."
+  },
+  {
+   "ref": "107v.6",
+   "text": "He suffers temptation to his great"
+  },
+  {
+   "ref": "107v.7",
+   "text": "choosing after this life. God also presses"
+  },
+  {
+   "ref": "107v.8",
+   "text": "some down for the betterment of other people, so that he"
+  },
+  {
+   "ref": "107v.9",
+   "text": "becomes an equal to everyone. For one"
+  },
+  {
+   "ref": "107v.10",
+   "text": "draws the stone far back when one wants"
+  },
+  {
+   "ref": "107v.11",
+   "text": "to throw it far: so God does; he presses down first one whom he"
+  },
+  {
+   "ref": "107v.12",
+   "text": "wants to raise. That means a thousand pennies: that you"
+  },
+  {
+   "ref": "107v.13",
+   "text": "here despise all fleshly delight; for that"
+  },
+  {
+   "ref": "107v.14",
+   "text": "God gives you delight a hundred thousandfold in"
+  },
+  {
+   "ref": "107v.15",
+   "text": "his kingdom. Therefore it is to be despised here."
+  },
+  {
+   "ref": "107v.16",
+   "text": "Now the perfect souls say: since"
+  },
+  {
+   "ref": "107v.17",
+   "text": "evil times shall not run short for me, then make room for me from"
+  },
+  {
+   "ref": "107v.18",
+   "text": "temptation, so that I may freely hear your word"
+  },
+  {
+   "ref": "107v.19",
+   "text": "and keep it, as it says:"
+  },
+  {
+   "ref": "107v.20",
+   "text": "You who dwell in the garden, your friends"
+  },
+  {
+   "ref": "107v.21",
+   "text": "are listening; let me hear your voice."
+  },
+  {
+   "ref": "107v.22",
+   "text": "Those are the holy hearers. There is need of this,"
+  },
+  {
+   "ref": "108r.1",
+   "text": "since we bear exile heavily with many"
+  },
+  {
+   "ref": "108r.2",
+   "text": "torments, that it be our joy that we gladly read of him"
+  },
+  {
+   "ref": "108r.3",
+   "text": "and hear and think."
+  },
+  {
+   "ref": "108r.4",
+   "text": "For it is everyone's custom that every lover makes leisure for himself"
+  },
+  {
+   "ref": "108r.5",
+   "text": "to think and to reflect lovingly."
+  },
+  {
+   "ref": "108r.6",
+   "text": "He loves the people who tell him"
+  },
+  {
+   "ref": "108r.7",
+   "text": "about his beloved; he seeks the ways where he"
+  },
+  {
+   "ref": "108r.8",
+   "text": "expects him; he loves all the paths of his footprints."
+  },
+  {
+   "ref": "108r.9",
+   "text": "Thus he shows him faithfulness in every kind"
+  },
+  {
+   "ref": "108r.10",
+   "text": "of thing. Even if he has good times in all prosperity,"
+  },
+  {
+   "ref": "108r.11",
+   "text": "he still longs weeping for him. Since we"
+  },
+  {
+   "ref": "108r.12",
+   "text": "have at all times the worst, it is right that we long"
+  },
+  {
+   "ref": "108r.13",
+   "text": "and lament weeping and grieve for"
+  },
+  {
+   "ref": "108r.14",
+   "text": "our spouse, by whom we are widowed"
+  },
+  {
+   "ref": "108r.15",
+   "text": "and orphaned, and he wants sorrow to be"
+  },
+  {
+   "ref": "108r.16",
+   "text": "commanded to us. For by commanding you work in"
+  },
+  {
+   "ref": "108r.17",
+   "text": "us, for you, most beloved, said: Beati qui"
+  },
+  {
+   "ref": "108r.18",
+   "text": "lugent [blessed are they that mourn]. Hence we should rather seek"
+  },
+  {
+   "ref": "108r.19",
+   "text": "weeping than singing, and seek a"
+  },
+  {
+   "ref": "108r.20",
+   "text": "joyful sorrow rather than a bitter joy,"
+  },
+  {
+   "ref": "108r.21",
+   "text": "which must exist in worldly business. Now"
+  },
+  {
+   "ref": "108r.22",
+   "text": "our weeping joy can never"
+  },
+  {
+   "ref": "108v.1",
+   "text": "become fuller than when we say to our"
+  },
+  {
+   "ref": "108v.2",
+   "text": "beloved: fuge ame [flee from me]."
+  },
+  {
+   "ref": "108v.3",
+   "text": "Flee from me, my love, be like the"
+  },
+  {
+   "ref": "108v.4",
+   "text": "roe and the young hart upon the"
+  },
+  {
+   "ref": "108v.5",
+   "text": "mountain of spices. That means: I cannot"
+  },
+  {
+   "ref": "108v.6",
+   "text": "have the royal presence"
+  },
+  {
+   "ref": "108v.7",
+   "text": "of your company. Now help me so that I do not fall"
+  },
+  {
+   "ref": "108v.8",
+   "text": "into the deceitful presence of the dying"
+  },
+  {
+   "ref": "108v.9",
+   "text": "world. For whoever consoles himself for exile with"
+  },
+  {
+   "ref": "108v.10",
+   "text": "the world does not gain the sweet"
+  },
+  {
+   "ref": "108v.11",
+   "text": "tears. Now depart from me, for you take"
+  },
+  {
+   "ref": "108v.12",
+   "text": "from me all corruption of soul and body. Now let me have the"
+  },
+  {
+   "ref": "108v.13",
+   "text": "sweet tears of your gracious compunction."
+  },
+  {
+   "ref": "108v.14",
+   "text": "Now depart from me; you take away with you from me"
+  },
+  {
+   "ref": "108v.15",
+   "text": "the gentle words of your present"
+  },
+  {
+   "ref": "108v.16",
+   "text": "conversation, which I hope for at the last hour"
+  },
+  {
+   "ref": "108v.17",
+   "text": "of the resurrection, and leave me here in exile the"
+  },
+  {
+   "ref": "108v.18",
+   "text": "sharp words of your enemies. Now depart from me"
+  },
+  {
+   "ref": "108v.19",
+   "text": "and take away with you from me the joyful sight"
+  },
+  {
+   "ref": "108v.20",
+   "text": "of your persecutors. Now depart from me and take"
+  },
+  {
+   "ref": "108v.21",
+   "text": "away with you from me the present delight"
+  },
+  {
+   "ref": "108v.22",
+   "text": "of all bodily rest, and leave me here all that"
+  },
+  {
+   "ref": "109r.1",
+   "text": "you suffered in exile, all the persecution of rejected people,"
+  },
+  {
+   "ref": "109r.2",
+   "text": "and have toward me the habit of the roe,"
+  },
+  {
+   "ref": "109r.3",
+   "text": "which never climbs so high that it does not think"
+  },
+  {
+   "ref": "109r.4",
+   "text": "back to its nest, where it has left its young."
+  },
+  {
+   "ref": "109r.5",
+   "text": "However high you are in your might,"
+  },
+  {
+   "ref": "109r.6",
+   "text": "remember us poor ones; we lie in the hard nest"
+  },
+  {
+   "ref": "109r.7",
+   "text": "and wait for you in great hunger. Have"
+  },
+  {
+   "ref": "109r.8",
+   "text": "the habit of the calf, which never leaps so high"
+  },
+  {
+   "ref": "109r.9",
+   "text": "that it does not turn back to its siblings"
+  },
+  {
+   "ref": "109r.10",
+   "text": "and sometimes shows itself. So do you: show"
+  },
+  {
+   "ref": "109r.11",
+   "text": "me sometimes some sign of your secret"
+  },
+  {
+   "ref": "109r.12",
+   "text": "sweetness, that you have not forgotten me"
+  },
+  {
+   "ref": "109r.13",
+   "text": "in this exile. And do it on the mountains of"
+  },
+  {
+   "ref": "109r.14",
+   "text": "spices: these are God's chosen,"
+  },
+  {
+   "ref": "109r.15",
+   "text": "with whom you sometimes give me rest"
+  },
+  {
+   "ref": "109r.16",
+   "text": "and lighten the medicine of my affliction,"
+  },
+  {
+   "ref": "109r.17",
+   "text": "which the good give one another on this fearful"
+  },
+  {
+   "ref": "109r.18",
+   "text": "way of exile. That is the mountain"
+  },
+  {
+   "ref": "109r.19",
+   "text": "of good spice herbs which cleanse their heart."
+  },
+  {
+   "ref": "109r.20",
+   "text": "There God gathers with the good upon the mountain,"
+  },
+  {
+   "ref": "109r.21",
+   "text": "for it is written: wherever two gather"
+  },
+  {
+   "ref": "109r.22",
+   "text": "in my name, there I am with them."
+  },
+  {
+   "ref": "109v.1",
+   "text": "Now hear: this book began with"
+  },
+  {
+   "ref": "109v.2",
+   "text": "a royal joy; it ends"
+  },
+  {
+   "ref": "109v.3",
+   "text": "with an exile's lament. It began"
+  },
+  {
+   "ref": "109v.4",
+   "text": "with a royal song; now it goes"
+  },
+  {
+   "ref": "109v.5",
+   "text": "out with heartfelt weeping. It began"
+  },
+  {
+   "ref": "109v.6",
+   "text": "with a kindly kiss; now they part"
+  },
+  {
+   "ref": "109v.7",
+   "text": "with a perfect love. For"
+  },
+  {
+   "ref": "109v.8",
+   "text": "it is a teaching of the loving knowledge of God."
+  },
+  {
+   "ref": "109v.9",
+   "text": "In this book the brides of almighty"
+  },
+  {
+   "ref": "109v.10",
+   "text": "God shall have their mirror, and shall"
+  },
+  {
+   "ref": "109v.11",
+   "text": "attentively take note of their own countenance"
+  },
+  {
+   "ref": "109v.12",
+   "text": "and their neighbour's, how they please their spouse,"
+  },
+  {
+   "ref": "109v.13",
+   "text": "for he looks on them at all times with"
+  },
+  {
+   "ref": "109v.14",
+   "text": "gracious eyes. That is when the flesh begins to cool"
+  },
+  {
+   "ref": "109v.15",
+   "text": "and the spirit begins to warm. That means:"
+  },
+  {
+   "ref": "109v.16",
+   "text": "when worldly love cools in you and when"
+  },
+  {
+   "ref": "109v.17",
+   "text": "the love of eternal life grows hot in you; when"
+  },
+  {
+   "ref": "109v.18",
+   "text": "the heat of anger cools in you, then"
+  },
+  {
+   "ref": "109v.19",
+   "text": "love of one's neighbour is kindled in you; when"
+  },
+  {
+   "ref": "109v.20",
+   "text": "the heat of unchastity cools in you, then"
+  },
+  {
+   "ref": "109v.21",
+   "text": "first of all the love of the good spirit grows hot"
+  },
+  {
+   "ref": "109v.22",
+   "text": "toward the true husband: that is your creator,"
+  },
+  {
+   "ref": "110r.1",
+   "text": "your redeemer, your lover."
+  },
+  {
+   "ref": "110r.2",
+   "text": "Now you should take note when he visits you"
+  },
+  {
+   "ref": "110r.3",
+   "text": "with the seven gifts of the Holy Spirit."
+  },
+  {
+   "ref": "110r.4",
+   "text": "The spirit of filial fear: that is led"
+  },
+  {
+   "ref": "110r.5",
+   "text": "to the heart by sweet contrition, but it is"
+  },
+  {
+   "ref": "110r.6",
+   "text": "made firm there by perfect humility; for humility"
+  },
+  {
+   "ref": "110r.7",
+   "text": "and contrition and fear of God are"
+  },
+  {
+   "ref": "110r.8",
+   "text": "never parted for long."
+  },
+  {
+   "ref": "110r.9",
+   "text": "The spirit of holy goodness: that brings you"
+  },
+  {
+   "ref": "110r.10",
+   "text": "sweet hope; it is made firm in you when you"
+  },
+  {
+   "ref": "110r.11",
+   "text": "do good in return for evil. That makes your hope"
+  },
+  {
+   "ref": "110r.12",
+   "text": "grow until it becomes truth. Therefore"
+  },
+  {
+   "ref": "110r.13",
+   "text": "the spirit of goodness and"
+  },
+  {
+   "ref": "110r.14",
+   "text": "hope and perfect forgiveness are not parted"
+  },
+  {
+   "ref": "110r.15",
+   "text": "for long."
+  },
+  {
+   "ref": "110r.16",
+   "text": "The spirit of knowledge: that God sends you"
+  },
+  {
+   "ref": "110r.17",
+   "text": "by his messenger, that is holy obedience."
+  },
+  {
+   "ref": "110r.18",
+   "text": "It is made firm in you by sweet tears and"
+  },
+  {
+   "ref": "110r.19",
+   "text": "by tears of understanding; for whoever"
+  },
+  {
+   "ref": "110r.20",
+   "text": "is obedient, in him the spirit of"
+  },
+  {
+   "ref": "110r.21",
+   "text": "eternal knowledge reigns; he can have sweet compunction"
+  },
+  {
+   "ref": "110r.22",
+   "text": "and pure devotion."
+  },
+  {
+   "ref": "110v.1",
+   "text": "But the spirit of fortitude: that is brought to you by"
+  },
+  {
+   "ref": "110v.2",
+   "text": "patience; it is made firm in you by zeal for God. For"
+  },
+  {
+   "ref": "110v.3",
+   "text": "you should never for your patience forget"
+  },
+  {
+   "ref": "110v.4",
+   "text": "God's justice. Then every kind of virtue grows."
+  },
+  {
+   "ref": "110v.5",
+   "text": "What virtue can be greater and more precious"
+  },
+  {
+   "ref": "110v.6",
+   "text": "than when a person conquers himself and"
+  },
+  {
+   "ref": "110v.7",
+   "text": "becomes master of his ways in his tribulation?"
+  },
+  {
+   "ref": "110v.8",
+   "text": "He who has the spirit of fortitude is"
+  },
+  {
+   "ref": "110v.9",
+   "text": "recognised by his temperance and by his"
+  },
+  {
+   "ref": "110v.10",
+   "text": "moderation, both in his patience and in his"
+  },
+  {
+   "ref": "110v.11",
+   "text": "steadfastness; in that he has right measure."
+  },
+  {
+   "ref": "110v.12",
+   "text": "Now you should recognise when the spirit"
+  },
+  {
+   "ref": "110v.13",
+   "text": "of counsel visits you: that is when curiosity"
+  },
+  {
+   "ref": "110v.14",
+   "text": "leaves you, so that you have no desire to see or"
+  },
+  {
+   "ref": "110v.15",
+   "text": "to hear strange things that do not"
+  },
+  {
+   "ref": "110v.16",
+   "text": "concern you. That is called gravity and virtuous"
+  },
+  {
+   "ref": "110v.17",
+   "text": "bearing. If you then have God's"
+  },
+  {
+   "ref": "110v.18",
+   "text": "mercy, it stands for you in measured"
+  },
+  {
+   "ref": "110v.19",
+   "text": "consolation. When the spirit of"
+  },
+  {
+   "ref": "110v.20",
+   "text": "understanding visits you, you shall recognise it by this:"
+  },
+  {
+   "ref": "110v.21",
+   "text": "then all the care for which you"
+  },
+  {
+   "ref": "110v.22",
+   "text": "have no need is laid aside in you: for the body and for"
+  },
+  {
+   "ref": "111r.1",
+   "text": "clothing and for all superfluous things,"
+  },
+  {
+   "ref": "111r.2",
+   "text": "but all your care then goes to the inward"
+  },
+  {
+   "ref": "111r.3",
+   "text": "beauty of your prayer and of your devotion. That spirit"
+  },
+  {
+   "ref": "111r.4",
+   "text": "the virtue *benignitas* [benignity], that is goodwill, makes steadfast for you."
+  },
+  {
+   "ref": "111r.5",
+   "text": "If you wish to know when the spirit"
+  },
+  {
+   "ref": "111r.6",
+   "text": "of wisdom has guided you: it is when with all"
+  },
+  {
+   "ref": "111r.7",
+   "text": "your heart you love silence and seek rest"
+  },
+  {
+   "ref": "111r.8",
+   "text": "in all things. If it happens that you have need"
+  },
+  {
+   "ref": "111r.9",
+   "text": "to speak, then you bring forth your speech"
+  },
+  {
+   "ref": "111r.10",
+   "text": "with few words, as it is written: the"
+  },
+  {
+   "ref": "111r.11",
+   "text": "wise man speaks with few words. That"
+  },
+  {
+   "ref": "111r.12",
+   "text": "spirit is guarded for you by long-suffering. To"
+  },
+  {
+   "ref": "111r.13",
+   "text": "put it briefly for you: as wise as you are, so much do you guard"
+  },
+  {
+   "ref": "111r.14",
+   "text": "your tongue; as reasonable as you are,"
+  },
+  {
+   "ref": "111r.15",
+   "text": "so much do you despise the body; as much as you"
+  },
+  {
+   "ref": "111r.16",
+   "text": "have good counsel, so much less do you have curiosity;"
+  },
+  {
+   "ref": "111r.17",
+   "text": "as strong as you are, so patient are you; as"
+  },
+  {
+   "ref": "111r.18",
+   "text": "knowing as you are of God's goodness, so much"
+  },
+  {
+   "ref": "111r.19",
+   "text": "do you do good in return for evil, for that is not done"
+  },
+  {
+   "ref": "111r.20",
+   "text": "by the hypocrites for long; as much"
+  },
+  {
+   "ref": "111r.21",
+   "text": "as you have of the fear of God, so humble"
+  },
+  {
+   "ref": "111r.22",
+   "text": "are you. By this letter you shall recognise"
+  },
+  {
+   "ref": "111v.1",
+   "text": "the spouses of almighty God: either that"
+  },
+  {
+   "ref": "111v.2",
+   "text": "they have this, or that they strive after it with zeal. Whoever"
+  },
+  {
+   "ref": "111v.3",
+   "text": "strives for it earnestly, even if he has not much"
+  },
+  {
+   "ref": "111v.4",
+   "text": "of these virtues, he is nevertheless called, for his"
+  },
+  {
+   "ref": "111v.5",
+   "text": "good will and for his earnestness, a bride"
+  },
+  {
+   "ref": "111v.6",
+   "text": "of almighty God. If he has no zeal, and"
+  },
+  {
+   "ref": "111v.7",
+   "text": "has the will to gain [them], these are"
+  },
+  {
+   "ref": "111v.8",
+   "text": "called *adolescentulae* [young maidens]. If he has neither the will nor"
+  },
+  {
+   "ref": "111v.9",
+   "text": "the earnest striving to gain the"
+  },
+  {
+   "ref": "111v.10",
+   "text": "virtues in this life, these are called"
+  },
+  {
+   "ref": "111v.11",
+   "text": "neither maidens nor brides, but"
+  },
+  {
+   "ref": "111v.12",
+   "text": "they are called the disinherited concubines, whom"
+  },
+  {
+   "ref": "111v.13",
+   "text": "God nevertheless sometimes saves through the short time"
+  },
+  {
+   "ref": "111v.14",
+   "text": "of repentance. Amen, Lord."
+  },
+  {
+   "ref": "111v.15",
+   "text": "This book belongs to Saint Trudpert the martyr."
+  }
+ ]
+}

@@ -1,0 +1,2318 @@
+{
+ "work_urn": "urn:rem:anonymous:m522",
+ "edition_urn": "urn:rem:anonymous:m522.ai-claude",
+ "source_edition": "urn:rem:anonymous:m522:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Sigenot (Karlsruhe, Landesbibl., Cod. Donaueschingen 74): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m522:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of the library's whole text of this work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1.1": "1.4–1.5: syntax loose; 'von Berne' seems to belong with Dietrich. 1.13: 'stach' (stabbed) is the reading as given. 3.4: 'den arn von lewen keln' is obscure (perhaps 'the eagle on lion's ... '); rendered literally, sense uncertain. 3.9: 'riche' read as 'riche' = 'räche' (avenge). 5.13: 'krefticlîche' breaks the rhyme with 'sich'; text may be corrupt. 6.13: 'mohte ich dires vertragen' taken as a rhetorical question; could also be read 'I could not forgive you this'. 7.12: 'walebluot' rendered 'blood of the fight' (from wal, slaughter). 8.13: 'mich riuwet neve und wîp' i.e. he grieves for Grîne and his wife (Hilde). 9.8: accusative 'den küenen Bernære' seems to resume the object of 'truoc'; '[carrying]' supplied.",
+  "9.10": "13.2a: 'ſach' appears to be a stray repetition of 'gesach' (13.1) carried onto its own line; rendered 'saw'. 17.2 'gesât' read as 'gesaget' (told). 17.4 'von garten': Hildebrand's usual epithet, rendered Garda. 17.6 'reisen' in 'ze manheit wile ich reisen den ... hêrren mîn' read as 'reizen' (spur on), with 'den ... hêrren mîn' as its object. 18.5 'he' is ambiguous: likely the giant falls before Hildebrand. 18.6 'erschalte' taken as transitive, 'set ringing', with 'daz houbet' (18.7) as its object.",
+  "18.8": "19.10: 'it' (ez) presumably the prison or their fate. 21.5–6 are elliptic ('I have an unlucky journey / done hither so grievously'); rendering tentative. 21.10: sense uncertain; may refer to Hildebrand or Dietrich growing weary. 23.8–11: the text seems compressed; the giant's sword is stuck in the shield and he wrenches it, breaking the strap; 'sword' may also be Hildebrand's. 24.12: 'he' who thought he had lost his life is ambiguous. 25.4 vezzel: sword-belt / shield-strap. 25.8–9: literally 'Hildebrand could not reach the head with his sword'. 25.12: stray 'wc' omitted as scanning error.",
+  "27.3": "28.2: 'wie mir geschihet' read as 'whatever befalls me'; the sense is uncertain. 32.4–10: the syntax is loose. 33.9: 'zuo ime' ('to him') is odd in the dwarf's mouth; it may be corrupt. 34.4: 'ner' is taken as 'nern' ('save'). 33.4–6: the neuter 'ez' and 'daz' refer to 'getwerc'.",
+  "35.12": "36.4–6: the sense is ironic (he 'paid' the giant what he asked). 37.10 'dârumbe man si gestê' is obscure; rendered by sense as 'one may rely on it'. 38.8 'sushulfensi' read as 'sus hulfen si'; 38.9 'hân' read as 'hiengen'/'had hung'. 40.1–40.6 appear to duplicate 41.1–41.3 and sit awkwardly before Hildebrand's speech in 40.7–13 (where 'the old man' tells Dietrich about Eggerich); the text may be disordered. 42.11 'batwât' taken as 'armour'. 42.13 'he fell' may refer to Hildebrand himself; the pronoun is ambiguous.",
+  "44.8": "44.11: 'von daz' is odd. It is read here as 'unz daz' ('until'), with Hildebrand in 44.12 as the subject who parted them from their cares. Taken literally, 'von daz' would mean 'from which' or 'because'. 44.13 is the closing line linking this poem to the Eckenlied."
+ },
+ "nodes": [
+  {
+   "ref": "1.1",
+   "text": "If you lords would now be silent,"
+  },
+  {
+   "ref": "1.2",
+   "text": "I would tell you strange tales"
+  },
+  {
+   "ref": "1.3",
+   "text": "of great hardship"
+  },
+  {
+   "ref": "1.4",
+   "text": "which lord Dietrich never shunned;"
+  },
+  {
+   "ref": "1.5",
+   "text": "of Bern, many a fight he fought,"
+  },
+  {
+   "ref": "1.6",
+   "text": "and that God preserved him;"
+  },
+  {
+   "ref": "1.7",
+   "text": "otherwise it could never have turned out so."
+  },
+  {
+   "ref": "1.8",
+   "text": "He often rode alone from Bern"
+  },
+  {
+   "ref": "1.9",
+   "text": "through many a rough forest;"
+  },
+  {
+   "ref": "1.10",
+   "text": "you may gladly hear of that."
+  },
+  {
+   "ref": "1.11",
+   "text": "Joy and sorrow befell him there;"
+  },
+  {
+   "ref": "1.12",
+   "text": "he struck many a warrior dead;"
+  },
+  {
+   "ref": "1.13",
+   "text": "after that he stabbed Ecke."
+  },
+  {
+   "ref": "2.1",
+   "text": "A shield he carried before his hand."
+  },
+  {
+   "ref": "2.2",
+   "text": "Then he found a warrior"
+  },
+  {
+   "ref": "2.3",
+   "text": "sleeping in the forest,"
+  },
+  {
+   "ref": "2.4",
+   "text": "who was the boldest man of all"
+  },
+  {
+   "ref": "2.5",
+   "text": "who ever had life."
+  },
+  {
+   "ref": "2.6",
+   "text": "Then the warrior quickly dismounted"
+  },
+  {
+   "ref": "2.7",
+   "text": "as soon as he saw him from afar."
+  },
+  {
+   "ref": "2.8",
+   "text": "His helmet shone brightly;"
+  },
+  {
+   "ref": "2.9",
+   "text": "he tied his steed fast"
+  },
+  {
+   "ref": "2.10",
+   "text": "to a branch of a tree."
+  },
+  {
+   "ref": "2.11",
+   "text": "When he looked him in the face,"
+  },
+  {
+   "ref": "2.12",
+   "text": "he woke him very roughly,"
+  },
+  {
+   "ref": "2.13",
+   "text": "as the tale told us."
+  },
+  {
+   "ref": "3.1",
+   "text": "When the giant looked at him,"
+  },
+  {
+   "ref": "3.2",
+   "text": "he spoke the words angrily:"
+  },
+  {
+   "ref": "3.3",
+   "text": "\"You are the man of Bern."
+  },
+  {
+   "ref": "3.4",
+   "text": "You bear the eagle from the lion's throats;"
+  },
+  {
+   "ref": "3.5",
+   "text": "you wear my kinsman Grîne's helmet."
+  },
+  {
+   "ref": "3.6",
+   "text": "That grieves me sorely."
+  },
+  {
+   "ref": "3.7",
+   "text": "Your arrogance toward me is great;"
+  },
+  {
+   "ref": "3.8",
+   "text": "for it I have paid dearly."
+  },
+  {
+   "ref": "3.9",
+   "text": "If I avenge my kinsman on you,"
+  },
+  {
+   "ref": "3.10",
+   "text": "I shall be blameless for it."
+  },
+  {
+   "ref": "3.11",
+   "text": "I tell you plainly, young warrior,"
+  },
+  {
+   "ref": "3.12",
+   "text": "and give you my word on it:"
+  },
+  {
+   "ref": "3.13",
+   "text": "it will cost you your life.\""
+  },
+  {
+   "ref": "4.1",
+   "text": "Lord Dietrich said to the bold man:"
+  },
+  {
+   "ref": "4.2",
+   "text": "\"Hero, you should let me ride on;"
+  },
+  {
+   "ref": "4.3",
+   "text": "you will have honour for it forever."
+  },
+  {
+   "ref": "4.4",
+   "text": "If I found you sleeping every day,"
+  },
+  {
+   "ref": "4.5",
+   "text": "I tell you this word truly,"
+  },
+  {
+   "ref": "4.6",
+   "text": "I would never wake you again."
+  },
+  {
+   "ref": "4.7",
+   "text": "That you meant to be my enemy,"
+  },
+  {
+   "ref": "4.8",
+   "text": "I did not know for certain."
+  },
+  {
+   "ref": "4.9",
+   "text": "Now you say you have lain in wait for me"
+  },
+  {
+   "ref": "4.10",
+   "text": "very often this year."
+  },
+  {
+   "ref": "4.11",
+   "text": "You should spare me a fight.\""
+  },
+  {
+   "ref": "4.12",
+   "text": "Then the bold giant said:"
+  },
+  {
+   "ref": "4.13",
+   "text": "\"Truly, that cannot happen.\""
+  },
+  {
+   "ref": "5.1",
+   "text": "He then took the pole in his hands"
+  },
+  {
+   "ref": "5.2",
+   "text": "and struck the wondrously bold man,"
+  },
+  {
+   "ref": "5.3",
+   "text": "the noble lord of Bern,"
+  },
+  {
+   "ref": "5.4",
+   "text": "so mighty a blow"
+  },
+  {
+   "ref": "5.5",
+   "text": "that he lay down before him."
+  },
+  {
+   "ref": "5.6",
+   "text": "You may gladly hear"
+  },
+  {
+   "ref": "5.7",
+   "text": "how it went with the hero there,"
+  },
+  {
+   "ref": "5.8",
+   "text": "the bold man of Bern:"
+  },
+  {
+   "ref": "5.9",
+   "text": "it happened against his will"
+  },
+  {
+   "ref": "5.10",
+   "text": "and was very grievous to him."
+  },
+  {
+   "ref": "5.11",
+   "text": "He gave himself up to death,"
+  },
+  {
+   "ref": "5.12",
+   "text": "for the bold giant"
+  },
+  {
+   "ref": "5.13",
+   "text": "struck him very mightily."
+  },
+  {
+   "ref": "6.1",
+   "text": "Then lord Dietrich spoke,"
+  },
+  {
+   "ref": "6.2",
+   "text": "a praiseworthy prince of Bern:"
+  },
+  {
+   "ref": "6.3",
+   "text": "\"Must I now perish here?\""
+  },
+  {
+   "ref": "6.4",
+   "text": "Then said the giant Sigenot:"
+  },
+  {
+   "ref": "6.5",
+   "text": "\"You never came into such great distress;"
+  },
+  {
+   "ref": "6.6",
+   "text": "you must die at my hands."
+  },
+  {
+   "ref": "6.7",
+   "text": "That you ever did me harm,"
+  },
+  {
+   "ref": "6.8",
+   "text": "you may well regret."
+  },
+  {
+   "ref": "6.9",
+   "text": "You will not challenge any man again;"
+  },
+  {
+   "ref": "6.10",
+   "text": "take that on my word."
+  },
+  {
+   "ref": "6.11",
+   "text": "Since you have slain Grîne for me,"
+  },
+  {
+   "ref": "6.12",
+   "text": "who was my true uncle,"
+  },
+  {
+   "ref": "6.13",
+   "text": "how could I let this pass for you?\""
+  },
+  {
+   "ref": "7.1",
+   "text": "Then lord Dietrich said:"
+  },
+  {
+   "ref": "7.2",
+   "text": "\"Most valiant hero, now I regret"
+  },
+  {
+   "ref": "7.3",
+   "text": "that I did you harm."
+  },
+  {
+   "ref": "7.4",
+   "text": "It came about without my fault;"
+  },
+  {
+   "ref": "7.5",
+   "text": "I thought I had lost my life,"
+  },
+  {
+   "ref": "7.6",
+   "text": "as I shall tell you."
+  },
+  {
+   "ref": "7.7",
+   "text": "His wife was very monstrous;"
+  },
+  {
+   "ref": "7.8",
+   "text": "it was a great wonder"
+  },
+  {
+   "ref": "7.9",
+   "text": "that I ever escaped her."
+  },
+  {
+   "ref": "7.10",
+   "text": "She lay on top and I underneath,"
+  },
+  {
+   "ref": "7.11",
+   "text": "and she pressed me down on a bench"
+  },
+  {
+   "ref": "7.12",
+   "text": "so that the red blood of the fight"
+  },
+  {
+   "ref": "7.13",
+   "text": "gushed out of both my ears."
+  },
+  {
+   "ref": "8.1",
+   "text": "There I suffered fear and distress,"
+  },
+  {
+   "ref": "8.2",
+   "text": "for I sorely feared death."
+  },
+  {
+   "ref": "8.3",
+   "text": "Then my master rescued me;"
+  },
+  {
+   "ref": "8.4",
+   "text": "he is called Hildebrand,"
+  },
+  {
+   "ref": "8.5",
+   "text": "an excellent warrior;"
+  },
+  {
+   "ref": "8.6",
+   "text": "whatever he ever promised, he fulfils."
+  },
+  {
+   "ref": "8.7",
+   "text": "Him I follow as best I can.\""
+  },
+  {
+   "ref": "8.8",
+   "text": "So spoke the man of Bern:"
+  },
+  {
+   "ref": "8.9",
+   "text": "\"It must rest on your mercy,"
+  },
+  {
+   "ref": "8.10",
+   "text": "most proud and famous warrior,"
+  },
+  {
+   "ref": "8.11",
+   "text": "whether I am to keep my life here.\""
+  },
+  {
+   "ref": "8.12",
+   "text": "Then the bold giant said:"
+  },
+  {
+   "ref": "8.13",
+   "text": "\"I grieve for kinsman and wife.\""
+  },
+  {
+   "ref": "9.1",
+   "text": "He took him under his arm;"
+  },
+  {
+   "ref": "9.2",
+   "text": "quickly he carried him away"
+  },
+  {
+   "ref": "9.3",
+   "text": "a great day's journey"
+  },
+  {
+   "ref": "9.4",
+   "text": "through a wild, dark forest."
+  },
+  {
+   "ref": "9.5",
+   "text": "Look, there he set off from there"
+  },
+  {
+   "ref": "9.6",
+   "text": "across a fair heath"
+  },
+  {
+   "ref": "9.7",
+   "text": "which had once been lord Grîne's,"
+  },
+  {
+   "ref": "9.8",
+   "text": "[carrying] the bold man of Bern."
+  },
+  {
+   "ref": "9.9",
+   "text": "There stood flowers and grass;"
+  },
+  {
+   "ref": "9.10",
+   "text": "It was very hard for him"
+  },
+  {
+   "ref": "9.11",
+   "text": "that he should be there for any while."
+  },
+  {
+   "ref": "9.12",
+   "text": "The giant, monstrous beyond measure,"
+  },
+  {
+   "ref": "9.13",
+   "text": "caused him very great pain."
+  },
+  {
+   "ref": "10.1",
+   "text": "He threw him into a hollow rock"
+  },
+  {
+   "ref": "10.2",
+   "text": "where no light shone in either."
+  },
+  {
+   "ref": "10.3",
+   "text": "Then the man of Bern spoke:"
+  },
+  {
+   "ref": "10.4",
+   "text": "\"If I should lie in there for any while,"
+  },
+  {
+   "ref": "10.5",
+   "text": "death would have to overcome me;"
+  },
+  {
+   "ref": "10.6",
+   "text": "that is very grievous to me."
+  },
+  {
+   "ref": "10.7",
+   "text": "Yes, Lord God, by your death,"
+  },
+  {
+   "ref": "10.8",
+   "text": "now help me out of here,"
+  },
+  {
+   "ref": "10.9",
+   "text": "so that I come out of this distress"
+  },
+  {
+   "ref": "10.10",
+   "text": "and may get back my horse."
+  },
+  {
+   "ref": "10.11",
+   "text": "If my master Hildebrand knew of it,"
+  },
+  {
+   "ref": "10.12",
+   "text": "he would help me out of distress"
+  },
+  {
+   "ref": "10.13",
+   "text": "with his valiant hand.\""
+  },
+  {
+   "ref": "11.1",
+   "text": "Lord Dietrich was sorely vexed by that."
+  },
+  {
+   "ref": "11.2",
+   "text": "The great giant set off from there"
+  },
+  {
+   "ref": "11.3",
+   "text": "on the straight road toward Bern,"
+  },
+  {
+   "ref": "11.4",
+   "text": "and \"Alas,\" so spoke the warrior,"
+  },
+  {
+   "ref": "11.5",
+   "text": "\"if only master Hildebrand would ride to meet me,"
+  },
+  {
+   "ref": "11.6",
+   "text": "I would see him very gladly."
+  },
+  {
+   "ref": "11.7",
+   "text": "He has done me much harm,"
+  },
+  {
+   "ref": "11.8",
+   "text": "he and the man of Bern;"
+  },
+  {
+   "ref": "11.9",
+   "text": "it must cost him his life;"
+  },
+  {
+   "ref": "11.10",
+   "text": "I will avenge my grief."
+  },
+  {
+   "ref": "11.11",
+   "text": "He is guilty of [the death of] my nephew."
+  },
+  {
+   "ref": "11.12",
+   "text": "If he came into my hands in the forest,"
+  },
+  {
+   "ref": "11.13",
+   "text": "it would have to be his end.\""
+  },
+  {
+   "ref": "12.1",
+   "text": "Before he had finished speaking that word,"
+  },
+  {
+   "ref": "12.2",
+   "text": "he then saw through the forest"
+  },
+  {
+   "ref": "12.3",
+   "text": "master Hildebrand,"
+  },
+  {
+   "ref": "12.4",
+   "text": "who rode a very fine steed,"
+  },
+  {
+   "ref": "12.5",
+   "text": "both big and strong."
+  },
+  {
+   "ref": "12.6",
+   "text": "He carried in his hands"
+  },
+  {
+   "ref": "12.7",
+   "text": "a spear, long and good besides,"
+  },
+  {
+   "ref": "12.8",
+   "text": "well bound with steel."
+  },
+  {
+   "ref": "12.9",
+   "text": "He himself had the spirit of a lion,"
+  },
+  {
+   "ref": "12.10",
+   "text": "I think, at that very hour."
+  },
+  {
+   "ref": "12.11",
+   "text": "His shield was long and broad besides;"
+  },
+  {
+   "ref": "12.12",
+   "text": "he carried a sword at his side"
+  },
+  {
+   "ref": "12.13",
+   "text": "that had cut down many a hero."
+  },
+  {
+   "ref": "13.1",
+   "text": "When master Hildebrand saw"
+  },
+  {
+   "ref": "13.2",
+   "text": "his lord's horse tied"
+  },
+  {
+   "ref": "13.2a",
+   "text": "saw"
+  },
+  {
+   "ref": "13.3",
+   "text": "to a tree, alone,"
+  },
+  {
+   "ref": "13.4",
+   "text": "\"Ah, alas,\" said the bold man,"
+  },
+  {
+   "ref": "13.5",
+   "text": "\"that I ever received life!\""
+  },
+  {
+   "ref": "13.6",
+   "text": "He began to weep sorely."
+  },
+  {
+   "ref": "13.7",
+   "text": "\"I think my lord is dead,"
+  },
+  {
+   "ref": "13.8",
+   "text": "the noble man of Bern;"
+  },
+  {
+   "ref": "13.9",
+   "text": "for that I must suffer great distress."
+  },
+  {
+   "ref": "13.10",
+   "text": "I will avenge my grief,\""
+  },
+  {
+   "ref": "13.11",
+   "text": "so said master Hildebrand."
+  },
+  {
+   "ref": "13.12",
+   "text": "\"If I have lost my lord,"
+  },
+  {
+   "ref": "13.13",
+   "text": "then I will leave the lands as well.\""
+  },
+  {
+   "ref": "14.1",
+   "text": "Meanwhile the giant came running up;"
+  },
+  {
+   "ref": "14.2",
+   "text": "that was early on the next morning;"
+  },
+  {
+   "ref": "14.3",
+   "text": "with a steel bar,"
+  },
+  {
+   "ref": "14.4",
+   "text": "which was very well made."
+  },
+  {
+   "ref": "14.5",
+   "text": "The fearless giant carried it,"
+  },
+  {
+   "ref": "14.6",
+   "text": "a good three fathoms long."
+  },
+  {
+   "ref": "14.7",
+   "text": "It was thick, with four edges,"
+  },
+  {
+   "ref": "14.8",
+   "text": "and round at the grip."
+  },
+  {
+   "ref": "14.9",
+   "text": "By the devil's companion"
+  },
+  {
+   "ref": "14.10",
+   "text": "many a man met his end."
+  },
+  {
+   "ref": "14.11",
+   "text": "He bore no other weapon then"
+  },
+  {
+   "ref": "14.12",
+   "text": "except a hat made of hides,"
+  },
+  {
+   "ref": "14.13",
+   "text": "which covered him down to the neck."
+  },
+  {
+   "ref": "15.1",
+   "text": "It was skilfully and well made."
+  },
+  {
+   "ref": "15.2",
+   "text": "The fearless giant wore it,"
+  },
+  {
+   "ref": "15.3",
+   "text": "you must believe me in that."
+  },
+  {
+   "ref": "15.4",
+   "text": "Then master Hildebrand dismounted,"
+  },
+  {
+   "ref": "15.5",
+   "text": "a chosen warrior;"
+  },
+  {
+   "ref": "15.6",
+   "text": "he meant to rob that one of his life."
+  },
+  {
+   "ref": "15.7",
+   "text": "He tied his horse firmly"
+  },
+  {
+   "ref": "15.8",
+   "text": "to the branch of a tree,"
+  },
+  {
+   "ref": "15.9",
+   "text": "he grasped the sword in his hand"
+  },
+  {
+   "ref": "15.10",
+   "text": "and held it very firmly."
+  },
+  {
+   "ref": "15.11",
+   "text": "He said: \"Warrior, you shall tell me,"
+  },
+  {
+   "ref": "15.12",
+   "text": "by your honour, whether you"
+  },
+  {
+   "ref": "15.13",
+   "text": "have slain my lord.\""
+  },
+  {
+   "ref": "16.1",
+   "text": "Then the giant Sigenot spoke:"
+  },
+  {
+   "ref": "16.2",
+   "text": "\"Lord Dietrich must lie there dead"
+  },
+  {
+   "ref": "16.3",
+   "text": "in the hollow rock."
+  },
+  {
+   "ref": "16.4",
+   "text": "He has done me much harm;"
+  },
+  {
+   "ref": "16.5",
+   "text": "it must cost him his life"
+  },
+  {
+   "ref": "16.6",
+   "text": "as I shall make plain to him."
+  },
+  {
+   "ref": "16.7",
+   "text": "That I have watched for him here"
+  },
+  {
+   "ref": "16.8",
+   "text": "I have spent well,"
+  },
+  {
+   "ref": "16.9",
+   "text": "for our Lord has sent the man"
+  },
+  {
+   "ref": "16.10",
+   "text": "into my hands."
+  },
+  {
+   "ref": "16.11",
+   "text": "And if you were master Hildebrand,"
+  },
+  {
+   "ref": "16.12",
+   "text": "who caused me my grief,"
+  },
+  {
+   "ref": "16.13",
+   "text": "his life would be cut short.\""
+  },
+  {
+   "ref": "17.1",
+   "text": "Then the undaunted knight spoke:"
+  },
+  {
+   "ref": "17.2",
+   "text": "\"Warrior, that shall be told you:"
+  },
+  {
+   "ref": "17.3",
+   "text": "I am called Hildebrand,"
+  },
+  {
+   "ref": "17.4",
+   "text": "and I was born of Garda as well."
+  },
+  {
+   "ref": "17.5",
+   "text": "Now do not let it anger you;"
+  },
+  {
+   "ref": "17.6",
+   "text": "I will spur on to valour"
+  },
+  {
+   "ref": "17.7",
+   "text": "my very dear lord,"
+  },
+  {
+   "ref": "17.8",
+   "text": "who was born of Bern;"
+  },
+  {
+   "ref": "17.9",
+   "text": "lord Dietrich is his name;"
+  },
+  {
+   "ref": "17.10",
+   "text": "I serve him very gladly,"
+  },
+  {
+   "ref": "17.11",
+   "text": "as best I ever can.\""
+  },
+  {
+   "ref": "17.12",
+   "text": "He quickly drew his sword"
+  },
+  {
+   "ref": "17.13",
+   "text": "and ran at the giant."
+  },
+  {
+   "ref": "18.1",
+   "text": "The giant took the bar in hand;"
+  },
+  {
+   "ref": "18.2",
+   "text": "at once he ran at him too."
+  },
+  {
+   "ref": "18.3",
+   "text": "Then the old man struck at him"
+  },
+  {
+   "ref": "18.4",
+   "text": "so mighty a blow"
+  },
+  {
+   "ref": "18.5",
+   "text": "that he lay there before him;"
+  },
+  {
+   "ref": "18.6",
+   "text": "the giant in turn set ringing"
+  },
+  {
+   "ref": "18.7",
+   "text": "his head: he came down upon his knees."
+  },
+  {
+   "ref": "18.8",
+   "text": "the proud, renowned warrior;"
+  },
+  {
+   "ref": "18.9",
+   "text": "he was ready to believe that here"
+  },
+  {
+   "ref": "18.10",
+   "text": "his life had been taken from him."
+  },
+  {
+   "ref": "18.11",
+   "text": "From the mighty giant's blow"
+  },
+  {
+   "ref": "18.12",
+   "text": "the sword shot out of his hands,"
+  },
+  {
+   "ref": "18.13",
+   "text": "so that it lay far off in front of him."
+  },
+  {
+   "ref": "19.1",
+   "text": "The giant leapt to where he found"
+  },
+  {
+   "ref": "19.2",
+   "text": "the sword, and snatched it with his hand"
+  },
+  {
+   "ref": "19.3",
+   "text": "up from the ground at once."
+  },
+  {
+   "ref": "19.4",
+   "text": "He said: \"You old grey man,"
+  },
+  {
+   "ref": "19.5",
+   "text": "you must go off to your lord,"
+  },
+  {
+   "ref": "19.6",
+   "text": "even if there were four of you,"
+  },
+  {
+   "ref": "19.7",
+   "text": "where I have kept him safe"
+  },
+  {
+   "ref": "19.8",
+   "text": "in a hollow rock;"
+  },
+  {
+   "ref": "19.9",
+   "text": "in there you must go to him."
+  },
+  {
+   "ref": "19.10",
+   "text": "You shall share it together.\""
+  },
+  {
+   "ref": "19.11",
+   "text": "He caught the horses and led them away"
+  },
+  {
+   "ref": "19.12",
+   "text": "to where he had left"
+  },
+  {
+   "ref": "19.13",
+   "text": "the praiseworthy lord."
+  },
+  {
+   "ref": "20.1",
+   "text": "By the beard he seized him,"
+  },
+  {
+   "ref": "20.2",
+   "text": "Sir Hildebrand, and went"
+  },
+  {
+   "ref": "20.3",
+   "text": "towards the hollow rock"
+  },
+  {
+   "ref": "20.4",
+   "text": "where Sir Dietrich lay inside."
+  },
+  {
+   "ref": "20.5",
+   "text": "This dragged on to the next day;"
+  },
+  {
+   "ref": "20.6",
+   "text": "his joy was small;"
+  },
+  {
+   "ref": "20.7",
+   "text": "he had put his trust in God,"
+  },
+  {
+   "ref": "20.8",
+   "text": "the noble, mighty prince."
+  },
+  {
+   "ref": "20.9",
+   "text": "Yet this was the giant's mockery,"
+  },
+  {
+   "ref": "20.10",
+   "text": "know that for certain."
+  },
+  {
+   "ref": "20.11",
+   "text": "\"Alas,\" said Master Hildebrand,"
+  },
+  {
+   "ref": "20.12",
+   "text": "\"never before did"
+  },
+  {
+   "ref": "20.13",
+   "text": "any man's hand come into my beard."
+  },
+  {
+   "ref": "21.1",
+   "text": "As long as I may live,"
+  },
+  {
+   "ref": "21.2",
+   "text": "I shall never for a single day"
+  },
+  {
+   "ref": "21.3",
+   "text": "be glad at heart again"
+  },
+  {
+   "ref": "21.4",
+   "text": "unless I avenge my beard."
+  },
+  {
+   "ref": "21.5",
+   "text": "I have [made] an unlucky journey"
+  },
+  {
+   "ref": "21.6",
+   "text": "hither, done so grievously.\""
+  },
+  {
+   "ref": "21.7",
+   "text": "He soon brought him before the mountain"
+  },
+  {
+   "ref": "21.8",
+   "text": "where Sir Dietrich lay captive;"
+  },
+  {
+   "ref": "21.9",
+   "text": "very wild dwarfs inhabited it."
+  },
+  {
+   "ref": "21.10",
+   "text": "He must have been weary of waiting there."
+  },
+  {
+   "ref": "21.11",
+   "text": "He tore his beard out of his hand."
+  },
+  {
+   "ref": "21.12",
+   "text": "Then he saw his lord's"
+  },
+  {
+   "ref": "21.13",
+   "text": "sword hanging on the wall."
+  },
+  {
+   "ref": "22.1",
+   "text": "When he caught sight of the good sword,"
+  },
+  {
+   "ref": "22.2",
+   "text": "nothing more welcome had ever happened to him;"
+  },
+  {
+   "ref": "22.3",
+   "text": "his own he could not get,"
+  },
+  {
+   "ref": "22.4",
+   "text": "the giant carried it, immensely long."
+  },
+  {
+   "ref": "22.5",
+   "text": "Very gladly he leapt then,"
+  },
+  {
+   "ref": "22.6",
+   "text": "with cunning wits:"
+  },
+  {
+   "ref": "22.7",
+   "text": "before the giant became aware of him,"
+  },
+  {
+   "ref": "22.8",
+   "text": "he had from the wall"
+  },
+  {
+   "ref": "22.9",
+   "text": "his lord's sword of bright steel;"
+  },
+  {
+   "ref": "22.10",
+   "text": "he snatched it with his hand."
+  },
+  {
+   "ref": "22.11",
+   "text": "The giant strode quickly after him,"
+  },
+  {
+   "ref": "22.12",
+   "text": "but he had escaped him;"
+  },
+  {
+   "ref": "22.13",
+   "text": "that grieved him afterwards."
+  },
+  {
+   "ref": "23.1",
+   "text": "Then Master Hildebrand spoke:"
+  },
+  {
+   "ref": "23.2",
+   "text": "\"Now defend yourself, you great devil,"
+  },
+  {
+   "ref": "23.3",
+   "text": "for this must be your end;"
+  },
+  {
+   "ref": "23.4",
+   "text": "since you have lost the bar,"
+  },
+  {
+   "ref": "23.5",
+   "text": "I fear your anger little.\""
+  },
+  {
+   "ref": "23.6",
+   "text": "With his left hand"
+  },
+  {
+   "ref": "23.7",
+   "text": "he then held the shield before his breast."
+  },
+  {
+   "ref": "23.8",
+   "text": "Into it struck so hard"
+  },
+  {
+   "ref": "23.9",
+   "text": "the giant that the sword [stuck], and from it"
+  },
+  {
+   "ref": "23.10",
+   "text": "would not follow any more;"
+  },
+  {
+   "ref": "23.11",
+   "text": "he pulled so that the shield-strap broke for him."
+  },
+  {
+   "ref": "23.12",
+   "text": "Now you may gladly hear"
+  },
+  {
+   "ref": "23.13",
+   "text": "what wonder happened there."
+  },
+  {
+   "ref": "24.1",
+   "text": "The warrior Master Hildebrand"
+  },
+  {
+   "ref": "24.2",
+   "text": "struck off his left hand,"
+  },
+  {
+   "ref": "24.3",
+   "text": "so that it lay on the earth."
+  },
+  {
+   "ref": "24.4",
+   "text": "And when the giant felt that,"
+  },
+  {
+   "ref": "24.5",
+   "text": "he trod at once upon the shield;"
+  },
+  {
+   "ref": "24.6",
+   "text": "he wanted to get the sword."
+  },
+  {
+   "ref": "24.7",
+   "text": "The old man then stepped closer to him"
+  },
+  {
+   "ref": "24.8",
+   "text": "and struck him a wound"
+  },
+  {
+   "ref": "24.9",
+   "text": "in one leg, so that he on the spot"
+  },
+  {
+   "ref": "24.10",
+   "text": "was found upon his knees."
+  },
+  {
+   "ref": "24.11",
+   "text": "Even then the bold man defended himself"
+  },
+  {
+   "ref": "24.12",
+   "text": "so fiercely that he [Hildebrand] thought there"
+  },
+  {
+   "ref": "24.13",
+   "text": "he had lost his life."
+  },
+  {
+   "ref": "25.1",
+   "text": "Sir Hildebrand, the bold man,"
+  },
+  {
+   "ref": "25.2",
+   "text": "took the sword in both hands;"
+  },
+  {
+   "ref": "25.3",
+   "text": "he struck him from the head"
+  },
+  {
+   "ref": "25.4",
+   "text": "down as far as the sword-belt;"
+  },
+  {
+   "ref": "25.5",
+   "text": "there arose a monstrous din;"
+  },
+  {
+   "ref": "25.6",
+   "text": "thus he robbed him of life."
+  },
+  {
+   "ref": "25.7",
+   "text": "The giant stood on his knees;"
+  },
+  {
+   "ref": "25.8",
+   "text": "yet his head could not be reached"
+  },
+  {
+   "ref": "25.9",
+   "text": "by Sir Hildebrand with his fine sword."
+  },
+  {
+   "ref": "25.10",
+   "text": "Yet his distress was at an end,"
+  },
+  {
+   "ref": "25.11",
+   "text": "for it was there the giant's death."
+  },
+  {
+   "ref": "25.12",
+   "text": "Thus he helped his lord"
+  },
+  {
+   "ref": "25.13",
+   "text": "of Bern out of great distress."
+  },
+  {
+   "ref": "26.1",
+   "text": "When he had won the victory over him,"
+  },
+  {
+   "ref": "26.2",
+   "text": "very quickly he set off from there"
+  },
+  {
+   "ref": "26.3",
+   "text": "towards a hollow tower"
+  },
+  {
+   "ref": "26.4",
+   "text": "where Sir Dietrich lay inside"
+  },
+  {
+   "ref": "26.5",
+   "text": "and suffered monstrous cares"
+  },
+  {
+   "ref": "26.6",
+   "text": "from many a mighty serpent."
+  },
+  {
+   "ref": "26.7",
+   "text": "The stench did harm and pain"
+  },
+  {
+   "ref": "26.8",
+   "text": "in the hollow rock"
+  },
+  {
+   "ref": "26.9",
+   "text": "to the most noble, lofty prince;"
+  },
+  {
+   "ref": "26.10",
+   "text": "it was so utterly foul"
+  },
+  {
+   "ref": "26.11",
+   "text": "that he came into such great distress"
+  },
+  {
+   "ref": "26.12",
+   "text": "that he was ready to believe"
+  },
+  {
+   "ref": "26.13",
+   "text": "he must lie dead."
+  },
+  {
+   "ref": "27.1",
+   "text": "Then Master Hildebrand spoke:"
+  },
+  {
+   "ref": "27.2",
+   "text": "\"If you are a warrior from Bern,"
+  },
+  {
+   "ref": "27.3",
+   "text": "I would gladly ask you for the news:"
+  },
+  {
+   "ref": "27.4",
+   "text": "where you have come here from."
+  },
+  {
+   "ref": "27.5",
+   "text": "I would gladly have heard that."
+  },
+  {
+   "ref": "27.6",
+   "text": "Now tell me, trusty hero,"
+  },
+  {
+   "ref": "27.7",
+   "text": "what have you done with your wits,"
+  },
+  {
+   "ref": "27.8",
+   "text": "that you ride alone from Bern?"
+  },
+  {
+   "ref": "27.9",
+   "text": "Yet you have many a brave man"
+  },
+  {
+   "ref": "27.10",
+   "text": "who would gladly ride with you."
+  },
+  {
+   "ref": "27.11",
+   "text": "You have received a castle-fief here."
+  },
+  {
+   "ref": "27.12",
+   "text": "It has gone with you as with many a man"
+  },
+  {
+   "ref": "27.13",
+   "text": "who passed over good teaching."
+  },
+  {
+   "ref": "28.1",
+   "text": "You will not follow me, alas."
+  },
+  {
+   "ref": "28.2",
+   "text": "So I part, whatever befalls me,"
+  },
+  {
+   "ref": "28.3",
+   "text": "from you, and leave you alone.\""
+  },
+  {
+   "ref": "28.4",
+   "text": "Then spoke Lord Dietrich,"
+  },
+  {
+   "ref": "28.5",
+   "text": "a praiseworthy prince of Bern,"
+  },
+  {
+   "ref": "28.6",
+   "text": "out of the hollow rock:"
+  },
+  {
+   "ref": "28.7",
+   "text": "\"Things have gone a little wrong for me;"
+  },
+  {
+   "ref": "28.8",
+   "text": "you should not be angry at that."
+  },
+  {
+   "ref": "28.9",
+   "text": "I still have my body whole"
+  },
+  {
+   "ref": "28.10",
+   "text": "before these mighty serpents."
+  },
+  {
+   "ref": "28.11",
+   "text": "Master, let your anger be."
+  },
+  {
+   "ref": "28.12",
+   "text": "Help me to the light; I will follow"
+  },
+  {
+   "ref": "28.13",
+   "text": "you to my end.\""
+  },
+  {
+   "ref": "29.1",
+   "text": "Then spoke Master Hildebrand,"
+  },
+  {
+   "ref": "29.2",
+   "text": "a chosen warrior:"
+  },
+  {
+   "ref": "29.3",
+   "text": "\"I would do that very gladly,"
+  },
+  {
+   "ref": "29.4",
+   "text": "but, alas, I do not know where or how;"
+  },
+  {
+   "ref": "29.5",
+   "text": "I find no ladder here.\""
+  },
+  {
+   "ref": "29.6",
+   "text": "Then spoke the hero of Bern:"
+  },
+  {
+   "ref": "29.7",
+   "text": "\"If you will take my counsel,"
+  },
+  {
+   "ref": "29.8",
+   "text": "then I shall get out of here quickly,"
+  },
+  {
+   "ref": "29.9",
+   "text": "so that nothing will ever go wrong for me here."
+  },
+  {
+   "ref": "29.10",
+   "text": "Now follow my counsel:"
+  },
+  {
+   "ref": "29.11",
+   "text": "cut up all your good clothing"
+  },
+  {
+   "ref": "29.12",
+   "text": "and knot it together,"
+  },
+  {
+   "ref": "29.13",
+   "text": "and give it into my hand.\""
+  },
+  {
+   "ref": "30.1",
+   "text": "Master Hildebrand answered this,"
+  },
+  {
+   "ref": "30.2",
+   "text": "a chosen warrior,"
+  },
+  {
+   "ref": "30.3",
+   "text": "and said he would do it gladly."
+  },
+  {
+   "ref": "30.4",
+   "text": "So he cut up his clothing;"
+  },
+  {
+   "ref": "30.5",
+   "text": "he then bound it together"
+  },
+  {
+   "ref": "30.6",
+   "text": "for the sake of the hero of Bern."
+  },
+  {
+   "ref": "30.7",
+   "text": "He let the rope down into the rock;"
+  },
+  {
+   "ref": "30.8",
+   "text": "the man of Bern caught it nicely."
+  },
+  {
+   "ref": "30.9",
+   "text": "He said, \"Pull up, my master,"
+  },
+  {
+   "ref": "30.10",
+   "text": "so that I may ever repay you for this.\""
+  },
+  {
+   "ref": "30.11",
+   "text": "The rope broke in two, as I have read;"
+  },
+  {
+   "ref": "30.12",
+   "text": "Lord Dietrich fell so hard"
+  },
+  {
+   "ref": "30.13",
+   "text": "that he barely survived."
+  },
+  {
+   "ref": "31.1",
+   "text": "When Lord Hildebrand saw that,"
+  },
+  {
+   "ref": "31.2",
+   "text": "nothing worse had ever happened to him."
+  },
+  {
+   "ref": "31.3",
+   "text": "He began to weep bitterly"
+  },
+  {
+   "ref": "31.4",
+   "text": "and said, \"Alas that I was ever born!"
+  },
+  {
+   "ref": "31.5",
+   "text": "Have I lost my lord like this,"
+  },
+  {
+   "ref": "31.6",
+   "text": "so that I shall never again"
+  },
+  {
+   "ref": "31.7",
+   "text": "see him? That is the blow to my joy.\""
+  },
+  {
+   "ref": "31.8",
+   "text": "So he cried out lamentingly;"
+  },
+  {
+   "ref": "31.9",
+   "text": "he beat at his breast all day long,"
+  },
+  {
+   "ref": "31.10",
+   "text": "himself, with force."
+  },
+  {
+   "ref": "31.11",
+   "text": "He heard the lament in the rock."
+  },
+  {
+   "ref": "31.12",
+   "text": "He said, \"Keep yourself well, master,"
+  },
+  {
+   "ref": "31.13",
+   "text": "and go back home again."
+  },
+  {
+   "ref": "32.1",
+   "text": "For if I came out into your care,"
+  },
+  {
+   "ref": "32.2",
+   "text": "I still could not survive"
+  },
+  {
+   "ref": "32.3",
+   "text": "after the great fall."
+  },
+  {
+   "ref": "32.4",
+   "text": "Now get yourself quickly off the road;"
+  },
+  {
+   "ref": "32.5",
+   "text": "and if you come into the giant's keeping —"
+  },
+  {
+   "ref": "32.6",
+   "text": "then he will call out at once loudly."
+  },
+  {
+   "ref": "32.7",
+   "text": "If it is true that you, for my sake,"
+  },
+  {
+   "ref": "32.8",
+   "text": "have come here to fight,"
+  },
+  {
+   "ref": "32.9",
+   "text": "then I give you my word, he will murder you,"
+  },
+  {
+   "ref": "32.10",
+   "text": "which I do not ask of you."
+  },
+  {
+   "ref": "32.11",
+   "text": "Go home; let there be entrusted to you"
+  },
+  {
+   "ref": "32.12",
+   "text": "my wife and also Dietrich,"
+  },
+  {
+   "ref": "32.13",
+   "text": "my brother.\""
+  },
+  {
+   "ref": "33.1",
+   "text": "Lord Hildebrand went into the mountain;"
+  },
+  {
+   "ref": "33.2",
+   "text": "there he found a dwarf sleeping."
+  },
+  {
+   "ref": "33.3",
+   "text": "He seized him by the beard."
+  },
+  {
+   "ref": "33.4",
+   "text": "It was called Eggerich,"
+  },
+  {
+   "ref": "33.5",
+   "text": "a very praiseworthy dwarf."
+  },
+  {
+   "ref": "33.6",
+   "text": "It was so badly frightened:"
+  },
+  {
+   "ref": "33.7",
+   "text": "\"Lord, what have you in mind?"
+  },
+  {
+   "ref": "33.8",
+   "text": "You have pulled my hair very hard."
+  },
+  {
+   "ref": "33.9",
+   "text": "Who has brought me to him?"
+  },
+  {
+   "ref": "33.10",
+   "text": "Hide it from me no longer,"
+  },
+  {
+   "ref": "33.11",
+   "text": "why you have pulled my hair so.\""
+  },
+  {
+   "ref": "33.12",
+   "text": "Then the bold man spoke:"
+  },
+  {
+   "ref": "33.13",
+   "text": "\"Your life rests with me."
+  },
+  {
+   "ref": "34.1",
+   "text": "But if you will keep your life,"
+  },
+  {
+   "ref": "34.2",
+   "text": "then you must give me instruction"
+  },
+  {
+   "ref": "34.3",
+   "text": "how I may now save the man of Bern,"
+  },
+  {
+   "ref": "34.4",
+   "text": "who lies captive near here.\""
+  },
+  {
+   "ref": "34.5",
+   "text": "Then Eggerich said at that time:"
+  },
+  {
+   "ref": "34.6",
+   "text": "\"I will give you good instruction."
+  },
+  {
+   "ref": "34.7",
+   "text": "Now tell me, what is he called?"
+  },
+  {
+   "ref": "34.8",
+   "text": "I would very much like to know that.\""
+  },
+  {
+   "ref": "34.9",
+   "text": "Then Master Hildebrand spoke:"
+  },
+  {
+   "ref": "34.10",
+   "text": "\"It is the lord of Bern.\""
+  },
+  {
+   "ref": "34.11",
+   "text": "\"Alas,\" so said the little dwarf,"
+  },
+  {
+   "ref": "34.12",
+   "text": "\"when did my lord of Bern come"
+  },
+  {
+   "ref": "34.13",
+   "text": "here into the hollow mountain,"
+  },
+  {
+   "ref": "35.1",
+   "text": "or when was he taken captive here,"
+  },
+  {
+   "ref": "35.2",
+   "text": "that no one let me know of it?"
+  },
+  {
+   "ref": "35.3",
+   "text": "That amazes me greatly."
+  },
+  {
+   "ref": "35.4",
+   "text": "Now speak, famous warrior:"
+  },
+  {
+   "ref": "35.5",
+   "text": "does he have his steel armour?"
+  },
+  {
+   "ref": "35.6",
+   "text": "Is he still quite unhurt?"
+  },
+  {
+   "ref": "35.7",
+   "text": "Then very good help may be found for him.\""
+  },
+  {
+   "ref": "35.8",
+   "text": "Then the old man spoke again:"
+  },
+  {
+   "ref": "35.9",
+   "text": "\"A giant has captured him here"
+  },
+  {
+   "ref": "35.10",
+   "text": "with great force;"
+  },
+  {
+   "ref": "35.11",
+   "text": "he threw him into the hollow rock,"
+  },
+  {
+   "ref": "35.12",
+   "text": "where, since God's birth, no light"
+  },
+  {
+   "ref": "35.13",
+   "text": "has ever shone in again."
+  },
+  {
+   "ref": "36.1",
+   "text": "I want to lament my distress to you as well:"
+  },
+  {
+   "ref": "36.2",
+   "text": "he has nearly beaten me to death."
+  },
+  {
+   "ref": "36.3",
+   "text": "But I have paid him back for it:"
+  },
+  {
+   "ref": "36.4",
+   "text": "whatever he ever demanded of me,"
+  },
+  {
+   "ref": "36.5",
+   "text": "that I have granted him;"
+  },
+  {
+   "ref": "36.6",
+   "text": "I owe him nothing."
+  },
+  {
+   "ref": "36.7",
+   "text": "I think I have split him right open,"
+  },
+  {
+   "ref": "36.8",
+   "text": "right through to the heart."
+  },
+  {
+   "ref": "36.9",
+   "text": "I will praise our Lord for it;"
+  },
+  {
+   "ref": "36.10",
+   "text": "it will pain him forever."
+  },
+  {
+   "ref": "36.11",
+   "text": "I have taken his life from him."
+  },
+  {
+   "ref": "36.12",
+   "text": "Advise quickly, Duke Eggerich,"
+  },
+  {
+   "ref": "36.13",
+   "text": "how we may get away from here.\""
+  },
+  {
+   "ref": "37.1",
+   "text": "Then the little dwarf said:"
+  },
+  {
+   "ref": "37.2",
+   "text": "\"Come further into the mountain with me."
+  },
+  {
+   "ref": "37.3",
+   "text": "There lies a heavy ladder"
+  },
+  {
+   "ref": "37.4",
+   "text": "that belonged to the lord Grîne;"
+  },
+  {
+   "ref": "37.5",
+   "text": "truly, you should know this."
+  },
+  {
+   "ref": "37.6",
+   "text": "I will free you from your cares."
+  },
+  {
+   "ref": "37.7",
+   "text": "It goes down into the hollow mountain"
+  },
+  {
+   "ref": "37.8",
+   "text": "and is strong, made of leather;"
+  },
+  {
+   "ref": "37.9",
+   "text": "skilful dwarfs made it,"
+  },
+  {
+   "ref": "37.10",
+   "text": "therefore one may rely on it.\""
+  },
+  {
+   "ref": "37.11",
+   "text": "He took the old man by the hand"
+  },
+  {
+   "ref": "37.12",
+   "text": "and led him straight"
+  },
+  {
+   "ref": "37.13",
+   "text": "to where he found the ladder."
+  },
+  {
+   "ref": "38.1",
+   "text": "When he saw the ladder,"
+  },
+  {
+   "ref": "38.2",
+   "text": "nothing more welcome ever happened to him."
+  },
+  {
+   "ref": "38.3",
+   "text": "He lifted it up alone;"
+  },
+  {
+   "ref": "38.4",
+   "text": "he could not have carried more."
+  },
+  {
+   "ref": "38.5",
+   "text": "He went to the rock"
+  },
+  {
+   "ref": "38.6",
+   "text": "in which lord Dietrich lay,"
+  },
+  {
+   "ref": "38.7",
+   "text": "held captive in great distress."
+  },
+  {
+   "ref": "38.8",
+   "text": "So they helped him up into the daylight"
+  },
+  {
+   "ref": "38.9",
+   "text": "and hung the ladder"
+  },
+  {
+   "ref": "38.10",
+   "text": "all the way down to help the lord."
+  },
+  {
+   "ref": "38.11",
+   "text": "He said: \"My very dear lord,"
+  },
+  {
+   "ref": "38.12",
+   "text": "take my ladder.\""
+  },
+  {
+   "ref": "39.1",
+   "text": "Lord Dietrich soon saw it;"
+  },
+  {
+   "ref": "39.2",
+   "text": "very quickly he went there,"
+  },
+  {
+   "ref": "39.3",
+   "text": "and so he stepped onto the ladder,"
+  },
+  {
+   "ref": "39.4",
+   "text": "as he came up out of the tower."
+  },
+  {
+   "ref": "39.5",
+   "text": "So we are told here,"
+  },
+  {
+   "ref": "39.6",
+   "text": "so that I do not lie to you:"
+  },
+  {
+   "ref": "39.7",
+   "text": "he had lain in there one night;"
+  },
+  {
+   "ref": "39.8",
+   "text": "it seemed to him thirty years."
+  },
+  {
+   "ref": "39.9",
+   "text": "When he came out onto the steps,"
+  },
+  {
+   "ref": "39.10",
+   "text": "he truly rejoiced at that."
+  },
+  {
+   "ref": "39.11",
+   "text": "Then Duke Eggerich said:"
+  },
+  {
+   "ref": "39.12",
+   "text": "\"Welcome out of your troubles,"
+  },
+  {
+   "ref": "39.13",
+   "text": "lord Dietrich of Bern!\""
+  },
+  {
+   "ref": "40.1",
+   "text": "He thanked him for that at once,"
+  },
+  {
+   "ref": "40.2",
+   "text": "lord Dietrich the warrior;"
+  },
+  {
+   "ref": "40.3",
+   "text": "he spoke to the dwarf:"
+  },
+  {
+   "ref": "40.4",
+   "text": "\"Where have you come from?"
+  },
+  {
+   "ref": "40.5",
+   "text": "I would gladly hear that."
+  },
+  {
+   "ref": "40.6",
+   "text": "Do you live here in this mountain?\""
+  },
+  {
+   "ref": "40.7",
+   "text": "The old man said: \"Now follow my advice:"
+  },
+  {
+   "ref": "40.8",
+   "text": "receive the hero very courteously;"
+  },
+  {
+   "ref": "40.9",
+   "text": "he has saved my life."
+  },
+  {
+   "ref": "40.10",
+   "text": "Reward him for that with service."
+  },
+  {
+   "ref": "40.11",
+   "text": "He is called Duke Eggerich;"
+  },
+  {
+   "ref": "40.12",
+   "text": "he has castle, towns and people,"
+  },
+  {
+   "ref": "40.13",
+   "text": "and is a powerful prince.\""
+  },
+  {
+   "ref": "41.1",
+   "text": "He thanked him for that at once,"
+  },
+  {
+   "ref": "41.2",
+   "text": "lord Dietrich the warrior;"
+  },
+  {
+   "ref": "41.3",
+   "text": "he spoke to the dwarf:"
+  },
+  {
+   "ref": "41.4",
+   "text": "\"God reward you, Duke Eggerich;"
+  },
+  {
+   "ref": "41.5",
+   "text": "through you I have"
+  },
+  {
+   "ref": "41.6",
+   "text": "been freed from this mountain."
+  },
+  {
+   "ref": "41.7",
+   "text": "For that I will serve you,"
+  },
+  {
+   "ref": "41.8",
+   "text": "know that for certain,"
+  },
+  {
+   "ref": "41.9",
+   "text": "whenever you command me;"
+  },
+  {
+   "ref": "41.10",
+   "text": "you are so full of excellence.\""
+  },
+  {
+   "ref": "41.11",
+   "text": "At that the little dwarf rejoiced"
+  },
+  {
+   "ref": "41.12",
+   "text": "and went off very quickly"
+  },
+  {
+   "ref": "41.13",
+   "text": "into the hollow mountain."
+  },
+  {
+   "ref": "42.1",
+   "text": "The man of Bern then said: \"My master,"
+  },
+  {
+   "ref": "42.2",
+   "text": "as dear as I may be to you,"
+  },
+  {
+   "ref": "42.3",
+   "text": "how did you save your life?\""
+  },
+  {
+   "ref": "42.4",
+   "text": "\"I will tell you just what happened to me."
+  },
+  {
+   "ref": "42.5",
+   "text": "He tore a tree out of the ground;"
+  },
+  {
+   "ref": "42.6",
+   "text": "with many blows,"
+  },
+  {
+   "ref": "42.7",
+   "text": "just like a wild thunderclap,"
+  },
+  {
+   "ref": "42.8",
+   "text": "he struck me about the ears."
+  },
+  {
+   "ref": "42.9",
+   "text": "I thought it was my last day;"
+  },
+  {
+   "ref": "42.10",
+   "text": "so I was made a fool."
+  },
+  {
+   "ref": "42.11",
+   "text": "My armour burst all apart on me;"
+  },
+  {
+   "ref": "42.12",
+   "text": "I thought it was my end."
+  },
+  {
+   "ref": "42.13",
+   "text": "So he fell onto the grass."
+  },
+  {
+   "ref": "43.1",
+   "text": "He seized me by my beard"
+  },
+  {
+   "ref": "43.2",
+   "text": "and quickly went off from there"
+  },
+  {
+   "ref": "43.3",
+   "text": "towards a hollow rock.\""
+  },
+  {
+   "ref": "43.4",
+   "text": "Thus spoke master Hildebrand:"
+  },
+  {
+   "ref": "43.5",
+   "text": "\"His hand lay in my beard;"
+  },
+  {
+   "ref": "43.6",
+   "text": "then my joy grew small,"
+  },
+  {
+   "ref": "43.7",
+   "text": "for there I forgot everything"
+  },
+  {
+   "ref": "43.8",
+   "text": "that had ever pleased me."
+  },
+  {
+   "ref": "43.9",
+   "text": "He plucked out my beard then,"
+  },
+  {
+   "ref": "43.10",
+   "text": "just as [one does] to a thief."
+  },
+  {
+   "ref": "43.11",
+   "text": "He could well have carried me more gently."
+  },
+  {
+   "ref": "43.12",
+   "text": "Let the matter rest here:"
+  },
+  {
+   "ref": "43.13",
+   "text": "I have slain him for it.\""
+  },
+  {
+   "ref": "44.1",
+   "text": "With this they departed from there,"
+  },
+  {
+   "ref": "44.2",
+   "text": "lord Dietrich and the wise man,"
+  },
+  {
+   "ref": "44.3",
+   "text": "towards the city of Bern."
+  },
+  {
+   "ref": "44.4",
+   "text": "There they were received"
+  },
+  {
+   "ref": "44.5",
+   "text": "with joy, as one should receive lords"
+  },
+  {
+   "ref": "44.6",
+   "text": "and gladly see them."
+  },
+  {
+   "ref": "44.7",
+   "text": "So they lamented their hardship"
+  },
+  {
+   "ref": "44.8",
+   "text": "to the knights and the ladies,"
+  },
+  {
+   "ref": "44.9",
+   "text": "what had happened to them in the forest,"
+  },
+  {
+   "ref": "44.10",
+   "text": "and how they had had to look upon"
+  },
+  {
+   "ref": "44.11",
+   "text": "great distress, until they were parted [from it]"
+  },
+  {
+   "ref": "44.12",
+   "text": "by Lord Hildebrand, out of their cares."
+  },
+  {
+   "ref": "44.13",
+   "text": "So begins the song of Ecke."
+  }
+ ]
+}

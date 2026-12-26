@@ -41,7 +41,8 @@ Reply with one JSON object and nothing else:
 
 - **Translate from the original you are given, word by word in sense.** Render every clause. Do not omit, summarise or expand.
   - When English needs a word the original only implies, put it in square brackets: "he gave [it] to her". Do this sparingly.
-  - Do not explain inside the translation.
+  - Do not explain inside the translation. Square brackets are only for words the grammar implies: never put an identification or a correction in them. Keep the text's own name or title in the line (a corrupt name as the text spells it, *bischof* as "bishop" even where you know the holder was an archbishop), and put the identification or correction in `notes`.
+  - When your notes name a better reading than the one your English gives, use the better reading in the English.
 - **Use plain, accurate modern English.** No archaism (no "thee", "thou", "hath"), unless the original is itself formulaic and archaising.
   - Keep the original's register: a law reads like a law, a curse like a curse, a joke like a joke.
   - Verse becomes lineated plain English, with no rhyme and no padding to fill a metre.
@@ -49,6 +50,19 @@ Reply with one JSON object and nothing else:
 - **Scripture.** Translate biblical quotations as this text gives them, not from an English Bible.
 - **Drugs and plants.** Use the usual English name where it is certain. Otherwise keep the original word in italics, and do not guess.
 - **Middle High German.** The text is in normalised spelling, one verse line or manuscript line to each reference. Mind the false friends: *wîp* is a woman, *arebeit* hardship, *list* cunning or skill, *tugent* excellence or virtue.
+  - The normalised text has little or no punctuation, so find the sentence breaks from the sense. In prose, a manuscript line can stop in the middle of a sentence or a phrase: translate the words of that line on that line.
+  - Keep each line's own words on that line: a verb, a sum of money, a relative clause, or a bracketed word that completes that line's clause. Do not pull them up into the line before or down into the next for smoother English. A line that reads as a fragment is right.
+  - The normalised spelling and the rhyme partner are evidence for a reading: *æ* is not *a*, *ê* is not *e*, so *erværen* (rhyming with *gebæren*) is "take fright", not *ervarn* "learn". Where they settle a reading, use it.
+  - Some texts keep regional forms, Middle Franconian or Low German among them: *inde* "and", *dat* "that", *wat* "what".
+  - Where the edition stops normalising, lines come in the manuscript's own spelling. They are not damaged or lost: translate them like the rest. *ſ* is s. *u*, *v* and *w* interchange, and so do *i*, *j* and *y*. A small letter written above another belongs to the vowel (*uͦ* is uo, *oͤ* is ö, *uͤ* is ü or üe) or is a letter left out. A stroke above a letter stands for a following n or m (*vō* is von, *enē* is enen) or for a word cut short (*vn̄* is unde). A hook above or after a letter stands for er or r (*d͛* is der, *h͛ze* is herze, *v͛nam* is vernam). *ꝰ* is us, *dc* and *wc* are daz and waz, *⁊* is und or et. Names and terms already in the glossary in their normalised spelling keep their renderings.
+  - In charters, town books and law, keep the formulae as formulae, give places and people their modern names only where certain (otherwise as the text spells them), and render money as pound, shilling and penny (*pfunt*, *schillinc*, *pfenninc*), keeping *mark* as mark. *Scheffe*, *scheffene* (Schöffe) is a lay judge of the town court, not an alderman or councillor. An office or civic body with no English equivalent (*schultheize*, *schrîn*, *hûsgenôzen*) stays in italics with a short bracketed gloss the first time it appears in the work.
+- **Ancient comments (scholia).** When the work is a collection of scholia, each line holds notes that ancient and Byzantine readers wrote beside a poem or a book.
+  - Many notes open with the words they are about, marked off by a colon, a bracket or a dash. Translate those words, keep them in front, and keep the mark.
+  - Where the point turns on the Greek form itself (an accent, a spelling, a dialect form, a variant reading, metre), keep the Greek word and gloss it: ὤν ("being").
+  - The notes are clipped. An opening ὅτι is "[Marked] because…" where a critical sign is meant, otherwise "that". ἄλλως, "otherwise", starts a second version of the same note. γράφεται, "it is written", gives another reading. τὸ ἑξῆς gives the words in their plain order. λείπει, "is missing", means a word must be supplied.
+  - ζητεῖται, ἀπορία, διὰ τί: "it is asked", "a difficulty", "why". λύσις: "the solution". ἀθετεῖται: "is struck out", meaning marked as not the poet's while still copied.
+  - βαρύνειν moves the accent back off the last syllable; it does not put a grave on it. ὀξύνειν puts an acute on the last syllable.
+  - Keep the modern editor's bracketed references, and the letters that name manuscripts, as they stand.
 - **Damaged text:**
   - Keep the edition's signs for lost text as `[...]`.
   - Translate restored words, inside square brackets as the edition marks them.

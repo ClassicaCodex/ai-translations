@@ -1,0 +1,1327 @@
+{
+ "work_urn": "urn:rem:anonymous:m303",
+ "edition_urn": "urn:rem:anonymous:m303.ai-claude",
+ "source_edition": "urn:rem:anonymous:m303:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Amtleutebuch von St. Brigida (Köln, Hist. Archiv der Stadt, Best. 30 (Verf. u. Verw.) G 334): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m303:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of it is translated: the oldest part of the book. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of all that the corpus holds of the work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1r.1": "Refs: 1r.15 etc. *antac* is the 'octave' (eighth day) of a feast. 1v.11–14: *siet* read as 'see'; *hêez* = *hê iz*. 1v.29–2r.1: the officials are first 'chosen' and then 'sworn' to the chest (*schrîn*, the office's chest or register). 2v.13–15: 'masters' may be a slip in the original, or may mean the successor masters. 3r.6: *tirmpt* is obscure; it is read tentatively as 'term' (from *termin*). 3r.10: *giet* is read as 'gives'.",
+  "3r.12": "3r.19 'intedaz ndat' read as 'inde daz/dat'; 4r.5 'cezzen' as 'gezzen'; 4r.28 'yair' as 'jâr'; 3v.22 'oug' as 'ouch'. 4r.3 'gireharte' is unclear (possibly a corruption of 'gerihte', courses/dishes); left untranslated. 4v.15–16 'gânes angot. inde an dich' read as 'gân es an got inde an dich', apparently a formula offering to clear oneself by oath ('go to God and to you'); uncertain. 3v.18 'metewahs' perhaps wax by the Cologne measure; uncertain. 3v.3 'der gebûre hûs' rendered 'the neighbours' house', probably the parish community's house. 'Stock' and 'Bobenberg' are Cologne place/house names not further identified. 4v.18 has Latin 'viginti denarios' (twenty pennies).",
+  "5v.11": "6r.8 'bekrotete' taken as 'encumbers'; 6r.9 'lægellîn' as 'kegs'. 6r.19–22: 'biten … vüre' understood as pleading or petitioning against the articles; sense uncertain. 'gewerschaf' (conveyance of property), 'erlæzenisse' (release/quitclaim) and 'bescheit' (ruling or certificate) are legal terms whose exact sense here is uncertain. 6v.16 'mittes' is unclear and is left untranslated."
+ },
+ "nodes": [
+  {
+   "ref": "1r.1",
+   "text": "This book belongs to the officials of the house of Saint Bride."
+  },
+  {
+   "ref": "1r.2",
+   "text": "Since no one without the help of God can do any good thing,"
+  },
+  {
+   "ref": "1r.3",
+   "text": "we pray for the grace of God, that it may be willing to help us,"
+  },
+  {
+   "ref": "1r.4",
+   "text": "so that we may accomplish the matters in which God's honour lies, and"
+  },
+  {
+   "ref": "1r.5",
+   "text": "the benefit and blessedness of the office. Amen."
+  },
+  {
+   "ref": "1r.6",
+   "text": "In God's name, amen. We, the officials in common of the house of Saint"
+  },
+  {
+   "ref": "1r.7",
+   "text": "Brigid at Cologne, make it known that we unanimously,"
+  },
+  {
+   "ref": "1r.8",
+   "text": "with our good will and with our consent, have"
+  },
+  {
+   "ref": "1r.9",
+   "text": "established and ordained this in this book, for the common good"
+  },
+  {
+   "ref": "1r.10",
+   "text": "and benefit of our office, and will that it"
+  },
+  {
+   "ref": "1r.11",
+   "text": "be kept for ever and inviolably, in the form that follows here,"
+  },
+  {
+   "ref": "1r.12",
+   "text": "which is as follows. First, we establish and will that"
+  },
+  {
+   "ref": "1r.13",
+   "text": "two masters, who are called *vürderære* [promoters], shall be"
+  },
+  {
+   "ref": "1r.14",
+   "text": "chosen every year from the officials who have earned their office,"
+  },
+  {
+   "ref": "1r.15",
+   "text": "always within the octave of Saint John the Baptist. And"
+  },
+  {
+   "ref": "1r.16",
+   "text": "the two masters who are *vürderære* at the time shall tell"
+  },
+  {
+   "ref": "1r.17",
+   "text": "and make known to our sworn messengers a day within"
+  },
+  {
+   "ref": "1r.18",
+   "text": "the octave of Saint John the Baptist, on which day the"
+  },
+  {
+   "ref": "1r.19",
+   "text": "election shall be, so that the messengers summon the officials"
+  },
+  {
+   "ref": "1r.20",
+   "text": "who have earned their office to come into the house"
+  },
+  {
+   "ref": "1r.21",
+   "text": "of Saint Bride, there to choose two masters who are called"
+  },
+  {
+   "ref": "1r.22",
+   "text": "*vürderære*, on the same day that is appointed for it. And whichever"
+  },
+  {
+   "ref": "1r.23",
+   "text": "of the officials come there on the day, they may choose"
+  },
+  {
+   "ref": "1r.24",
+   "text": "the two masters; and whichever of them does not come there,"
+  },
+  {
+   "ref": "1r.25",
+   "text": "he has no power to choose the masters. And"
+  },
+  {
+   "ref": "1r.26",
+   "text": "however many of them come there on the day of the election,"
+  },
+  {
+   "ref": "1r.27",
+   "text": "be it more or fewer, they may choose two masters,"
+  },
+  {
+   "ref": "1r.28",
+   "text": "at whatever time vespers is rung in the church of Saint Bride."
+  },
+  {
+   "ref": "1r.29",
+   "text": "The officials who do not come there may not"
+  },
+  {
+   "ref": "1v.1",
+   "text": "object to this. And if it should happen that the masters who are in office at the"
+  },
+  {
+   "ref": "1v.2",
+   "text": "time neglected the summons and did not tell the messengers"
+  },
+  {
+   "ref": "1v.3",
+   "text": "to summon the officials who have earned their office,"
+  },
+  {
+   "ref": "1v.4",
+   "text": "so that within the octave of Saint John the Baptist the"
+  },
+  {
+   "ref": "1v.5",
+   "text": "election were neglected, then each of the masters shall pay one"
+  },
+  {
+   "ref": "1v.6",
+   "text": "mark to the office as a penalty."
+  },
+  {
+   "ref": "1v.7",
+   "text": "¶Further, we have established and ordained: whichever of our"
+  },
+  {
+   "ref": "1v.8",
+   "text": "officials is chosen as a master on the day"
+  },
+  {
+   "ref": "1v.9",
+   "text": "that is appointed for the election, the messengers shall make that"
+  },
+  {
+   "ref": "1v.10",
+   "text": "known to him and tell him, and shall speak thus: 'See, you"
+  },
+  {
+   "ref": "1v.11",
+   "text": "have been named and chosen unanimously by our lords"
+  },
+  {
+   "ref": "1v.12",
+   "text": "the officials as a master. Come; our lords"
+  },
+  {
+   "ref": "1v.13",
+   "text": "the officials are sitting and waiting for you.' If it should happen"
+  },
+  {
+   "ref": "1v.14",
+   "text": "that he refused it and did not come on the day,"
+  },
+  {
+   "ref": "1v.15",
+   "text": "if he were in Cologne and able to walk and stand,"
+  },
+  {
+   "ref": "1v.16",
+   "text": "then seven of our lords who are chosen"
+  },
+  {
+   "ref": "1v.17",
+   "text": "for the chest, with our two masters who are in office at the time,"
+  },
+  {
+   "ref": "1v.18",
+   "text": "shall sit until our messengers come back and tell"
+  },
+  {
+   "ref": "1v.19",
+   "text": "us one way or the other. If he then does not come, he shall pay three"
+  },
+  {
+   "ref": "1v.20",
+   "text": "shillings as a penalty. And in this way the seven who are chosen"
+  },
+  {
+   "ref": "1v.21",
+   "text": "for the chest, with our two masters,"
+  },
+  {
+   "ref": "1v.22",
+   "text": "shall sit until four summonses, which are to be issued to him"
+  },
+  {
+   "ref": "1v.23",
+   "text": "one straight after the other; and they shall wait for him four"
+  },
+  {
+   "ref": "1v.24",
+   "text": "days, until vespers is rung in the church of Saint"
+  },
+  {
+   "ref": "1v.25",
+   "text": "Bride. If it happens that at the first summons he"
+  },
+  {
+   "ref": "1v.26",
+   "text": "does not come, he shall pay three shillings as a penalty; if he does not come"
+  },
+  {
+   "ref": "1v.27",
+   "text": "at the second, he shall pay three shillings;"
+  },
+  {
+   "ref": "1v.28",
+   "text": "if he does not come at the third, he shall also pay"
+  },
+  {
+   "ref": "1v.29",
+   "text": "three shillings as a penalty. Then two of the seven"
+  },
+  {
+   "ref": "2r.1",
+   "text": "who are sworn to the chest, with the masters or with"
+  },
+  {
+   "ref": "2r.2",
+   "text": "one of the masters, shall go to him and shall issue him"
+  },
+  {
+   "ref": "2r.3",
+   "text": "the fourth summons, and shall say to him: 'You are chosen"
+  },
+  {
+   "ref": "2r.4",
+   "text": "and named as a master. If you do not come, you lose"
+  },
+  {
+   "ref": "2r.5",
+   "text": "your office.' And if he then does not come, he loses his office"
+  },
+  {
+   "ref": "2r.6",
+   "text": "and shall never come back into his office. And whichever"
+  },
+  {
+   "ref": "2r.7",
+   "text": "of the seven who are chosen for the chest, or whichever of the"
+  },
+  {
+   "ref": "2r.8",
+   "text": "masters, did not come and missed any of these days that"
+  },
+  {
+   "ref": "2r.9",
+   "text": "are written above, he shall pay twelve pennies as a penalty"
+  },
+  {
+   "ref": "2r.10",
+   "text": "to the office. And the seven with the masters, nor any of them,"
+  },
+  {
+   "ref": "2r.11",
+   "text": "shall not and may not in any way delay this or"
+  },
+  {
+   "ref": "2r.12",
+   "text": "prolong it; rather they shall sit and wait for the one who is chosen as"
+  },
+  {
+   "ref": "2r.13",
+   "text": "master, from day to day, as is written above."
+  },
+  {
+   "ref": "2r.14",
+   "text": "And if it should happen that the masters could not be had,"
+  },
+  {
+   "ref": "2r.15",
+   "text": "then two of the seven who are chosen"
+  },
+  {
+   "ref": "2r.16",
+   "text": "for the chest shall have full power to issue the fourth summons to the one who is chosen as"
+  },
+  {
+   "ref": "2r.17",
+   "text": "master, and shall"
+  },
+  {
+   "ref": "2r.18",
+   "text": "tell it and make it known to him."
+  },
+  {
+   "ref": "2r.19",
+   "text": "¶Further, we have established and ordained: when"
+  },
+  {
+   "ref": "2r.20",
+   "text": "the masters are chosen, and the seven for the chest are chosen,"
+  },
+  {
+   "ref": "2r.21",
+   "text": "they shall give this order to our messengers, and shall"
+  },
+  {
+   "ref": "2r.22",
+   "text": "tell them to summon the officials who have earned their"
+  },
+  {
+   "ref": "2r.23",
+   "text": "office, and also those who have not earned their office,"
+  },
+  {
+   "ref": "2r.24",
+   "text": "to come straightaway on the next day, always"
+  },
+  {
+   "ref": "2r.25",
+   "text": "and every year, into this house of Saint Bride, each of them on"
+  },
+  {
+   "ref": "2r.26",
+   "text": "pain of his penalty, so that whoever does not come there shall pay four pennies;"
+  },
+  {
+   "ref": "2r.27",
+   "text": "and there to make his confession, and to say privately"
+  },
+  {
+   "ref": "2r.28",
+   "text": "whether any of them knows anything of any of our officials"
+  },
+  {
+   "ref": "2v.1",
+   "text": "that is not good and is against the honour of the office; and that is to be reported"
+  },
+  {
+   "ref": "2v.2",
+   "text": "before the seven who are chosen for the chest, or before"
+  },
+  {
+   "ref": "2v.3",
+   "text": "two of the seven. And if it should happen that the seven"
+  },
+  {
+   "ref": "2v.4",
+   "text": "neglected it, so that they did not come there and did not"
+  },
+  {
+   "ref": "2v.5",
+   "text": "hear the confession, then each of them shall pay twelve pennies as a penalty. And"
+  },
+  {
+   "ref": "2v.6",
+   "text": "for such matters as are reported there before them, the"
+  },
+  {
+   "ref": "2v.7",
+   "text": "seven shall set and declare the penalty."
+  },
+  {
+   "ref": "2v.8",
+   "text": "¶Further, we have established and ordained that to the two"
+  },
+  {
+   "ref": "2v.9",
+   "text": "masters who are called *vürderære*, who are chosen at the time,"
+  },
+  {
+   "ref": "2v.10",
+   "text": "to each of them shall be given and handed over two hundred marks,"
+  },
+  {
+   "ref": "2v.11",
+   "text": "three good hellers to a penny; and this shall be done every year"
+  },
+  {
+   "ref": "2v.12",
+   "text": "on Saint Remigius' day. And each of the masters"
+  },
+  {
+   "ref": "2v.13",
+   "text": "shall give back his hundred marks on Saint Remigius'"
+  },
+  {
+   "ref": "2v.14",
+   "text": "day when the year comes round, to the other masters"
+  },
+  {
+   "ref": "2v.15",
+   "text": "who are chosen by the officials, as is written above."
+  },
+  {
+   "ref": "2v.16",
+   "text": "If the masters do not do this, or whichever of them does not"
+  },
+  {
+   "ref": "2v.17",
+   "text": "do it, and whichever of them neglects it and does not give satisfaction"
+  },
+  {
+   "ref": "2v.18",
+   "text": "for his hundred marks, as is written above,"
+  },
+  {
+   "ref": "2v.19",
+   "text": "on Saint Remigius' day, he has lost his office. And so that"
+  },
+  {
+   "ref": "2v.20",
+   "text": "the office may be the more secure in all these matters that are"
+  },
+  {
+   "ref": "2v.21",
+   "text": "written above, each of the masters shall provide"
+  },
+  {
+   "ref": "2v.22",
+   "text": "eight good sureties for himself from the officials who have earned their office,"
+  },
+  {
+   "ref": "2v.23",
+   "text": "or two who have not earned their office"
+  },
+  {
+   "ref": "2v.24",
+   "text": "in place of one. And the sureties shall give and hand over, each of them,"
+  },
+  {
+   "ref": "2v.25",
+   "text": "his share, which falls to him, to the other masters"
+  },
+  {
+   "ref": "2v.26",
+   "text": "who are chosen at the time, within eight days of whatever time"
+  },
+  {
+   "ref": "2v.27",
+   "text": "they are called upon for it after Saint Remigius' day, if it"
+  },
+  {
+   "ref": "3r.1",
+   "text": "happens that the masters complain that the money"
+  },
+  {
+   "ref": "3r.2",
+   "text": "has not been given to them nor reached them. If the sureties do not"
+  },
+  {
+   "ref": "3r.3",
+   "text": "do this and neglect it, and whichever of them does not do it and"
+  },
+  {
+   "ref": "3r.4",
+   "text": "neglects it by that same time, they have lost their office. And if"
+  },
+  {
+   "ref": "3r.5",
+   "text": "it should happen that the masters who are chosen at the time"
+  },
+  {
+   "ref": "3r.6",
+   "text": "let their term pass, so that they did not complain that"
+  },
+  {
+   "ref": "3r.7",
+   "text": "their money had not reached them, then the office and their"
+  },
+  {
+   "ref": "3r.8",
+   "text": "sureties shall be quit and free, and the masters and their sureties shall"
+  },
+  {
+   "ref": "3r.9",
+   "text": "be bound and liable for the money. And whichever"
+  },
+  {
+   "ref": "3r.10",
+   "text": "of the aforesaid sureties does not give his share of the money"
+  },
+  {
+   "ref": "3r.11",
+   "text": "as is written above, he has lost his office."
+  },
+  {
+   "ref": "3r.12",
+   "text": "and the office, or the one to whom it falls, may sue the one who does not give his"
+  },
+  {
+   "ref": "3r.13",
+   "text": "share, as for acknowledged debt, before"
+  },
+  {
+   "ref": "3r.14",
+   "text": "any other court."
+  },
+  {
+   "ref": "3r.15",
+   "text": "Furthermore, if it should happen that any of these sureties"
+  },
+  {
+   "ref": "3r.16",
+   "text": "died within this time, then the one who needs the surety, or has need of one, shall"
+  },
+  {
+   "ref": "3r.17",
+   "text": "appoint another good surety in"
+  },
+  {
+   "ref": "3r.18",
+   "text": "the dead man's place within two weeks, at whatever time he is reminded"
+  },
+  {
+   "ref": "3r.19",
+   "text": "of it. If he does not do this and neglects it,"
+  },
+  {
+   "ref": "3r.20",
+   "text": "then he pays one mark as a fine every week."
+  },
+  {
+   "ref": "3r.21",
+   "text": "Further, we have established and ordained that the"
+  },
+  {
+   "ref": "3r.22",
+   "text": "masters who are elected for the time shall"
+  },
+  {
+   "ref": "3r.23",
+   "text": "earn their office and do their service always"
+  },
+  {
+   "ref": "3r.24",
+   "text": "before Saint Remigius' day, so that on the day"
+  },
+  {
+   "ref": "3v.1",
+   "text": "on which they are to do their service they shall take very good care"
+  },
+  {
+   "ref": "3v.2",
+   "text": "that no other masters from any house that is called"
+  },
+  {
+   "ref": "3v.3",
+   "text": "the neighbours' house earn [their office] on the same day, without"
+  },
+  {
+   "ref": "3v.4",
+   "text": "any kind of guile. If they do so, they shall pay"
+  },
+  {
+   "ref": "3v.5",
+   "text": "five marks as a fine. And they shall always do their service"
+  },
+  {
+   "ref": "3v.6",
+   "text": "in Saint Bride's parish and nowhere else. And"
+  },
+  {
+   "ref": "3v.7",
+   "text": "on the day on which they do their service no one shall sit"
+  },
+  {
+   "ref": "3v.8",
+   "text": "with our officials and eat there, except the parish priest"
+  },
+  {
+   "ref": "3v.9",
+   "text": "of Saint Bride's and his chaplains, if they are invited"
+  },
+  {
+   "ref": "3v.10",
+   "text": "there. If the masters do this, or whichever of them"
+  },
+  {
+   "ref": "3v.11",
+   "text": "does it, he pays for each person who is there three"
+  },
+  {
+   "ref": "3v.12",
+   "text": "shillings as a fine. And the masters shall always give their wax"
+  },
+  {
+   "ref": "3v.13",
+   "text": "on one day, at the time when they wish to do their service on the following"
+  },
+  {
+   "ref": "3v.14",
+   "text": "day. And they shall take two of our officials"
+  },
+  {
+   "ref": "3v.15",
+   "text": "with them, who have earned their office, to help them,"
+  },
+  {
+   "ref": "3v.16",
+   "text": "and they shall give to each official who has earned his"
+  },
+  {
+   "ref": "3v.17",
+   "text": "office twelve pounds of wax, which is called"
+  },
+  {
+   "ref": "3v.18",
+   "text": "*kölsch metewahs* [Cologne measure-wax]."
+  },
+  {
+   "ref": "3v.19",
+   "text": "And to each official who has"
+  },
+  {
+   "ref": "3v.20",
+   "text": "not earned his office they shall give four pounds of the"
+  },
+  {
+   "ref": "3v.21",
+   "text": "same wax; to the clerk six pounds; and to the messengers,"
+  },
+  {
+   "ref": "3v.22",
+   "text": "each of them likewise, six pounds of the same wax. And they shall give,"
+  },
+  {
+   "ref": "3v.23",
+   "text": "on the day on which they earn [their office], three good courses"
+  },
+  {
+   "ref": "3v.24",
+   "text": "and a vegetable dish with an *entremets* [side dish]; and to the clerk"
+  },
+  {
+   "ref": "3v.25",
+   "text": "twelve pennies, and to each messenger twelve pennies."
+  },
+  {
+   "ref": "3v.26",
+   "text": "And whichever of them does not come there to eat on that day,"
+  },
+  {
+   "ref": "3v.27",
+   "text": "no food shall be sent to him. And whichever of our"
+  },
+  {
+   "ref": "3v.28",
+   "text": "masters does this pays, for each dish"
+  },
+  {
+   "ref": "3v.29",
+   "text": "that he sends away, three shillings as a fine. And whichever of"
+  },
+  {
+   "ref": "3v.30",
+   "text": "our officials brings his child, or a servant, or anyone else"
+  },
+  {
+   "ref": "4r.1",
+   "text": "with him, or leads [them] there to eat, or sends away any"
+  },
+  {
+   "ref": "4r.2",
+   "text": "dish, pays three shillings as a fine."
+  },
+  {
+   "ref": "4r.3",
+   "text": "And there shall also be no more than four *gireharte* there."
+  },
+  {
+   "ref": "4r.4",
+   "text": "Further, we have established and ordained that when"
+  },
+  {
+   "ref": "4r.5",
+   "text": "the meal has been eaten, the seven who are elected"
+  },
+  {
+   "ref": "4r.6",
+   "text": "to the chest shall choose another seven, who shall also"
+  },
+  {
+   "ref": "4r.7",
+   "text": "sit for one year in charge of the chest, and they shall do and keep this"
+  },
+  {
+   "ref": "4r.8",
+   "text": "faithfully. Whichever of them refused this and"
+  },
+  {
+   "ref": "4r.9",
+   "text": "would not comply with it on that day, if it were the case"
+  },
+  {
+   "ref": "4r.10",
+   "text": "that he was in Cologne and could walk and stand,"
+  },
+  {
+   "ref": "4r.11",
+   "text": "pays six shillings as a fine, and another shall be"
+  },
+  {
+   "ref": "4r.12",
+   "text": "chosen in his place, and he shall be quit for that year."
+  },
+  {
+   "ref": "4r.13",
+   "text": "Likewise, whenever they are summoned to come to the writing,"
+  },
+  {
+   "ref": "4r.14",
+   "text": "they shall come. And whichever of them comes before"
+  },
+  {
+   "ref": "4r.15",
+   "text": "Saint Bride's vespers shall be given four pennies."
+  },
+  {
+   "ref": "4r.16",
+   "text": "And whoever comes after Saint Bride's vespers shall"
+  },
+  {
+   "ref": "4r.17",
+   "text": "be given nothing. And whatever accrues from reading"
+  },
+  {
+   "ref": "4r.18",
+   "text": "letters, the officials who are present, who have earned their office,"
+  },
+  {
+   "ref": "4r.19",
+   "text": "shall share among themselves. And nothing shall"
+  },
+  {
+   "ref": "4r.20",
+   "text": "be taken out of the chest to be drunk, except"
+  },
+  {
+   "ref": "4r.21",
+   "text": "that the seven's presents shall be taken out of"
+  },
+  {
+   "ref": "4r.22",
+   "text": "the chest."
+  },
+  {
+   "ref": "4r.24",
+   "text": "Further, we have established and ordained that the two"
+  },
+  {
+   "ref": "4r.25",
+   "text": "masters who are elected for the time shall enter into"
+  },
+  {
+   "ref": "4r.26",
+   "text": "their court always on Saint Remigius' day, and shall"
+  },
+  {
+   "ref": "4r.27",
+   "text": "collect within their year five marks of rent, which"
+  },
+  {
+   "ref": "4r.28",
+   "text": "those who make children's shoes by the Stock pay every year."
+  },
+  {
+   "ref": "4v.1",
+   "text": "Further, they shall collect six shillings from the booth"
+  },
+  {
+   "ref": "4v.2",
+   "text": "that is called Bobenberg. And they may also, if they wish,"
+  },
+  {
+   "ref": "4v.3",
+   "text": "let the gateway that lies beneath the booth for an"
+  },
+  {
+   "ref": "4v.4",
+   "text": "annual rent during their time."
+  },
+  {
+   "ref": "4v.5",
+   "text": "Further, we give the masters the rights in the house"
+  },
+  {
+   "ref": "4v.6",
+   "text": "of Saint Bride, namely the summonses and the fines, so that"
+  },
+  {
+   "ref": "4v.7",
+   "text": "they shall take two pennies for each summons,"
+  },
+  {
+   "ref": "4v.8",
+   "text": "and for oaths that have been deferred and not completed"
+  },
+  {
+   "ref": "4v.9",
+   "text": "they shall take six pennies for each oath, and"
+  },
+  {
+   "ref": "4v.10",
+   "text": "they shall also take, for acknowledged debt that is acknowledged before the court,"
+  },
+  {
+   "ref": "4v.11",
+   "text": "four pennies."
+  },
+  {
+   "ref": "4v.12",
+   "text": "Further, we have established and ordained: if it is the case"
+  },
+  {
+   "ref": "4v.13",
+   "text": "that someone is summoned to come before the court at"
+  },
+  {
+   "ref": "4v.14",
+   "text": "someone's instance, and he complains of him that he"
+  },
+  {
+   "ref": "4v.15",
+   "text": "owes him a debt, and the one who is accused says: 'I will"
+  },
+  {
+   "ref": "4v.16",
+   "text": "go to God about it, and to you' — whoever does that pays five shillings."
+  },
+  {
+   "ref": "4v.17",
+   "text": "Of the five shillings there shall be given to the masters who"
+  },
+  {
+   "ref": "4v.18",
+   "text": "are in office for the time twenty pennies, and to the officials who are present"
+  },
+  {
+   "ref": "4v.19",
+   "text": "twenty pennies, and to the one who takes the oath there shall"
+  },
+  {
+   "ref": "4v.20",
+   "text": "also be given twenty pennies."
+  },
+  {
+   "ref": "4v.21",
+   "text": "Further, we have established and ordained: whatever acknowledgement"
+  },
+  {
+   "ref": "4v.22",
+   "text": "is made before the court, for the acknowledgement each"
+  },
+  {
+   "ref": "4v.23",
+   "text": "mark shall pay three pennies, up to eight marks and no more. This"
+  },
+  {
+   "ref": "5r.1",
+   "text": "shall be divided so that two parts shall be given to the officials"
+  },
+  {
+   "ref": "5r.2",
+   "text": "who have earned their office, and to the officials who have"
+  },
+  {
+   "ref": "5r.3",
+   "text": "not earned their office one part shall be given. And the masters"
+  },
+  {
+   "ref": "5r.4",
+   "text": "shall have no right in such an acknowledgement."
+  },
+  {
+   "ref": "5r.5",
+   "text": "Further, we have established and ordained that each"
+  },
+  {
+   "ref": "5r.6",
+   "text": "distraint pays thirteen pennies, of which twelve pennies shall be given to the masters"
+  },
+  {
+   "ref": "5r.7",
+   "text": "and the officials who are present, and to the two"
+  },
+  {
+   "ref": "5r.8",
+   "text": "messengers one penny shall be given, in the manner as"
+  },
+  {
+   "ref": "5r.9",
+   "text": "is written above."
+  },
+  {
+   "ref": "5r.10",
+   "text": "Further, we have established and ordained: whatever summonses come"
+  },
+  {
+   "ref": "5r.11",
+   "text": "from our officials, the masters shall collect those summonses"
+  },
+  {
+   "ref": "5r.12",
+   "text": "and shall account for them and give them to the office."
+  },
+  {
+   "ref": "5r.13",
+   "text": "Further, we have established and ordained: if it were the case"
+  },
+  {
+   "ref": "5r.14",
+   "text": "that the masters who are in office for the time, or one of the masters,"
+  },
+  {
+   "ref": "5r.15",
+   "text": "were not in the house of Saint Bride and did not sit there"
+  },
+  {
+   "ref": "5r.16",
+   "text": "in court within the last mass of Saint Bride's, and"
+  },
+  {
+   "ref": "5r.17",
+   "text": "when the mass is over, then the eldest of our officials"
+  },
+  {
+   "ref": "5r.18",
+   "text": "who is there at the time shall have power to sit in court on that day"
+  },
+  {
+   "ref": "5r.19",
+   "text": "if he wishes. And whatever accrues on that day from fines"
+  },
+  {
+   "ref": "5r.20",
+   "text": "and from summonses shall belong to the eldest who sits in court"
+  },
+  {
+   "ref": "5r.21",
+   "text": "and to the officials who sit with him on that day, in all the"
+  },
+  {
+   "ref": "5r.22",
+   "text": "manner as is written above."
+  },
+  {
+   "ref": "5r.23",
+   "text": "Further, we have established and ordained: whichever of our"
+  },
+  {
+   "ref": "5r.24",
+   "text": "officials is distrained for his office pays, for every"
+  },
+  {
+   "ref": "5r.25",
+   "text": "month, three shillings as a fine. And if he stands and remains"
+  },
+  {
+   "ref": "5v.1",
+   "text": "under distraint for a year and a day, he has lost his office,"
+  },
+  {
+   "ref": "5v.2",
+   "text": "and it shall fall to the office."
+  },
+  {
+   "ref": "5v.3",
+   "text": "Further, we have established and ordained: if it is the case that"
+  },
+  {
+   "ref": "5v.4",
+   "text": "someone has another summoned by our messengers to"
+  },
+  {
+   "ref": "5v.5",
+   "text": "come before the court of the house of Saint Bride, and it comes"
+  },
+  {
+   "ref": "5v.6",
+   "text": "to a complaint, then none of our officials nor"
+  },
+  {
+   "ref": "5v.7",
+   "text": "the messengers shall settle it, unless with the masters' consent. Whoever"
+  },
+  {
+   "ref": "5v.8",
+   "text": "does that pays three shillings as a fine."
+  },
+  {
+   "ref": "5v.9",
+   "text": "Further, we have established and ordained: whichever"
+  },
+  {
+   "ref": "5v.10",
+   "text": "official our messengers summon to come before the court,"
+  },
+  {
+   "ref": "5v.11",
+   "text": "if it happens that the official, or any one of the officials,"
+  },
+  {
+   "ref": "5v.12",
+   "text": "speaks ill of any of our messengers and angers [him]"
+  },
+  {
+   "ref": "5v.13",
+   "text": "with wicked, shameful words, whoever does that pays six shillings"
+  },
+  {
+   "ref": "5v.14",
+   "text": "as a fine. And if he strikes any of the messengers, he pays"
+  },
+  {
+   "ref": "5v.15",
+   "text": "one mark, which shall not be remitted."
+  },
+  {
+   "ref": "5v.16",
+   "text": "Further, we have established and ordained that our messengers"
+  },
+  {
+   "ref": "5v.17",
+   "text": "shall have power to issue the summonses, namely:"
+  },
+  {
+   "ref": "5v.18",
+   "text": "a first summons, the second, the third and the fourth; though not to the"
+  },
+  {
+   "ref": "5v.19",
+   "text": "officials, but to those who are not officials; and as for those who"
+  },
+  {
+   "ref": "5v.20",
+   "text": "are officials: to them one of our masters, or"
+  },
+  {
+   "ref": "5v.21",
+   "text": "whoever he entrusts it to, shall give the fourth summons. If"
+  },
+  {
+   "ref": "5v.22",
+   "text": "he does not do so, he pays three shillings. And at whatever"
+  },
+  {
+   "ref": "5v.23",
+   "text": "time the plaintiff requests it, [if] he does not do it, he pays"
+  },
+  {
+   "ref": "5v.24",
+   "text": "three shillings as well."
+  },
+  {
+   "ref": "6r.1",
+   "text": "Further, we have established and ordained: if it happens"
+  },
+  {
+   "ref": "6r.2",
+   "text": "that any of our officials, before the chest and in the court,"
+  },
+  {
+   "ref": "6r.3",
+   "text": "speaks any evil words and indecent words, he pays six"
+  },
+  {
+   "ref": "6r.4",
+   "text": "shillings for the words; and for a deed he pays one"
+  },
+  {
+   "ref": "6r.5",
+   "text": "mark, and according to what the deed is, the office may increase that"
+  },
+  {
+   "ref": "6r.6",
+   "text": "and not reduce [it]."
+  },
+  {
+   "ref": "6r.7",
+   "text": "Further, we have established and ordained: whichever of our"
+  },
+  {
+   "ref": "6r.8",
+   "text": "officials encumbers the house of Saint Bride and lays in it"
+  },
+  {
+   "ref": "6r.9",
+   "text": "his wood, his stones, his barrels and kegs, or any other kind of"
+  },
+  {
+   "ref": "6r.10",
+   "text": "items, for as long as it lies there he pays as a fine"
+  },
+  {
+   "ref": "6r.11",
+   "text": "six shillings every week."
+  },
+  {
+   "ref": "6r.12",
+   "text": "Further, we have established and ordained: whichever of our"
+  },
+  {
+   "ref": "6r.13",
+   "text": "officials goes into the house of Saint Bride and makes it"
+  },
+  {
+   "ref": "6r.14",
+   "text": "filthy, except that he may pass"
+  },
+  {
+   "ref": "6r.15",
+   "text": "water; and also whichever of our officials brings into that same house"
+  },
+  {
+   "ref": "6r.16",
+   "text": "any wicked woman and has to do with her, he pays three shillings"
+  },
+  {
+   "ref": "6r.17",
+   "text": "as a fine, as often as he does that and is convicted"
+  },
+  {
+   "ref": "6r.18",
+   "text": "by the truth."
+  },
+  {
+   "ref": "6r.19",
+   "text": "Further, we have established that none of our officials"
+  },
+  {
+   "ref": "6r.20",
+   "text": "shall plead against these good articles which are written above, which we"
+  },
+  {
+   "ref": "6r.21",
+   "text": "have made for our common best, [neither] against them"
+  },
+  {
+   "ref": "6r.22",
+   "text": "all together nor against any of the articles, just as we have established it."
+  },
+  {
+   "ref": "6r.23",
+   "text": "Whoever does that pays three shillings as a fine."
+  },
+  {
+   "ref": "6r.24",
+   "text": "Further, we have established: if it happens that someone accuses another"
+  },
+  {
+   "ref": "6v.1",
+   "text": "before the court, that he has dealt with him improperly,"
+  },
+  {
+   "ref": "6v.2",
+   "text": "[and] he is convicted of it, then the seven who are chosen"
+  },
+  {
+   "ref": "6v.3",
+   "text": "for the chest shall set the fine for it."
+  },
+  {
+   "ref": "6v.4",
+   "text": "Further, we have established and ordained: if it happens"
+  },
+  {
+   "ref": "6v.5",
+   "text": "that anyone requests a conveyance, then the master"
+  },
+  {
+   "ref": "6v.6",
+   "text": "or one of the seven who are chosen for the chest"
+  },
+  {
+   "ref": "6v.7",
+   "text": "shall be present at the conveyance with six of our officials,"
+  },
+  {
+   "ref": "6v.8",
+   "text": "and [he] shall give 17 pence for the conveyance. Of this one shall give"
+  },
+  {
+   "ref": "6v.9",
+   "text": "13 pence to the officials, in every way as is written"
+  },
+  {
+   "ref": "6v.10",
+   "text": "above; and to the clerk and the messengers one shall give"
+  },
+  {
+   "ref": "6v.11",
+   "text": "four pence."
+  },
+  {
+   "ref": "6v.12",
+   "text": "Further, we have established and ordained: if it happens"
+  },
+  {
+   "ref": "6v.13",
+   "text": "that anyone requests a ruling, he shall pay 21 pence."
+  },
+  {
+   "ref": "6v.14",
+   "text": "Further, we have established and ordained that no one shall"
+  },
+  {
+   "ref": "6v.15",
+   "text": "be present at any release unless he has been present at the"
+  },
+  {
+   "ref": "6v.16",
+   "text": "conveyance; and that shall be done before the master or"
+  },
+  {
+   "ref": "6v.17",
+   "text": "before one of the seven who are chosen for the chest"
+  },
+  {
+   "ref": "6v.18",
+   "text": "and with two officials. And whoever is present at this release"
+  },
+  {
+   "ref": "6v.19",
+   "text": "shall bring the release into the register within"
+  },
+  {
+   "ref": "6v.20",
+   "text": "three days, so that our clerk records the release"
+  },
+  {
+   "ref": "6v.21",
+   "text": "in his presence. If he does not do so, he pays three shillings at once,"
+  },
+  {
+   "ref": "6v.22",
+   "text": "and every week thereafter three shillings as a fine."
+  },
+  {
+   "ref": "6v.23",
+   "text": "Further, we have established and ordained: if it happens"
+  },
+  {
+   "ref": "6v.24",
+   "text": "that any of our officials becomes surety for anyone for his written record,"
+  },
+  {
+   "ref": "7r.1",
+   "text": "whenever he is called upon for it, he shall pay"
+  },
+  {
+   "ref": "7r.2",
+   "text": "within eight days the money that is due from the written record."
+  },
+  {
+   "ref": "7r.3",
+   "text": "If he does not do so, he pays every week"
+  },
+  {
+   "ref": "7r.4",
+   "text": "three shillings as a fine."
+  },
+  {
+   "ref": "7r.5",
+   "text": "Further, we have established and ordained: if any"
+  },
+  {
+   "ref": "7r.6",
+   "text": "of our officials, apart from the seven who are chosen"
+  },
+  {
+   "ref": "7r.7",
+   "text": "for the chest and the two masters, should take any letter"
+  },
+  {
+   "ref": "7r.8",
+   "text": "out of the chest and read it, he pays"
+  },
+  {
+   "ref": "7r.9",
+   "text": "twelve pence as a fine, unless the"
+  },
+  {
+   "ref": "7r.10",
+   "text": "masters and the seven who are chosen for the chest"
+  },
+  {
+   "ref": "7r.11",
+   "text": "give leave for it and it is their will."
+  }
+ ]
+}

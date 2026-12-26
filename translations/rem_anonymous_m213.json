@@ -1,0 +1,3460 @@
+{
+ "work_urn": "urn:rem:anonymous:m213",
+ "edition_urn": "urn:rem:anonymous:m213.ai-claude",
+ "source_edition": "urn:rem:anonymous:m213:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Trierer Silvester (Trier, Stadtbibl., Mappe X, Fragm. 14): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m213:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of this copy is translated, but that is only a fragment of the work. It was chosen because we could find no complete English translation of it by a person. It reworks the story of Constantine and Silvester in the Kaiserchronik, which is in English in Henry A. Myers, The Book of Emperors (2013).",
+  "statement": "An AI-generated translation of a fragment of the work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1": "Line 33: 'die rîche' taken as 'the empire' (stood vacant). Lines 92–93: the text is broken; something has been lost between 'von dem' and 'jugent verloren sal', and the fragments are translated as they stand. Line 176: the text breaks off after 'wir mvͦ' (perhaps 'müezen', 'we must'), and there is evidently a gap before line 177. Line 181: 'hæle' is read as 'concealed'. Line 208: 'niet wen' is awkward, and the sense taken is 'they were not two gods'. Line 215: 'venje' (Latin venia) is rendered as prostration. Line 142: the persecutor is named Tarquinius here.",
+  "240": "264 'harte guot rât' stands without verb or rhyme partner and may be corrupt. 314: the sense of 'her was durch got vruo unde spæte' is unclear; possibly a line is missing. 340 'pfahte' taken as 'law'. 385–386 'ante' taken as 'avenged, punished'; the sense of the couplet is uncertain. 474 begins the letter of Constantine's mother (Helena), continued in the next stretch.",
+  "476": "483: 'verdamnet' for expected rhyme; sense 'condemned for true guilt' is the Jewish queen's view. 520: 'einen sent loben' taken as 'appoint a synod'. 523: 'derê' read as 'der ê' (of the law), hence 'have charge of the law'; uncertain. 534–535: the text is broken; only 'die d' and 'heite' survive, and the lines cannot be translated. Something seems lost between 532–536, where the letter's opening changes abruptly. 602: 'ein urteil' (a judgment) stands alone and seems defective; something may be missing. 614: 'Turaz' is not identified. 620: 'crosiers' (krumber stabe) stands for bishops and abbots. 625: 'zehenzic tûsent' taken as a hundred thousand. 640: the line may belong with the preceding sentence ('did not travel for God's sake' but with bows and weapons).",
+  "717": "729: line is damaged ('deme dicke wir ui....'); the end is lost, perhaps 'volgen' (\"we follow\"). 733 does not rhyme with 732; text may be faulty. 736-737: there seems to be a gap between these lines, as the speaker and the sense change abruptly (737 appears to be Silvester speaking of Constantine). 740: sense uncertain, literally \"unless it be my will\". 760: 'wellet' is taken as 'wallet' (boils, seethes). 776-777: line 777 has no rhyme partner, so something may be lost. 789: 'schalclîchen vorhten' is rendered as \"servile fears\", i.e. bondage. 796: \"my Lord\" ('mînes trehtînes') stands as the text has it. 816: Latin kept and glossed. 824: 'bescherunge' could mean destiny or promise. 850: 'wîlen' (\"whiles\") is an unclear unit of time. 855: stray points in the line have been ignored."
+ },
+ "nodes": [
+  {
+   "ref": "1",
+   "text": "Now give me silence,"
+  },
+  {
+   "ref": "2",
+   "text": "for the sake of a good song;"
+  },
+  {
+   "ref": "3",
+   "text": "then I will, about godly matters,"
+  },
+  {
+   "ref": "4",
+   "text": "bring forward a very sweet discourse."
+  },
+  {
+   "ref": "5",
+   "text": "You should be very glad to hear it;"
+  },
+  {
+   "ref": "6",
+   "text": "it may also very well befit you"
+  },
+  {
+   "ref": "7",
+   "text": "to hear everything profitable."
+  },
+  {
+   "ref": "8",
+   "text": "The foolish think it a hardship"
+  },
+  {
+   "ref": "9",
+   "text": "if they are ever to learn anything"
+  },
+  {
+   "ref": "10",
+   "text": "or increase their wisdom."
+  },
+  {
+   "ref": "11",
+   "text": "They are useless,"
+  },
+  {
+   "ref": "12",
+   "text": "and have no good sense,"
+  },
+  {
+   "ref": "13",
+   "text": "since they are unwilling to hear told"
+  },
+  {
+   "ref": "14",
+   "text": "that from which they might very well have"
+  },
+  {
+   "ref": "15",
+   "text": "wisdom and honour,"
+  },
+  {
+   "ref": "16",
+   "text": "and help for the soul too."
+  },
+  {
+   "ref": "17",
+   "text": "There spreads in these times"
+  },
+  {
+   "ref": "18",
+   "text": "a widespread custom:"
+  },
+  {
+   "ref": "19",
+   "text": "many people invent lies"
+  },
+  {
+   "ref": "20",
+   "text": "and fit them together"
+  },
+  {
+   "ref": "21",
+   "text": "with poetic words."
+  },
+  {
+   "ref": "22",
+   "text": "I fear very greatly"
+  },
+  {
+   "ref": "23",
+   "text": "that the soul must burn for it."
+  },
+  {
+   "ref": "24",
+   "text": "It is all against God's love,"
+  },
+  {
+   "ref": "25",
+   "text": "and the lies are taught to the children"
+  },
+  {
+   "ref": "26",
+   "text": "who come after them;"
+  },
+  {
+   "ref": "27",
+   "text": "they mean to keep them so,"
+  },
+  {
+   "ref": "28",
+   "text": "and mean to tell them as truth."
+  },
+  {
+   "ref": "29",
+   "text": "Lies and arrogance"
+  },
+  {
+   "ref": "30",
+   "text": "are good for nothing to the soul."
+  },
+  {
+   "ref": "31",
+   "text": "The wise do not like to hear [such things] told."
+  },
+  {
+   "ref": "32",
+   "text": "Now let us begin this good song."
+  },
+  {
+   "ref": "33",
+   "text": "The empire stood empty;"
+  },
+  {
+   "ref": "34",
+   "text": "the bold Romans"
+  },
+  {
+   "ref": "35",
+   "text": "chose Saint Helena's son,"
+  },
+  {
+   "ref": "36",
+   "text": "the noble Constantine."
+  },
+  {
+   "ref": "37",
+   "text": "The king was a heathen,"
+  },
+  {
+   "ref": "38",
+   "text": "and yet was so very discerning"
+  },
+  {
+   "ref": "39",
+   "text": "that all just things were dear to him,"
+  },
+  {
+   "ref": "40",
+   "text": "except that he did not know the true faith,"
+  },
+  {
+   "ref": "41",
+   "text": "until to him, with great urgency,"
+  },
+  {
+   "ref": "42",
+   "text": "God revealed [it]."
+  },
+  {
+   "ref": "43",
+   "text": "It came about by His grace"
+  },
+  {
+   "ref": "44",
+   "text": "that the lord began to fall sick,"
+  },
+  {
+   "ref": "45",
+   "text": "which for the mighty man"
+  },
+  {
+   "ref": "46",
+   "text": "turned out to his great blessedness:"
+  },
+  {
+   "ref": "47",
+   "text": "by it he was shown"
+  },
+  {
+   "ref": "48",
+   "text": "the way to paradise."
+  },
+  {
+   "ref": "49",
+   "text": "But his infirmity was such"
+  },
+  {
+   "ref": "50",
+   "text": "that in the world there was no man"
+  },
+  {
+   "ref": "51",
+   "text": "who could be of use to him for it;"
+  },
+  {
+   "ref": "52",
+   "text": "all the physicians shunned him,"
+  },
+  {
+   "ref": "53",
+   "text": "except a Hebrew man,"
+  },
+  {
+   "ref": "54",
+   "text": "who said: \"Lord, if you will have my counsel"
+  },
+  {
+   "ref": "55",
+   "text": "and will follow me,"
+  },
+  {
+   "ref": "56",
+   "text": "then command your trusted followers"
+  },
+  {
+   "ref": "57",
+   "text": "to gather all the little children"
+  },
+  {
+   "ref": "58",
+   "text": "who have been born within two years"
+  },
+  {
+   "ref": "59",
+   "text": "within your realm."
+  },
+  {
+   "ref": "60",
+   "text": "Know this truly:"
+  },
+  {
+   "ref": "61",
+   "text": "in their blood I shall bathe you;"
+  },
+  {
+   "ref": "62",
+   "text": "then you can have your body back."
+  },
+  {
+   "ref": "63",
+   "text": "If I do not make you sound or heal you,"
+  },
+  {
+   "ref": "64",
+   "text": "then have me either hanged or stoned.\""
+  },
+  {
+   "ref": "65",
+   "text": "When this news came"
+  },
+  {
+   "ref": "66",
+   "text": "into the city everywhere,"
+  },
+  {
+   "ref": "67",
+   "text": "many a Roman"
+  },
+  {
+   "ref": "68",
+   "text": "was sorely dismayed"
+  },
+  {
+   "ref": "69",
+   "text": "that their tiny little children"
+  },
+  {
+   "ref": "70",
+   "text": "were all to be lost."
+  },
+  {
+   "ref": "71",
+   "text": "Following the physician's counsel,"
+  },
+  {
+   "ref": "72",
+   "text": "the king very quickly"
+  },
+  {
+   "ref": "73",
+   "text": "sent his messengers"
+  },
+  {
+   "ref": "74",
+   "text": "into the land of Italy,"
+  },
+  {
+   "ref": "75",
+   "text": "and ordered the little children gathered"
+  },
+  {
+   "ref": "76",
+   "text": "and brought before him in haste."
+  },
+  {
+   "ref": "77",
+   "text": "That was soon done;"
+  },
+  {
+   "ref": "78",
+   "text": "when the king commanded it, it had to happen."
+  },
+  {
+   "ref": "79",
+   "text": "When they had all been gathered,"
+  },
+  {
+   "ref": "80",
+   "text": "and the mothers came to Rome,"
+  },
+  {
+   "ref": "81",
+   "text": "and it was made known to them"
+  },
+  {
+   "ref": "82",
+   "text": "how things were to go with it,"
+  },
+  {
+   "ref": "83",
+   "text": "they all together began"
+  },
+  {
+   "ref": "84",
+   "text": "to lament and weep"
+  },
+  {
+   "ref": "85",
+   "text": "most wondrously loudly"
+  },
+  {
+   "ref": "86",
+   "text": "before the lord's palace."
+  },
+  {
+   "ref": "87",
+   "text": "When the king heard it,"
+  },
+  {
+   "ref": "88",
+   "text": "he was greatly alarmed by it."
+  },
+  {
+   "ref": "89",
+   "text": "He said: \"I do not know what this means,"
+  },
+  {
+   "ref": "90",
+   "text": "that the people so sorely lament and weep."
+  },
+  {
+   "ref": "91",
+   "text": "I cannot do this murder."
+  },
+  {
+   "ref": "92",
+   "text": "Bid them quickly from the [...]"
+  },
+  {
+   "ref": "93",
+   "text": "[...] youth shall [be] lost.\""
+  },
+  {
+   "ref": "94",
+   "text": "Then said the mighty king,"
+  },
+  {
+   "ref": "95",
+   "text": "very nobly:"
+  },
+  {
+   "ref": "96",
+   "text": "\"I have been given evil counsel;"
+  },
+  {
+   "ref": "97",
+   "text": "I will not let any of them be slain."
+  },
+  {
+   "ref": "98",
+   "text": "It is better that I alone die"
+  },
+  {
+   "ref": "99",
+   "text": "than that for my sake should perish"
+  },
+  {
+   "ref": "100",
+   "text": "so many little children.\""
+  },
+  {
+   "ref": "101",
+   "text": "Then said King Constantine:"
+  },
+  {
+   "ref": "102",
+   "text": "\"Romans formerly kept this custom:"
+  },
+  {
+   "ref": "103",
+   "text": "whatever land we came into"
+  },
+  {
+   "ref": "104",
+   "text": "that set itself against us,"
+  },
+  {
+   "ref": "105",
+   "text": "when we had subdued it,"
+  },
+  {
+   "ref": "106",
+   "text": "however many of the men died"
+  },
+  {
+   "ref": "107",
+   "text": "[or] were slain with swords,"
+  },
+  {
+   "ref": "108",
+   "text": "women and children we let live;"
+  },
+  {
+   "ref": "109",
+   "text": "we would do them no harm."
+  },
+  {
+   "ref": "110",
+   "text": "If we should now slay our own offspring,"
+  },
+  {
+   "ref": "111",
+   "text": "that would be done against our honour.\""
+  },
+  {
+   "ref": "112",
+   "text": "He commanded his chamberlains"
+  },
+  {
+   "ref": "113",
+   "text": "that those who had come there sorrowful"
+  },
+  {
+   "ref": "114",
+   "text": "should be given clothing and food,"
+  },
+  {
+   "ref": "115",
+   "text": "and be sent home joyful."
+  },
+  {
+   "ref": "116",
+   "text": "\"The help of medicine of this kind"
+  },
+  {
+   "ref": "117",
+   "text": "I do not desire,\" said the noble lord."
+  },
+  {
+   "ref": "118",
+   "text": "When this was made known,"
+  },
+  {
+   "ref": "119",
+   "text": "they set off home at once."
+  },
+  {
+   "ref": "120",
+   "text": "Truly, at this rejoiced"
+  },
+  {
+   "ref": "121",
+   "text": "the angels in the kingdom of heaven,"
+  },
+  {
+   "ref": "122",
+   "text": "that the heathen man"
+  },
+  {
+   "ref": "123",
+   "text": "had ever gained so good a will."
+  },
+  {
+   "ref": "124",
+   "text": "It was not delayed any longer:"
+  },
+  {
+   "ref": "125",
+   "text": "God sent him His grace."
+  },
+  {
+   "ref": "126",
+   "text": "When the king lay in his bed at night,"
+  },
+  {
+   "ref": "127",
+   "text": "very great was his weakness;"
+  },
+  {
+   "ref": "128",
+   "text": "then the lords appeared to him,"
+  },
+  {
+   "ref": "129",
+   "text": "both God's messengers,"
+  },
+  {
+   "ref": "130",
+   "text": "Saint Peter and Saint Paul."
+  },
+  {
+   "ref": "131",
+   "text": "Silvester was the name of the pope"
+  },
+  {
+   "ref": "132",
+   "text": "who afterwards converted him"
+  },
+  {
+   "ref": "133",
+   "text": "and taught [him] the right faith."
+  },
+  {
+   "ref": "134",
+   "text": "He saw them plainly;"
+  },
+  {
+   "ref": "135",
+   "text": "Saint Peter spoke to him:"
+  },
+  {
+   "ref": "136",
+   "text": "\"You have now been sick very long;"
+  },
+  {
+   "ref": "137",
+   "text": "you are seized with great illnesses."
+  },
+  {
+   "ref": "138",
+   "text": "You seek worldly physicians;"
+  },
+  {
+   "ref": "139",
+   "text": "now do as I advise you."
+  },
+  {
+   "ref": "140",
+   "text": "Near Rome there is a man"
+  },
+  {
+   "ref": "141",
+   "text": "to whom you shall submit,"
+  },
+  {
+   "ref": "142",
+   "text": "whom Tarquinius drove out."
+  },
+  {
+   "ref": "143",
+   "text": "Great is his hardship;"
+  },
+  {
+   "ref": "144",
+   "text": "he is hidden in a cave;"
+  },
+  {
+   "ref": "145",
+   "text": "great are his cares."
+  },
+  {
+   "ref": "146",
+   "text": "He is called Silvester;"
+  },
+  {
+   "ref": "147",
+   "text": "he will become your spiritual father."
+  },
+  {
+   "ref": "148",
+   "text": "Do as he teaches you,"
+  },
+  {
+   "ref": "149",
+   "text": "and follow the holy lord."
+  },
+  {
+   "ref": "150",
+   "text": "He will make you a bath;"
+  },
+  {
+   "ref": "151",
+   "text": "truly I can tell you this,"
+  },
+  {
+   "ref": "152",
+   "text": "that in a short while"
+  },
+  {
+   "ref": "153",
+   "text": "you will become sound in your body.\""
+  },
+  {
+   "ref": "154",
+   "text": "The noble king could hardly wait"
+  },
+  {
+   "ref": "155",
+   "text": "until the morning star"
+  },
+  {
+   "ref": "156",
+   "text": "announced the day."
+  },
+  {
+   "ref": "157",
+   "text": "Then he sent his messengers"
+  },
+  {
+   "ref": "158",
+   "text": "for the holy man;"
+  },
+  {
+   "ref": "159",
+   "text": "and when the messenger got there"
+  },
+  {
+   "ref": "160",
+   "text": "and saw the pope,"
+  },
+  {
+   "ref": "161",
+   "text": "he spoke to him courteously:"
+  },
+  {
+   "ref": "162",
+   "text": "\"Lord, for love and for kindness,"
+  },
+  {
+   "ref": "163",
+   "text": "you must come quickly"
+  },
+  {
+   "ref": "164",
+   "text": "to Constantine the king,"
+  },
+  {
+   "ref": "165",
+   "text": "who, alas, is faring badly."
+  },
+  {
+   "ref": "166",
+   "text": "You must not delay,"
+  },
+  {
+   "ref": "167",
+   "text": "for he will scarcely live to await you.\""
+  },
+  {
+   "ref": "168",
+   "text": "The pope was ready and prepared;"
+  },
+  {
+   "ref": "169",
+   "text": "very willingly he set out there."
+  },
+  {
+   "ref": "170",
+   "text": "He thought that he was to die,"
+  },
+  {
+   "ref": "171",
+   "text": "to be martyred for God's sake."
+  },
+  {
+   "ref": "172",
+   "text": "His cardinals"
+  },
+  {
+   "ref": "173",
+   "text": "were truly anxious;"
+  },
+  {
+   "ref": "174",
+   "text": "then the good pope comforted them"
+  },
+  {
+   "ref": "175",
+   "text": "with steadfast spirit."
+  },
+  {
+   "ref": "176",
+   "text": "He said: \"We [...]\""
+  },
+  {
+   "ref": "177",
+   "text": "When he saw the holy man,"
+  },
+  {
+   "ref": "178",
+   "text": "he began to greet him very finely:"
+  },
+  {
+   "ref": "179",
+   "text": "\"Silvester,\" he said, \"dear man,"
+  },
+  {
+   "ref": "180",
+   "text": "you have done very ill"
+  },
+  {
+   "ref": "181",
+   "text": "in concealing from me"
+  },
+  {
+   "ref": "182",
+   "text": "that you were so good a physician,"
+  },
+  {
+   "ref": "183",
+   "text": "so that you did not come in time."
+  },
+  {
+   "ref": "184",
+   "text": "If you help me back to health,"
+  },
+  {
+   "ref": "185",
+   "text": "I will make you lofty in Rome,"
+  },
+  {
+   "ref": "186",
+   "text": "in command of many honours,"
+  },
+  {
+   "ref": "187",
+   "text": "and to all your followers"
+  },
+  {
+   "ref": "188",
+   "text": "who would receive this"
+  },
+  {
+   "ref": "189",
+   "text": "I would give great riches;"
+  },
+  {
+   "ref": "190",
+   "text": "I would reward you for your toil.\""
+  },
+  {
+   "ref": "191",
+   "text": "The holy pope"
+  },
+  {
+   "ref": "192",
+   "text": "answered him this:"
+  },
+  {
+   "ref": "193",
+   "text": "\"Lord, who has told you that,"
+  },
+  {
+   "ref": "194",
+   "text": "that I am a physician?"
+  },
+  {
+   "ref": "195",
+   "text": "Let our Lord know"
+  },
+  {
+   "ref": "196",
+   "text": "that I am not,"
+  },
+  {
+   "ref": "197",
+   "text": "nor have ever practised worldly medicine"
+  },
+  {
+   "ref": "198",
+   "text": "up to this present day.\""
+  },
+  {
+   "ref": "199",
+   "text": "Then said King Constantine:"
+  },
+  {
+   "ref": "200",
+   "text": "\"The matter shall not be so."
+  },
+  {
+   "ref": "201",
+   "text": "Last night two men appeared to me,"
+  },
+  {
+   "ref": "202",
+   "text": "made like two gods;"
+  },
+  {
+   "ref": "203",
+   "text": "they assured me of this,"
+  },
+  {
+   "ref": "204",
+   "text": "that if you were willing to do it,"
+  },
+  {
+   "ref": "205",
+   "text": "you could well heal me"
+  },
+  {
+   "ref": "206",
+   "text": "and cleanse me of my sins.\""
+  },
+  {
+   "ref": "207",
+   "text": "Then said the blessed messenger:"
+  },
+  {
+   "ref": "208",
+   "text": "\"They were not two gods;"
+  },
+  {
+   "ref": "209",
+   "text": "they were two servants of God."
+  },
+  {
+   "ref": "210",
+   "text": "Follow them, and you will do right.\""
+  },
+  {
+   "ref": "211",
+   "text": "Then the noble king asked"
+  },
+  {
+   "ref": "212",
+   "text": "whether they were painted anywhere."
+  },
+  {
+   "ref": "213",
+   "text": "He said: \"Their faces were so very fair;"
+  },
+  {
+   "ref": "214",
+   "text": "I would gladly see them again, that is true.\""
+  },
+  {
+   "ref": "215",
+   "text": "The pope fell down in prostration;"
+  },
+  {
+   "ref": "216",
+   "text": "then he prayed up to heaven"
+  },
+  {
+   "ref": "217",
+   "text": "that God by His goodness"
+  },
+  {
+   "ref": "218",
+   "text": "would heal the king"
+  },
+  {
+   "ref": "219",
+   "text": "in body [and] in soul,"
+  },
+  {
+   "ref": "220",
+   "text": "and would convert him"
+  },
+  {
+   "ref": "221",
+   "text": "from the stubborn heathendom"
+  },
+  {
+   "ref": "222",
+   "text": "by the power of the Holy Spirit,"
+  },
+  {
+   "ref": "223",
+   "text": "and would make peace"
+  },
+  {
+   "ref": "224",
+   "text": "for His poor followers,"
+  },
+  {
+   "ref": "225",
+   "text": "for they suffered very great distress"
+  },
+  {
+   "ref": "226",
+   "text": "from the arrogance of the heathens."
+  },
+  {
+   "ref": "227",
+   "text": "When this prayer was done,"
+  },
+  {
+   "ref": "228",
+   "text": "he at once rose up."
+  },
+  {
+   "ref": "229",
+   "text": "Then he ordered his chaplain"
+  },
+  {
+   "ref": "230",
+   "text": "to bring forth there the images of Saint Peter and Saint Paul,"
+  },
+  {
+   "ref": "231",
+   "text": "and let the king look"
+  },
+  {
+   "ref": "232",
+   "text": "whether he could be confident"
+  },
+  {
+   "ref": "233",
+   "text": "that they were like the lords."
+  },
+  {
+   "ref": "234",
+   "text": "Then said the famous king:"
+  },
+  {
+   "ref": "235",
+   "text": "\"These are the same men"
+  },
+  {
+   "ref": "236",
+   "text": "whom I saw last night."
+  },
+  {
+   "ref": "237",
+   "text": "The one was grey,"
+  },
+  {
+   "ref": "238",
+   "text": "as he now appears there;"
+  },
+  {
+   "ref": "239",
+   "text": "the other was bald."
+  },
+  {
+   "ref": "240",
+   "text": "I recognise them both very well."
+  },
+  {
+   "ref": "241",
+   "text": "Then the holy man spoke:"
+  },
+  {
+   "ref": "242",
+   "text": "Now you must become subject to God"
+  },
+  {
+   "ref": "243",
+   "text": "and follow his teaching."
+  },
+  {
+   "ref": "244",
+   "text": "These are the very lords"
+  },
+  {
+   "ref": "245",
+   "text": "who make you healthy in your body"
+  },
+  {
+   "ref": "246",
+   "text": "and who release you from the sins of the soul."
+  },
+  {
+   "ref": "247",
+   "text": "So I am the physician"
+  },
+  {
+   "ref": "248",
+   "text": "who proclaims this word of God."
+  },
+  {
+   "ref": "249",
+   "text": "The pope had a font brought."
+  },
+  {
+   "ref": "250",
+   "text": "He said: Now you shall bathe in the name of him"
+  },
+  {
+   "ref": "251",
+   "text": "who holds up heaven"
+  },
+  {
+   "ref": "252",
+   "text": "and rules the earth,"
+  },
+  {
+   "ref": "253",
+   "text": "who knows all the things"
+  },
+  {
+   "ref": "254",
+   "text": "that are in between."
+  },
+  {
+   "ref": "255",
+   "text": "Thus all shall be saved"
+  },
+  {
+   "ref": "256",
+   "text": "who wish to be his children."
+  },
+  {
+   "ref": "257",
+   "text": "Whoever is cleansed in baptism"
+  },
+  {
+   "ref": "258",
+   "text": "is healed into eternal life."
+  },
+  {
+   "ref": "259",
+   "text": "So you, lord emperor, shall"
+  },
+  {
+   "ref": "260",
+   "text": "follow my teaching."
+  },
+  {
+   "ref": "261",
+   "text": "You have done much against God's favour:"
+  },
+  {
+   "ref": "262",
+   "text": "you ordered the Christians slain"
+  },
+  {
+   "ref": "263",
+   "text": "and shed the blood of the martyrs."
+  },
+  {
+   "ref": "264",
+   "text": "Very good counsel:"
+  },
+  {
+   "ref": "265",
+   "text": "whatever the pope advised,"
+  },
+  {
+   "ref": "266",
+   "text": "the emperor undertook it all."
+  },
+  {
+   "ref": "267",
+   "text": "He believed firmly in God."
+  },
+  {
+   "ref": "268",
+   "text": "He took off the silken robe;"
+  },
+  {
+   "ref": "269",
+   "text": "he put on a woollen one."
+  },
+  {
+   "ref": "270",
+   "text": "He amended himself greatly."
+  },
+  {
+   "ref": "271",
+   "text": "He was most constant"
+  },
+  {
+   "ref": "272",
+   "text": "in all good works."
+  },
+  {
+   "ref": "273",
+   "text": "He became a praiseworthy man,"
+  },
+  {
+   "ref": "274",
+   "text": "as well befitted God in heaven."
+  },
+  {
+   "ref": "275",
+   "text": "When the seventh day came,"
+  },
+  {
+   "ref": "276",
+   "text": "the pope took him by the hand;"
+  },
+  {
+   "ref": "277",
+   "text": "he went with him himself"
+  },
+  {
+   "ref": "278",
+   "text": "to where he received Christianity."
+  },
+  {
+   "ref": "279",
+   "text": "To the baptism then came"
+  },
+  {
+   "ref": "280",
+   "text": "many a man of religion,"
+  },
+  {
+   "ref": "281",
+   "text": "who read and sang"
+  },
+  {
+   "ref": "282",
+   "text": "the best they could."
+  },
+  {
+   "ref": "283",
+   "text": "He professed the true faith;"
+  },
+  {
+   "ref": "284",
+   "text": "he renounced the hateful devil."
+  },
+  {
+   "ref": "285",
+   "text": "Thus spoke the emperor Constantine:"
+  },
+  {
+   "ref": "286",
+   "text": "May all my affairs be in God."
+  },
+  {
+   "ref": "287",
+   "text": "Master, I trust you well in this:"
+  },
+  {
+   "ref": "288",
+   "text": "everything that you wish me to do,"
+  },
+  {
+   "ref": "289",
+   "text": "in true love,"
+  },
+  {
+   "ref": "290",
+   "text": "I will undertake according to your will."
+  },
+  {
+   "ref": "291",
+   "text": "The pope blessed the spring."
+  },
+  {
+   "ref": "292",
+   "text": "Then came the greatest joy"
+  },
+  {
+   "ref": "293",
+   "text": "that had ever happened in Rome before."
+  },
+  {
+   "ref": "294",
+   "text": "He recited the creed for him to repeat;"
+  },
+  {
+   "ref": "295",
+   "text": "the counsel pleased him well."
+  },
+  {
+   "ref": "296",
+   "text": "He washed away the old wickedness;"
+  },
+  {
+   "ref": "297",
+   "text": "he immersed him three times."
+  },
+  {
+   "ref": "298",
+   "text": "Then he became entirely healthy."
+  },
+  {
+   "ref": "299",
+   "text": "When he received Christianity,"
+  },
+  {
+   "ref": "300",
+   "text": "the skin fell away from him completely."
+  },
+  {
+   "ref": "301",
+   "text": "His whole body became"
+  },
+  {
+   "ref": "302",
+   "text": "like a newborn little child."
+  },
+  {
+   "ref": "303",
+   "text": "He became beautiful and healthy."
+  },
+  {
+   "ref": "304",
+   "text": "The king cried out at once"
+  },
+  {
+   "ref": "305",
+   "text": "that God was certainly"
+  },
+  {
+   "ref": "306",
+   "text": "a true saviour."
+  },
+  {
+   "ref": "307",
+   "text": "Then the lordly emperor loved"
+  },
+  {
+   "ref": "308",
+   "text": "all spiritual teaching."
+  },
+  {
+   "ref": "309",
+   "text": "He became subject to God,"
+  },
+  {
+   "ref": "310",
+   "text": "as well befitted his holy name."
+  },
+  {
+   "ref": "311",
+   "text": "He was very kind to the poor;"
+  },
+  {
+   "ref": "312",
+   "text": "he gave them silver and gold"
+  },
+  {
+   "ref": "313",
+   "text": "[and] the royal garments."
+  },
+  {
+   "ref": "314",
+   "text": "He was [so] for God's sake early and late."
+  },
+  {
+   "ref": "315",
+   "text": "This his master taught him,"
+  },
+  {
+   "ref": "316",
+   "text": "the pope, Saint Silvester."
+  },
+  {
+   "ref": "317",
+   "text": "The wolf became a sheep."
+  },
+  {
+   "ref": "318",
+   "text": "The Romans had to abandon"
+  },
+  {
+   "ref": "319",
+   "text": "all their idols,"
+  },
+  {
+   "ref": "320",
+   "text": "as the king himself commanded."
+  },
+  {
+   "ref": "321",
+   "text": "In Rome there was song and praise."
+  },
+  {
+   "ref": "322",
+   "text": "This was the will of our Lord God."
+  },
+  {
+   "ref": "323",
+   "text": "On the next day,"
+  },
+  {
+   "ref": "324",
+   "text": "as I will now tell,"
+  },
+  {
+   "ref": "325",
+   "text": "the pope vested himself"
+  },
+  {
+   "ref": "326",
+   "text": "in the minster of Saint Peter"
+  },
+  {
+   "ref": "327",
+   "text": "with all his array."
+  },
+  {
+   "ref": "328",
+   "text": "Of the highest wisdom"
+  },
+  {
+   "ref": "329",
+   "text": "he sang a mass,"
+  },
+  {
+   "ref": "330",
+   "text": "which God in heaven well knew."
+  },
+  {
+   "ref": "331",
+   "text": "The emperor Constantinus,"
+  },
+  {
+   "ref": "332",
+   "text": "he prayed thus:"
+  },
+  {
+   "ref": "333",
+   "text": "Blessed are you, almighty God,"
+  },
+  {
+   "ref": "334",
+   "text": "who have redeemed me from heathendom."
+  },
+  {
+   "ref": "335",
+   "text": "I commend to you, Lord,"
+  },
+  {
+   "ref": "336",
+   "text": "my body and my soul."
+  },
+  {
+   "ref": "337",
+   "text": "When the blessing was done,"
+  },
+  {
+   "ref": "338",
+   "text": "the holy man took him by the hand,"
+  },
+  {
+   "ref": "339",
+   "text": "and they sat in judgement"
+  },
+  {
+   "ref": "340",
+   "text": "and set down a law;"
+  },
+  {
+   "ref": "341",
+   "text": "Christendom had need of that."
+  },
+  {
+   "ref": "342",
+   "text": "The mighty emperor commanded"
+  },
+  {
+   "ref": "343",
+   "text": "that heathendom be rejected"
+  },
+  {
+   "ref": "344",
+   "text": "and Christianity embraced."
+  },
+  {
+   "ref": "345",
+   "text": "That was his edict."
+  },
+  {
+   "ref": "346",
+   "text": "Then they honoured the Son of God."
+  },
+  {
+   "ref": "347",
+   "text": "Mercury was cast out,"
+  },
+  {
+   "ref": "348",
+   "text": "Christianity brought forward."
+  },
+  {
+   "ref": "349",
+   "text": "They no longer served the idols;"
+  },
+  {
+   "ref": "350",
+   "text": "they prayed to one God,"
+  },
+  {
+   "ref": "351",
+   "text": "who caused to come into being"
+  },
+  {
+   "ref": "352",
+   "text": "heaven and earth."
+  },
+  {
+   "ref": "353",
+   "text": "He is a true saviour;"
+  },
+  {
+   "ref": "354",
+   "text": "many a Roman rejoiced at this."
+  },
+  {
+   "ref": "355",
+   "text": "Then the lordly king established"
+  },
+  {
+   "ref": "356",
+   "text": "great honour in Rome."
+  },
+  {
+   "ref": "357",
+   "text": "He set up his own court"
+  },
+  {
+   "ref": "358",
+   "text": "as it rightly should still stand."
+  },
+  {
+   "ref": "359",
+   "text": "He ordered the pope's see"
+  },
+  {
+   "ref": "360",
+   "text": "as he rightly ought to do."
+  },
+  {
+   "ref": "361",
+   "text": "He set the crown on him;"
+  },
+  {
+   "ref": "362",
+   "text": "this he gave him as reward,"
+  },
+  {
+   "ref": "363",
+   "text": "and received it back from his hand,"
+  },
+  {
+   "ref": "364",
+   "text": "and left him the power"
+  },
+  {
+   "ref": "365",
+   "text": "to be forever master"
+  },
+  {
+   "ref": "366",
+   "text": "over all earthly judges."
+  },
+  {
+   "ref": "367",
+   "text": "He ordained endowments and tithes,"
+  },
+  {
+   "ref": "368",
+   "text": "so that God would be served with them."
+  },
+  {
+   "ref": "369",
+   "text": "He ordained bishops and priests,"
+  },
+  {
+   "ref": "370",
+   "text": "so that they would guard the people."
+  },
+  {
+   "ref": "371",
+   "text": "He ordained patriarchs and cardinals"
+  },
+  {
+   "ref": "372",
+   "text": "and all who were under them,"
+  },
+  {
+   "ref": "373",
+   "text": "and all the religious life,"
+  },
+  {
+   "ref": "374",
+   "text": "in what obedience they should be,"
+  },
+  {
+   "ref": "375",
+   "text": "and that Rome should be the head"
+  },
+  {
+   "ref": "376",
+   "text": "of all who professed Christianity."
+  },
+  {
+   "ref": "377",
+   "text": "The lordly emperor,"
+  },
+  {
+   "ref": "378",
+   "text": "he decreed more besides."
+  },
+  {
+   "ref": "379",
+   "text": "He commanded that the idols' houses be left standing"
+  },
+  {
+   "ref": "380",
+   "text": "that were so pleasing there"
+  },
+  {
+   "ref": "381",
+   "text": "that they were fit"
+  },
+  {
+   "ref": "382",
+   "text": "for God to be served in them."
+  },
+  {
+   "ref": "383",
+   "text": "Some he spared;"
+  },
+  {
+   "ref": "384",
+   "text": "many of them he burned,"
+  },
+  {
+   "ref": "385",
+   "text": "since the devil allowed it,"
+  },
+  {
+   "ref": "386",
+   "text": "so that he did not avenge it."
+  },
+  {
+   "ref": "387",
+   "text": "Then the honour of Christendom grew"
+  },
+  {
+   "ref": "388",
+   "text": "broad and greater."
+  },
+  {
+   "ref": "389",
+   "text": "Six days he sat in judgement;"
+  },
+  {
+   "ref": "390",
+   "text": "the books tell us that."
+  },
+  {
+   "ref": "391",
+   "text": "On the seventh day,"
+  },
+  {
+   "ref": "392",
+   "text": "as we have read it,"
+  },
+  {
+   "ref": "393",
+   "text": "the lordly emperor,"
+  },
+  {
+   "ref": "394",
+   "text": "he then decreed more besides."
+  },
+  {
+   "ref": "395",
+   "text": "He established the life of knights,"
+  },
+  {
+   "ref": "396",
+   "text": "in what order they should be:"
+  },
+  {
+   "ref": "397",
+   "text": "that they gird on the sword"
+  },
+  {
+   "ref": "398",
+   "text": "and bear the cross on it,"
+  },
+  {
+   "ref": "399",
+   "text": "sealed in the sword"
+  },
+  {
+   "ref": "400",
+   "text": "against the devil's ways;"
+  },
+  {
+   "ref": "401",
+   "text": "that they be protectors of the poor,"
+  },
+  {
+   "ref": "402",
+   "text": "take care of widows and orphans,"
+  },
+  {
+   "ref": "403",
+   "text": "and if these were in any distress,"
+  },
+  {
+   "ref": "404",
+   "text": "that they bring them help;"
+  },
+  {
+   "ref": "405",
+   "text": "that they shield and protect Christendom."
+  },
+  {
+   "ref": "406",
+   "text": "At the end of the blessing"
+  },
+  {
+   "ref": "407",
+   "text": "the emperor stepped onto a height."
+  },
+  {
+   "ref": "408",
+   "text": "He asked for silence."
+  },
+  {
+   "ref": "409",
+   "text": "He said: Now hear, you Romans,"
+  },
+  {
+   "ref": "410",
+   "text": "now we may well be glad"
+  },
+  {
+   "ref": "411",
+   "text": "that God has given us"
+  },
+  {
+   "ref": "412",
+   "text": "this joyful life."
+  },
+  {
+   "ref": "413",
+   "text": "He deigned to have mercy"
+  },
+  {
+   "ref": "414",
+   "text": "on us most wretched ones"
+  },
+  {
+   "ref": "415",
+   "text": "and sent us his own Son"
+  },
+  {
+   "ref": "416",
+   "text": "to redeem [us] from sins."
+  },
+  {
+   "ref": "417",
+   "text": "Before, we all prayed"
+  },
+  {
+   "ref": "418",
+   "text": "to wood and to stone;"
+  },
+  {
+   "ref": "419",
+   "text": "that was the devil's deceit."
+  },
+  {
+   "ref": "420",
+   "text": "Now do it for God's sake:"
+  },
+  {
+   "ref": "421",
+   "text": "repent of what you have done against him"
+  },
+  {
+   "ref": "422",
+   "text": "and be obedient to him"
+  },
+  {
+   "ref": "423",
+   "text": "who created you from nothing."
+  },
+  {
+   "ref": "424",
+   "text": "On his grace all our life rests."
+  },
+  {
+   "ref": "425",
+   "text": "Heaven and earth,"
+  },
+  {
+   "ref": "426",
+   "text": "he commanded both to come into being."
+  },
+  {
+   "ref": "427",
+   "text": "He is called our true father, and we are his children,"
+  },
+  {
+   "ref": "428",
+   "text": "all who are obedient to him;"
+  },
+  {
+   "ref": "429",
+   "text": "they shall possess his kingdom."
+  },
+  {
+   "ref": "430",
+   "text": "Now you shall turn back"
+  },
+  {
+   "ref": "431",
+   "text": "to your creator"
+  },
+  {
+   "ref": "432",
+   "text": "and let them be nothing to you,"
+  },
+  {
+   "ref": "433",
+   "text": "the most wicked idols"
+  },
+  {
+   "ref": "434",
+   "text": "which our fathers made."
+  },
+  {
+   "ref": "435",
+   "text": "Whoever throws them into the fire"
+  },
+  {
+   "ref": "436",
+   "text": "and does not help them out of it,"
+  },
+  {
+   "ref": "437",
+   "text": "they must all burn to dust."
+  },
+  {
+   "ref": "438",
+   "text": "What could we love in them?"
+  },
+  {
+   "ref": "439",
+   "text": "Whatever a human hand can make,"
+  },
+  {
+   "ref": "440",
+   "text": "a human hand can also break."
+  },
+  {
+   "ref": "441",
+   "text": "They have eyes and do not see;"
+  },
+  {
+   "ref": "442",
+   "text": "they know neither darkness nor light."
+  },
+  {
+   "ref": "443",
+   "text": "They have ears"
+  },
+  {
+   "ref": "444",
+   "text": "and cannot hear."
+  },
+  {
+   "ref": "445",
+   "text": "They have no strength;"
+  },
+  {
+   "ref": "446",
+   "text": "they know neither day nor night."
+  },
+  {
+   "ref": "447",
+   "text": "They cannot with their mouth"
+  },
+  {
+   "ref": "448",
+   "text": "speak at any time,"
+  },
+  {
+   "ref": "449",
+   "text": "unless the devil works within them."
+  },
+  {
+   "ref": "450",
+   "text": "They have throats without voice."
+  },
+  {
+   "ref": "451",
+   "text": "Neither head nor hands"
+  },
+  {
+   "ref": "452",
+   "text": "can they turn anywhere."
+  },
+  {
+   "ref": "453",
+   "text": "They have feet without walking;"
+  },
+  {
+   "ref": "454",
+   "text": "they have neither sense nor thought."
+  },
+  {
+   "ref": "455",
+   "text": "They are wholly unclean."
+  },
+  {
+   "ref": "456",
+   "text": "Now you shall all together"
+  },
+  {
+   "ref": "457",
+   "text": "believe in the God"
+  },
+  {
+   "ref": "458",
+   "text": "whom Silvester has preached."
+  },
+  {
+   "ref": "459",
+   "text": "Hold to the holy Christ;"
+  },
+  {
+   "ref": "460",
+   "text": "he is the foundation"
+  },
+  {
+   "ref": "461",
+   "text": "of all good things."
+  },
+  {
+   "ref": "462",
+   "text": "Have love for him;"
+  },
+  {
+   "ref": "463",
+   "text": "he is the beginning and the end."
+  },
+  {
+   "ref": "464",
+   "text": "They raised up their hands"
+  },
+  {
+   "ref": "465",
+   "text": "and praised my Lord"
+  },
+  {
+   "ref": "466",
+   "text": "for his great mercies"
+  },
+  {
+   "ref": "467",
+   "text": "which he had shown to them,"
+  },
+  {
+   "ref": "468",
+   "text": "as we hear the books say."
+  },
+  {
+   "ref": "469",
+   "text": "Of them there were baptised at that time"
+  },
+  {
+   "ref": "470",
+   "text": "more than seven thousand,"
+  },
+  {
+   "ref": "471",
+   "text": "not counting women and children."
+  },
+  {
+   "ref": "472",
+   "text": "These were praiseworthy things."
+  },
+  {
+   "ref": "473",
+   "text": "Noble emperor Constantine,"
+  },
+  {
+   "ref": "474",
+   "text": "your mother sends you her kind regard,"
+  },
+  {
+   "ref": "475",
+   "text": "greetings and every good thing in plenty,"
+  },
+  {
+   "ref": "476",
+   "text": "and praise the eternal God for this,"
+  },
+  {
+   "ref": "477",
+   "text": "that you have renounced the idols."
+  },
+  {
+   "ref": "478",
+   "text": "But one thing I have scarcely been able to bear:"
+  },
+  {
+   "ref": "479",
+   "text": "that I hear it said of you"
+  },
+  {
+   "ref": "480",
+   "text": "that you believe in Christ,"
+  },
+  {
+   "ref": "481",
+   "text": "who was born of the Jews"
+  },
+  {
+   "ref": "482",
+   "text": "and suffered death at Jerusalem,"
+  },
+  {
+   "ref": "483",
+   "text": "condemned for true guilt."
+  },
+  {
+   "ref": "484",
+   "text": "The mind of the truly wise man"
+  },
+  {
+   "ref": "485",
+   "text": "distinguishes bad and good"
+  },
+  {
+   "ref": "486",
+   "text": "and directs itself by the truth,"
+  },
+  {
+   "ref": "487",
+   "text": "which goes before all things."
+  },
+  {
+   "ref": "488",
+   "text": "The kings who were before you,"
+  },
+  {
+   "ref": "489",
+   "text": "they prayed, truly,"
+  },
+  {
+   "ref": "490",
+   "text": "to the idols, all of them,"
+  },
+  {
+   "ref": "491",
+   "text": "except you alone;"
+  },
+  {
+   "ref": "492",
+   "text": "because you have turned away from that,"
+  },
+  {
+   "ref": "493",
+   "text": "for that reason God has made you"
+  },
+  {
+   "ref": "494",
+   "text": "well from your sickness."
+  },
+  {
+   "ref": "495",
+   "text": "Truly, I will tell you this:"
+  },
+  {
+   "ref": "496",
+   "text": "whenever you convert"
+  },
+  {
+   "ref": "497",
+   "text": "to the Jewish law,"
+  },
+  {
+   "ref": "498",
+   "text": "then you will become very exalted,"
+  },
+  {
+   "ref": "499",
+   "text": "as mighty and as famous"
+  },
+  {
+   "ref": "500",
+   "text": "as Solomon and David."
+  },
+  {
+   "ref": "501",
+   "text": "Your power will become so wide"
+  },
+  {
+   "ref": "502",
+   "text": "that on earth"
+  },
+  {
+   "ref": "503",
+   "text": "no king can equal you.\""
+  },
+  {
+   "ref": "504",
+   "text": "Constantine the good"
+  },
+  {
+   "ref": "505",
+   "text": "became sad of mind."
+  },
+  {
+   "ref": "506",
+   "text": "He sent word to his master,"
+  },
+  {
+   "ref": "507",
+   "text": "the pope Saint Silvester,"
+  },
+  {
+   "ref": "508",
+   "text": "[asking] what he should do about it,"
+  },
+  {
+   "ref": "509",
+   "text": "that his mother had spoken so."
+  },
+  {
+   "ref": "510",
+   "text": "The pope said to the messenger:"
+  },
+  {
+   "ref": "511",
+   "text": "\"Now tell Constantine"
+  },
+  {
+   "ref": "512",
+   "text": "he may well be glad."
+  },
+  {
+   "ref": "513",
+   "text": "Now our Lord himself wishes"
+  },
+  {
+   "ref": "514",
+   "text": "to honour his name in him"
+  },
+  {
+   "ref": "515",
+   "text": "and to increase Christendom."
+  },
+  {
+   "ref": "516",
+   "text": "Let him do it for love of Him;"
+  },
+  {
+   "ref": "517",
+   "text": "he wishes to win yet many more servants."
+  },
+  {
+   "ref": "518",
+   "text": "Let him send the queen"
+  },
+  {
+   "ref": "519",
+   "text": "a son's love."
+  },
+  {
+   "ref": "520",
+   "text": "We must appoint a synod for this"
+  },
+  {
+   "ref": "521",
+   "text": "and let them all come together,"
+  },
+  {
+   "ref": "522",
+   "text": "young and old,"
+  },
+  {
+   "ref": "523",
+   "text": "who have charge of the law among the Jews and among the Christians.\""
+  },
+  {
+   "ref": "524",
+   "text": "The king thought the counsel good;"
+  },
+  {
+   "ref": "525",
+   "text": "his very sad mind"
+  },
+  {
+   "ref": "526",
+   "text": "began to grow easier."
+  },
+  {
+   "ref": "527",
+   "text": "He sent for the spiritual lords everywhere"
+  },
+  {
+   "ref": "528",
+   "text": "and had a letter composed;"
+  },
+  {
+   "ref": "529",
+   "text": "to his mother he sent every kindness,"
+  },
+  {
+   "ref": "530",
+   "text": "all that a son should send to his mother,"
+  },
+  {
+   "ref": "531",
+   "text": "if she would put aside her angry mind."
+  },
+  {
+   "ref": "532",
+   "text": "In the letter, in his name,"
+  },
+  {
+   "ref": "533",
+   "text": "was set down"
+  },
+  {
+   "ref": "534",
+   "text": "[...]"
+  },
+  {
+   "ref": "535",
+   "text": "[...]"
+  },
+  {
+   "ref": "536",
+   "text": "what he should believe,"
+  },
+  {
+   "ref": "537",
+   "text": "unless God himself should show it to him."
+  },
+  {
+   "ref": "538",
+   "text": "\"Now hear what I have thought of:"
+  },
+  {
+   "ref": "539",
+   "text": "if it seems to you well done,"
+  },
+  {
+   "ref": "540",
+   "text": "then hasten to send for"
+  },
+  {
+   "ref": "541",
+   "text": "the Jews in all parts"
+  },
+  {
+   "ref": "542",
+   "text": "who are the very best learned;"
+  },
+  {
+   "ref": "543",
+   "text": "take them with you on your journey"
+  },
+  {
+   "ref": "544",
+   "text": "and come here to Rome at once,"
+  },
+  {
+   "ref": "545",
+   "text": "and to the Lateran."
+  },
+  {
+   "ref": "546",
+   "text": "There I will bring with me"
+  },
+  {
+   "ref": "547",
+   "text": "Christendom to meet you,"
+  },
+  {
+   "ref": "548",
+   "text": "and in addition my master,"
+  },
+  {
+   "ref": "549",
+   "text": "the pope Saint Silvester,"
+  },
+  {
+   "ref": "550",
+   "text": "and let both parties"
+  },
+  {
+   "ref": "551",
+   "text": "decide with words"
+  },
+  {
+   "ref": "552",
+   "text": "whose speech is true."
+  },
+  {
+   "ref": "553",
+   "text": "In that I will side with no one."
+  },
+  {
+   "ref": "554",
+   "text": "Whoever proves his faith there,"
+  },
+  {
+   "ref": "555",
+   "text": "let him be well honoured for it,"
+  },
+  {
+   "ref": "556",
+   "text": "whether they are Jews or heathens."
+  },
+  {
+   "ref": "557",
+   "text": "Before they part from there,"
+  },
+  {
+   "ref": "558",
+   "text": "if they wish to have my favour,"
+  },
+  {
+   "ref": "559",
+   "text": "they must take up the right law.\""
+  },
+  {
+   "ref": "560",
+   "text": "When Helena read this letter,"
+  },
+  {
+   "ref": "561",
+   "text": "ah, how glad her heart was then!"
+  },
+  {
+   "ref": "562",
+   "text": "Then the queen said:"
+  },
+  {
+   "ref": "563",
+   "text": "\"I grieve for my child."
+  },
+  {
+   "ref": "564",
+   "text": "It is very painful to me"
+  },
+  {
+   "ref": "565",
+   "text": "that it should ever have followed an old deceiver"
+  },
+  {
+   "ref": "566",
+   "text": "so far."
+  },
+  {
+   "ref": "567",
+   "text": "That synod I will gladly attend."
+  },
+  {
+   "ref": "568",
+   "text": "I will certainly come there"
+  },
+  {
+   "ref": "569",
+   "text": "and will properly hear"
+  },
+  {
+   "ref": "570",
+   "text": "how these things have happened,\""
+  },
+  {
+   "ref": "571",
+   "text": "said the very noble lady,"
+  },
+  {
+   "ref": "572",
+   "text": "\"that my son has become a Christian."
+  },
+  {
+   "ref": "573",
+   "text": "None of his wicked tricks will help Silvester."
+  },
+  {
+   "ref": "574",
+   "text": "If he is overcome there,"
+  },
+  {
+   "ref": "575",
+   "text": "he must in that hour"
+  },
+  {
+   "ref": "576",
+   "text": "die shamefully;"
+  },
+  {
+   "ref": "577",
+   "text": "besides, I will destroy all the Roman empire.\""
+  },
+  {
+   "ref": "578",
+   "text": "Helena did not wait a moment."
+  },
+  {
+   "ref": "579",
+   "text": "She had letters written;"
+  },
+  {
+   "ref": "580",
+   "text": "she then sent her messengers"
+  },
+  {
+   "ref": "581",
+   "text": "throughout all the land"
+  },
+  {
+   "ref": "582",
+   "text": "for the wisest lords"
+  },
+  {
+   "ref": "583",
+   "text": "who were among the Jews and among the heathens,"
+  },
+  {
+   "ref": "584",
+   "text": "and all who could wield swords,"
+  },
+  {
+   "ref": "585",
+   "text": "that they should come against Christendom."
+  },
+  {
+   "ref": "586",
+   "text": "If she could bring it about,"
+  },
+  {
+   "ref": "587",
+   "text": "she meant to destroy it all."
+  },
+  {
+   "ref": "588",
+   "text": "The news flew far and wide"
+  },
+  {
+   "ref": "589",
+   "text": "over all the heathen people."
+  },
+  {
+   "ref": "590",
+   "text": "The message was welcome to them;"
+  },
+  {
+   "ref": "591",
+   "text": "the heathen lords rejoiced at it."
+  },
+  {
+   "ref": "592",
+   "text": "The pope was [at work] late and early;"
+  },
+  {
+   "ref": "593",
+   "text": "no toil hindered him in this."
+  },
+  {
+   "ref": "594",
+   "text": "He sent messengers to his friends"
+  },
+  {
+   "ref": "595",
+   "text": "whom he wanted to have at the debate,"
+  },
+  {
+   "ref": "596",
+   "text": "to all well-learned lords,"
+  },
+  {
+   "ref": "597",
+   "text": "that for the honour of God,"
+  },
+  {
+   "ref": "598",
+   "text": "old and young,"
+  },
+  {
+   "ref": "599",
+   "text": "they should come there to the assembly"
+  },
+  {
+   "ref": "600",
+   "text": "and to the help of Christendom."
+  },
+  {
+   "ref": "601",
+   "text": "Very great was his labour"
+  },
+  {
+   "ref": "602",
+   "text": "a judgment"
+  },
+  {
+   "ref": "603",
+   "text": "for the sake of eternal salvation."
+  },
+  {
+   "ref": "604",
+   "text": "When the people heard this news,"
+  },
+  {
+   "ref": "605",
+   "text": "then man hastened ahead of man."
+  },
+  {
+   "ref": "606",
+   "text": "Then each and every man took"
+  },
+  {
+   "ref": "607",
+   "text": "a red cross before him."
+  },
+  {
+   "ref": "608",
+   "text": "With hearts and with mouths"
+  },
+  {
+   "ref": "609",
+   "text": "they sang the praise of my Lord."
+  },
+  {
+   "ref": "610",
+   "text": "They prayed to God the good"
+  },
+  {
+   "ref": "611",
+   "text": "with steadfast mind"
+  },
+  {
+   "ref": "612",
+   "text": "that he would be their companion"
+  },
+  {
+   "ref": "613",
+   "text": "and take care of all their affairs."
+  },
+  {
+   "ref": "614",
+   "text": "At Turaz the synod was appointed;"
+  },
+  {
+   "ref": "615",
+   "text": "the Roman ruler ordered it,"
+  },
+  {
+   "ref": "616",
+   "text": "together with him his master,"
+  },
+  {
+   "ref": "617",
+   "text": "the good Saint Silvester."
+  },
+  {
+   "ref": "618",
+   "text": "To the synod came"
+  },
+  {
+   "ref": "619",
+   "text": "patriarchs and cardinals"
+  },
+  {
+   "ref": "620",
+   "text": "and eleven hundred crosiers,"
+  },
+  {
+   "ref": "621",
+   "text": "as we hear the book say,"
+  },
+  {
+   "ref": "622",
+   "text": "and eighteen elders,"
+  },
+  {
+   "ref": "623",
+   "text": "to the honour of Christendom."
+  },
+  {
+   "ref": "624",
+   "text": "The Christians counted themselves at that time:"
+  },
+  {
+   "ref": "625",
+   "text": "they had a hundred thousand fighting men,"
+  },
+  {
+   "ref": "626",
+   "text": "truly I tell you,"
+  },
+  {
+   "ref": "627",
+   "text": "and thirty thousand and three."
+  },
+  {
+   "ref": "628",
+   "text": "Helena the lady"
+  },
+  {
+   "ref": "629",
+   "text": "then wished to review her army."
+  },
+  {
+   "ref": "630",
+   "text": "Great was the clamour of the heathens;"
+  },
+  {
+   "ref": "631",
+   "text": "they filled hill and valley."
+  },
+  {
+   "ref": "632",
+   "text": "They had great arrogance,"
+  },
+  {
+   "ref": "633",
+   "text": "as the wretched always do."
+  },
+  {
+   "ref": "634",
+   "text": "Helena the queen"
+  },
+  {
+   "ref": "635",
+   "text": "brought many a Saracen,"
+  },
+  {
+   "ref": "636",
+   "text": "Jews and Turks,"
+  },
+  {
+   "ref": "637",
+   "text": "who were very hateful to God."
+  },
+  {
+   "ref": "638",
+   "text": "That was a wretched people;"
+  },
+  {
+   "ref": "639",
+   "text": "they did not travel for God's sake,"
+  },
+  {
+   "ref": "640",
+   "text": "with bows and with weapons."
+  },
+  {
+   "ref": "641",
+   "text": "When they counted their army,"
+  },
+  {
+   "ref": "642",
+   "text": "know it well, truly,"
+  },
+  {
+   "ref": "643",
+   "text": "there were three hundred thousand of them"
+  },
+  {
+   "ref": "644",
+   "text": "and five thousand over."
+  },
+  {
+   "ref": "645",
+   "text": "The heathens intended evil;"
+  },
+  {
+   "ref": "646",
+   "text": "they thought by force"
+  },
+  {
+   "ref": "647",
+   "text": "in the Roman land"
+  },
+  {
+   "ref": "648",
+   "text": "to accomplish all their will."
+  },
+  {
+   "ref": "649",
+   "text": "They strove hard after that."
+  },
+  {
+   "ref": "650",
+   "text": "Constantine the good"
+  },
+  {
+   "ref": "651",
+   "text": "sent word to his mother"
+  },
+  {
+   "ref": "652",
+   "text": "that for royal honour"
+  },
+  {
+   "ref": "653",
+   "text": "she should choose five hundred elders"
+  },
+  {
+   "ref": "654",
+   "text": "who were of good conduct,"
+  },
+  {
+   "ref": "655",
+   "text": "so that they would understand synodal law,"
+  },
+  {
+   "ref": "656",
+   "text": "and that they should come peaceably into the city."
+  },
+  {
+   "ref": "657",
+   "text": "He begged his mother earnestly for this,"
+  },
+  {
+   "ref": "658",
+   "text": "because such a people"
+  },
+  {
+   "ref": "659",
+   "text": "is of no use for this debate;"
+  },
+  {
+   "ref": "660",
+   "text": "with them there can be no synodal justice."
+  },
+  {
+   "ref": "661",
+   "text": "Then the noble queen said"
+  },
+  {
+   "ref": "662",
+   "text": "that she would very gladly do"
+  },
+  {
+   "ref": "663",
+   "text": "what her dear son asked of her."
+  },
+  {
+   "ref": "664",
+   "text": "In addition they chose out"
+  },
+  {
+   "ref": "665",
+   "text": "twelve of the very best learned"
+  },
+  {
+   "ref": "666",
+   "text": "who were among the heathens and among the Jews,"
+  },
+  {
+   "ref": "667",
+   "text": "to whom they all granted mastery,"
+  },
+  {
+   "ref": "668",
+   "text": "who were to overcome the true friends of God"
+  },
+  {
+   "ref": "669",
+   "text": "by right."
+  },
+  {
+   "ref": "670",
+   "text": "For the synod an agreement was made:"
+  },
+  {
+   "ref": "671",
+   "text": "no man should come there"
+  },
+  {
+   "ref": "672",
+   "text": "who dared speak anything there"
+  },
+  {
+   "ref": "673",
+   "text": "unless he would pledge his neck as forfeit for it,"
+  },
+  {
+   "ref": "674",
+   "text": "except two philosophers,"
+  },
+  {
+   "ref": "675",
+   "text": "whom they chose besides"
+  },
+  {
+   "ref": "676",
+   "text": "to be judges of the synod"
+  },
+  {
+   "ref": "677",
+   "text": "and to maintain proper order,"
+  },
+  {
+   "ref": "678",
+   "text": "and to declare nothing"
+  },
+  {
+   "ref": "679",
+   "text": "except as they heard and saw."
+  },
+  {
+   "ref": "680",
+   "text": "[Each was] very faithful and so steadfast"
+  },
+  {
+   "ref": "681",
+   "text": "that not for all the world would he"
+  },
+  {
+   "ref": "682",
+   "text": "fail to confess the truth;"
+  },
+  {
+   "ref": "683",
+   "text": "and if need arose,"
+  },
+  {
+   "ref": "684",
+   "text": "he would let his head be struck off"
+  },
+  {
+   "ref": "685",
+   "text": "before he would stand by a lie."
+  },
+  {
+   "ref": "686",
+   "text": "Kraton the just man"
+  },
+  {
+   "ref": "687",
+   "text": "went to stand on a height"
+  },
+  {
+   "ref": "688",
+   "text": "and commanded silence."
+  },
+  {
+   "ref": "689",
+   "text": "He said: \"All who wish to be at the synod,"
+  },
+  {
+   "ref": "690",
+   "text": "hear what I tell."
+  },
+  {
+   "ref": "691",
+   "text": "I and Zenophilus my companion"
+  },
+  {
+   "ref": "692",
+   "text": "are to preside over the synod;"
+  },
+  {
+   "ref": "693",
+   "text": "that authority has been given us by"
+  },
+  {
+   "ref": "694",
+   "text": "the mighty emperor Constantine."
+  },
+  {
+   "ref": "695",
+   "text": "He does not wish himself to be"
+  },
+  {
+   "ref": "696",
+   "text": "judge over it,"
+  },
+  {
+   "ref": "697",
+   "text": "because it would be unseemly"
+  },
+  {
+   "ref": "698",
+   "text": "that he should protect Christendom"
+  },
+  {
+   "ref": "699",
+   "text": "and give judgment over the Jews;"
+  },
+  {
+   "ref": "700",
+   "text": "then people would say with right"
+  },
+  {
+   "ref": "701",
+   "text": "that his judgment was unjust."
+  },
+  {
+   "ref": "702",
+   "text": "The emperor, who is our lord,"
+  },
+  {
+   "ref": "703",
+   "text": "believes in Christ"
+  },
+  {
+   "ref": "704",
+   "text": "and turns his great effort"
+  },
+  {
+   "ref": "705",
+   "text": "to how he may protect his fellows."
+  },
+  {
+   "ref": "706",
+   "text": "His mother is in the Jewish law"
+  },
+  {
+   "ref": "707",
+   "text": "and wishes it to stand firm."
+  },
+  {
+   "ref": "708",
+   "text": "It is right, when we dispute,"
+  },
+  {
+   "ref": "709",
+   "text": "that they also wait for the third,"
+  },
+  {
+   "ref": "710",
+   "text": "who may instruct and guide them"
+  },
+  {
+   "ref": "711",
+   "text": "very well according to the truth."
+  },
+  {
+   "ref": "712",
+   "text": "I and Zenophilus, we are heathens;"
+  },
+  {
+   "ref": "713",
+   "text": "the emperor has chosen us both"
+  },
+  {
+   "ref": "714",
+   "text": "to settle this dispute,"
+  },
+  {
+   "ref": "715",
+   "text": "because we have allegiance to neither law."
+  },
+  {
+   "ref": "716",
+   "text": "Now understand about this synod thus:"
+  },
+  {
+   "ref": "717",
+   "text": "in this council"
+  },
+  {
+   "ref": "718",
+   "text": "a discussion will be held"
+  },
+  {
+   "ref": "719",
+   "text": "that will come to the salvation of all the world."
+  },
+  {
+   "ref": "720",
+   "text": "In it no one shall speak further"
+  },
+  {
+   "ref": "721",
+   "text": "except one who proves the truth,"
+  },
+  {
+   "ref": "722",
+   "text": "so that no man's teaching"
+  },
+  {
+   "ref": "723",
+   "text": "may disturb us in the right discussion."
+  },
+  {
+   "ref": "724",
+   "text": "And whenever the one is defeated,"
+  },
+  {
+   "ref": "725",
+   "text": "then we shall require of another"
+  },
+  {
+   "ref": "726",
+   "text": "that he defend his argument,"
+  },
+  {
+   "ref": "727",
+   "text": "so that he may improve it."
+  },
+  {
+   "ref": "728",
+   "text": "And whoever wins at the end,"
+  },
+  {
+   "ref": "729",
+   "text": "to him we often [...]"
+  },
+  {
+   "ref": "730",
+   "text": "and shall adopt his law."
+  },
+  {
+   "ref": "731",
+   "text": "Let the pledge be made here,"
+  },
+  {
+   "ref": "732",
+   "text": "and whoever speaks against it,"
+  },
+  {
+   "ref": "733",
+   "text": "let that same man be driven from the land.\""
+  },
+  {
+   "ref": "734",
+   "text": "Helena sat down at the tribunal;"
+  },
+  {
+   "ref": "735",
+   "text": "the books tell us that."
+  },
+  {
+   "ref": "736",
+   "text": "The king led the pope there."
+  },
+  {
+   "ref": "737",
+   "text": "\"He has only now been made perfect,"
+  },
+  {
+   "ref": "738",
+   "text": "so that he knows the true light;"
+  },
+  {
+   "ref": "739",
+   "text": "I do not deny it,"
+  },
+  {
+   "ref": "740",
+   "text": "it is not otherwise than my will."
+  },
+  {
+   "ref": "741",
+   "text": "I have very good hope"
+  },
+  {
+   "ref": "742",
+   "text": "that I will very soon bring you to that same life."
+  },
+  {
+   "ref": "743",
+   "text": "Now receive the gift of the Holy Spirit"
+  },
+  {
+   "ref": "744",
+   "text": "and believe in Christ,"
+  },
+  {
+   "ref": "745",
+   "text": "who was martyred for your sake."
+  },
+  {
+   "ref": "746",
+   "text": "If you are made wet in baptism,"
+  },
+  {
+   "ref": "747",
+   "text": "truly I tell you this,"
+  },
+  {
+   "ref": "748",
+   "text": "he will reward you with his kingdom;"
+  },
+  {
+   "ref": "749",
+   "text": "there you will dwell eternally."
+  },
+  {
+   "ref": "750",
+   "text": "There is the very greatest bliss,"
+  },
+  {
+   "ref": "751",
+   "text": "more than all human tongues can proclaim.\""
+  },
+  {
+   "ref": "752",
+   "text": "Then the holy man spoke:"
+  },
+  {
+   "ref": "753",
+   "text": "\"Truly, I shall tell you more:"
+  },
+  {
+   "ref": "754",
+   "text": "gods of silver and of gold"
+  },
+  {
+   "ref": "755",
+   "text": "can be of no benefit to you."
+  },
+  {
+   "ref": "756",
+   "text": "They are unclean spirits;"
+  },
+  {
+   "ref": "757",
+   "text": "whoever serves them most"
+  },
+  {
+   "ref": "758",
+   "text": "and joins himself to them,"
+  },
+  {
+   "ref": "759",
+   "text": "they reward him with hell,"
+  },
+  {
+   "ref": "760",
+   "text": "which boils forever."
+  },
+  {
+   "ref": "761",
+   "text": "Honour your Creator.\""
+  },
+  {
+   "ref": "762",
+   "text": "The queen ordered her wise speakers"
+  },
+  {
+   "ref": "763",
+   "text": "to answer the holy man."
+  },
+  {
+   "ref": "764",
+   "text": "With that the synod began."
+  },
+  {
+   "ref": "765",
+   "text": "Up stood the Jews' archisynagogus [head of the synagogue];"
+  },
+  {
+   "ref": "766",
+   "text": "he began the discussion thus."
+  },
+  {
+   "ref": "767",
+   "text": "The lord was called Abiathar."
+  },
+  {
+   "ref": "768",
+   "text": "He said: \"Silvester, is it true"
+  },
+  {
+   "ref": "769",
+   "text": "that God from his own mouth"
+  },
+  {
+   "ref": "770",
+   "text": "made known to the lord Moses:"
+  },
+  {
+   "ref": "771",
+   "text": "'Hear, Israel, I will teach you:"
+  },
+  {
+   "ref": "772",
+   "text": "I am your Lord,"
+  },
+  {
+   "ref": "773",
+   "text": "I am your true God,"
+  },
+  {
+   "ref": "774",
+   "text": "and if you fulfil my commandment,"
+  },
+  {
+   "ref": "775",
+   "text": "I will give you my kingdom'?"
+  },
+  {
+   "ref": "776",
+   "text": "Now you truly contradict that"
+  },
+  {
+   "ref": "777",
+   "text": "and want to have three gods."
+  },
+  {
+   "ref": "778",
+   "text": "Whoever will persist in that argument"
+  },
+  {
+   "ref": "779",
+   "text": "breaks God's law and his commandment;"
+  },
+  {
+   "ref": "780",
+   "text": "he is eternally dead,"
+  },
+  {
+   "ref": "781",
+   "text": "as you yourself can read;"
+  },
+  {
+   "ref": "782",
+   "text": "he shall not be saved at the last.\""
+  },
+  {
+   "ref": "783",
+   "text": "The pope answered at once"
+  },
+  {
+   "ref": "784",
+   "text": "with a fair countenance."
+  },
+  {
+   "ref": "785",
+   "text": "He said: \"You are a well-learned man;"
+  },
+  {
+   "ref": "786",
+   "text": "why will you not understand the books?"
+  },
+  {
+   "ref": "787",
+   "text": "When God with his hand"
+  },
+  {
+   "ref": "788",
+   "text": "redeemed you Jews from the land of Egypt,"
+  },
+  {
+   "ref": "789",
+   "text": "from servile fears,"
+  },
+  {
+   "ref": "790",
+   "text": "he worked wonders there for your sake."
+  },
+  {
+   "ref": "791",
+   "text": "He gave you all that you had need of,"
+  },
+  {
+   "ref": "792",
+   "text": "so that you lacked nothing."
+  },
+  {
+   "ref": "793",
+   "text": "Despite that you cast the idol"
+  },
+  {
+   "ref": "794",
+   "text": "and prayed to the false gods"
+  },
+  {
+   "ref": "795",
+   "text": "in the likeness of a bull,"
+  },
+  {
+   "ref": "796",
+   "text": "and quickly forgot my Lord."
+  },
+  {
+   "ref": "797",
+   "text": "All who lived in the world then,"
+  },
+  {
+   "ref": "798",
+   "text": "Jews and heathens, prayed to the idols."
+  },
+  {
+   "ref": "799",
+   "text": "Then God grew very angry,"
+  },
+  {
+   "ref": "800",
+   "text": "until Moses, the holy lord,"
+  },
+  {
+   "ref": "801",
+   "text": "most fervently made his prayer"
+  },
+  {
+   "ref": "802",
+   "text": "for them to God,"
+  },
+  {
+   "ref": "803",
+   "text": "until he gave up his anger,"
+  },
+  {
+   "ref": "804",
+   "text": "since he received the law from him."
+  },
+  {
+   "ref": "805",
+   "text": "Because of the very great need"
+  },
+  {
+   "ref": "806",
+   "text": "the all-merciful God spoke thus"
+  },
+  {
+   "ref": "807",
+   "text": "to the people of Israel,"
+  },
+  {
+   "ref": "808",
+   "text": "who were still very dear to him:"
+  },
+  {
+   "ref": "809",
+   "text": "'Israel, hold me in honour;"
+  },
+  {
+   "ref": "810",
+   "text": "I am your God and am your Lord;"
+  },
+  {
+   "ref": "811",
+   "text": "I am one true God alone.'"
+  },
+  {
+   "ref": "812",
+   "text": "This saying is distinguished with three names."
+  },
+  {
+   "ref": "813",
+   "text": "Now, if it would not weary you,"
+  },
+  {
+   "ref": "814",
+   "text": "I shall disclose to you about the Trinity,"
+  },
+  {
+   "ref": "815",
+   "text": "how Abraham your father was honoured:"
+  },
+  {
+   "ref": "816",
+   "text": "qui tres vidit unum adoravit [who saw three, worshipped one]."
+  },
+  {
+   "ref": "817",
+   "text": "That means that he saw three coming to him"
+  },
+  {
+   "ref": "818",
+   "text": "when he was sitting in his house;"
+  },
+  {
+   "ref": "819",
+   "text": "with devout mind"
+  },
+  {
+   "ref": "820",
+   "text": "he held them as one."
+  },
+  {
+   "ref": "821",
+   "text": "That day he was ninety-nine years old,"
+  },
+  {
+   "ref": "822",
+   "text": "as the book has told us."
+  },
+  {
+   "ref": "823",
+   "text": "In that same hour"
+  },
+  {
+   "ref": "824",
+   "text": "his destiny was made known to him,"
+  },
+  {
+   "ref": "825",
+   "text": "and that his wife should conceive her Isaac,"
+  },
+  {
+   "ref": "826",
+   "text": "and that Sodom and Gomorrah should perish."
+  },
+  {
+   "ref": "827",
+   "text": "Because of his great faith"
+  },
+  {
+   "ref": "828",
+   "text": "God revealed the secrets to him,"
+  },
+  {
+   "ref": "829",
+   "text": "for he knew what that was:"
+  },
+  {
+   "ref": "830",
+   "text": "the holy sancta trinitas [holy Trinity]."
+  },
+  {
+   "ref": "831",
+   "text": "Then he recognised the Father and the Son and the Holy Spirit."
+  },
+  {
+   "ref": "832",
+   "text": "For our frailty he took on himself bone and flesh;"
+  },
+  {
+   "ref": "833",
+   "text": "that was the true God."
+  },
+  {
+   "ref": "834",
+   "text": "Whoever does not believe"
+  },
+  {
+   "ref": "835",
+   "text": "in the one God with three names"
+  },
+  {
+   "ref": "836",
+   "text": "must forever be buried in hell.\""
+  },
+  {
+   "ref": "837",
+   "text": "Then Abiathar spoke:"
+  },
+  {
+   "ref": "838",
+   "text": "\"Silvester, I tell you truly,"
+  },
+  {
+   "ref": "839",
+   "text": "once there were elders among us"
+  },
+  {
+   "ref": "840",
+   "text": "who possessed great wisdom among the Jews,"
+  },
+  {
+   "ref": "841",
+   "text": "who had power from God"
+  },
+  {
+   "ref": "842",
+   "text": "to bring the dead to life,"
+  },
+  {
+   "ref": "843",
+   "text": "[so] that fire from heaven burned"
+  },
+  {
+   "ref": "844",
+   "text": "their enemies;"
+  },
+  {
+   "ref": "845",
+   "text": "if they commanded into the sea's depths,"
+  },
+  {
+   "ref": "846",
+   "text": "it happened that very hour;"
+  },
+  {
+   "ref": "847",
+   "text": "if they commanded into the height of the heavens,"
+  },
+  {
+   "ref": "848",
+   "text": "nothing stood against it."
+  },
+  {
+   "ref": "849",
+   "text": "They made the sun shine"
+  },
+  {
+   "ref": "850",
+   "text": "for forty-seven whiles,"
+  },
+  {
+   "ref": "851",
+   "text": "so that it could not move from its place."
+  },
+  {
+   "ref": "852",
+   "text": "Now it is quite unheard of"
+  },
+  {
+   "ref": "853",
+   "text": "that it happened by any Christian law;"
+  },
+  {
+   "ref": "854",
+   "text": "no one could prove"
+  },
+  {
+   "ref": "855",
+   "text": "that it ever"
+  },
+  {
+   "ref": "856",
+   "text": "came to pass on earth.\""
+  },
+  {
+   "ref": "857",
+   "text": "Then the holy man spoke:"
+  },
+  {
+   "ref": "858",
+   "text": "\"Now let yourself be truly told:"
+  }
+ ]
+}

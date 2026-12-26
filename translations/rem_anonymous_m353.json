@@ -1,0 +1,3102 @@
+{
+ "work_urn": "urn:rem:anonymous:m353",
+ "edition_urn": "urn:rem:anonymous:m353.ai-claude",
+ "source_edition": "urn:rem:anonymous:m353:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Nürnberger Urkunden (Nürnberg, Staatsarchiv und Stadtarchiv): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m353:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of the library's whole text of this work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1.1": "1.4 'Sendelbach' and 1.11 'Liebesberc', 'Niuwesdorf', 3.5 'Hegelînes', 5.6 'Künigesûrach' are not securely identified and are kept as spelled or in their nearest form. 1.11-12: Wernthe is presumably Werntho Schenk, bishop-elect of Bamberg; 'bishop' is supplied in brackets because the text has only 'elected and confirmed at Bamberg'. 1.10-12 'truhtsæzen' is rendered 'steward', taken as an office rather than a surname. 2.6 'der erbe er wær ... ümbe ein sümber' means that the farm was the Mader woman's heritable holding, for a yearly payment; 'der' is a genitive relative referring to her. 2.8 'sende' is read as resigned. 6.2 'sûmete' is unclear, perhaps a misreading of a verb meaning 'conveyed' or 'yielded'; it is rendered 'had been placed'.",
+  "6.4": "6.9: read as half belonging to the late Konrad Fuhrer and half to his brother Kristan. 6.12 'gesellen' taken as 'convey' (sellen, hand over). 7.5 'Wîwær': place not securely identified (perhaps Weiher near Henfenfeld). 8.7 'drî schillinge der langen eier': a count of eggs by the 'long' shilling; exact number uncertain. 9.5-9.6: 'ze habenne / ze haben' is repeated in the text. 9.6 'in' (them) though the buyer is singular. 9.9 'gedigen' uncertain; rendered 'granted'. 10.6 'Heitegge' taken as Heideck, 'Bischovesbach' left as spelled. 10.17-10.19: syntax is tangled; rendered by sense.",
+  "10.25": "10.38: 'ze wagenne' read as 'ze tragenne' (hold), as in 10.24. 11.4: juncvrouwe rendered 'damsel'/'lady-in-waiting' (Kunigunde serves the countess). 11.15: 'in zweien möhte heizen verschrîben' is taken as 'have [the farm] written over to the two of them'; uncertain. 11.19 Forstmeister may be a surname or the office of forester. Heggenhofen and Kürnburg not securely identified; Permeiter, Lörlein, Gartner given as spelled or lightly modernised.",
+  "12.15": "12.17 'in zweien ... verschrîben': taken as recording the farm in both sisters' names; uncertain. 12.20–21 'unde tuon daz kunt' — subject is the issuers ('we'), first person plural. 14.8 'Dimatzfürt' and 14.9 'Daschbacher' kept as spelled; 'malter' a grain measure. 15.4 'ir Wernlîn': ir likely 'to her' (Metze). 16.13 'ertage' = Tuesday (Bavarian Ertag). 17.8 sentence completes in next line ('jârzît ... begên', keep the anniversary).",
+  "17.9": "18.6, 18.8: Obernaschbach taken as Oberasbach; 18.18 rihte read as rehte. 19.5 'der loter' may be a surname or 'the vagrant'. 20.6 Eibe taken as Eyb, near Ansbach. 20.10 'brâht' (twice) read as proved/held, sense uncertain. 21.11 'sende si des ze boten' unclear. 22.4 Walsouwe unidentified. 17.11 sancte Ottilien tag is 13 December.",
+  "22.5": "23.1 etc.: 'Kuonrât der grôze' taken as the surname Groß. 23.6–7: 'der diutischen hêrren' taken as the Teutonic Knights' bench; 'des hallers benke' possibly the Haller family's benches. 27.6: 'di driu dörfer di genant wærn Kuchen' is odd (three villages with one name); text may be defective or Kuchen may denote a group of settlements. 26.10: 'âne' is here the preposition 'an(e)' ('in, on'), as usual in this formula, not 'without'.",
+  "28.3": "28.8 'den pflanzen genant' taken as a byname (Pflanz). 29.5 'Valznerinne' unclear: probably a woman of the Valzner family, or possibly a watercourse; left as spelled. 31.9 'wegge': a wheat loaf (Weck).",
+  "31.13": "33.5–7 'der langen eier': 'three shillings of the long eggs' is literal; probably a count of eggs (a shilling = 12, a 'long' reckoning possibly 30) rather than money. 33.8 'sîn vererbe' read as 'are heritably let'. 'White Sunday' (wîzer sunnentac) is probably the first Sunday of Lent here (Invocavit), not Low Sunday; the date is uncertain. 'Kuodorf' and 'Daschbach' left as spelled/approximated; identification uncertain. In 32.3–5 'in' (them) and 'er' (he) are inconsistent in the text; translated as written.",
+  "34.14": "35.2 'Halsbrun' taken as Heilsbronn (Cistercian abbey), also in 35.3. 35.6 'kornes' rendered rye, the usual sense of korn in Franconia. 35.13 'ertage' taken as Tuesday. 36.8 'von gerihte von geriht' is a dittography; translated once. 37.10 'beide' may refer to the sureties or the Haglers; the clause on the heritable tenure is loosely attached. 37.11 'Biunbach' read as the same place as 'Boumbach' (Baumbach), probably a variant or scanning error. 37.3 'Snugenhovær' identity uncertain; rendered Schnugenhofer.",
+  "37.15": "37.18 *sümber* is a grain measure (Simmer); 38.9 'sum͛ geltz' read as sümber of rent. 38.2 Hiltpurghausen taken as Hildburghausen. 38.11: 'Vnd' at line end read with 'Petzze' following as further collators.",
+  "40.5": "40.5: 'Newegebaúr', 'Gerhertín' taken as personal names (Neuebauer; the Gerhart woman). 41.1: Konrad Groß founded the Heilig-Geist-Spital (c. 1331–41). 41.5: 'Malertor' rendered Maler Gate; St Katharine's presumably the Dominican nunnery. 41.19: 'Gotzgabe' = benefices, 'pflegnuͤzze' = wardenships.",
+  "41.23": "41.28 'die fivnf' presumably refers to five wardens named earlier. 41.30 'frager' are taken as Nuremberg's presiding burgomasters. 41.37–38: the verb 'gehangen haben' is split across the line break; 'have' was moved into 41.37. 41.39: dated 1341. 42.1 'IN..' is read as 'Wir'.",
+  "42.8": "get\\&welich (also get\\&we) is evidently getriuwelich 'faithfully' (getriuwe 'faithful'); rendered so.",
+  "42.31": "Date: Saint Agatha's day (5 February) 1341. 'Schulth&' at the start of 42.35 follows 'Cunrat pfintzing der alte'; the two form one phrase across the line break, 'der alte Schultheiz', rendered as 'the former schultheiß'. 'Scheppfen' rendered as lay judges. 'her Bernhart' has no surname in the text. Surnames given in their usual modern forms where these Nuremberg patrician families are well known (Koler, Stromer, Holzschuher, Eisvogel, Grundherr, Tucher); others as the text spells them modernised only lightly."
+ },
+ "nodes": [
+  {
+   "ref": "1.1",
+   "text": "I, Seibot of Egloffstein, and lady Elsbet my wife, with joint hand; I, Margarete, her sister, daughter of lord Eberhart"
+  },
+  {
+   "ref": "1.2",
+   "text": "of Henfenfeld; and I, Heinrich of Wichsenstein, and lady Katrin my wife, also lord Eberhart's"
+  },
+  {
+   "ref": "1.3",
+   "text": "daughter, all acknowledge jointly and severally and with joint hand, publicly in this charter, that we have our property at"
+  },
+  {
+   "ref": "1.4",
+   "text": "Sendelbach, which came to us by inheritance from the aforenamed lord Eberhart, rightly and lawfully sold"
+  },
+  {
+   "ref": "1.5",
+   "text": "to lord Walther Hauc, burgher at Nuremberg, with everything that belongs to it, in village and in field, in fields,"
+  },
+  {
+   "ref": "1.6",
+   "text": "in meadows, in water, in pasture, in woodland, in use, for him to have and to enjoy, to turn and to dispose of, with"
+  },
+  {
+   "ref": "1.7",
+   "text": "all profit and rights, as true allodial property, and as it has come down from of old and as we have held it until now. And"
+  },
+  {
+   "ref": "1.8",
+   "text": "we have also given him the wood that is called the Wernherslôh, which did not formerly belong to the property and which is also allodial"
+  },
+  {
+   "ref": "1.9",
+   "text": "property, to have forever. And we also promise to warrant to him all the properties, with everything that belongs to them, and especially the"
+  },
+  {
+   "ref": "1.10",
+   "text": "wood, as is right. And for the warranty we set for him as sureties, jointly and severally, lord Konrad"
+  },
+  {
+   "ref": "1.11",
+   "text": "of Liebesberg the knight; lord Heinrich, steward of Niuwesdorf, steward of the household of the venerable lord, lord Wernthe, the"
+  },
+  {
+   "ref": "1.12",
+   "text": "elected and confirmed [bishop] at Bamberg; and Hermann, steward, his brother, on this condition:"
+  },
+  {
+   "ref": "1.13",
+   "text": "if any breach or hindrance should befall him or his heirs in any of the properties, we shall clear them for them"
+  },
+  {
+   "ref": "1.14",
+   "text": "and defend them at law. If we did not do so, they have power to summon the sureties, and these shall"
+  },
+  {
+   "ref": "1.15",
+   "text": "then perform hostageship upon the summons at Nuremberg in public inns, each man with one respectable servant and"
+  },
+  {
+   "ref": "1.16",
+   "text": "with one horse, if they do not wish to perform it in person, and they shall stay in hostageship until we have cleared the properties for them at law"
+  },
+  {
+   "ref": "1.17",
+   "text": "and also until the damage is made good to them which they have incurred on this account without fraud. And if any of the"
+  },
+  {
+   "ref": "1.18",
+   "text": "sureties should die in that period, which God forbid, then we shall set them another as good within four weeks, if"
+  },
+  {
+   "ref": "1.19",
+   "text": "we are reminded of it, or the other sureties shall perform hostageship until that is done, if they are summoned. And in"
+  },
+  {
+   "ref": "1.20",
+   "text": "witness of this we give them this charter, sealed with [the seal] of me, the aforenamed Seibot of Egloffstein, and with our sureties'"
+  },
+  {
+   "ref": "1.21",
+   "text": "seals, which hang on it. And we, the aforenamed three sureties, acknowledge this suretyship written above, with"
+  },
+  {
+   "ref": "1.22",
+   "text": "the terms that are named above, and promise on our faith to keep the same suretyship firmly, entirely, without"
+  },
+  {
+   "ref": "1.23",
+   "text": "fraud. And I, Heinrich of Wichsenstein, [and] Elsbet, Margarete and Katrin, the abovenamed, acknowledge this"
+  },
+  {
+   "ref": "1.24",
+   "text": "sale, since we have no seals of our own, under the seals that hang on this charter, entirely and"
+  },
+  {
+   "ref": "1.25",
+   "text": "completely. The charter is given on the Tuesday before Palm Sunday, in the year of God's birth one thousand three"
+  },
+  {
+   "ref": "1.26",
+   "text": "hundred years and in the thirty-fifth year."
+  },
+  {
+   "ref": "2.1",
+   "text": "I, Konrad Pfinzing, the *schultheize* [presiding judge of the town court], and we, the lay judges of the city of Nuremberg, declare publicly in this"
+  },
+  {
+   "ref": "2.2",
+   "text": "charter that there came before us in court lord Berthold Pfinzing the elder, on behalf of the religious ladies of the"
+  },
+  {
+   "ref": "2.3",
+   "text": "convent at Engelthal, and proved, as was right, by the honourable men lord Hermann Eisvogel"
+  },
+  {
+   "ref": "2.4",
+   "text": "and lord Berthold Pfinzing the younger, who said on their oaths that they were summoned witnesses to it,"
+  },
+  {
+   "ref": "2.5",
+   "text": "that Lady Heil Nutzer had rightly and lawfully given to the same ladies and their convent her"
+  },
+  {
+   "ref": "2.6",
+   "text": "tithe from the farm at Hegelîns, on which the Mader woman sat, and whose heritable holding it was, yearly"
+  },
+  {
+   "ref": "2.7",
+   "text": "for one *sümber* [a grain measure] of corn, and the tithe was held in fief from the venerable lord the bishop of Eichstätt,"
+  },
+  {
+   "ref": "2.8",
+   "text": "and that she had resigned it to them through lord Berthold Pfinzing the elder, that is, the tithe to them, with the"
+  },
+  {
+   "ref": "2.9",
+   "text": "rent, with the aforenamed rights, to have and to enjoy forever. And when he had thus duly proved this,"
+  },
+  {
+   "ref": "2.10",
+   "text": "he asked that a judgement be sought whether the convent should rightly be given a charter of it by the court."
+  },
+  {
+   "ref": "2.11",
+   "text": "This was awarded and given to them, sealed with our court's seal, which hangs"
+  },
+  {
+   "ref": "2.12",
+   "text": "on it. This was done on the eve of Palm Sunday, in the year of God's birth one thousand three hundred"
+  },
+  {
+   "ref": "2.13",
+   "text": "years and in the thirty-fifth year."
+  },
+  {
+   "ref": "3.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this"
+  },
+  {
+   "ref": "3.2",
+   "text": "charter that there came before us in court lord Berthold Pfinzing the elder and proved, as was right,"
+  },
+  {
+   "ref": "3.3",
+   "text": "by the honourable men lord Hermann Eisvogel and lord Berthold Pfinzing the younger, who"
+  },
+  {
+   "ref": "3.4",
+   "text": "said on their oaths that they were summoned witnesses to it, that Lady Heil Nutzer had rightly and lawfully"
+  },
+  {
+   "ref": "3.5",
+   "text": "sold him her farm lying at Hegelîns, on which the Mader woman sat, whose heritable holding it was,"
+  },
+  {
+   "ref": "3.6",
+   "text": "and which yearly rendered five *sümber* of corn, at Easter sixty eggs, six cheeses at Pentecost, six"
+  },
+  {
+   "ref": "3.7",
+   "text": "cheeses at Christmas, two autumn hens and two Shrovetide hens, as true allodial property, to have"
+  },
+  {
+   "ref": "3.8",
+   "text": "and to enjoy forever, and had promised to warrant it to him as allodial property, as would be right. And when he had thus"
+  },
+  {
+   "ref": "3.9",
+   "text": "duly proved this, he asked that a judgement be sought whether he should rightly be given a charter of it by the court."
+  },
+  {
+   "ref": "3.10",
+   "text": "This was awarded and given to him, sealed with the seals of the *schultheize* and of the city of Nuremberg,"
+  },
+  {
+   "ref": "3.11",
+   "text": "which hang on it. It is given on the Saturday before Palm Sunday, in the year"
+  },
+  {
+   "ref": "3.12",
+   "text": "of God's birth one thousand three hundred years and in the thirty-fifth year."
+  },
+  {
+   "ref": "4.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter that there came before us"
+  },
+  {
+   "ref": "4.2",
+   "text": "in court Richwin, steward of the noble lady, Lady Anna of Nassau, on behalf of this same lady of his, and proved,"
+  },
+  {
+   "ref": "4.3",
+   "text": "as was right, by the honourable men lord Ulrich Kuodorfer, lord Konrad Stromer, lord Konrad Katerbeck, lord Fritz"
+  },
+  {
+   "ref": "4.4",
+   "text": "Holzschuher and lord Konrad Teufel, who said on their oaths that they were summoned witnesses to it, that such disagreement and dispute as had been"
+  },
+  {
+   "ref": "4.5",
+   "text": "between her, the aforenamed Lady Anna, countess of Nassau, on the one side, and the honourable religious ladies, the"
+  },
+  {
+   "ref": "4.6",
+   "text": "abbess and her convent of Seligenporten, on the other side, concerning the encroaching building that these same religious ladies had made"
+  },
+  {
+   "ref": "4.7",
+   "text": "in their court at Nuremberg lying by St Lawrence, with the passage which they had built and made against the aforenamed"
+  },
+  {
+   "ref": "4.8",
+   "text": "Lady Anna, countess of Nassau's house and against her bedchamber, which stood facing their court, by which her air and light had been taken"
+  },
+  {
+   "ref": "4.9",
+   "text": "and built off, and also with the roof, which these same convent ladies had extended a good two tiles' breadth over Lady Anna's house"
+  },
+  {
+   "ref": "4.10",
+   "text": "and over her wall, had been settled and resolved in friendship and amity, on this condition: that the same abbess"
+  },
+  {
+   "ref": "4.11",
+   "text": "and her convent shall pull down the passage from the ground up, and they shall not make or build any passage nor any other kind of building"
+  },
+  {
+   "ref": "4.12",
+   "text": "there henceforth where the same passage stood, as long as the house belongs to Lady Anna of Nassau and her"
+  },
+  {
+   "ref": "4.13",
+   "text": "heirs, and also as long as the aforenamed court belongs to the convent of Seligenporten; and in return Lady"
+  },
+  {
+   "ref": "4.14",
+   "text": "Anna of Nassau and her heirs should overlook [this] for the convent, and shall leave them the encroachment on the roof that was described above,"
+  },
+  {
+   "ref": "4.15",
+   "text": "provided that it is without great damage to the lady of Nassau; but if it should come to cause her great damage"
+  },
+  {
+   "ref": "4.16",
+   "text": "or the damage to her be so great, then both sides should choose two men, each party one, and on the advice of the two one should"
+  },
+  {
+   "ref": "4.17",
+   "text": "remedy the damage. And to keep this agreement written above firmly, entirely, without fraud, Lady Anna, countess of Nassau, promised"
+  },
+  {
+   "ref": "4.18",
+   "text": "for herself, and the abbess of Seligenporten for herself and for her convent, with all the rights as was written above."
+  },
+  {
+   "ref": "4.19",
+   "text": "And when he had thus duly proved this, he asked that a judgement be sought whether his aforenamed lady of Nassau should be given a"
+  },
+  {
+   "ref": "4.20",
+   "text": "charter of it by the court. This was awarded and given to her, sealed with our court's seal, which hangs on it. Given on St"
+  },
+  {
+   "ref": "4.21",
+   "text": "Kilian's day, in the year of God's birth one thousand three hundred years and in the thirty-fifth year."
+  },
+  {
+   "ref": "5.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in"
+  },
+  {
+   "ref": "5.2",
+   "text": "this charter that there came before us in court lord Konrad Stromer, on behalf of the honourable religious ladies,"
+  },
+  {
+   "ref": "5.3",
+   "text": "the prioress and the community of the convent of St Katharine by Nuremberg, and proved, as was right,"
+  },
+  {
+   "ref": "5.4",
+   "text": "by the honourable men lord Gramlieb Esler and lord Konrad Meientaler, who said on their"
+  },
+  {
+   "ref": "5.5",
+   "text": "oaths that they were summoned witnesses to it, that Hermann Gartner, with the joint hand of Lady Else his"
+  },
+  {
+   "ref": "5.6",
+   "text": "wife, had rightly and lawfully sold them his property at Künigesûrach, on which Ulrich sat,"
+  },
+  {
+   "ref": "5.7",
+   "text": "and from which he yearly rendered four *sümber* of corn, twelve cheeses, four hens and sixty eggs, as true allodial property,"
+  },
+  {
+   "ref": "5.8",
+   "text": "to have and to enjoy, to install and to remove [tenants], in village, in field, in fields, in meadows, in water, in"
+  },
+  {
+   "ref": "5.9",
+   "text": "pasture, in woodland, cultivated and uncultivated, as true allodial property to have forever, and had promised to"
+  },
+  {
+   "ref": "5.10",
+   "text": "warrant it to them as allodial property, as would be right. And when he had thus duly proved this, he asked that a judgement be sought whether"
+  },
+  {
+   "ref": "5.11",
+   "text": "the ladies and their convent should rightly be given a charter of the sale by the court. This was"
+  },
+  {
+   "ref": "5.12",
+   "text": "awarded and given to them, sealed with the seals of our court and of the city of Nuremberg, which hang on it."
+  },
+  {
+   "ref": "5.13",
+   "text": "It is given on St Gall's day, in the year of God's birth one thousand three hundred years and in the thirty-fifth"
+  },
+  {
+   "ref": "5.14",
+   "text": "year."
+  },
+  {
+   "ref": "6.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter that there came before us in"
+  },
+  {
+   "ref": "6.2",
+   "text": "court Kristan Fuhrer and proved, as was right, by a good deed of conveyance, that the allodial property on the corner next to Fritz Teufel had been placed"
+  },
+  {
+   "ref": "6.3",
+   "text": "with full power into the hands of lord Heinrich and Konrad Schuler, each man with his half, to do with by his own hand whatever he"
+  },
+  {
+   "ref": "6.4",
+   "text": "wished, with the right that the same allodial property should have the overhang toward the street, downward, in the breadth as it now was, and also [the right] to rebuild it"
+  },
+  {
+   "ref": "6.5",
+   "text": "if it burned down or fell down, henceforth forever, since it had been made with the will and consent of the burghers of the council"
+  },
+  {
+   "ref": "6.6",
+   "text": "and of the lay judges of the city of Nuremberg. And the trustees of that same property were lord Albrecht and lord Hermann Ebner and lord Wigel at the"
+  },
+  {
+   "ref": "6.7",
+   "text": "Wine Market, God be gracious to him. When he had now proved that, Kristan Fuhrer further proved by the aforenamed trustees, lord Albrecht"
+  },
+  {
+   "ref": "6.8",
+   "text": "Ebner and lord Hermann Ebner, who said on their faith as trustees that Heinrich and Konrad Schuler had released them from their trust over the property,"
+  },
+  {
+   "ref": "6.9",
+   "text": "and had also declared that the aforesaid property had been half the late Konrad Fuhrer's, and half Kristan Fuhrer's, his brother's, and"
+  },
+  {
+   "ref": "6.10",
+   "text": "had surrendered it to them, each man to do with his half share whatever he wished. And on the same terms the trustees were to hold it for them henceforth"
+  },
+  {
+   "ref": "6.11",
+   "text": "in trust. And when he had now so well proved and witnessed that, he asked that a judgment be sought whether he might"
+  },
+  {
+   "ref": "6.12",
+   "text": "convey his share in the property; that was awarded him. And the former trustees were also released from their trust by judgment. After that Kristan"
+  },
+  {
+   "ref": "6.13",
+   "text": "Fuhrer stepped forward and placed the half property with the aforenamed right, by proper conveyance and by judgment, into the hands of the honourable men lord Albrecht"
+  },
+  {
+   "ref": "6.14",
+   "text": "and lord Hermann Ebner, who had previously been his trustees, and in addition into lord Hermann Eisvogel's hand, to hold in trust for him alone and to"
+  },
+  {
+   "ref": "6.15",
+   "text": "keep, and to do nothing with it except what he enjoins on them by his hand alone, according to the law of the city. And in witness of this"
+  },
+  {
+   "ref": "6.16",
+   "text": "this charter is given him by judgment of the court, sealed with the seals of our court and of the city of Nuremberg, which hang on it. Given"
+  },
+  {
+   "ref": "6.17",
+   "text": "on All Saints' Day, when one counted from God's birth one thousand three hundred years and in the thirty-fifth year."
+  },
+  {
+   "ref": "7.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter that there came before"
+  },
+  {
+   "ref": "7.2",
+   "text": "us in court brother Eberhard, steward of the religious ladies at Engelthal, on behalf of the same ladies, and proved"
+  },
+  {
+   "ref": "7.3",
+   "text": "as was right by the honourable men lord Erkenbrecht Koler and lord Heinrich Pilgrim, who said on their oaths that they"
+  },
+  {
+   "ref": "7.4",
+   "text": "had been summoned witnesses to this: that Eberlin Odenberger, with the joint hand of lady Kristin, his wedded"
+  },
+  {
+   "ref": "7.5",
+   "text": "wife, had rightly and duly sold to them and their convent his farm at Wiwer, situated near Henfenfeld, with all that"
+  },
+  {
+   "ref": "7.6",
+   "text": "belongs to it, in village and field, in arable, in meadows, in water, in pasture, in woodland, cultivated and uncultivated, to have"
+  },
+  {
+   "ref": "7.7",
+   "text": "and to enjoy with all its profit as true allodial property forever; and he promised to warrant it to them as allodial property, as was right. And for"
+  },
+  {
+   "ref": "7.8",
+   "text": "the warranty he had set them as sureties, jointly and severally, Heinrich Odenberger his brother, Ulrich Rudolteshofer,"
+  },
+  {
+   "ref": "7.9",
+   "text": "and Götz Kraftshofer the younger, on the condition that if any defect in the farm befell them, he was to"
+  },
+  {
+   "ref": "7.10",
+   "text": "make it good to them entirely; if he did not do so, whatever loss they suffered by it was to be made good to them, wholly without any deceit."
+  },
+  {
+   "ref": "7.11",
+   "text": "And when he had so well proved that, he asked that a judgment be sought whether he should rightly be given, on behalf of his ladies, a charter of it by"
+  },
+  {
+   "ref": "7.12",
+   "text": "the court; that was awarded to them and given, sealed with our court's seal, which hangs on it."
+  },
+  {
+   "ref": "7.13",
+   "text": "It is given on Saint Erhard's day, when one counted from God's birth one thousand three hundred years and in the thirty-sixth"
+  },
+  {
+   "ref": "7.14",
+   "text": "year."
+  },
+  {
+   "ref": "8.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in"
+  },
+  {
+   "ref": "8.2",
+   "text": "this charter that there came before us in court lady Gisel, widow of the late lord Heinrich Gross, and"
+  },
+  {
+   "ref": "8.3",
+   "text": "proved as was right by the honourable men lord Wolfram Stromer and lord Berthold Tucher,"
+  },
+  {
+   "ref": "8.4",
+   "text": "who said on their oaths that they had been summoned witnesses to this: that Heinrich Odenberger, with the joint"
+  },
+  {
+   "ref": "8.5",
+   "text": "hand of lady Kunigunde, his wife, had rightly and duly sold to her his estate at"
+  },
+  {
+   "ref": "8.6",
+   "text": "Neunkirchen, on which Hermann Franck was settled, and which yields yearly two *sümber*"
+  },
+  {
+   "ref": "8.7",
+   "text": "of corn, thirty cheeses, three shillings of long eggs, two autumn hens and one Shrovetide hen,"
+  },
+  {
+   "ref": "8.8",
+   "text": "for her to have and to enjoy the estate with all its profit and rights, cultivated and uncultivated,"
+  },
+  {
+   "ref": "8.9",
+   "text": "forever. And he promised to warrant the estate to her as allodial property, as was right. And for the"
+  },
+  {
+   "ref": "8.10",
+   "text": "warranty he had set her as sureties the aforesaid lord Wolfram Stromer and lord"
+  },
+  {
+   "ref": "8.11",
+   "text": "Konrad Holzschuher at the Hay Market, so that if any defect in the estate befell her,"
+  },
+  {
+   "ref": "8.12",
+   "text": "whenever they were then summoned, they were to perform hostageship for her according to the city's law, until"
+  },
+  {
+   "ref": "8.13",
+   "text": "the estate was secured to her as was right. And in witness of this this charter is given her"
+  },
+  {
+   "ref": "8.14",
+   "text": "by judgment of the court, sealed with the seals of our court and of the city of Nuremberg,"
+  },
+  {
+   "ref": "8.15",
+   "text": "which hang on it. It is given on Whitsun Eve, when one counted from God's"
+  },
+  {
+   "ref": "8.16",
+   "text": "birth one thousand three hundred years and in the thirty-sixth year."
+  },
+  {
+   "ref": "9.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter that there came before us in court"
+  },
+  {
+   "ref": "9.2",
+   "text": "Konrad Hördel, and proved as was right by the honourable men lord Ulrich Haller and lord Bernhard of the New Market, who said"
+  },
+  {
+   "ref": "9.3",
+   "text": "on their oaths that they had been summoned witnesses to this: that lord Burkhard Horauf of Seckendorf had rightly and duly sold to him his estate at"
+  },
+  {
+   "ref": "9.4",
+   "text": "Oberschlauersbach, on which Negellin was settled, and which yields yearly four *sümber* of corn, two *sümber* of oats, ten cheeses at Christmas,"
+  },
+  {
+   "ref": "9.5",
+   "text": "ten cheeses at Easter, or for each cheese six heller, half a pound of eggs, two autumn hens and two Shrovetide hens, to have as true allodial property,"
+  },
+  {
+   "ref": "9.6",
+   "text": "to have and to enjoy in village and field, cultivated and uncultivated, forever; and he also promised to warrant and secure the estate to them as"
+  },
+  {
+   "ref": "9.7",
+   "text": "allodial property, as was right, since it was a fief from the noble lord Burgrave Johann of Nuremberg. After that the same Hördel proved that"
+  },
+  {
+   "ref": "9.8",
+   "text": "the aforesaid lord, at the request of the aforementioned Burkhard, had granted the aforewritten estate to him and lady Adelheid his wife and their heirs, and with his"
+  },
+  {
+   "ref": "9.9",
+   "text": "charters confirmed it fully, without any deceit. And when he had so well proved that, he asked that a judgment be sought whether he and his"
+  },
+  {
+   "ref": "9.10",
+   "text": "wife, lady Adelheid, should be given a charter of it; that was awarded him, sealed with the seals of our court and of the city of Nuremberg, which hang on it."
+  },
+  {
+   "ref": "9.11",
+   "text": "It is given on the Monday after Vitus, when one counted from God's birth one thousand three hundred years and in the thirty-sixth year."
+  },
+  {
+   "ref": "10.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter that there came before us"
+  },
+  {
+   "ref": "10.2",
+   "text": "in court lady Mechthild Schlosser and lady Kristin Hertler, and proved as was right by the honourable men lord"
+  },
+  {
+   "ref": "10.3",
+   "text": "Konrad Katerbeck, lord Hermann Eisvogel and lord Berthold Tucher, who said on their oaths that they had been summoned witnesses to this:"
+  },
+  {
+   "ref": "10.4",
+   "text": "that Otto Langmann, with the joint hand of lady Elsbeth his wife, had rightly and duly"
+  },
+  {
+   "ref": "10.5",
+   "text": "sold to the two of them jointly, for both their lives, and to each after the other's death, as a true life annuity, his farm"
+  },
+  {
+   "ref": "10.6",
+   "text": "at Bischofsbach, which was held in fief from the noble lord of Heideck, and which yields yearly seven *sümber* of corn,"
+  },
+  {
+   "ref": "10.7",
+   "text": "three *sümber* of oats, one pound of heller, ten cheeses at Whitsun, ten cheeses at Christmas, one pound of eggs at"
+  },
+  {
+   "ref": "10.8",
+   "text": "Easter, nine autumn hens and seven Shrovetide hens, for the two of them, and each after the other's death, to have and to enjoy the dues"
+  },
+  {
+   "ref": "10.9",
+   "text": "from the farm according to the law of life annuities. And the aforesaid dues of corn and oats"
+  },
+  {
+   "ref": "10.10",
+   "text": "were to be paid to them both, or to each after the other's death, from the farm, according to the law of dues, yearly on Saint"
+  },
+  {
+   "ref": "10.11",
+   "text": "Gall's day, and the heller at the same date; and the *wîsôt* [renders in kind] were to be given them yearly at the dates named"
+  },
+  {
+   "ref": "10.12",
+   "text": "above. But if Otto Langmann, or his heirs if he were no longer living, did not give lady Mechthild and lady Kristin,"
+  },
+  {
+   "ref": "10.13",
+   "text": "the two sisters, or whichever of them survived the other, the dues yearly at each date,"
+  },
+  {
+   "ref": "10.14",
+   "text": "or [if] the one who sat on the farm [did not], then both or either of them might, after each date, buy the dues which were to fall due on"
+  },
+  {
+   "ref": "10.15",
+   "text": "that same date, whether corn, oats or *wîsôt*, and might also borrow the pound of heller from the Jews,"
+  },
+  {
+   "ref": "10.16",
+   "text": "and were to buy such corn and oats and *wîsôt* as were, without deceit, as good as the dues which were to"
+  },
+  {
+   "ref": "10.17",
+   "text": "have been given from the aforesaid farm; and for whatever they then paid for the dues at those terms, that same money"
+  },
+  {
+   "ref": "10.18",
+   "text": "was to be repaid them at once, together with the pound of heller, if that had not come to them, which they may borrow from the Jews, by Otto Langmann the"
+  },
+  {
+   "ref": "10.19",
+   "text": "aforenamed or his heirs. If they did not do so, whatever loss they then suffered with the Jews, they were to make good to them entirely,"
+  },
+  {
+   "ref": "10.20",
+   "text": "without any loss of theirs. And as security for this his third part of the allodial property in front of the Preachers, next to Schifman, and the"
+  },
+  {
+   "ref": "10.21",
+   "text": "aforesaid farm at Bischofsbach, were to be their pledge; and he also put them in possession of his share in the allodial property, with the will and word of Hans"
+  },
+  {
+   "ref": "10.22",
+   "text": "Langmann, his brother, and of lady Jiute Sehs, his sister, and also sent them as messengers for this to his"
+  },
+  {
+   "ref": "10.23",
+   "text": "trustees, to hold it in trust for them on the aforewritten terms. And concerning the loss, if they had to borrow the money from the Jews"
+  },
+  {
+   "ref": "10.24",
+   "text": "to buy the dues, the same Otto Langmann or his heirs were to believe their faith and their word,"
+  },
+  {
+   "ref": "10.25",
+   "text": "and they were not to drive or compel them to any other proof concerning it, either before an ecclesiastical or before a secular court,"
+  },
+  {
+   "ref": "10.26",
+   "text": "without any deceit; and they were also then to make good to them the same loss without any objection. But if it happened, which God"
+  },
+  {
+   "ref": "10.27",
+   "text": "forbid, that lady Mechthild and lady Christine died before the dues began, and before they had received a whole year's yield,"
+  },
+  {
+   "ref": "10.28",
+   "text": "then Otto Langmann or his heirs were to pay and give that same year's yield wholly and entirely to whomever they assigned it."
+  },
+  {
+   "ref": "10.29",
+   "text": "But if they died after the first year of this purchase, and after they had received the whole year's yield, at whatever"
+  },
+  {
+   "ref": "10.30",
+   "text": "time that might be in the other years, then as much of the year as had passed by then, so much were Otto Langmann or his"
+  },
+  {
+   "ref": "10.31",
+   "text": "heirs to give them of the dues as falls due upon it, reckoning as much for one week as for another; and this they were to"
+  },
+  {
+   "ref": "10.32",
+   "text": "give and pay out within the first eight days after their death, to whomever they assigned them, or appointed, wholly and entirely, on the terms"
+  },
+  {
+   "ref": "10.33",
+   "text": "as stood written and agreed above. The witnesses also said that it was agreed and spoken that if lady Mechthild and lady"
+  },
+  {
+   "ref": "10.34",
+   "text": "Christine, the two sisters, or one of them after the other's death, should wish to sell the dues and the life annuity on the terms on which they were to have it,"
+  },
+  {
+   "ref": "10.35",
+   "text": "or to assign or give it away, whether to ecclesiastics or to laypeople, they were to have power to do so wholly"
+  },
+  {
+   "ref": "10.36",
+   "text": "and entirely; and to that person Otto Langmann and his heirs were to give and deliver the dues on all the same terms as to the"
+  },
+  {
+   "ref": "10.37",
+   "text": "two sisters, while the same two sisters, or one of them, lived. And he also promised them in good faith to hold the farm with the"
+  },
+  {
+   "ref": "10.38",
+   "text": "dues in trust, and to do nothing with it that might bring them any loss in their dues while they lived,"
+  },
+  {
+   "ref": "10.39",
+   "text": "without deceit of any kind; on this condition, that he and his heirs, yearly, as long as the life annuity lasts, were to take from the farm, for the sake of yield"
+  },
+  {
+   "ref": "10.40",
+   "text": "and for the sake of possession, one hen and one cheese. The aforenamed Otto Langmann also acknowledges, with the joint consent of his wife,"
+  },
+  {
+   "ref": "10.41",
+   "text": "that he had been paid and satisfied in full the hellers for the life annuity, wholly and entirely. And when they had proved this so well, they asked"
+  },
+  {
+   "ref": "10.42",
+   "text": "to have a judgement sought whether they should rightfully be given a charter of this by the court; this was adjudged to them and given, sealed with the seals of our"
+  },
+  {
+   "ref": "10.43",
+   "text": "court and of the town of Nuremberg, which hang on it. It is given on St Alban's day, in the year from God's birth thirteen"
+  },
+  {
+   "ref": "10.44",
+   "text": "hundred years and in the thirty-sixth year."
+  },
+  {
+   "ref": "11.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in this charter that there came before us"
+  },
+  {
+   "ref": "11.2",
+   "text": "in court Sister Margarete of Kürnburg, on behalf of lady Kunigunde of Kürnburg, her sister, lady-in-waiting of the noble lady, lady Anna,"
+  },
+  {
+   "ref": "11.3",
+   "text": "the countess of Nassau, and proved, as was right, by the honourable men lord Marquard Ortlieb and lord Hermann"
+  },
+  {
+   "ref": "11.4",
+   "text": "Maurer, who said on their oaths that they were summoned witnesses to this: that to the aforenamed damsel Kunigunde, Konrad Lörlein,"
+  },
+  {
+   "ref": "11.5",
+   "text": "with the joint consent of lady Treutel his wife, Heinrich his son, Katharina his daughter, Kunigunde his daughter, with the joint"
+  },
+  {
+   "ref": "11.6",
+   "text": "consent of Konrad Permeiter her husband, and Heinz Gartner his son-in-law, had rightly and properly sold the farm at Heggenhofen,"
+  },
+  {
+   "ref": "11.7",
+   "text": "which was allodial property, and which [yields] in yearly dues eight *sümber* of grain, one pound of hellers, thirty-six cheeses and six hens,"
+  },
+  {
+   "ref": "11.8",
+   "text": "for her to have and to enjoy the farm, in village, in field, in arable, in meadows, in water, in pasture, in woodland, cultivated and uncultivated,"
+  },
+  {
+   "ref": "11.9",
+   "text": "henceforth forever. And Konrad Lörlein and Heinz his son also promised jointly and severally to give her warranty for the farm as allodial property,"
+  },
+  {
+   "ref": "11.10",
+   "text": "as was right. And Konrad Lörlein also said on behalf of Hermann his son, who was not at home, that he too was to"
+  },
+  {
+   "ref": "11.11",
+   "text": "surrender the farm to her whenever he came back to the country, and was to renounce it entirely. After that the aforenamed lady Margarete showed an open"
+  },
+  {
+   "ref": "11.12",
+   "text": "charter sealed with the impressed seals of the aforenamed lady Anna and of the noble lord Count John of Nassau,"
+  },
+  {
+   "ref": "11.13",
+   "text": "which read word for word thus: We, lady Anna, formerly countess of Nassau, and Count John our son, acknowledge"
+  },
+  {
+   "ref": "11.14",
+   "text": "openly in this charter that Kunigunde of Kürnburg, our lady-in-waiting, acknowledged before us that it was her will and her intent"
+  },
+  {
+   "ref": "11.15",
+   "text": "that her sister Margarete might have the farm at Heggenhofen, which she had bought for her, written over to the two of them, so that the same"
+  },
+  {
+   "ref": "11.16",
+   "text": "Kunigunde might do with it, while she lives, by her hand alone, whatever she wished, without any hindrance; and she also acknowledged"
+  },
+  {
+   "ref": "11.17",
+   "text": "before us that she had joined herself and her sister Margarete in common ownership of the property, and no one else. But if she made no"
+  },
+  {
+   "ref": "11.18",
+   "text": "disposition of it while she lives, then the farm and property were to fall to her sister Margarete. And we make this known on her behalf"
+  },
+  {
+   "ref": "11.19",
+   "text": "to Konrad Waldstromer, Otto the Forstmeister and Ulrich Kuhdorfer, burghers of Nuremberg, to whom she had entrusted the"
+  },
+  {
+   "ref": "11.20",
+   "text": "farm in trust, and declared them free and quit of their trust, in witness of this charter, sealed with our seals,"
+  },
+  {
+   "ref": "11.21",
+   "text": "given on the next Tuesday after the holy day of Pentecost. The witnesses also said that after that lord Konrad Waldstromer,"
+  },
+  {
+   "ref": "11.22",
+   "text": "lord Otto Forstmeister and lord Ulrich Kuhdorfer had surrendered the farm to the aforenamed two sisters and"
+  },
+  {
+   "ref": "11.23",
+   "text": "had declared it free to them entirely. And the aforenamed lady Margarete also acknowledges that whatever her sister, damsel Kunigunde,"
+  },
+  {
+   "ref": "11.24",
+   "text": "assigned or did with the aforementioned farm, that was her will and her word, and she would gladly keep it firm, on the terms"
+  },
+  {
+   "ref": "11.25",
+   "text": "as stood written above. And in witness of this, this charter is given by judgement of the court, sealed with the seal of our"
+  },
+  {
+   "ref": "11.26",
+   "text": "court, which hangs on it. It is given on St Alban's day, in the year from God's birth thirteen hundred years"
+  },
+  {
+   "ref": "11.27",
+   "text": "and in the thirty-sixth year."
+  },
+  {
+   "ref": "12.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in this charter that there came before us in court"
+  },
+  {
+   "ref": "12.2",
+   "text": "Sister Margarete of Kürnburg, and showed a good charter sealed with the seal of our court, which hung on it, which read"
+  },
+  {
+   "ref": "12.3",
+   "text": "word for word thus: I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly"
+  },
+  {
+   "ref": "12.4",
+   "text": "in this charter that there came before us in court Sister Margarete of Kürnburg, on behalf of lady Kunigunde of Kürnburg, her sister,"
+  },
+  {
+   "ref": "12.5",
+   "text": "lady-in-waiting of the noble lady, lady Anna, the countess of Nassau, and proved, as was right, by the honourable men"
+  },
+  {
+   "ref": "12.6",
+   "text": "lord Marquard Ortlieb and lord Hermann Maurer, who said on their oaths that they were summoned witnesses to this: that to the aforenamed"
+  },
+  {
+   "ref": "12.7",
+   "text": "damsel Kunigunde, Konrad Lörlein, with the joint consent of lady Treutel his wife, Heinrich his son, Katharina his daughter,"
+  },
+  {
+   "ref": "12.8",
+   "text": "Kunigunde his daughter, with the joint consent of Konrad Permeiter her husband, and Heinz Gartner his son-in-law, had rightly and"
+  },
+  {
+   "ref": "12.9",
+   "text": "properly sold the farm at Heggenhofen, which was allodial property, and which [yields] in yearly dues eight *sümber* of grain, one pound of hellers,"
+  },
+  {
+   "ref": "12.10",
+   "text": "thirty-six cheeses and six hens, for her to have and to enjoy the farm, in village, in field, in arable, in meadows, in water,"
+  },
+  {
+   "ref": "12.11",
+   "text": "in pasture, in woodland, cultivated and uncultivated, henceforth forever. And Konrad Lörlein and Heinz his son also promised"
+  },
+  {
+   "ref": "12.12",
+   "text": "jointly and severally to give her warranty for the farm as allodial property, as was right. And Konrad Lörlein also said on behalf of Hermann his"
+  },
+  {
+   "ref": "12.13",
+   "text": "son, who was not at home, that he too was to surrender the farm to her whenever he came back to the country, and was to renounce it entirely. After"
+  },
+  {
+   "ref": "12.14",
+   "text": "that the aforenamed lady Margarete showed an open charter sealed with the impressed seals of the aforenamed lady Anna and of the noble lord Count"
+  },
+  {
+   "ref": "12.15",
+   "text": "Johann of Nassau, which read and ran as follows: We, lady Anna, formerly countess of Nassau,"
+  },
+  {
+   "ref": "12.16",
+   "text": "and Count Johann our son, acknowledge openly in this charter that Kunigunde of Kürnburg, our damsel, acknowledged before us"
+  },
+  {
+   "ref": "12.17",
+   "text": "that it was her will and her intention that her sister Margarete might have recorded in writing in the names of both of them the farm at Heggenhofen, which"
+  },
+  {
+   "ref": "12.18",
+   "text": "she had bought for her, on the condition that she, the same Kunigunde, might do with it, as long as she lives, with her own hand alone, whatever she wished, without any hindrance;"
+  },
+  {
+   "ref": "12.19",
+   "text": "and she also acknowledged before us that she had made herself and her sister Margarete joint holders of the property, and no one else."
+  },
+  {
+   "ref": "12.20",
+   "text": "But if she made no disposition of it while she lived, then the farm and property were to fall to her sister Margarete. And we make this"
+  },
+  {
+   "ref": "12.21",
+   "text": "known on her behalf to Konrad the Waldstromer, Otto the Forstmeister and Ulrich the Kuedorfer, burghers of"
+  },
+  {
+   "ref": "12.22",
+   "text": "Nuremberg, to whom she had entrusted the farm in trust, and she declared them quit and free of their trust, as witnessed by this charter sealed"
+  },
+  {
+   "ref": "12.23",
+   "text": "with our seals. Given on the next Tuesday after the holy day of Pentecost. The witnesses also said that afterwards"
+  },
+  {
+   "ref": "12.24",
+   "text": "lord Konrad Waldstromer, lord Otto Forstmeister and lord Ulrich Kuedorfer had surrendered the farm to the two aforenamed sisters"
+  },
+  {
+   "ref": "12.25",
+   "text": "and had declared it entirely free to them. And the aforenamed lady Margarete also acknowledged that whatever her sister, the damsel Kunigunde,"
+  },
+  {
+   "ref": "12.26",
+   "text": "should dispose of or do with the aforenamed farm, that would be her will and her word, and she would gladly hold to it firmly, in the right as"
+  },
+  {
+   "ref": "12.27",
+   "text": "was written above. And in witness of this this charter was given to them by judgement of the court, sealed with our court's seal, which"
+  },
+  {
+   "ref": "12.28",
+   "text": "hangs from it; which was given on Saint Alban's day, in the year one reckoned from God's birth thirteen hundred years and in the thirty-sixth"
+  },
+  {
+   "ref": "12.29",
+   "text": "year. Now when the charter had been read, the oft-named lady Margarete asked that a judgement be sought, since the charter stood to her benefit, whether"
+  },
+  {
+   "ref": "12.30",
+   "text": "a copy of it ought rightly to be given to her for her rights. This was adjudged and given to her, sealed with the seals of our court and of the city"
+  },
+  {
+   "ref": "12.31",
+   "text": "of Nuremberg, which hang from it; which was given on the Wednesday after Saint John's day at midsummer, in the year one reckoned"
+  },
+  {
+   "ref": "12.32",
+   "text": "from God's birth thirteen hundred years and in the thirty-sixth year."
+  },
+  {
+   "ref": "13.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare openly in this"
+  },
+  {
+   "ref": "13.2",
+   "text": "charter that there came before us in court lady Elsbet, widow of the late Berthold Neve, and proved as was right with"
+  },
+  {
+   "ref": "13.3",
+   "text": "the honourable men lord Heinrich Holzschuher the elder and lord Heinrich Ortlieb, who said on their oath"
+  },
+  {
+   "ref": "13.4",
+   "text": "that they were summoned witnesses to it when lord Konrad, count of Gräfenberg, to whom God be merciful, granted to her and her"
+  },
+  {
+   "ref": "13.5",
+   "text": "husband her heritable holding under the stalls, by Haug's house on the market, in which she now lived,"
+  },
+  {
+   "ref": "13.6",
+   "text": "together with the two stalls that lay beneath it, [and] it was stipulated in express words that she and her heirs,"
+  },
+  {
+   "ref": "13.7",
+   "text": "or whoever lived in it on their behalf, were to have and enjoy the same stalls by heritable right,"
+  },
+  {
+   "ref": "13.8",
+   "text": "with passage and with light, in all the rights in which the aforenamed Count Konrad had held them hitherto. And"
+  },
+  {
+   "ref": "13.9",
+   "text": "in particular it was stated there in express words that they should have the right and full power"
+  },
+  {
+   "ref": "13.10",
+   "text": "to use and to go to the great common privy which lay close by, and in this"
+  },
+  {
+   "ref": "13.11",
+   "text": "no one was to hinder them. He had also promised them that whenever the privy was to be swept and cleaned,"
+  },
+  {
+   "ref": "13.12",
+   "text": "that should be done without any loss to them and without their cost. And in witness of this this charter was"
+  },
+  {
+   "ref": "13.13",
+   "text": "given to her, since she requested it, by judgement, sealed with the seals of our court and of the city of Nuremberg"
+  },
+  {
+   "ref": "13.14",
+   "text": "which hang from it. Witnesses to this are the honourable men lord Konrad Mentelein, lord Fritz"
+  },
+  {
+   "ref": "13.15",
+   "text": "Beheim and many others. The charter is given on Saint Odilia's day, in the year one reckoned from"
+  },
+  {
+   "ref": "13.16",
+   "text": "God's birth thirteen hundred years and in the thirty-sixth year."
+  },
+  {
+   "ref": "14.1",
+   "text": "I, Konrad Pfinzing, the *schultheize*, and we, the lay judges of the city of Nuremberg, declare openly"
+  },
+  {
+   "ref": "14.2",
+   "text": "in this charter that there came before us in court lord Konrad Stromer, on behalf of the honourable religious ladies,"
+  },
+  {
+   "ref": "14.3",
+   "text": "the prioress and the whole convent of the cloister of Saint Catherine situated by Nuremberg,"
+  },
+  {
+   "ref": "14.4",
+   "text": "and proved as was right with the discreet men lord Konrad Nützel, lord Gramlieb Esler,"
+  },
+  {
+   "ref": "14.5",
+   "text": "lord Christian Nadler and lord Franz Huler, who said on their oath that they were summoned witnesses to it, that to the"
+  },
+  {
+   "ref": "14.6",
+   "text": "same ladies and their cloister lord Markwart of Seckendorf, with the joint hand of lady Selit his"
+  },
+  {
+   "ref": "14.7",
+   "text": "wedded wife, and with the will and word of lady Anna his daughter, had rightly and duly sold"
+  },
+  {
+   "ref": "14.8",
+   "text": "his property at Dimatzfürt, on which Konrad Böckelein sat, which yields in yearly dues eighteen *malter* [a grain measure]"
+  },
+  {
+   "ref": "14.9",
+   "text": "of corn, eight *malter* of oats, all by Daschbach measure, and one pound of hellers; and had given them the property"
+  },
+  {
+   "ref": "14.10",
+   "text": "with all that belongs to it, in village, in field, in arable, in meadows, in water, in pasture, except"
+  },
+  {
+   "ref": "14.11",
+   "text": "the wood, with all profit and rights, sought and unsought, to grant and to withdraw, to turn and to change"
+  },
+  {
+   "ref": "14.12",
+   "text": "as their own property by right henceforth for ever; and he promised to give them warranty for it as allodial property, as was right, with this"
+  },
+  {
+   "ref": "14.13",
+   "text": "condition: if the aforenamed lord Markwart wishes to have the farmstead and the seat on which Böckelein"
+  },
+  {
+   "ref": "14.14",
+   "text": "now sat, and what belongs to it, he may do so; and in return he shall then give to the"
+  },
+  {
+   "ref": "14.15",
+   "text": "property his seat on which he now sat, to have for ever; and he was to have the choice between now and"
+  },
+  {
+   "ref": "14.16",
+   "text": "the Candlemas next coming and from then for a year. And for the warranty he set them as sureties"
+  },
+  {
+   "ref": "14.17",
+   "text": "lord Heinolt, son of the advocate of Bayreuth. After that he proved further with lord Konrad Nützel and"
+  },
+  {
+   "ref": "14.18",
+   "text": "lord Berthold Pfinzing the elder, who said on their oath that they were summoned witnesses to it, that he had"
+  },
+  {
+   "ref": "14.19",
+   "text": "also set for the ladies as sureties for the warranty lord Friedrich the advocate of Bayreuth and lord Heinrich"
+  },
+  {
+   "ref": "14.20",
+   "text": "of Botenbach his brother. And when he had duly proved this, he asked that a judgement be sought whether"
+  },
+  {
+   "ref": "14.21",
+   "text": "a charter of the court ought rightly to be given to the ladies for the sale. This was adjudged and given to them, sealed"
+  },
+  {
+   "ref": "14.22",
+   "text": "with the seals of our court and of the city of Nuremberg, which hang from it; which was given on the Wednesday"
+  },
+  {
+   "ref": "14.23",
+   "text": "before Palm Sunday, in the year one reckoned from God's birth thirteen hundred years and in the thirty-seventh"
+  },
+  {
+   "ref": "14.24",
+   "text": "year."
+  },
+  {
+   "ref": "15.1",
+   "text": "I, Ratbot of Kolsheim, *schultheize*, and we, the lay judges of the city of Nuremberg, declare openly"
+  },
+  {
+   "ref": "15.2",
+   "text": "in this charter that there came before us in court lady Metze the Stahlerin of Guntersbühl"
+  },
+  {
+   "ref": "15.3",
+   "text": "and proved as was right with the honourable men lord Konrad Staudigel and lord Berthold"
+  },
+  {
+   "ref": "15.4",
+   "text": "Tucher, who said on their oath that they were summoned witnesses to it, that Wernlein, Kunigunde"
+  },
+  {
+   "ref": "15.5",
+   "text": "his wedded wife with joint hand, and lady Else, sister of the same Kunigunde, her two stepdaughters,"
+  },
+  {
+   "ref": "15.6",
+   "text": "all three had freely surrendered to her all their right that they had had or might have"
+  },
+  {
+   "ref": "15.7",
+   "text": "in the heritable holding at Guntersbühl, which had belonged to Stahler their father and which was held as heritable tenure"
+  },
+  {
+   "ref": "15.8",
+   "text": "from lord Ortlieb the Zentner's son-in-law, with the will and word of the same lord of the holding, to have and"
+  },
+  {
+   "ref": "15.9",
+   "text": "to enjoy for ever and to do with it whatever she wished. And when she had duly proved this, she"
+  },
+  {
+   "ref": "15.10",
+   "text": "asked that a judgement be sought whether a charter of the court ought rightly to be given to her for it. This was"
+  },
+  {
+   "ref": "15.11",
+   "text": "adjudged and given to her, sealed with our court's seal, which hangs from it; which was given"
+  },
+  {
+   "ref": "15.12",
+   "text": "on the Monday before Saint Urban's day, in the year one reckoned from God's birth thirteen hundred"
+  },
+  {
+   "ref": "15.13",
+   "text": "years and in the thirty-seventh year."
+  },
+  {
+   "ref": "16.1",
+   "text": "I, Ratbot of Kolsheim, the *schultheize*, and we, the lay judges of the city"
+  },
+  {
+   "ref": "16.2",
+   "text": "of Nuremberg, declare openly in this charter that there came before us in court lord Heinrich"
+  },
+  {
+   "ref": "16.3",
+   "text": "the Gernegroß and proved as was right with the honourable men lord Eberhard"
+  },
+  {
+   "ref": "16.4",
+   "text": "Weigel and lord Konrad Teufel, who said on their oath that they were summoned witnesses to it,"
+  },
+  {
+   "ref": "16.5",
+   "text": "that Markwart Stör, with the joint hand of lady Jiute his wife, had rightly"
+  },
+  {
+   "ref": "16.6",
+   "text": "and duly sold to him his property at Schaftnach, which was allodial property, which Firlein"
+  },
+  {
+   "ref": "16.7",
+   "text": "farms there, which yields in yearly dues two *sümber* [a grain measure] of clean corn, forty hellers on Saint Kilian's"
+  },
+  {
+   "ref": "16.8",
+   "text": "day and two Shrovetide hens, to have and to enjoy, sought and unsought, as rightful"
+  },
+  {
+   "ref": "16.9",
+   "text": "allodial property for ever; and he promised to give him warranty for it as allodial property, as was right. And when he"
+  },
+  {
+   "ref": "16.10",
+   "text": "had duly proved this, he asked that a judgement be sought whether a charter of the court ought rightly"
+  },
+  {
+   "ref": "16.11",
+   "text": "to be given to him for it. This was adjudged and given to him, sealed with the seals of our court"
+  },
+  {
+   "ref": "16.12",
+   "text": "and of the city of Nuremberg, which hang from it; which was given on the"
+  },
+  {
+   "ref": "16.13",
+   "text": "Tuesday before Urban's [day], in the year one reckoned from God's birth thirteen hundred years and in"
+  },
+  {
+   "ref": "16.14",
+   "text": "the thirty-seventh year."
+  },
+  {
+   "ref": "17.1",
+   "text": "I, Jiute the prioress, and we, the convent of the nunnery of Saint Catherine situated by Nuremberg,"
+  },
+  {
+   "ref": "17.2",
+   "text": "declare and acknowledge openly in this charter to all who see it or hear it read, that the honourable lady,"
+  },
+  {
+   "ref": "17.3",
+   "text": "lady Gerhaus, widow of lord Gramlieb Esler, to whom God be merciful, out of the special favour which she has long had towards us and our cloister,"
+  },
+  {
+   "ref": "17.4",
+   "text": "has rightly and duly bought from us one pound of hellers in dues from our farm at Dimatzfürt,"
+  },
+  {
+   "ref": "17.5",
+   "text": "which Böckel farms there, and has paid us for it in full. After that, out of special devotion and for God's sake,"
+  },
+  {
+   "ref": "17.6",
+   "text": "she has assigned the aforesaid pound of hellers' rent back to our cloister, so that we shall yearly have from it a pittance"
+  },
+  {
+   "ref": "17.7",
+   "text": "of wine and of bread in the next week after Saint Sebald's day. And in requital"
+  },
+  {
+   "ref": "17.8",
+   "text": "of the favour and friendship she has shown us, we promise her by this charter that we will [keep] her and her husband's"
+  },
+  {
+   "ref": "17.9",
+   "text": "anniversary and [that] of all their descendants yearly with singing and with reading, at the time as written above."
+  },
+  {
+   "ref": "17.10",
+   "text": "And so that this favour may remain firm for her and her descendants for ever, we give this charter sealed with our"
+  },
+  {
+   "ref": "17.11",
+   "text": "seals which hang on it. It is given on Saint Odile's day, when one counted from God's birth thirteen hundred years"
+  },
+  {
+   "ref": "17.12",
+   "text": "and in the thirty-seventh year."
+  },
+  {
+   "ref": "18.1",
+   "text": "I, Ratbot of Kolsheim, *schultheize*, and we, the lay judges of the town of Nuremberg,"
+  },
+  {
+   "ref": "18.2",
+   "text": "declare publicly in this charter that there came before us in court Herdegen, our town's"
+  },
+  {
+   "ref": "18.3",
+   "text": "clerk, and proved, as was right, by the honourable men, Sir Konrad Katerbeck,"
+  },
+  {
+   "ref": "18.4",
+   "text": "Sir Hermann Eisvogel, Sir Markwart Ortlieb and Sir Fritz Wagner, who"
+  },
+  {
+   "ref": "18.5",
+   "text": "said on their oaths that they were summoned witnesses to this: that Konrad Zörnlein, with the joint"
+  },
+  {
+   "ref": "18.6",
+   "text": "hand of his wedded wife, and Heinrich Zentner of Oberasbach, with the joint"
+  },
+  {
+   "ref": "18.7",
+   "text": "hand of Lady Christine his wife, had rightly and duly sold to him the farmstead"
+  },
+  {
+   "ref": "18.8",
+   "text": "and the dwelling at Oberasbach on which the same Zentner sat, and had"
+  },
+  {
+   "ref": "18.9",
+   "text": "given him besides whatever allodial property the same Zentner had there, cultivated and uncultivated, in village"
+  },
+  {
+   "ref": "18.10",
+   "text": "and in field, to have as rightful allodial property for ever; and they promised to warrant it to him as"
+  },
+  {
+   "ref": "18.11",
+   "text": "allodial property, and that it should give no tithe, as would be right; and also on the"
+  },
+  {
+   "ref": "18.12",
+   "text": "terms that the aforesaid Herdegen has let the property to Heinrich Zentner and Lady Christine his wife"
+  },
+  {
+   "ref": "18.13",
+   "text": "to have as a rightful heritable tenure for ever, on the condition that they, to him or"
+  },
+  {
+   "ref": "18.14",
+   "text": "to whomever he should assign or give it, should yearly give from it as rent four *sümber* of corn,"
+  },
+  {
+   "ref": "18.15",
+   "text": "at Easter sixty eggs, two Shrovetide hens and two autumn hens. Thereafter"
+  },
+  {
+   "ref": "18.16",
+   "text": "the same Herdegen assigned the aforenamed property, should he die without a disposition, to the children of his two"
+  },
+  {
+   "ref": "18.17",
+   "text": "sisters, Lady Adelheid the town clerk's wife and Lady Künel, his sisters,"
+  },
+  {
+   "ref": "18.18",
+   "text": "on the terms that those of the children of his sisters who were in religion, or might yet become so,"
+  },
+  {
+   "ref": "18.19",
+   "text": "should have it and enjoy it as long as they lived, except the renders in kind, which his sister"
+  },
+  {
+   "ref": "18.20",
+   "text": "Lady Adelheid should take. And when those children in religion were no more, then the property should fall"
+  },
+  {
+   "ref": "18.21",
+   "text": "to their brothers and sisters then living and to their heirs, to have for ever. And in"
+  },
+  {
+   "ref": "18.22",
+   "text": "witness of this, this charter is given to him, since he requested it, sealed with the seals of our court and"
+  },
+  {
+   "ref": "18.23",
+   "text": "of the town of Nuremberg which hang on it. It is given on the Tuesday before"
+  },
+  {
+   "ref": "18.24",
+   "text": "Christmas, when one counted from God's birth thirteen hundred years and in the thirty-seventh"
+  },
+  {
+   "ref": "18.25",
+   "text": "year."
+  },
+  {
+   "ref": "19.1",
+   "text": "I, Ratbot of Kolsheim, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in"
+  },
+  {
+   "ref": "19.2",
+   "text": "this charter that there came before us in court Heinrich Krause the tailor, and proved, as was right, by the"
+  },
+  {
+   "ref": "19.3",
+   "text": "honourable men, Sir Siegfried Holzschuher, Sir Rudolf Sachs and Sir Heinrich Vorchtel, who said on"
+  },
+  {
+   "ref": "19.4",
+   "text": "their oaths that they were summoned witnesses to this: that Gerhart Stecke of Schwabach, with the joint hand of Lady Katharina"
+  },
+  {
+   "ref": "19.5",
+   "text": "his wife, had rightly and duly sold to him his property at Kapesdorf, on which the Loter sat, and"
+  },
+  {
+   "ref": "19.6",
+   "text": "which yields yearly two *sümber* of corn, sixty eggs, three hens and eight cheeses, to have as rightful allodial property"
+  },
+  {
+   "ref": "19.7",
+   "text": "for ever; and he promised to warrant him the property as allodial, as would be right. Thereafter he proved by Sir"
+  },
+  {
+   "ref": "19.8",
+   "text": "Konrad Mentelein and Sir Heinrich Vorchtel, who said on their oaths that they were summoned witnesses to this: that"
+  },
+  {
+   "ref": "19.9",
+   "text": "he had set him as sureties for the warranty Konrad Volk and Konrad Amman, his"
+  },
+  {
+   "ref": "19.10",
+   "text": "son-in-law, of Schwabach. And when he had proved this so well, he asked that a judgment be sought whether he should"
+  },
+  {
+   "ref": "19.11",
+   "text": "rightly be given a charter of it by the court. It was adjudged to him and given, sealed with the seals of our"
+  },
+  {
+   "ref": "19.12",
+   "text": "court and of the town of Nuremberg which hang on it. It is given on the Monday"
+  },
+  {
+   "ref": "19.13",
+   "text": "before Saint Gregory's day, when one counted from God's birth thirteen hundred years and in the"
+  },
+  {
+   "ref": "19.14",
+   "text": "thirty-eighth year."
+  },
+  {
+   "ref": "20.1",
+   "text": "I, Ratbot of Kolsheim, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in"
+  },
+  {
+   "ref": "20.2",
+   "text": "this charter that there came before us in court Berthold of Haselach, on behalf of the honourable lord Sir Konrad"
+  },
+  {
+   "ref": "20.3",
+   "text": "of Lentersheim, vicar at Ansbach, and proved, as was right, by the honourable men, Sir"
+  },
+  {
+   "ref": "20.4",
+   "text": "Heinrich Gäusmit, Sir Konrad Katerbeck and Sir Markwart Ortlieb, who said on their oaths that they"
+  },
+  {
+   "ref": "20.5",
+   "text": "were summoned witnesses to this: that to the aforenamed Sir Konrad there had been rightly and duly sold by Hermann"
+  },
+  {
+   "ref": "20.6",
+   "text": "Snöde, our burgher, with the joint hand of his wedded wife, his property lying at Eyb, on which Heinrich"
+  },
+  {
+   "ref": "20.7",
+   "text": "Ackermann sat, and which had yielded him yearly six *metzen* of corn and fourteen *metzen* of oats,"
+  },
+  {
+   "ref": "20.8",
+   "text": "and also on the terms that one should yearly serve and"
+  },
+  {
+   "ref": "20.9",
+   "text": "pay as rent from it to the noble lord of Heideck eight *metzen* of corn; for him, the aforenamed Sir Konrad, to have and to"
+  },
+  {
+   "ref": "20.10",
+   "text": "enjoy the property with the dues henceforth for ever; and he promised to warrant him the property in all the rights in which he had held it hitherto,"
+  },
+  {
+   "ref": "20.11",
+   "text": "as would be right. And when he had proved this so well, he asked that a judgment be sought whether the aforesaid"
+  },
+  {
+   "ref": "20.12",
+   "text": "Sir Konrad should rightly be given a charter of it. It was adjudged to him and given, sealed with our"
+  },
+  {
+   "ref": "20.13",
+   "text": "court's seal which hangs on it. It is given on Saint Urban's day, when one counted from God's birth"
+  },
+  {
+   "ref": "20.14",
+   "text": "thirteen hundred years and in the thirty-eighth year."
+  },
+  {
+   "ref": "21.1",
+   "text": "I, Ratbot of Kolsheim, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in this"
+  },
+  {
+   "ref": "21.2",
+   "text": "charter that there came before us in court Brother Heinrich, steward of the cloister of Saint Clare, and proved, as was right,"
+  },
+  {
+   "ref": "21.3",
+   "text": "by the honourable men, Sir Erkenbrecht Koler, Sir Seitz Holzschuher and Sir Hermann Eisvogel, who"
+  },
+  {
+   "ref": "21.4",
+   "text": "said on their oaths that they were summoned witnesses to this: that Ulrich Vingerer had rightly"
+  },
+  {
+   "ref": "21.5",
+   "text": "and duly sold to him, on behalf of the same cloister, the property at Heggenhofen which yields yearly two *sümber* of corn, eight cheeses and four"
+  },
+  {
+   "ref": "21.6",
+   "text": "hens, to have and to enjoy as rightful allodial property for ever; and he promised to warrant him the property as allodial, as"
+  },
+  {
+   "ref": "21.7",
+   "text": "would be right. And in compensation for the property that he had sold, he had assigned to his grandchildren, Hermann and"
+  },
+  {
+   "ref": "21.8",
+   "text": "Fritz, the children of his son Heinrich Vingerer, upon his allodial property lying on the Fischbach, beside the"
+  },
+  {
+   "ref": "21.9",
+   "text": "allodial property that once was Fritz Schürstab's, forty-two pounds of hellers, so that they should have them"
+  },
+  {
+   "ref": "21.10",
+   "text": "secured on it. And he also proved by a good trustee's charter that the same allodial property stood in his hand alone, to"
+  },
+  {
+   "ref": "21.11",
+   "text": "do with as he wished; and he sent them as messengers about it to his trustees. And when he had proved this so well,"
+  },
+  {
+   "ref": "21.12",
+   "text": "he asked that a judgment be sought whether the cloister should rightly be given a charter of the purchase by the court. It"
+  },
+  {
+   "ref": "21.13",
+   "text": "was adjudged to him and given, sealed with the seals of our court and of the town of Nuremberg which hang on it. It"
+  },
+  {
+   "ref": "21.14",
+   "text": "is given on Saint Oswald's day, when one counted from God's birth thirteen hundred years and in the thirty-eighth"
+  },
+  {
+   "ref": "21.15",
+   "text": "year."
+  },
+  {
+   "ref": "22.1",
+   "text": "I, Ratbot of Kolsheim, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in this charter that there came"
+  },
+  {
+   "ref": "22.2",
+   "text": "before us in court Berenger Mabel, and proved, as was right, by the honourable men, Sir Erkenbrecht Koler and Sir Konrad Teufel,"
+  },
+  {
+   "ref": "22.3",
+   "text": "who said on their oaths that they were summoned witnesses to this: that to him and Lady Christine his wife Konrad of Rins, with the joint hand"
+  },
+  {
+   "ref": "22.4",
+   "text": "of Lady Katharina his wife, had rightly and duly sold his property at Walsouwe, which Eberhard Schilher farms there."
+  },
+  {
+   "ref": "22.5",
+   "text": "and which renders yearly as dues four *sümber* of grain, eighteen cheeses at Whitsun, eighteen at Christmas, six autumn hens and three"
+  },
+  {
+   "ref": "22.6",
+   "text": "Shrovetide hens, and three shillings of long hellers, to have and to enjoy as rightful allodial property, occupied and unoccupied, forever. And"
+  },
+  {
+   "ref": "22.7",
+   "text": "he promised to give her warranty of it as allodial property, as would be right. And in witness of this this charter has been given to him, since he requested it, by judgment of the court,"
+  },
+  {
+   "ref": "22.8",
+   "text": "sealed with the seals of our court and of the town of Nuremberg, which hang on it. It was given on Saint Clare's day, in the year"
+  },
+  {
+   "ref": "22.9",
+   "text": "of God's birth thirteen hundred and in the thirty-eighth year."
+  },
+  {
+   "ref": "23.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly"
+  },
+  {
+   "ref": "23.2",
+   "text": "in this charter that there came before us in court Sir Berthold Tucher, and proved, as was"
+  },
+  {
+   "ref": "23.3",
+   "text": "right, by the honourable men Sir Eberhard Wigel and Sir Konrad Mentellin, who said"
+  },
+  {
+   "ref": "23.4",
+   "text": "on their oaths that they were summoned witnesses to this: that to him Dietel Hornlin, with the joint hand"
+  },
+  {
+   "ref": "23.5",
+   "text": "of Lady Gerhaus his wife, had rightly and duly sold their heritable tenure which they"
+  },
+  {
+   "ref": "23.6",
+   "text": "had held from him at the bread bench, situated by Saint Sebald's churchyard, between the [bench] of the Teutonic"
+  },
+  {
+   "ref": "23.7",
+   "text": "Knights and the benches of the Haller, and for which they had given him yearly a pound of hellers and"
+  },
+  {
+   "ref": "23.8",
+   "text": "a loaf as rent; and they promised to give him warranty of the tenure as would be right. And in witness of this"
+  },
+  {
+   "ref": "23.9",
+   "text": "this charter has been given to him by judgment of the court, sealed with the seals of our court and of the"
+  },
+  {
+   "ref": "23.10",
+   "text": "town of Nuremberg, which hang on it. It was given on the Monday before Dionysius,"
+  },
+  {
+   "ref": "23.11",
+   "text": "in the year of God's birth thirteen hundred and in the thirty-eighth year."
+  },
+  {
+   "ref": "24.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in this charter that there came before us in court"
+  },
+  {
+   "ref": "24.2",
+   "text": "Lady Künel Sundelberger, and proved, as was right, by the honourable men Sir Heinrich Gösmit, Sir Fritz Wagner"
+  },
+  {
+   "ref": "24.3",
+   "text": "and Sir Hermann Maurer, who said on their oaths that they were summoned witnesses to this: that to her Berthold of Kirchenventbach, with"
+  },
+  {
+   "ref": "24.4",
+   "text": "the joint hand of Lady Sussin his wife, had rightly and duly sold his property situated at Kirchenventbach,"
+  },
+  {
+   "ref": "24.5",
+   "text": "which was allodial property, and which renders yearly as dues three *sümber* of grain, two pounds of hellers, twenty cheeses, four hens and sixty eggs,"
+  },
+  {
+   "ref": "24.6",
+   "text": "to have and to enjoy in village and in field, occupied and unoccupied, as rightful allodial property forever; and he promised to give her warranty of it as allodial property"
+  },
+  {
+   "ref": "24.7",
+   "text": "as would be right, and for the warranty he set her as sureties Reinhart of Obernvarnbach, Burchart Fridel"
+  },
+  {
+   "ref": "24.8",
+   "text": "and Berthold Prauter. And when she had duly proved this, she asked that a judgment be sought, whether a charter of this should rightly be given her by the court."
+  },
+  {
+   "ref": "24.9",
+   "text": "This was adjudged to her and given, sealed with the seals of our court and of the town of Nuremberg,"
+  },
+  {
+   "ref": "24.10",
+   "text": "which hang on it. It was given on Saint Burchard's day, in the year of God's birth thirteen hundred and in the"
+  },
+  {
+   "ref": "24.11",
+   "text": "thirty-eighth year."
+  },
+  {
+   "ref": "25.1",
+   "text": "I, Gertrud, widow of the late Heinrich Mill, burgess of Nuremberg, declare publicly in this charter"
+  },
+  {
+   "ref": "25.2",
+   "text": "that my allodial properties, which I bought after my husband's death from Ramunc of Ruodoltsdorf,"
+  },
+  {
+   "ref": "25.3",
+   "text": "situated at Deckendorf, on which Heinrich and Gerhart sit, as the town charter says"
+  },
+  {
+   "ref": "25.4",
+   "text": "which I have concerning them, sealed with the seals of the *schultheize* and of the town of Nuremberg, with"
+  },
+  {
+   "ref": "25.5",
+   "text": "all profit and right, I have assigned and made over to Sister Elisabeth my daughter in the convent"
+  },
+  {
+   "ref": "25.6",
+   "text": "at Frauenaurach, so that she shall have the properties with all dues and all profit after my death"
+  },
+  {
+   "ref": "25.7",
+   "text": "and enjoy them as long as she lives; and when she is no more, the properties with all profit shall revert"
+  },
+  {
+   "ref": "25.8",
+   "text": "to my children, to have forever. And in witness of this I give her this charter, sealed"
+  },
+  {
+   "ref": "25.9",
+   "text": "with the seal of the town of Nuremberg, which hangs on it. Witnesses of this are the honourable men Sir"
+  },
+  {
+   "ref": "25.10",
+   "text": "Siegfried Holzschuher, Sir Konrad Pilgrim, Sir Hermann Eisvogel and Sir Heinrich Vorchtel. The"
+  },
+  {
+   "ref": "25.11",
+   "text": "charter is given on the Saturday before Othmar, in the year of God's birth thirteen hundred"
+  },
+  {
+   "ref": "25.12",
+   "text": "and in the thirty-eighth year."
+  },
+  {
+   "ref": "26.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the town of Nuremberg,"
+  },
+  {
+   "ref": "26.2",
+   "text": "declare publicly in this charter that there came before us in court Lady Gerhaus"
+  },
+  {
+   "ref": "26.3",
+   "text": "Mildin and Konrad her son, and proved, as was right, by the honourable men"
+  },
+  {
+   "ref": "26.4",
+   "text": "Sir Heinrich Gösmit, Sir Albrecht Snugenhofer and Sir Hermann Maurer, who"
+  },
+  {
+   "ref": "26.5",
+   "text": "said on their oaths that they were summoned witnesses to this: that to them Konrad Amman of"
+  },
+  {
+   "ref": "26.6",
+   "text": "Wintesbach, with the joint hand of Lady Elisabeth his wife, had sold"
+  },
+  {
+   "ref": "26.7",
+   "text": "his property at Ismansdorf, which Eber the Zanner farms, and which renders yearly as dues"
+  },
+  {
+   "ref": "26.8",
+   "text": "two *sümber* of grain, a pound of hellers, eight cheeses, sixty eggs, two autumn hens"
+  },
+  {
+   "ref": "26.9",
+   "text": "and one Shrovetide hen, to have as rightful allodial property, in village, in field,"
+  },
+  {
+   "ref": "26.10",
+   "text": "in arable, in meadows, in wood, in water, in pasture, occupied and unoccupied,"
+  },
+  {
+   "ref": "26.11",
+   "text": "forever; and he promised to give them warranty of it as allodial property, as would be right, and set"
+  },
+  {
+   "ref": "26.12",
+   "text": "them for this jointly and severally as sureties Friedrich Hubner of Neusess and"
+  },
+  {
+   "ref": "26.13",
+   "text": "Andreas the shoemaker of Wintesbach. And the aforesaid Lady Gerhaus"
+  },
+  {
+   "ref": "26.14",
+   "text": "and Konrad her son also acknowledged that whichever of the two outlives the other,"
+  },
+  {
+   "ref": "26.15",
+   "text": "to that one the property should then wholly pass, to have and to enjoy forever."
+  },
+  {
+   "ref": "26.16",
+   "text": "And in witness of this this charter has been given to them by judgment of the court, since they"
+  },
+  {
+   "ref": "26.17",
+   "text": "requested it, sealed with the seals of our court and of the town of Nuremberg,"
+  },
+  {
+   "ref": "26.18",
+   "text": "which hang on it. It was given on Saint Elisabeth's day, in the year of"
+  },
+  {
+   "ref": "26.19",
+   "text": "God's birth thirteen hundred and in the thirty-eighth year."
+  },
+  {
+   "ref": "27.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in"
+  },
+  {
+   "ref": "27.2",
+   "text": "this charter that there came before us in court Brother Konrad, steward of the honourable religious ladies of the convent at"
+  },
+  {
+   "ref": "27.3",
+   "text": "Engelthal, and proved, as was right, by the honourable men Sir Berthold Pfinzing the"
+  },
+  {
+   "ref": "27.4",
+   "text": "elder and Sir Ulrich Haller, who said on their oaths that they were summoned witnesses to this: that to him, on behalf of the"
+  },
+  {
+   "ref": "27.5",
+   "text": "aforesaid ladies, Sir Otto Forstmeister had rightly and duly sold his tithes"
+  },
+  {
+   "ref": "27.6",
+   "text": "over the three villages which are named Kuchen, and which he had bought from Hermann Vorchheimer and"
+  },
+  {
+   "ref": "27.7",
+   "text": "from two Katzwangers, to the same ladies and their convent, to have and to enjoy the tithes"
+  },
+  {
+   "ref": "27.8",
+   "text": "in village, in field, in arable, in meadows, occupied and unoccupied, and however it be named, henceforth forever,"
+  },
+  {
+   "ref": "27.9",
+   "text": "with all the rights with which he had held the tithes until now. And he also promised to give them warranty of the tithes"
+  },
+  {
+   "ref": "27.10",
+   "text": "as would be right, on condition that the ladies should themselves obtain the feudal tenure of the tithes from"
+  },
+  {
+   "ref": "27.11",
+   "text": "the feudal lords. And when he had duly proved this, he asked that a judgment be sought, whether a charter of the sale"
+  },
+  {
+   "ref": "27.12",
+   "text": "should rightly be given to his aforesaid ladies and their convent. This was adjudged to them"
+  },
+  {
+   "ref": "27.13",
+   "text": "and given, sealed with the seal of our court, which hangs on it. It was given on the Thursday"
+  },
+  {
+   "ref": "27.14",
+   "text": "after Saint Matthias's day, in the year of God's birth thirteen hundred and in the thirty-ninth"
+  },
+  {
+   "ref": "27.15",
+   "text": "year."
+  },
+  {
+   "ref": "28.1",
+   "text": "I, Götz of Weitersdorf, judge, declare publicly in this charter that, with the joint hand of Lady Adelheid my wedded wife, I have rightly and duly"
+  },
+  {
+   "ref": "28.2",
+   "text": "sold to the discreet man Sir Jakob the Kramer, burgess at Nuremberg, his wedded wife and their heirs, my farm at Weitersdorf,"
+  },
+  {
+   "ref": "28.3",
+   "text": "situated where Hermann Kugler sits, and whose heritable tenant he is, with all yield and rights, in village, in field, in arable, in meadows, in water, in pasture and"
+  },
+  {
+   "ref": "28.4",
+   "text": "in woodland, and in particular with the half wood at Daschbach, cultivated and uncultivated, as rightful allodial property to have and to enjoy for ever. And with joint"
+  },
+  {
+   "ref": "28.5",
+   "text": "hand we promised to give them warranty for the farm with all yield and rights and what belongs to it, as rightful free allodial property, as is right, on the condition that the farm shall yearly"
+  },
+  {
+   "ref": "28.6",
+   "text": "yield, pay rent and render to them as rightful dues twelve *sümber* of grain, five *sümber* of oats, two pounds of hellers, half a pound of eggs, and four Shrovetide hens."
+  },
+  {
+   "ref": "28.7",
+   "text": "And for the warranty of the farm and of the dues I appoint for him as principal debtor, jointly and severally with me, my brother Heinrich of Weitersdorf,"
+  },
+  {
+   "ref": "28.8",
+   "text": "and I also appoint for them, jointly and severally, as sureties Konrad of Kuodorf called the Small, Konrad of Kuodorf called Pflanz, Otto"
+  },
+  {
+   "ref": "28.9",
+   "text": "of Kipfenberg, Konrad of Egersdorf, Konrad Pfefferbalg and Heinrich of Dietenhofen, on the condition that I, with the joint hand"
+  },
+  {
+   "ref": "28.10",
+   "text": "of my wife, and my brother Heinrich jointly and severally with me, shall give them warranty for the farm with the dues, and also cultivated and uncultivated, as is right; and"
+  },
+  {
+   "ref": "28.11",
+   "text": "in particular on behalf of my children, whom I had by my former wife, of blessed memory, Burkhard, Anna, Heinz and Katharina, some of whom have not yet"
+  },
+  {
+   "ref": "28.12",
+   "text": "come of age; so that I shall see to it and arrange, between now and St Walburga's day next coming, that those of my children who have come of age shall"
+  },
+  {
+   "ref": "28.13",
+   "text": "give up to them the farm with all yield, cultivated and uncultivated, and in particular with the herdsman's house that belongs to it and that I have sold to them with it, and"
+  },
+  {
+   "ref": "28.14",
+   "text": "renounce it, and promise them warranty for it as is right; and also, whenever my other children come of age, that they too shall then give up the farm and renounce it,"
+  },
+  {
+   "ref": "28.15",
+   "text": "and thereafter give them warranty for it as is right. But if I did not see to it that those of my children who have come of age give up the farm to them with all yield"
+  },
+  {
+   "ref": "28.16",
+   "text": "between now and St Walburga's day, or if my other children who have not yet come of age, whenever they come of age, would not give up to them the farm with all"
+  },
+  {
+   "ref": "28.17",
+   "text": "yield, in the manner written above, then they shall have power to sue me and my brother Heinrich for it as principal debtors"
+  },
+  {
+   "ref": "28.18",
+   "text": "at law; and they may also summon the sureties for it, and these shall then perform hostageship for them at Nuremberg in public inns, each man with one honourable"
+  },
+  {
+   "ref": "28.19",
+   "text": "servant and with one horse, if they will not perform hostageship in person; and they shall not leave the hostageship until my children have given up to them the farm with all dues and yields"
+  },
+  {
+   "ref": "28.20",
+   "text": "and renounced it, and thereafter given warranty as is right. But if otherwise, from whomever it might be, the farm or what belongs to it were claimed against them, or"
+  },
+  {
+   "ref": "28.21",
+   "text": "if they were hindered in it, whenever I or my brother are called upon by them, we shall clear, free and defend it for them against everyone"
+  },
+  {
+   "ref": "28.22",
+   "text": "without any loss to them; if we did not do so, they shall have power to summon the sureties, and these shall then perform hostageship for them at Nuremberg in all the manner"
+  },
+  {
+   "ref": "28.23",
+   "text": "written above, and shall not leave the hostageship until we have cleared it for them entirely, without deceit. And so that this sale may remain firm, whole and"
+  },
+  {
+   "ref": "28.24",
+   "text": "unbroken for them, I give them this charter sealed with my seal, my brother's, and the seals of my aforesaid sureties, which hang on it. And we,"
+  },
+  {
+   "ref": "28.25",
+   "text": "Heinrich of Weitersdorf, the principal debtor, and all the aforesaid sureties, acknowledge the aforesaid suretyship and the warranty in all the manner written"
+  },
+  {
+   "ref": "28.26",
+   "text": "above; and at the request of Sir Götz of Weitersdorf and Lady Adelheid his wife we all hang our seals on this charter, which was given"
+  },
+  {
+   "ref": "28.27",
+   "text": "on the Tuesday before Palm Sunday, in the year of God's birth thirteen hundred and thirty-nine."
+  },
+  {
+   "ref": "29.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter"
+  },
+  {
+   "ref": "29.2",
+   "text": "that there came before us in court the reverend lord, Sir Donald, abbot of the monastery of St Kilian at Nuremberg,"
+  },
+  {
+   "ref": "29.3",
+   "text": "and proved, as was right, by the honourable men Sir Erkenbrecht Koler and Sir Konrad Holzschuher at"
+  },
+  {
+   "ref": "29.4",
+   "text": "the Hay Market, who said on their oaths that they had been summoned witnesses to this: that Sir Konrad Teufel, at St Kilian's"
+  },
+  {
+   "ref": "29.5",
+   "text": "court, had acknowledged that the house situated next to the Laufer Gate, beside the Valznerin, which had once been"
+  },
+  {
+   "ref": "29.6",
+   "text": "the Peimtinger's, was his heritable tenure from the aforesaid monastery, for which he must yearly give and"
+  },
+  {
+   "ref": "29.7",
+   "text": "pay as rent to the same monastery nine hellers, and that the ownership of the same aforesaid house belongs to"
+  },
+  {
+   "ref": "29.8",
+   "text": "the often-named monastery of St Kilian, for the aforesaid rent. And when he had proved this so well,"
+  },
+  {
+   "ref": "29.9",
+   "text": "he asked that a judgment be sought whether he should rightly be given a charter of this by the court. That was awarded him,"
+  },
+  {
+   "ref": "29.10",
+   "text": "since the same lord abbot had sued Sir Konrad Teufel over it; and this charter was also given to him"
+  },
+  {
+   "ref": "29.11",
+   "text": "concerning it, sealed with the seals of our court and of the city of Nuremberg, which hang on it. It was given on the"
+  },
+  {
+   "ref": "29.12",
+   "text": "Tuesday before Palm Sunday, in the year of God's birth thirteen hundred and thirty-nine."
+  },
+  {
+   "ref": "30.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly"
+  },
+  {
+   "ref": "30.2",
+   "text": "in this charter that there came before us in court Lady Kunigunde and Lady Margarete her sister, of"
+  },
+  {
+   "ref": "30.3",
+   "text": "Kürnberg, and proved, as was right, by the honourable men Sir Friedrich Holzschuher and Sir"
+  },
+  {
+   "ref": "30.4",
+   "text": "Hermann Maurer, who said on their oaths that they had been summoned witnesses to this: that to the two of them jointly"
+  },
+  {
+   "ref": "30.5",
+   "text": "Konrad Lörlein had pledged his allodial property situated at the Corn Market, in which Heinlein the"
+  },
+  {
+   "ref": "30.6",
+   "text": "baker lived and whose heritable tenant he was, as security for warranty of the farm at Heggenhofen, which was allodial property"
+  },
+  {
+   "ref": "30.7",
+   "text": "and which he had sold to them, and in particular on behalf of Hermann his son, who was not at home;"
+  },
+  {
+   "ref": "30.8",
+   "text": "so that, whenever that gentleman came to the city, he should then give up the farm to the two sisters"
+  },
+  {
+   "ref": "30.9",
+   "text": "and renounce it and give warranty as was right. And when they had proved this so well,"
+  },
+  {
+   "ref": "30.10",
+   "text": "they asked that a judgment be sought whether they should rightly be given a charter of this by the court."
+  },
+  {
+   "ref": "30.11",
+   "text": "That was awarded them and given, sealed with the seals of our court and of the city of Nuremberg, which"
+  },
+  {
+   "ref": "30.12",
+   "text": "hang on it. It was given in the year after Christ's birth thirteen hundred and thirty-"
+  },
+  {
+   "ref": "30.13",
+   "text": "nine, on the Wednesday before St Walburga's day."
+  },
+  {
+   "ref": "31.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter"
+  },
+  {
+   "ref": "31.2",
+   "text": "that there came before us in court Peter Binzberger and showed, as was right, by a good deed of conveyance that the bread bench"
+  },
+  {
+   "ref": "31.3",
+   "text": "situated by St Sebald's churchyard, between the bench that was his mother's by inheritance and the Teutonic Knights'"
+  },
+  {
+   "ref": "31.4",
+   "text": "bread bench, was his and his wife Lady Heilwig's, to do with as they wished. And thereafter they"
+  },
+  {
+   "ref": "31.5",
+   "text": "sold the same bread bench rightly and duly to Lady Gisela, widow of Heinz the Great, as rightful allodial property,"
+  },
+  {
+   "ref": "31.6",
+   "text": "to have for ever, and promised with joint hand to give her warranty for it as allodial property, as was right; and they also"
+  },
+  {
+   "ref": "31.7",
+   "text": "released their trustees from their trust by judgment; on the condition that she has let the bread bench back to them as a rightful heritable tenure, so that"
+  },
+  {
+   "ref": "31.8",
+   "text": "they and their heirs shall yearly give her as rent for it one pound of hellers, half on St Walburga's day and"
+  },
+  {
+   "ref": "31.9",
+   "text": "half on St Michael's day, and at Christmas a wheat loaf worth twenty hellers. And so"
+  },
+  {
+   "ref": "31.10",
+   "text": "she placed the bread bench by rightful conveyance and by judgment, with the heritable right, into the hands of the honourable men Sir"
+  },
+  {
+   "ref": "31.11",
+   "text": "Hermann Eisvogel, Sir Fritz Behaim and Sir Berthold Tucher, to hold in trust for her alone"
+  },
+  {
+   "ref": "31.12",
+   "text": "and to keep, and to do nothing with it except what she should require of them, by her own hand alone, according to the city's law."
+  },
+  {
+   "ref": "31.13",
+   "text": "And as a record of this, this charter is given to her by judgment of the court, sealed with the seals of our court and of the city"
+  },
+  {
+   "ref": "31.14",
+   "text": "of Nuremberg, which hang on it. It is given in the year reckoned from God's birth thirteen hundred years and"
+  },
+  {
+   "ref": "31.15",
+   "text": "in the thirty-ninth year, on the Wednesday after [the feast of] Erasmus, the holy martyr."
+  },
+  {
+   "ref": "32.1",
+   "text": "I, Konrad Groß, *schultheize* [presiding judge of the town court], and we, the lay judges of the city of Nuremberg, declare publicly in this"
+  },
+  {
+   "ref": "32.2",
+   "text": "charter that there came before us in court Sir Jakob Kramer, and proved, as was right, by the honourable men Sir Konrad"
+  },
+  {
+   "ref": "32.3",
+   "text": "Mentellin and Sir Bernhard, who stated on their oaths that they were summoned witnesses to this: that to him and his heirs"
+  },
+  {
+   "ref": "32.4",
+   "text": "the steadfast knight Sir Götz of Weitersdorf and Burkhard his son had jointly and severally promised"
+  },
+  {
+   "ref": "32.5",
+   "text": "and pledged to give warranty for all that he had sold to them, situated at Weitersdorf, cultivated and uncultivated,"
+  },
+  {
+   "ref": "32.6",
+   "text": "in village and field, in arable, meadows, water, pasture, woodland, or however it might be named, that belongs"
+  },
+  {
+   "ref": "32.7",
+   "text": "to it, as free, unencumbered allodial property, against everyone, and especially against the parish and against the parish priest"
+  },
+  {
+   "ref": "32.8",
+   "text": "of Roßtal, as would be right, before secular and spiritual shepherds; and when he had proved this well, he asked"
+  },
+  {
+   "ref": "32.9",
+   "text": "that a judgment be sought whether a charter of the court ought rightly to be given to him and his heirs about it; it was"
+  },
+  {
+   "ref": "32.10",
+   "text": "awarded and given to him, sealed with the seals of our court and of the city of Nuremberg, which hang on it. It"
+  },
+  {
+   "ref": "32.11",
+   "text": "is given on the Monday before Saint Gregory's day, in the year from God's birth thirteen hundred years and in the fortieth"
+  },
+  {
+   "ref": "32.12",
+   "text": "year."
+  },
+  {
+   "ref": "33.1",
+   "text": "I, Götz of Weitersdorf, knight, declare publicly in this charter to all who see it or hear it read that, with the joint"
+  },
+  {
+   "ref": "33.2",
+   "text": "hand of Lady Adelheid my wedded wife, I have rightly and properly sold to the discreet man Sir Jakob Kramer,"
+  },
+  {
+   "ref": "33.3",
+   "text": "burgher of Nuremberg, his wedded wife and their heirs my holdings situated at Weitersdorf, of which Fritz Neugebauer works one,"
+  },
+  {
+   "ref": "33.4",
+   "text": "and it renders three *sümber* [a grain measure] of rye, half a *sümber* of oats, two pounds of hallers, half on Saint Walburga's day and half on Saint Michael's"
+  },
+  {
+   "ref": "33.5",
+   "text": "day, four Shrovetide hens and three shillings of the long eggs; and a little house in which the Berhertin lives, which also belongs to the holding;"
+  },
+  {
+   "ref": "33.6",
+   "text": "it renders yearly one Shrovetide hen. And on the other holding live Eberlin and the shoemaker, his brother; it renders yearly three"
+  },
+  {
+   "ref": "33.7",
+   "text": "*sümber* of rye, half a *sümber* of oats, two pounds of hallers at the terms as is written above, two Shrovetide hens, three shillings of the"
+  },
+  {
+   "ref": "33.8",
+   "text": "long eggs, and thirty cheeses at Pentecost. And the holdings are heritably let for the dues as is written above. And I have given them the holdings"
+  },
+  {
+   "ref": "33.9",
+   "text": "with all profit and rights, in village, in field, in arable, meadows, water, pasture, woodland, and especially with half the"
+  },
+  {
+   "ref": "33.10",
+   "text": "wood at Daschbach, cultivated and uncultivated, to have as rightful allodial property and to enjoy forever. And I also pledge to give them warranty for the aforesaid holdings"
+  },
+  {
+   "ref": "33.11",
+   "text": "and for the dues, with the joint hand of my wife, with all profit and rights, cultivated and uncultivated, as free and unencumbered"
+  },
+  {
+   "ref": "33.12",
+   "text": "allodial property, as is right by the law of the land and of the city of Nuremberg. And for the warranty of the holdings and of the dues I set for them as principal debtor together"
+  },
+  {
+   "ref": "33.13",
+   "text": "with me, jointly and severally, my brother Heinrich of Weitersdorf, and I also set for them, jointly and severally, as sureties Konrad of Kuhdorf"
+  },
+  {
+   "ref": "33.14",
+   "text": "called the Little, Konrad of Kuhdorf called Pflanz, Otto of Kipfenberg, Horauf of Seckendorf, Konrad of Egersdorf,"
+  },
+  {
+   "ref": "33.15",
+   "text": "Konrad Pfefferbalg and Heinrich of Dietenhofen; with this condition: that I, with the joint hand of my wife, and"
+  },
+  {
+   "ref": "33.16",
+   "text": "my brother Heinrich together with me, jointly and severally, have promised to give warranty for the holdings with the dues, as is right, and especially against my children whom I had"
+  },
+  {
+   "ref": "33.17",
+   "text": "by my former wife, of blessed memory: Burkhard, Anna, Heinz and Katrin, whether they have come of age or not, so that"
+  },
+  {
+   "ref": "33.18",
+   "text": "we shall see to it and arrange, between now and the next Saint James's day to come, with those who have come of age; and those"
+  },
+  {
+   "ref": "33.19",
+   "text": "who have not yet come of age, whenever they come of age, that they shall surrender the holdings with the dues to them, and renounce [them], and"
+  },
+  {
+   "ref": "33.20",
+   "text": "thereafter give warranty, as is right. But if I did not see to it that my wife and my aforesaid children surrender the holdings to them in the"
+  },
+  {
+   "ref": "33.21",
+   "text": "right manner and within the term as is written above, then Sir Jakob Kramer, his wife and their heirs have power to sue me and my brother Heinrich"
+  },
+  {
+   "ref": "33.22",
+   "text": "for it as principal debtors by law; and beyond that they also have power to summon my sureties, and these shall then perform hostageship for them in"
+  },
+  {
+   "ref": "33.23",
+   "text": "Nuremberg in public inns, each man with a reputable servant and with one horse, if they will not perform it in person, and shall not leave the"
+  },
+  {
+   "ref": "33.24",
+   "text": "hostageship until my children have surrendered to them the holdings and the dues with all profit and rights, and renounced them and given warranty as"
+  },
+  {
+   "ref": "33.25",
+   "text": "is right. But if, from whomever it might be, claims were otherwise made on them for the holdings or the dues, or they were otherwise hindered in them, whenever I or my"
+  },
+  {
+   "ref": "33.26",
+   "text": "brother are summoned to it by them or by their messengers, we shall clear, free and defend it for them at law against everyone,"
+  },
+  {
+   "ref": "33.27",
+   "text": "wholly without any loss to them. If we did not do so, they have power again to sue for it and also to summon the sureties, and"
+  },
+  {
+   "ref": "33.28",
+   "text": "these shall then again perform hostageship for them, in all the terms as is written above, and shall never leave the hostageship until we have"
+  },
+  {
+   "ref": "33.29",
+   "text": "wholly cleared it for them, without deceit. And if in the meantime any of the sureties should die, we shall set an equally good one in his place within four"
+  },
+  {
+   "ref": "33.30",
+   "text": "weeks, if we are summoned, or the others shall perform hostageship until that is done, if they are summoned. And so that this sale may remain whole and firm for them,"
+  },
+  {
+   "ref": "33.31",
+   "text": "I give them this charter sealed with my, with my brother's, and with my aforesaid sureties' hanging seals. And"
+  },
+  {
+   "ref": "33.32",
+   "text": "we, Heinrich of Weitersdorf, the principal debtor, and the aforesaid sureties all acknowledge the aforesaid suretyship in all the"
+  },
+  {
+   "ref": "33.33",
+   "text": "terms as is written above. And at the request of Sir Götz of Weitersdorf and Lady Adelheid his wife, we all hang"
+  },
+  {
+   "ref": "33.34",
+   "text": "our seals on this charter, which is given on the Thursday after White Sunday, in the year from God's birth thirteen hundred years and in"
+  },
+  {
+   "ref": "33.35",
+   "text": "the fortieth year."
+  },
+  {
+   "ref": "34.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter that there came before us"
+  },
+  {
+   "ref": "34.2",
+   "text": "in court Sir Jakob Kramer, and proved, as was right, by the honourable men Sir Konrad Mentellin, Sir Bernhard and Sir"
+  },
+  {
+   "ref": "34.3",
+   "text": "Konrad Ebner, who stated on their oaths that they were summoned witnesses to this: that Sir Götz of Weitersdorf, the knight, with the joint"
+  },
+  {
+   "ref": "34.4",
+   "text": "hand of Lady Adelheid his wife, and with the will and word of Burkhard and Lady Anna, his children, had rightly and properly"
+  },
+  {
+   "ref": "34.5",
+   "text": "sold to him his farm situated at Weitersdorf, which was allodial property, and on which Hermann Kugler lived, whose heritable tenure it was, and its yearly"
+  },
+  {
+   "ref": "34.6",
+   "text": "dues, twelve *sümber* of rye, five *sümber* of oats, two pounds of hallers, half a pound of eggs and four Shrovetide hens, and"
+  },
+  {
+   "ref": "34.7",
+   "text": "especially with all that belongs to the farm, in village, in field, in arable, meadows, water, pasture, and especially"
+  },
+  {
+   "ref": "34.8",
+   "text": "with half the wood at Daschbach that belongs to it, cultivated and uncultivated, to have and to enjoy with all profit and"
+  },
+  {
+   "ref": "34.9",
+   "text": "rights, henceforth forever; and [that he] pledged to give them warranty for the farm with the twelve *sümber* of rye, with the oats and with the other dues that stood written"
+  },
+  {
+   "ref": "34.10",
+   "text": "above, and with half the wood at Daschbach, against everyone, as free and unencumbered allodial property, as would be"
+  },
+  {
+   "ref": "34.11",
+   "text": "right. The aforesaid witnesses, Sir Konrad Mentellin and Sir Konrad Ebner, also stated on their oaths that they were summoned witnesses to this:"
+  },
+  {
+   "ref": "34.12",
+   "text": "that Heinz and Katrin, children of the aforesaid Sir Götz of Weitersdorf, had also surrendered the aforesaid farm with the dues to Sir"
+  },
+  {
+   "ref": "34.13",
+   "text": "Jakob Kramer, and the half wood at Daschbach, and had renounced all claim, demand and suit"
+  },
+  {
+   "ref": "34.14",
+   "text": "that they might have to it, wholly, without any deceit. And when he had proved this so well, he asked that a judgment be sought [as to] whether"
+  },
+  {
+   "ref": "34.15",
+   "text": "he ought rightfully to be given a charter of this by the court. That was adjudged and given to him, sealed with the seals of our court and of the"
+  },
+  {
+   "ref": "34.16",
+   "text": "town of Nuremberg which hang on it. It is given on the Friday after St Gregory's day, in the year of God's birth"
+  },
+  {
+   "ref": "34.17",
+   "text": "thirteen hundred years and in the fortieth year."
+  },
+  {
+   "ref": "35.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in this charter that there came before us"
+  },
+  {
+   "ref": "35.2",
+   "text": "into court Brother Berthold Bignot, furrier of Heilsbronn, and proved, as was right, by the honourable men Sir Hermann"
+  },
+  {
+   "ref": "35.3",
+   "text": "Eisvogel and Sir Konrad Ebner, who stated on their oaths that they were summoned witnesses to this: that to him, on behalf of the monastery of Heilsbronn, Ulrich"
+  },
+  {
+   "ref": "35.4",
+   "text": "Holzschuher, with the joint consent of Lady Else his wedded wife, and Berthold Holzschuher his brother, with full power which he"
+  },
+  {
+   "ref": "35.5",
+   "text": "had from Lady Elsbeth his wedded wife, as he showed by our town's charter, had sold rightly and duly their"
+  },
+  {
+   "ref": "35.6",
+   "text": "allodial farm situated at Mittelneschenbach, on which the Wirsing woman sat, and whose yearly dues [are] two *sümber* of rye, fourteen *metzen*"
+  },
+  {
+   "ref": "35.7",
+   "text": "of oats, fourteen cheeses and two hens. And besides they had given him their property situated at Biberbach, which was a fief from the"
+  },
+  {
+   "ref": "35.8",
+   "text": "noble lords the counts of Oettingen, the younger, and had given him the farm and the property with all that belongs to it"
+  },
+  {
+   "ref": "35.9",
+   "text": "in village, in field, in arable, in meadows, in water, in pasture, in wood, cultivated and uncultivated, to have and to enjoy, to grant out"
+  },
+  {
+   "ref": "35.10",
+   "text": "and to take back henceforth forever. And they promised him, in the monastery's place, to warrant the properties, allodial property as allodial property, and fief as fief, as"
+  },
+  {
+   "ref": "35.11",
+   "text": "the law of the town and of the land was. And they also promised him to hold the feudal tenure in trust, and to do nothing with it except what they were bidden"
+  },
+  {
+   "ref": "35.12",
+   "text": "by the monastery, without any deceit. And in witness of this, this charter is given to the aforenamed Brother Berthold on behalf of the monastery"
+  },
+  {
+   "ref": "35.13",
+   "text": "by judgment of the court, since he desired it, with our court's appended seal. It is given on the Tuesday before St"
+  },
+  {
+   "ref": "35.14",
+   "text": "Kilian's day, in the year of God's birth thirteen hundred years and in the fortieth year."
+  },
+  {
+   "ref": "36.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the town of Nuremberg, declare publicly in this charter that there came before us into"
+  },
+  {
+   "ref": "36.2",
+   "text": "court Sir Jakob Weigel, and proved, as was right, by the honourable men Sir Berthold Pfinzing the elder, Sir Hermann Ebner,"
+  },
+  {
+   "ref": "36.3",
+   "text": "Sir Berthold Pfinzing the younger and Sir Berthold Ircher, who stated on their oaths that they were summoned witnesses to this: that he, to Lady"
+  },
+  {
+   "ref": "36.4",
+   "text": "Kunigunde his wife and to his children, had assigned and settled, out of the court at Feucht, one pound of heller-rent, and out of the"
+  },
+  {
+   "ref": "36.5",
+   "text": "toll there, five pounds of rent, which was his fief from the Empire, so that she and her children whom she had with him should have and enjoy them,"
+  },
+  {
+   "ref": "36.6",
+   "text": "and whenever she was no longer [alive], the dues should fall to her children, to have forever. And for that right he surrendered to her and to her"
+  },
+  {
+   "ref": "36.7",
+   "text": "children whom she had with him the feudal tenure, to be held for them in trust and kept with the aforenamed Sir Berthold Pfinzing and"
+  },
+  {
+   "ref": "36.8",
+   "text": "with Sir Berthold his son. And in witness of this, this charter is given to them by judgment of the court, sealed with our court's"
+  },
+  {
+   "ref": "36.9",
+   "text": "seal which hangs on it. It is given on the Friday after St James's day, in the year of God's birth thirteen hundred years and in the"
+  },
+  {
+   "ref": "36.10",
+   "text": "fortieth year."
+  },
+  {
+   "ref": "37.1",
+   "text": "I, Konrad Groß, *schultheize*, and we, the lay judges of the town of Nuremberg, declare"
+  },
+  {
+   "ref": "37.2",
+   "text": "publicly in this charter that there came before us into court Sir Konrad Lörlein, and proved, as was right,"
+  },
+  {
+   "ref": "37.3",
+   "text": "by the honourable men Sir Albrecht Schnugenhofer, Sir Fritz Holzschuher and Sir Fritz"
+  },
+  {
+   "ref": "37.4",
+   "text": "Wagner, who stated on their oaths that they were summoned witnesses to this: that to him Kraft, son of Tracht"
+  },
+  {
+   "ref": "37.5",
+   "text": "of Schwabach, with the joint consent of Lady Heilwig his wife, and Konrad his brother, with the joint"
+  },
+  {
+   "ref": "37.6",
+   "text": "consent of Lady Agnes his wife, had sold rightly and duly all their allodial property"
+  },
+  {
+   "ref": "37.7",
+   "text": "that they had at Baumbach, in arable, in wood, in meadows, cultivated and uncultivated, to have and"
+  },
+  {
+   "ref": "37.8",
+   "text": "to enjoy as rightful allodial property forever, and promised him to warrant it as allodial property, as was right, and"
+  },
+  {
+   "ref": "37.9",
+   "text": "for the warranty they had set him as sureties, jointly and severally, Konrad Meier and Ulrich Neuwirt"
+  },
+  {
+   "ref": "37.10",
+   "text": "of Schwabach, both with the right that the allodial property was the rightful heritable tenure of the two Hagler [brothers], who"
+  },
+  {
+   "ref": "37.11",
+   "text": "were settled at Baumbach, on the condition that they should give yearly from it as rent"
+  },
+  {
+   "ref": "37.12",
+   "text": "to a damsel at Frauenaurach, sister of the aforesaid Kraft and Konrad of Schwabach,"
+  },
+  {
+   "ref": "37.13",
+   "text": "one pound of heller and twenty heller for her lifetime. And whenever the damsel was no longer [alive],"
+  },
+  {
+   "ref": "37.14",
+   "text": "the aforesaid dues should fall to her two brothers, on this condition: if"
+  },
+  {
+   "ref": "37.15",
+   "text": "the two brothers then wished to sell the dues, they should take two men, and Konrad"
+  },
+  {
+   "ref": "37.16",
+   "text": "Lörlein two. And however the four then assessed it, that [sum] Konrad"
+  },
+  {
+   "ref": "37.17",
+   "text": "Lörlein should give to the two brothers for the dues. Also the Hagelærs should give yearly from the property to the"
+  },
+  {
+   "ref": "37.18",
+   "text": "warden of the church at Schwabach one and a half *sümber* [a grain measure] of corn for the church. And whenever"
+  },
+  {
+   "ref": "37.19",
+   "text": "the warden of the church was not given the dues of corn at the proper time, then"
+  },
+  {
+   "ref": "37.20",
+   "text": "Lörlein should help him to a good pledge for it from the Hagelærs, whenever he was reminded of it,"
+  },
+  {
+   "ref": "37.21",
+   "text": "without guile. And in witness of this this charter is given to him by judgment of the court,"
+  },
+  {
+   "ref": "37.22",
+   "text": "since he requested it, sealed with the seals of our court and of the city of Nuremberg which hang"
+  },
+  {
+   "ref": "37.23",
+   "text": "on it, which is given on Saint Oswald's day, in the thirteen hundredth year from God's birth"
+  },
+  {
+   "ref": "37.24",
+   "text": "and in the fortieth year."
+  },
+  {
+   "ref": "38.1",
+   "text": "I, Konrad Groß, *schultheiß* [the town's presiding judge], and we, the lay judges of the city of Nuremberg, declare publicly in this charter"
+  },
+  {
+   "ref": "38.2",
+   "text": "that there came before us in court Petz of Hildburghausen, and proved, as was right, with the honourable men Sir"
+  },
+  {
+   "ref": "38.3",
+   "text": "Konrad Katerbeck and Sir Fritz Holzschuher, Sir Seifried's son, who said on their oaths that they were summoned witnesses to it,"
+  },
+  {
+   "ref": "38.4",
+   "text": "that Sir Otto Kramer of Coburg, jointly with Lady Hildegund, his wedded wife, now deceased, while she was still alive,"
+  },
+  {
+   "ref": "38.5",
+   "text": "had ordained and arranged that whichever of the two died before the other, that same one might bequeath, for the sake of"
+  },
+  {
+   "ref": "38.6",
+   "text": "his soul or to whomever he wished, two hundred pounds of heller. And the same Otto had, of the two hundred pounds"
+  },
+  {
+   "ref": "38.7",
+   "text": "which he had power to bequeath, determined and bequeathed, for when he is no longer [alive], to Hermann his brother and his children"
+  },
+  {
+   "ref": "38.8",
+   "text": "sixty pounds of heller; to Ulrich, his brother's son, a hundred pounds; and to Karl, the same Ulrich's brother, forty pounds."
+  },
+  {
+   "ref": "38.9",
+   "text": "And after that he had bequeathed, jointly with his wife, twenty *sümber* of rent to a perpetual mass, which"
+  },
+  {
+   "ref": "38.10",
+   "text": "should be endowed with it when they both were no longer [alive]. And if it should be that they did not leave so much in dues, then it should be made up"
+  },
+  {
+   "ref": "38.11",
+   "text": "from all their property which they then left. And the altar should then be conferred on an honourable priest by the aforesaid witnesses and"
+  },
+  {
+   "ref": "38.12",
+   "text": "Petz and Ulrich, the above-written; and they also had power to establish the benefice and the altar wherever it seemed to them"
+  },
+  {
+   "ref": "38.13",
+   "text": "most praiseworthy to God. And when they were no longer [alive], then the citizens of the council of Nuremberg should thenceforth confer the benefice"
+  },
+  {
+   "ref": "38.14",
+   "text": "forever. And in witness of this this charter is given to him by judgment of the court, since he requested it, sealed"
+  },
+  {
+   "ref": "38.15",
+   "text": "with the seals of our court and of the city of Nuremberg which hang on it, which is given on All Saints' Eve, in"
+  },
+  {
+   "ref": "38.16",
+   "text": "the thirteen hundredth year from God's birth and in the fortieth year."
+  },
+  {
+   "ref": "39.1",
+   "text": "I, Gertraud, widow of Sir Konrad Weigel, deceased, at the Milk Market, citizen of Nuremberg, declare publicly in"
+  },
+  {
+   "ref": "39.2",
+   "text": "this charter that I bequeath and assign, for God's sake and for the sake of my late husband and of my soul, my house which"
+  },
+  {
+   "ref": "39.3",
+   "text": "I bought after my husband's death, lying in the Steffelgasse between the houses of old Gramlebin and of"
+  },
+  {
+   "ref": "39.4",
+   "text": "Vorhtlin, so that three religious persons shall live in it forever. And they shall give from it yearly"
+  },
+  {
+   "ref": "39.5",
+   "text": "thirty-three heller to Saint Sebald's parish, half on Saint Walburga's day and half on Saint Michael's day."
+  },
+  {
+   "ref": "39.6",
+   "text": "And when one of the three persons departs, then the other two shall each time have full power to take another religious"
+  },
+  {
+   "ref": "39.7",
+   "text": "person into the house with them, so that there shall be three of them forever and no fewer. And if one of the three"
+  },
+  {
+   "ref": "39.8",
+   "text": "persons should be quarrelsome, then the other two shall have full power to put that one out from them and"
+  },
+  {
+   "ref": "39.9",
+   "text": "to take another in that one's place. Also the three persons shall have power, if they wish, that they may"
+  },
+  {
+   "ref": "39.10",
+   "text": "take one more good person to them into the lodging, so that divine service may be done in it all the more. And in witness of this"
+  },
+  {
+   "ref": "39.11",
+   "text": "I give this charter, sealed with the seal of the city of Nuremberg which hangs on it. Witnesses to it are Hermann Ebner"
+  },
+  {
+   "ref": "39.12",
+   "text": "and Fritz, my brother. The charter is given on Saint Odile's day, in the thirteen hundredth year from God's birth and in the"
+  },
+  {
+   "ref": "39.13",
+   "text": "fortieth year."
+  },
+  {
+   "ref": "40.1",
+   "text": "I, Konrad Groß, *schultheiß*, and we, the lay judges of the city of Nuremberg, declare publicly in this charter that there came before us in"
+  },
+  {
+   "ref": "40.2",
+   "text": "court Sir Jakob Kramer, and proved, as was right, with the honourable men Sir Konrad Mentelein and Sir Bernhard, who"
+  },
+  {
+   "ref": "40.3",
+   "text": "said on their oaths that they were summoned witnesses to it, that Lady Adelheid, wedded wife of the steadfast knight Sir Götz of Weitersdorf,"
+  },
+  {
+   "ref": "40.4",
+   "text": "and Burkhard, Heinz, Anna and Katharina, his children whom he had by his former wife, deceased, had surrendered freely and wholly"
+  },
+  {
+   "ref": "40.5",
+   "text": "the properties situated at Weitersdorf, which Neuebauer, the Gerhart woman, Eberlein and the shoemaker farm there, with all that belongs"
+  },
+  {
+   "ref": "40.6",
+   "text": "to them, cultivated and uncultivated, to the aforesaid Jakob Kramer, which the aforesaid Sir Götz had sold to him, to have for ever,"
+  },
+  {
+   "ref": "40.7",
+   "text": "and they all, and each of them separately, renounced all claim, complaint and demand which they might have to the properties, entirely, and"
+  },
+  {
+   "ref": "40.8",
+   "text": "also promised to warrant him therein as is right to warrant. And in witness of this this charter is given to the aforesaid Jakob by judgment of the court,"
+  },
+  {
+   "ref": "40.9",
+   "text": "sealed with the seals of our court and of the town of Nuremberg, which hang on it. It is given on St Andrew's Eve in"
+  },
+  {
+   "ref": "40.10",
+   "text": "the thirteen-hundredth year from God's birth and in the fortieth year."
+  },
+  {
+   "ref": "41.1",
+   "text": "In God's name, amen. I, Konrad Groß, *schultheiß* [the lord's chief judicial officer] of the town of Nuremberg and founder of the new hospital of the Holy Spirit there, declare publicly with this"
+  },
+  {
+   "ref": "41.2",
+   "text": "charter to all those who are now or are yet to come, that with good counsel and with considered mind, and above all so that it may remain thus steadfast and whole for ever, I have entrusted"
+  },
+  {
+   "ref": "41.3",
+   "text": "to the honourable, wise men, the burghers of the council, the lay judges, and the commune of the town of Nuremberg, my dear faithful friends, the new hospital of the Holy"
+  },
+  {
+   "ref": "41.4",
+   "text": "Spirit, situated on the Pegnitz at Nuremberg, which I have founded and built on my own freehold ground, in the width and breadth as it is now marked out, from the corner of the stone house straight"
+  },
+  {
+   "ref": "41.5",
+   "text": "as a plumb-line to the town wall, and between the Pegnitz and the wall up to the way by which one goes out of the town from the Maler Gate towards the New Bridge, towards St Katharine's,"
+  },
+  {
+   "ref": "41.6",
+   "text": "from the choir of the hospital up to the tower at the Maler Gate, as it is now marked out with a wall in front of the churchyard, with all the rights and ordinances and properties with which I have founded it,"
+  },
+  {
+   "ref": "41.7",
+   "text": "according to the charters which are written about it, and with which it is endowed, under the seals of my gracious lords the bishop and his chapter at Bamberg, in whose"
+  },
+  {
+   "ref": "41.8",
+   "text": "diocese it lies, and also with [the seal] of the parish priest of St Sebald at Nuremberg, in whose parish it lies, on this condition: when I and whoever is my eldest son after my death have both died"
+  },
+  {
+   "ref": "41.9",
+   "text": "a bodily death, that the burghers of Nuremberg then and their successors henceforth for ever shall direct, order and safeguard that same hospital faithfully, on their oaths, as they have given me this their town charter"
+  },
+  {
+   "ref": "41.10",
+   "text": "about it, as they will answer to God for it; namely, whenever each year a council of the town of Nuremberg is appointed or made, and the five who are chosen by the council and by the lay judges"
+  },
+  {
+   "ref": "41.11",
+   "text": "and taken for the purpose of choosing, electing and taking the council and lay judges for that year, on the oaths which they then swear for it, those same five shall be charged on their oaths that they"
+  },
+  {
+   "ref": "41.12",
+   "text": "within four weeks after the council is appointed shall hear the account of a hospital master and of the other officials who are in the hospital, and shall justly set it right, faithfully, according to the"
+  },
+  {
+   "ref": "41.13",
+   "text": "direction of the foundation charters which are written about the hospital, and shall not fail in this, neither for love nor for hatred nor for any cause whatever, [but] shall staff and safeguard it as"
+  },
+  {
+   "ref": "41.14",
+   "text": "faithfully as ever they can, without any kind of deceit; and if they [the officials] have not done right, they may change and replace them by the majority of the five. And if, however, one of the five"
+  },
+  {
+   "ref": "41.15",
+   "text": "or more should pass away, and the others or the majority could not agree on the appointment, then the council shall give them the fifth, and as many as had passed away, in addition,"
+  },
+  {
+   "ref": "41.16",
+   "text": "and these shall then in turn have the power to staff the aforesaid hospital and to provide for it according to its need, again by the majority, according to the tenor of the foundation charters, which they shall always"
+  },
+  {
+   "ref": "41.17",
+   "text": "take before them when they wish to direct and visit the hospital; and in addition they shall always have the chief priest, who is master over the others, present, so that he may be to them"
+  },
+  {
+   "ref": "41.18",
+   "text": "faithfully of counsel and help therein, on his conscience. If, however, a warden or the chief priest who is master over the others in the hospital should die, or whatever office should become vacant"
+  },
+  {
+   "ref": "41.19",
+   "text": "that ought by right to be conferred, then the aforesaid five, or the majority among them, shall confer those same benefices or wardenships, with all the rights with which they ought by right to confer them,"
+  },
+  {
+   "ref": "41.20",
+   "text": "and as is written above, again according to the tenor of the endowment charters. The aforesaid burghers have promised on their oaths that they and all their successors shall take all the properties which are endowed and given to the aforesaid hospital,"
+  },
+  {
+   "ref": "41.21",
+   "text": "or shall hereafter be given to it for God's sake, all of them written down, into their keeping; and those same properties shall also remain with the hospital for ever, and"
+  },
+  {
+   "ref": "41.22",
+   "text": "never be alienated or diverted from it, but they shall remain in all the order in which they have been made, and also as every man has made and intended his soul-gift, or"
+  },
+  {
+   "ref": "41.23",
+   "text": "still makes, decrees or orders, so that they remain without any kind of change, according to the law, custom and statutes of the town of Nuremberg, in which this obligation shall not constrain them, and"
+  },
+  {
+   "ref": "41.24",
+   "text": "shall not harm them. Also the aforesaid burghers shall further, support and defend the hospital and all its properties, whatever they are called, in all matters and with every need, as faithful"
+  },
+  {
+   "ref": "41.25",
+   "text": "wardens are bound by right to do. Also they shall faithfully take care that the aforesaid hospital is not directed or made over to any other foundation, nor cloister, nor to any other purpose,"
+  },
+  {
+   "ref": "41.26",
+   "text": "other than as I, the founder, have founded it. Also they shall take care that all divine service in the same hospital, and all soul-gifts, as I the founder and other people"
+  },
+  {
+   "ref": "41.27",
+   "text": "have founded and made, or as may yet be made, are fully carried out, so that the wardens at the time do not neglect it. Also I have written all the ordinance and needs of the hospital"
+  },
+  {
+   "ref": "41.28",
+   "text": "in a book; the five shall hear it when they wish to audit the hospital, so that they can conduct themselves all the better according to it. This charter shall also be written"
+  },
+  {
+   "ref": "41.29",
+   "text": "in the town book at Nuremberg, and shall be read to the *Genannten* [the town's named members of the Greater Council] every year around Saint Walburga's day, when they have chosen those who are to elect the council and lay judges, so"
+  },
+  {
+   "ref": "41.30",
+   "text": "that the aforewritten soul-gift may never be forgotten for ever. Also the outgoing *frager* [presiding burgomasters] of the year shall always be bound to admonish and to demand, upon their oaths, of the"
+  },
+  {
+   "ref": "41.31",
+   "text": "new *frager* or burgomasters who shall be at the time, that they complete the aforewritten matter and ordinance and also faithfully carry it out, as is written above in this charter. Also"
+  },
+  {
+   "ref": "41.32",
+   "text": "I declare that the way from the back of my court and residence, where I now dwell, which runs right through the hospital as far as the way at the back by which one goes out from the Maler Gate,"
+  },
+  {
+   "ref": "41.33",
+   "text": "shall have in width and in breadth twenty-four feet. And the way behind my houses, those of my brother Philipp and of Fritz Beheim, from the"
+  },
+  {
+   "ref": "41.34",
+   "text": "gate behind the Jews, called 'on the lake', as far as the bridge by which one goes to the Barefoot Friars, shall have in breadth twenty-six feet. And the two ways shall remain in that"
+  },
+  {
+   "ref": "41.35",
+   "text": "width, and be common, and unbuilt upon henceforth for ever. And so that this disposition and ordinance remains whole, firm and unbroken, as I have disposed it, I give"
+  },
+  {
+   "ref": "41.36",
+   "text": "the aforesaid burghers this charter, sealed and confirmed with the seals of the venerable lord, the abbot of Saint Egidius situated at Nuremberg, and with my own, which hang on it."
+  },
+  {
+   "ref": "41.37",
+   "text": "And we, Nicholas, by God's dispensation abbot of the aforesaid cloister, declare that at the request of the aforesaid *schultheiß* of Nuremberg we have hung our seal"
+  },
+  {
+   "ref": "41.38",
+   "text": "on this charter. Witnesses to this are the honourable men Sir Erkenbrecht Coler, Sir Ulrich Haller, Sir Konrad Stromer, Sir Hermann Eisvogel, and other worthy people"
+  },
+  {
+   "ref": "41.39",
+   "text": "enough. The charter is given on Saint Agatha's day, when one reckoned from God's birth thirteen hundred years and in the forty-first year."
+  },
+  {
+   "ref": "42.1",
+   "text": "We, the burghers of the council, the lay judges and the commune of the town of Nuremberg, declare publicly in this charter that we, especially for God's sake and also for us and all our successors as"
+  },
+  {
+   "ref": "42.2",
+   "text": "an everlasting soul-gift, have considered the faithful service and furtherance which our dear *schultheiß*, Sir Konrad Groß, has done us and may yet do; and we have undertaken,"
+  },
+  {
+   "ref": "42.3",
+   "text": "at his request, and taken into our faithful wardenship, the new hospital of the Holy Spirit, situated on the Pegnitz with us at Nuremberg, which he has founded on his own"
+  },
+  {
+   "ref": "42.4",
+   "text": "ground, and in the width and breadth as he has now marked it out, from the corner of the stone house straight as a line to our town wall, and between the Pegnitz and the town wall as far as"
+  },
+  {
+   "ref": "42.5",
+   "text": "the way by which one goes out of the town from the Maler Gate, towards the new bridge towards Saint Catherine's, from the choir of the hospital to the tower at the Maler Gate, as it is now marked"
+  },
+  {
+   "ref": "42.6",
+   "text": "with a wall in front of the churchyard, with all the rights, ordinance and properties, as he has founded it according to the charters written about it, and with which it is endowed, under the seals"
+  },
+  {
+   "ref": "42.7",
+   "text": "of the venerable lord the bishop and his chapter at Bamberg, in whose diocese it lies, and also with that of the parish priest of Saint Sebald at Nuremberg, in whose parish it lies."
+  },
+  {
+   "ref": "42.8",
+   "text": "Namely, that when our aforesaid *schultheiß* and whichever is his eldest son after his death have both died a bodily death, that then we and our successors henceforth for ever"
+  },
+  {
+   "ref": "42.9",
+   "text": "shall direct, order and safeguard the same hospital faithfully, upon our oaths, as we shall answer to God for it, in this way: whenever each year a council is set up and made for the town of Nuremberg,"
+  },
+  {
+   "ref": "42.10",
+   "text": "and the five who are chosen from the council and from the lay judges and taken for it, to choose, elect and take the council and lay judges for that year, upon the oaths which they then swear for it,"
+  },
+  {
+   "ref": "42.11",
+   "text": "to those same five the oaths shall be given that afterwards, within four weeks after the council is filled, they shall hear the accounts of a hospital master and of other officers who are in the hospital,"
+  },
+  {
+   "ref": "42.12",
+   "text": "and shall put them in order faithfully, according to the direction of the foundation charters which are written concerning the hospital. And they shall not fail to do this, either for love or for hatred or for any kind of"
+  },
+  {
+   "ref": "42.13",
+   "text": "cause; they shall safeguard and staff it as faithfully as they ever can, without any kind of deceit. And if they had not done right, they may alter and change them by the greater number of the five. And"
+  },
+  {
+   "ref": "42.14",
+   "text": "if, however, one or more of the five should die, and the others or the greater part could not agree about the staffing, then the council should give them the fifth, and as many as had died,"
+  },
+  {
+   "ref": "42.15",
+   "text": "in addition. And these should then in turn have the power to staff the aforenamed hospital and to set it in order according to its need, again by the greater number, according to what the foundation charters say, which they shall always"
+  },
+  {
+   "ref": "42.16",
+   "text": "take before them whenever they wish to direct and visit the hospital. And in addition they shall always have the senior priest, who is master over the others, present, so that he may faithfully counsel them in it"
+  },
+  {
+   "ref": "42.17",
+   "text": "and be of help, upon his conscience. But if a warden, or the senior priest who is master over the others in the hospital, should die, or whatever office then fell vacant that ought by right"
+  },
+  {
+   "ref": "42.18",
+   "text": "to be conferred, then the aforesaid five, or the greater part among them, shall confer the same benefice or wardenship, with all the rights with which they ought by right to confer it, and as is written above,"
+  },
+  {
+   "ref": "42.19",
+   "text": "again according to what the endowment charter says. We have also promised him by our oaths that we and all our successors shall take all the properties which are endowed and given to the aforesaid hospital, or"
+  },
+  {
+   "ref": "42.20",
+   "text": "which shall hereafter be given to it for God's sake, all in writing into our keeping. And the same properties shall also remain for ever with the hospital, and never be alienated from it, nor"
+  },
+  {
+   "ref": "42.21",
+   "text": "changed, but they shall remain in all the order in which they are made, and also as each man has made and intended his soul-gift, or yet plans, makes or ordains it, that they shall remain so without"
+  },
+  {
+   "ref": "42.22",
+   "text": "any kind of change, according to our town's law, custom and statute, which this undertaking shall not harm for us. We shall also further the aforenamed hospital and all its properties, however they are called,"
+  },
+  {
+   "ref": "42.23",
+   "text": "support and defend them in all matters and with all that is needful, as faithful wardens ought by right to do. We shall also faithfully see to it that the aforesaid hospital is not turned into or made into any other foundation,"
+  },
+  {
+   "ref": "42.24",
+   "text": "or cloister, or anything else, other than as the founder has founded it. We shall also see to it that all divine service in the same hospital and all"
+  },
+  {
+   "ref": "42.25",
+   "text": "soul-gifts, as the founder and other people have founded and made them, or shall yet be made, are fully performed, so that the wardens of the time do not neglect it. The aforenamed"
+  },
+  {
+   "ref": "42.26",
+   "text": "founder has also written all the ordinance and needs of the hospital in a book; the five shall hear it whenever they wish to put the hospital in order, so that they may conduct themselves the better by it. This"
+  },
+  {
+   "ref": "42.27",
+   "text": "charter shall also be written in our town book, and shall be read to the *Genannten* every year around Saint Walburga's day, when they have chosen [those who are] to elect the council and lay judges, so that"
+  },
+  {
+   "ref": "42.28",
+   "text": "the aforewritten soul-gift may never for ever be forgotten. Also the last *frager* of the year shall always be bound to admonish and to require, upon the oaths, of the new *frager* or burgomasters"
+  },
+  {
+   "ref": "42.29",
+   "text": "who are appointed at the time, that they complete the aforewritten matter and ordinance and also carry it out faithfully, as is written above in this charter. After that the same lord Konrad"
+  },
+  {
+   "ref": "42.30",
+   "text": "Groß, our *schultheiß*, acknowledged before us that the way behind his court and residence, in which he now lives, which goes right through the hospital as far as the way behind, by which one from the Maler Gate"
+  },
+  {
+   "ref": "42.31",
+   "text": "goes out, shall have in width and in breadth twenty-four feet. Also the way behind his and Philipp his brother's and Fritz Beheim's houses, from the gate behind"
+  },
+  {
+   "ref": "42.32",
+   "text": "the Jews, called 'on the Lake', as far as the bridge by which one goes to the Barefoot Friars, shall have in breadth twenty-six feet. And the two ways shall remain in [that] width, and be common"
+  },
+  {
+   "ref": "42.33",
+   "text": "and not built over, henceforth for ever. And so that this ordinance may remain whole, firm and unbroken henceforth for ever, we give this charter, at the request of our aforenamed *schultheiß*, sealed"
+  },
+  {
+   "ref": "42.34",
+   "text": "and confirmed with our town's seal, which hangs on it. Of this we, the council and lay judges, are witnesses, that is lord Erkenbrecht Koler, lord Berthold Pfinzing the elder, lord Konrad Pfinzing the former"
+  },
+  {
+   "ref": "42.35",
+   "text": "*schultheiß*, lord Wolfram Stromer, lord Ulrich Kudorfer, lord Albrecht Schnugenhofer, lord Konrad Mentelein, lord Jörg Vorchtel, lord Konrad Stromer, lord Hermann Ebner, lord Hans Muffel, lord"
+  },
+  {
+   "ref": "42.36",
+   "text": "Konrad Pilgrim, lord Fritz Holzschuher, lord Konrad Katerpeck, lord Bernhart, lord Hermann Eisvogel, lord Fritz Schopper, lord Heinrich Grundherr, lord Fritz Beheim, lord Konrad Ebner, lord Hans"
+  },
+  {
+   "ref": "42.37",
+   "text": "Ortlieb, lord Heinrich Vorchtel, lord Berthold Haller, lord Berthold Tucher, and enough others. The charter is given on Saint Agatha's day, in the year from God's birth thirteen hundred years and in the one"
+  },
+  {
+   "ref": "42.38",
+   "text": "and fortieth year."
+  }
+ ]
+}

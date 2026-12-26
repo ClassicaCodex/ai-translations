@@ -1,0 +1,4677 @@
+{
+ "work_urn": "urn:rem:anonymous:m520",
+ "edition_urn": "urn:rem:anonymous:m520.ai-claude",
+ "source_edition": "urn:rem:anonymous:m520:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-18",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Österreichischer Bibelübersetzer: Klosterneuburger Evangelienwerk (Schaffhausen, Stadtbibl., Cod. Gen. 8): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m520:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of it is translated, but the corpus holds only extracts of this work. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of all the extracts that the corpus holds. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "4r.1": "The stretch opens mid-sentence; 'prophet' (weissag) completes a clause begun before. 4r.31 'maílígt' read as meiliget 'stains'. 4v.6 'vorhelle' (the forecourt of hell) rendered 'limbo'. 4v.7 and 4v.10 'an den geniſt was/iſt' taken as 'for whom recovery was/is possible'. 4v.15 'werth' read as werc 'work' (Vulgate opus); it could also mean 'worth'. 4v.18 'ꝝ' taken as 2 (Haggai 2:7).",
+  "4v.22": "Between 4v.34 and 5r.1 the text breaks off: 4v.34 ends in the Paralipomenon quotation and 5r.1 begins mid-way through Luke 1:60. A leaf or passage appears to be missing. 4v.32: 'ꝑalyꝓom̄. ꝝ.' is read as a reference to Paralipomenon (Chronicles). The sign 'ꝝ' (perhaps a chapter number or 'rubrica') is left unresolved. 4v.29: 'pyſchoͤlf' (bishops) stands for the Jewish high priests. 5r.25: 'leibe' (body) renders Latin 'viscera' (the heart or bowels of mercy).",
+  "5v.9": "5v.25: 'wirt' read as 'wir' (we). 6r.26: a verb of motion (varn) seems to be missing after 'mueste'.",
+  "6r.32": "6v.34–7r.1: the text breaks off at 'vierd' (the start of 'vierdhalb vnd dreyzzich iar', '[thirty-three and a half years]', supplied from the sister manuscripts Klosterneuburg CCl 51 and CCl 4) and resumes mid-quotation ('is sitting on the throne of the house of Israel', cf. Jer. 33:14–17); leaves are lost after 6v. 7r.5–6: the initial of 'Daz wort' is lost. 7r.15 'Dſee. ꝝ. Capl͛o.' read as Osee (Hosea), chapter 2 (Hos. 2:21); the chapter sign is uncertain. 7r.16 'Eſt' read as 'Et'. 6v.20–21 'von der Chvͦnígínne': the line break leaves 'world of the Queen' awkward; sense is 'born of the Queen'.",
+  "7r.19": "7v.7 'wíerm' taken as 'warmth'. 7v.24 've fuͦrget' is unclear; rendered 'passes' after the Latin pertransiat. 7v.28 'iu' is read as iii (Habakkuk 3:2). Between 7v.34 and 8r.1 the text breaks off: the sentence 'The two beasts knew' is not completed, and 8r.1 begins in the middle of a gloss on Psalm 109 (110), so a leaf or passage seems to be missing.",
+  "8r.8": "8v.2–3: the Latin is scanned as 'Exíít ed̄m a te ſare', read 'exiit edictum a Caesare'; 'Actum' read 'Factum'. 8v.18 'Sev' read as 'sie' (them/they). Between 8v.33 and 9r.1 the text breaks off mid-sentence; some text (the rest of the Gospel passage and the start of the gloss) appears to be missing, and 9r.1 begins with a fragment ('…darkness').",
+  "9r.3": "9v.12 Engadí: Engaddi (En-Gedi), famed for balsam. 9v.10: 'eher' taken as ears of grain (Ähren).",
+  "9v.30": "10r.7: 'die newe khyrich ſand Mareín' is Santa Maria Nova in Rome. 10v.2/10v.5: 'des hímels alt͛' = Ara Coeli (Santa Maria in Aracoeli). 10r.3: the mid-sentence Roman speech is presented as the Romans' reasoning; the clause 'wand ez ſy vnmuͦgleich dauhte' is narrative. 'Tymotheus' not securely identified.",
+  "10v.14": "The text jumps from fol. 11r.3 to 150r.1; 150r.1 begins mid-word (muet, i.e. armuot 'poverty'). 'mændelzerrær' taken as sodomites. 'Gluniaks' read as Cluny. The Latin in 150r.21 is garbled (filiū ínierunt for consilium inierunt; in ser. for in sermone). 'gelîchesenær' rendered 'hypocrites' (Latin hypocritae/simulatores).",
+  "150r.29": "150v.11 'prophêt' is presumably for 'proselyt' (proselyte); translated so. 150v.31 the doubled 'ane+grîfen gegriffen' is an editorial correction; rendered 'attacked'. 151r.5 'habe' read as third person subjunctive, with 'vüre guot' as the idiom 'be content with'; 'oder' is probably a miswriting of 'er'. 151r.11 'als. als' is dittography.",
+  "151r.12": "*gebræche*: apparently a noun 'impression, stamp' from bræchen 'to stamp (coin)'; sense uncertain. 'als. als' in the preceding line is a dittography. The clause in 151r.30–31 (keep nothing that belongs to the world, so as not to be indebted to the emperor) is translated as written; the logic seems compressed.",
+  "151r.34": "151v.29 'schatzær' (treasurers, tax-gatherers) is odd here, where Matthew 22:33 has 'turbae' (the crowds). It may be a corruption of 'scharen' (crowds). 152r.5 'lôicâ' is taken as Latin 'logica' (logic). The sense is uncertain. 152v.3 and 152v.20: 'Krist' is the abbreviated name of the commentator Chrysostom (Crisostomus), not Christ. 152v.18: 'Rabanus' is presumably Rabanus Maurus. 151v.3 and 152v.28: the Latin references with section letters (L., F) are rendered as they stand.",
+  "152v.29": "152v.29: the Latin is abbreviated; 'silentium' implies 'imposuisset' (had put to silence) from Matthew 22:34; the reference 'xii' should be 22. 152v.32: 'xxu' (25) is presumably 22. 153r.3: 'bæte' read as 'hæte'. 153r.29: 'von ire langem gebete' taken as 'through their long prayers' (Vulgate 'simulantes longam orationem'). 153v.23: 'daz in' read as 'daz si in'. 153v.15 'schatzær' (tax collectors) seems odd here for the crowds (Latin 'turbae'); rendered as written.",
+  "154r.24": "The stretch jumps from fol. 154v to fol. 293r; the second part (Christ's descent into hell, from the Gospel of Nicodemus) begins mid-sentence. 154v.11 'Misach': name of the kings' chest not identified. 154v.12 'sprichet. man' read as 'man sprichet' (it is said). 154v.19 'aut bete' is unclear; perhaps 'oder bete' (or prayer [room]); rendering uncertain. 154v.21 'berner': Verona pennies. 154r.28 Latin 'oᵃ' read as 'contra', 'iac.' as abbreviated 'iactaret'.",
+  "293v.23": "294r.9: no verb for 'karrechær' (prison); 'broken' supplied from 'zebrochen' following. 294v.2: 'sê' (lake) follows the Vulgate 'descendentibus in lacum' (Ps 29:4). 294r.22: 'ô wole mich' is literally 'O, well for me'. 294v.13: 'daz ist. unser got êwiclich' is elliptical, perhaps a gloss on 'Alleluia'.",
+  "295r.12": "295r.16 etc.: Leonciꝰ (Leucius) and Karínꝰ (Karinus) are the two sons of Simeon of the Gospel of Nicodemus (Descensus). 296r.15: 'kumft der stimme' is evidently a slip for 'kunst der stimme' (cf. 296r.25, Latin 'scientiam vocis'); translated as 'knowledge'. 296r.9: Latin 'repleiut t͛ra%ꝝ' read as 'replevit terrarum [orbem]'. 296r.29: the reference 'Johel ij' (Joel 2) is set within the Latin line; translated in place.",
+  "296v.1": "296v.9: 'unser herze' (our heart) is evidently a misreading for 'unser hêrre' (our Lord) and is translated so. 296v.18: the rubric gives Acts 23 (xxiij); the passage is Acts 2. 297r.17: the text reads 'toum des ertrîches' (vapour of the earth), probably an error for 'toum des rouches' (vapour of smoke) as at 296v.4; translated as written. 297r.24: 'unwizzenden aller hellewîze' taken as 'untouched by (not knowing) any of the pains of hell'."
+ },
+ "nodes": [
+  {
+   "ref": "4r.1",
+   "text": "prophet, spoke of our Lord's coming, as it has come to pass."
+  },
+  {
+   "ref": "4r.2",
+   "text": "But as for his saying: Darkness covers the earth,"
+  },
+  {
+   "ref": "4r.3",
+   "text": "that is: sin will cover the people who pursue earthly things"
+  },
+  {
+   "ref": "4r.4",
+   "text": "and do not understand Scripture spiritually; so the"
+  },
+  {
+   "ref": "4r.5",
+   "text": "peoples who do not believe in Christ will walk in tribulation. But in"
+  },
+  {
+   "ref": "4r.6",
+   "text": "Jerusalem, that is, in Christendom, God's glory will be seen, with"
+  },
+  {
+   "ref": "4r.7",
+   "text": "Christian faith. Likewise Isaiah, chapter 61:"
+  },
+  {
+   "ref": "4r.8",
+   "text": "Sicut terra profert germen suum, etc. That means: As the"
+  },
+  {
+   "ref": "4r.9",
+   "text": "earth brings forth its fruit, and as a garden"
+  },
+  {
+   "ref": "4r.10",
+   "text": "brings forth its seed, so our Lord God brings forth righteousness and"
+  },
+  {
+   "ref": "4r.11",
+   "text": "praise before all peoples. Gloss: Our Lord, almighty God, has"
+  },
+  {
+   "ref": "4r.12",
+   "text": "brought forth righteousness into this world with the coming of our"
+  },
+  {
+   "ref": "4r.13",
+   "text": "Lord Jesus Christ. The Psalter says: Righteousness will go before him"
+  },
+  {
+   "ref": "4r.14",
+   "text": "and will set his steps on the way of righteousness."
+  },
+  {
+   "ref": "4r.15",
+   "text": "By the garden that brings forth the seed one may understand our"
+  },
+  {
+   "ref": "4r.16",
+   "text": "Lord Jesus Christ, who has sown his seed on the"
+  },
+  {
+   "ref": "4r.17",
+   "text": "earth. That is: the holy word of God he has, with his teaching,"
+  },
+  {
+   "ref": "4r.18",
+   "text": "sown in the earth, that is, in the hearts of the people who were burdened"
+  },
+  {
+   "ref": "4r.19",
+   "text": "with earthly things; as our Lord Jesus Christ himself"
+  },
+  {
+   "ref": "4r.20",
+   "text": "said: The seed is God's word. This same Jesus Christ has risen up"
+  },
+  {
+   "ref": "4r.21",
+   "text": "with righteousness, for he is the son of the living God; and he has risen up"
+  },
+  {
+   "ref": "4r.22",
+   "text": "with eternal praise, for at his birth the holy angels"
+  },
+  {
+   "ref": "4r.23",
+   "text": "sang: Praise and honour be to God in the highest heights. Isaiah 62:"
+  },
+  {
+   "ref": "4r.24",
+   "text": "Propter Sion non tacebo, etc. That means: For Zion's sake"
+  },
+  {
+   "ref": "4r.25",
+   "text": "I will not be silent, and for Jerusalem's sake I will not rest,"
+  },
+  {
+   "ref": "4r.26",
+   "text": "until her righteous one goes forth like the radiance, and her saviour"
+  },
+  {
+   "ref": "4r.27",
+   "text": "is kindled like a lamp. Gloss: As if Isaiah"
+  },
+  {
+   "ref": "4r.28",
+   "text": "said: For all the threats of the people of Zion and of Jerusalem I will"
+  },
+  {
+   "ref": "4r.29",
+   "text": "not desist; I will preach until Jesus Christ, God's son, goes forth into this world"
+  },
+  {
+   "ref": "4r.30",
+   "text": "like a radiance. Jesus Christ is likened to radiance, for"
+  },
+  {
+   "ref": "4r.31",
+   "text": "as the radiance does not harm or stain the light it comes from"
+  },
+  {
+   "ref": "4r.32",
+   "text": "with any pain, so our Lord Jesus Christ was"
+  },
+  {
+   "ref": "4r.33",
+   "text": "born of the pure maiden's body, like a radiance from the"
+  },
+  {
+   "ref": "4r.34",
+   "text": "light, without any pain and without any stain of shame. He says"
+  },
+  {
+   "ref": "4v.1",
+   "text": "also: I will not rest until the saviour is kindled like a"
+  },
+  {
+   "ref": "4v.2",
+   "text": "lamp. As if he said: Neither I nor all mankind"
+  },
+  {
+   "ref": "4v.3",
+   "text": "can find rest until the saviour of all the world is born."
+  },
+  {
+   "ref": "4v.4",
+   "text": "And in the same way: As the sick who can still recover"
+  },
+  {
+   "ref": "4v.5",
+   "text": "grow better and are eased when the day's light begins"
+  },
+  {
+   "ref": "4v.6",
+   "text": "to shine, so the poor souls in limbo were comforted,"
+  },
+  {
+   "ref": "4v.7",
+   "text": "those who could still be saved, when our Lord appeared in this world in his humanity."
+  },
+  {
+   "ref": "4v.8",
+   "text": "It also grows easier for all those who in this"
+  },
+  {
+   "ref": "4v.9",
+   "text": "world are still sick in the soul, through the comfort of Jesus Christ, who has appeared in this"
+  },
+  {
+   "ref": "4v.10",
+   "text": "world, those for whom there is still recovery, that is, those who turn from sins"
+  },
+  {
+   "ref": "4v.11",
+   "text": "and from unbelief, by which they are wounded unto death."
+  },
+  {
+   "ref": "4v.12",
+   "text": "Isaiah also says: Behold, God our Lord has made it heard"
+  },
+  {
+   "ref": "4v.13",
+   "text": "in the farthest parts of the earth. Tell the daughter of"
+  },
+  {
+   "ref": "4v.14",
+   "text": "Zion: See, your saviour has come; see, your reward is with him, and"
+  },
+  {
+   "ref": "4v.15",
+   "text": "his work is beside him. Our saviour has come, as Isaiah"
+  },
+  {
+   "ref": "4v.16",
+   "text": "says, and his reward is with him, for he is the way to heaven;"
+  },
+  {
+   "ref": "4v.17",
+   "text": "he is the truth of the certain reward; he is the life of eternal"
+  },
+  {
+   "ref": "4v.18",
+   "text": "joy, for he himself is reward and rewarder. Haggai, chapter 2:"
+  },
+  {
+   "ref": "4v.19",
+   "text": "Adhuc unum modicum est, etc. That means: Yet"
+  },
+  {
+   "ref": "4v.20",
+   "text": "a little while, and I will move heaven and earth and the sea, and"
+  },
+  {
+   "ref": "4v.21",
+   "text": "I will move all peoples; then he will come whom all peoples desire."
+  },
+  {
+   "ref": "4v.22",
+   "text": "and I will fill this house with glory, thus says the Lord"
+  },
+  {
+   "ref": "4v.23",
+   "text": "of hosts. Gloss. He says: He will come whom all peoples desire;"
+  },
+  {
+   "ref": "4v.24",
+   "text": "that is Jesus Christ, whom those in hell, and also the fathers"
+  },
+  {
+   "ref": "4v.25",
+   "text": "and the prophets, have long desired. When he comes, then"
+  },
+  {
+   "ref": "4v.26",
+   "text": "heaven and earth will be moved. That is, they will be troubled. That"
+  },
+  {
+   "ref": "4v.27",
+   "text": "happened at his passion, when the sun lost its radiance in the"
+  },
+  {
+   "ref": "4v.28",
+   "text": "heavens, and all the earth quaked, and all the unbelieving"
+  },
+  {
+   "ref": "4v.29",
+   "text": "peoples, the Pharisees, the bishops of the Jews and their masters, and all"
+  },
+  {
+   "ref": "4v.30",
+   "text": "the people in Jerusalem were troubled. Yet God's house, that is Christendom,"
+  },
+  {
+   "ref": "4v.31",
+   "text": "was filled with divine glory when the people turned to Christianity"
+  },
+  {
+   "ref": "4v.32",
+   "text": "and believed in Jesus Christ. Paralipomenon, ꝝ."
+  },
+  {
+   "ref": "4v.33",
+   "text": "Dicit Dominus ad David. Cumque impleveris. That means: God"
+  },
+  {
+   "ref": "4v.34",
+   "text": "spoke to King David: When you fulfil your days. That is,"
+  },
+  {
+   "ref": "5r.1",
+   "text": "the mother, and said: In no way, but he shall be called John."
+  },
+  {
+   "ref": "5r.2",
+   "text": "Then they said to her: There is no one in your kindred"
+  },
+  {
+   "ref": "5r.3",
+   "text": "who is called by that name. Then they made signs to the father, what he wished"
+  },
+  {
+   "ref": "5r.4",
+   "text": "to name him. Then he asked for a tablet, and wrote, saying: John"
+  },
+  {
+   "ref": "5r.5",
+   "text": "is his name. At this they all marvelled. At once"
+  },
+  {
+   "ref": "5r.6",
+   "text": "the father's mouth and tongue were opened, and he spoke and praised God. Then"
+  },
+  {
+   "ref": "5r.7",
+   "text": "fear came upon all his neighbours, and in the hill country of Judea"
+  },
+  {
+   "ref": "5r.8",
+   "text": "all these words were spread abroad, and all who heard it thought"
+  },
+  {
+   "ref": "5r.9",
+   "text": "in their hearts and said: What do you think this child will become?"
+  },
+  {
+   "ref": "5r.10",
+   "text": "For God's hand is with him. And Zacharias his father was"
+  },
+  {
+   "ref": "5r.11",
+   "text": "filled with the Holy Spirit, and prophesied, and said: Blessed"
+  },
+  {
+   "ref": "5r.12",
+   "text": "be our Lord God of the people of Israel, for he has"
+  },
+  {
+   "ref": "5r.13",
+   "text": "taken heed and has wrought redemption for his people. And has"
+  },
+  {
+   "ref": "5r.14",
+   "text": "raised up for us the horn of salvation in the house of David, his child,"
+  },
+  {
+   "ref": "5r.15",
+   "text": "as he has spoken through the mouth of the holy ones who have been from the"
+  },
+  {
+   "ref": "5r.16",
+   "text": "beginning of the world, his prophets: salvation from our enemies"
+  },
+  {
+   "ref": "5r.17",
+   "text": "and from the hand of all who have hated us; to show"
+  },
+  {
+   "ref": "5r.18",
+   "text": "mercy to our fathers, and to remember his holy"
+  },
+  {
+   "ref": "5r.19",
+   "text": "covenant, the oath which he swore to Abraham our father, that"
+  },
+  {
+   "ref": "5r.20",
+   "text": "he would give himself to us, that we, without fear, freed from the hand of our enemies,"
+  },
+  {
+   "ref": "5r.21",
+   "text": "may serve him in holiness and in righteousness before him all"
+  },
+  {
+   "ref": "5r.22",
+   "text": "our days. And you, child, will be called a prophet of the Most High,"
+  },
+  {
+   "ref": "5r.23",
+   "text": "for you will go before the face of our Lord, to"
+  },
+  {
+   "ref": "5r.24",
+   "text": "prepare his ways, to give knowledge of salvation to his people"
+  },
+  {
+   "ref": "5r.25",
+   "text": "in the remission of their sins, through the body of the mercy of our"
+  },
+  {
+   "ref": "5r.26",
+   "text": "God, in which he has visited us, rising from on high,"
+  },
+  {
+   "ref": "5r.27",
+   "text": "to shine on those who sit in darkness and in the shadow of death,"
+  },
+  {
+   "ref": "5r.28",
+   "text": "to direct our feet onto the way of peace. And the"
+  },
+  {
+   "ref": "5r.29",
+   "text": "child grew and was strengthened in the spirit, and was in the"
+  },
+  {
+   "ref": "5r.30",
+   "text": "wilderness until he showed himself to the people of Israel. Gloss."
+  },
+  {
+   "ref": "5r.31",
+   "text": "In this gospel the great goodness of our Lord is to be recognised,"
+  },
+  {
+   "ref": "5r.32",
+   "text": "for Zacharias lost his speech when he doubted, and it"
+  },
+  {
+   "ref": "5r.33",
+   "text": "was not only given back to him at his child's birth; he"
+  },
+  {
+   "ref": "5r.34",
+   "text": "was even, together with his wife, filled with the grace of the Holy"
+  },
+  {
+   "ref": "5v.1",
+   "text": "Spirit, and prophesied grace to come, which was to come to the fathers in hell."
+  },
+  {
+   "ref": "5v.2",
+   "text": "And the signs that happened at Saint John's birth"
+  },
+  {
+   "ref": "5v.3",
+   "text": "were a testimony that with teaching and with preaching, with"
+  },
+  {
+   "ref": "5v.4",
+   "text": "baptism and with martyrdom, he would run before our Lord in this world;"
+  },
+  {
+   "ref": "5v.5",
+   "text": "and as, while still in his mother's womb, he recognised the voice of our"
+  },
+  {
+   "ref": "5v.6",
+   "text": "Lady Saint Mary and rejoiced at it, so"
+  },
+  {
+   "ref": "5v.7",
+   "text": "was his father also gladdened with the graces of the Holy Spirit."
+  },
+  {
+   "ref": "5v.8",
+   "text": "It says in the gospel: Zacharias's mouth was opened."
+  },
+  {
+   "ref": "5v.9",
+   "text": "That signifies that the grace of the new law was opened with the"
+  },
+  {
+   "ref": "5v.10",
+   "text": "birth of our Lord Jesus Christ. So too many priests and"
+  },
+  {
+   "ref": "5v.11",
+   "text": "teachers have become able to speak, who make known the Christian faith and praise God."
+  },
+  {
+   "ref": "5v.12",
+   "text": "It says: Fear came upon all their neighbours. That"
+  },
+  {
+   "ref": "5v.13",
+   "text": "betokens that after our Lord's resurrection, when the holy twelve apostles"
+  },
+  {
+   "ref": "5v.14",
+   "text": "received the Holy Spirit, and when they openly preached"
+  },
+  {
+   "ref": "5v.15",
+   "text": "the grace and the salvation that we have from our Lord"
+  },
+  {
+   "ref": "5v.16",
+   "text": "Jesus Christ, not only the Jews, who were nearest, were frightened at it,"
+  },
+  {
+   "ref": "5v.17",
+   "text": "but indeed all peoples, who were far and near; they rejoiced"
+  },
+  {
+   "ref": "5v.18",
+   "text": "and were frightened with wonder. And not only in Judea, but in all"
+  },
+  {
+   "ref": "5v.19",
+   "text": "the kingdoms of this world, Christ's wisdom and his grace are exalted"
+  },
+  {
+   "ref": "5v.20",
+   "text": "and spread abroad. It says: He has raised up for us the horn"
+  },
+  {
+   "ref": "5v.21",
+   "text": "of our salvation. By the horn, which goes up beyond the flesh, is betokened"
+  },
+  {
+   "ref": "5v.22",
+   "text": "the kingdom of our Lord Jesus Christ, which is above all worldly and bodily"
+  },
+  {
+   "ref": "5v.23",
+   "text": "joy, and goes [beyond it]. Also Jesus Christ is the horn of our salvation,"
+  },
+  {
+   "ref": "5v.24",
+   "text": "who is raised up for us, so that with his graces we overcome the devils,"
+  },
+  {
+   "ref": "5v.25",
+   "text": "our enemies, when after contrition and after confession"
+  },
+  {
+   "ref": "5v.26",
+   "text": "and after penance our sins are forgiven us. It says:"
+  },
+  {
+   "ref": "5v.27",
+   "text": "As he spoke through the mouth of his prophets who have been in the world."
+  },
+  {
+   "ref": "5v.28",
+   "text": "Thus the holy prophets, long before"
+  },
+  {
+   "ref": "5v.29",
+   "text": "our Lord's birth, foretold all that which has come to pass in our Lord Jesus"
+  },
+  {
+   "ref": "5v.30",
+   "text": "Christ, and [that] before the day of judgement and at the"
+  },
+  {
+   "ref": "5v.31",
+   "text": "Last Judgement shall come to pass. That Zacharias proclaimed at his"
+  },
+  {
+   "ref": "5v.32",
+   "text": "son's birth, the pure lord Saint John. It says:"
+  },
+  {
+   "ref": "5v.33",
+   "text": "Salvation from our enemies. That is, from the devils, who are enemies to the human"
+  },
+  {
+   "ref": "5v.34",
+   "text": "race. From them the saviour of all the world"
+  },
+  {
+   "ref": "6r.1",
+   "text": "Jesus Christ has saved us, with his birth and with his"
+  },
+  {
+   "ref": "6r.2",
+   "text": "passion, whose forerunner the pure lord Saint John was into this world"
+  },
+  {
+   "ref": "6r.3",
+   "text": "and also into hell to the fathers, to whom he there"
+  },
+  {
+   "ref": "6r.4",
+   "text": "made known that their redeemer had now been born into the world. Therefore"
+  },
+  {
+   "ref": "6r.5",
+   "text": "he says straight after: To show mercy"
+  },
+  {
+   "ref": "6r.6",
+   "text": "to our fathers, that is, to those who had now gone down to hell,"
+  },
+  {
+   "ref": "6r.7",
+   "text": "that our Lord Jesus Christ would with his mercy"
+  },
+  {
+   "ref": "6r.8",
+   "text": "redeem them from there. See, this lord Zacharias prophesies."
+  },
+  {
+   "ref": "6r.9",
+   "text": "Therefore it is written straight after: The oath that he swore,"
+  },
+  {
+   "ref": "6r.10",
+   "text": "that he would give himself to us. For God had promised"
+  },
+  {
+   "ref": "6r.11",
+   "text": "Abraham and other blessed fathers that he would send his son, our"
+  },
+  {
+   "ref": "6r.12",
+   "text": "Lord Jesus Christ, into this world. That happened when he"
+  },
+  {
+   "ref": "6r.13",
+   "text": "was born as man of the pure maiden Saint Mary,"
+  },
+  {
+   "ref": "6r.14",
+   "text": "and after his passion went to hell and the holy fathers, who"
+  },
+  {
+   "ref": "6r.15",
+   "text": "had long sat there in distress and anguish, took from there."
+  },
+  {
+   "ref": "6r.16",
+   "text": "So he has with his graces in this world, and also"
+  },
+  {
+   "ref": "6r.17",
+   "text": "in the torment of hell, taken care of us. Zacharias also prophesies of"
+  },
+  {
+   "ref": "6r.18",
+   "text": "his son and said: And you, child, shall be called prophet of the most high."
+  },
+  {
+   "ref": "6r.19",
+   "text": "Yes indeed, he was even more than a prophet, for"
+  },
+  {
+   "ref": "6r.20",
+   "text": "the one whom the others foretold as coming into this world—but they did not know when"
+  },
+  {
+   "ref": "6r.21",
+   "text": "he would come into this world—him he pointed out with his finger, that he had come,"
+  },
+  {
+   "ref": "6r.22",
+   "text": "and said: See, this is God's lamb, who takes away the world's sins."
+  },
+  {
+   "ref": "6r.23",
+   "text": "He was a sure and a blessed prophet. When Zacharias"
+  },
+  {
+   "ref": "6r.24",
+   "text": "had proclaimed God's secrets, and also said that Saint John would be our"
+  },
+  {
+   "ref": "6r.25",
+   "text": "Lord's forerunner, then he wished and prayed, as one who well knew that"
+  },
+  {
+   "ref": "6r.26",
+   "text": "he himself too must [go] into the distress and anguish of hell, and said: Appear,"
+  },
+  {
+   "ref": "6r.27",
+   "text": "Lord, to those who sit in darkness and in the shadow of death."
+  },
+  {
+   "ref": "6r.28",
+   "text": "As if he were saying: Lord God, heavenly Father, since you are to come into this"
+  },
+  {
+   "ref": "6r.29",
+   "text": "world, do not delay long; come and appear with your"
+  },
+  {
+   "ref": "6r.30",
+   "text": "help and with your graces to those who sit in the distress of hell."
+  },
+  {
+   "ref": "6r.31",
+   "text": "And direct our feet into the way of peace. That is: Lord,"
+  },
+  {
+   "ref": "6r.32",
+   "text": "lead us out of distress and anguish to the heavenly peace. May he deign"
+  },
+  {
+   "ref": "6r.33",
+   "text": "also to bring us there, our Lord Jesus Christ, through his bitter"
+  },
+  {
+   "ref": "6r.34",
+   "text": "death. Amen. Of the birth of our Lord Jesus Christ the prophets have"
+  },
+  {
+   "ref": "6v.1",
+   "text": "written, and about it lord Jacob the patriarch in the"
+  },
+  {
+   "ref": "6v.2",
+   "text": "Old Law also prophesied to his sons concerning Christ, and says"
+  },
+  {
+   "ref": "6v.3",
+   "text": "thus in the book of Genesis."
+  },
+  {
+   "ref": "6v.4",
+   "text": "Non auferetur sceptrum de Iuda, etc. That says this:"
+  },
+  {
+   "ref": "6v.5",
+   "text": "The sceptre shall not be taken from Judah, and"
+  },
+  {
+   "ref": "6v.6",
+   "text": "from his lineage the duke shall not fail, nor the"
+  },
+  {
+   "ref": "6v.7",
+   "text": "leader, until he comes who is to be sent into this world,"
+  },
+  {
+   "ref": "6v.8",
+   "text": "and he will be one whom the people await. Gloss. See, lord"
+  },
+  {
+   "ref": "6v.9",
+   "text": "Jacob and also the other blessed fathers and prophets knew well, by"
+  },
+  {
+   "ref": "6v.10",
+   "text": "the grace of the Holy Spirit, that God's Son, our Lord Jesus Christ, would be"
+  },
+  {
+   "ref": "6v.11",
+   "text": "sent from heaven onto the earth and take humanity upon himself from"
+  },
+  {
+   "ref": "6v.12",
+   "text": "the pure maiden Saint Mary; but they did not know when. Therefore"
+  },
+  {
+   "ref": "6v.13",
+   "text": "lord Jacob spoke: The sceptre, that is the princely sign which"
+  },
+  {
+   "ref": "6v.14",
+   "text": "the princes hold in their hands when with power, in joy,"
+  },
+  {
+   "ref": "6v.15",
+   "text": "and in dignity and in honour they sit crowned upon their thrones. That same"
+  },
+  {
+   "ref": "6v.16",
+   "text": "princely honour was at that time in the land of Judea, in the Jewish lineage,"
+  },
+  {
+   "ref": "6v.17",
+   "text": "in that they had kings and princes and leaders among them. That same"
+  },
+  {
+   "ref": "6v.18",
+   "text": "honour does not fail in Jewry until he comes onto the earth"
+  },
+  {
+   "ref": "6v.19",
+   "text": "whom God will send from heaven. Just as if he were saying: When"
+  },
+  {
+   "ref": "6v.20",
+   "text": "Jesus Christ comes and is born as a man into the world of the"
+  },
+  {
+   "ref": "6v.21",
+   "text": "Queen, the eternal maiden, then the Jews' power and dignity"
+  },
+  {
+   "ref": "6v.22",
+   "text": "and honour come wholly to an end. See and note that all this has now happened,"
+  },
+  {
+   "ref": "6v.23",
+   "text": "when Saint Gabriel the angel was sent by God to our Lady"
+  },
+  {
+   "ref": "6v.24",
+   "text": "and greeted her with the Ave Maria and announced to her that she would in"
+  },
+  {
+   "ref": "6v.25",
+   "text": "her virginal body conceive a son, whom she should name Jesus,"
+  },
+  {
+   "ref": "6v.26",
+   "text": "who would be called the Son of the Most High, and of his kingdom there would be no"
+  },
+  {
+   "ref": "6v.27",
+   "text": "end; and the Holy Spirit would come into her, and the power of the Most High"
+  },
+  {
+   "ref": "6v.28",
+   "text": "and virtue would overshadow her, and therefore the holy one that would be"
+  },
+  {
+   "ref": "6v.29",
+   "text": "born of her would be called God's Son. And when our Lady God's message"
+  },
+  {
+   "ref": "6v.30",
+   "text": "humbly received, with those words she became pregnant with our"
+  },
+  {
+   "ref": "6v.31",
+   "text": "Lord's Son Jesus Christ. And since he was also from her virginal body"
+  },
+  {
+   "ref": "6v.32",
+   "text": "born as a man, from then to the time when this book was written"
+  },
+  {
+   "ref": "6v.33",
+   "text": "there have been thirteen hundred and thirty years; and after that"
+  },
+  {
+   "ref": "6v.34",
+   "text": "lived in this world, and taught, and preached for [thirty-three and a half years]"
+  },
+  {
+   "ref": "7r.1",
+   "text": "[...] is sitting there on the throne of the house of Israel. Gloss. Our Lord"
+  },
+  {
+   "ref": "7r.2",
+   "text": "has spoken through the prophet's mouth: I will awaken my"
+  },
+  {
+   "ref": "7r.3",
+   "text": "word. God's word is our Lord Jesus Christ, who according to humanity"
+  },
+  {
+   "ref": "7r.4",
+   "text": "out of King David's lineage, from the pure maiden Saint"
+  },
+  {
+   "ref": "7r.5",
+   "text": "Mary, was awakened and born, as Saint John says:"
+  },
+  {
+   "ref": "7r.6",
+   "text": "The Word has become flesh. That is: God has become man and"
+  },
+  {
+   "ref": "7r.7",
+   "text": "has dwelt bodily among the people in this world. He says:"
+  },
+  {
+   "ref": "7r.8",
+   "text": "The word which I have spoken to the house of Israel, that is, to the"
+  },
+  {
+   "ref": "7r.9",
+   "text": "Israelite people; for God the Father of the kingdom of heaven had promised King"
+  },
+  {
+   "ref": "7r.10",
+   "text": "David that he would set one of the fruit of his body"
+  },
+  {
+   "ref": "7r.11",
+   "text": "upon his throne, who would do judgement and righteousness"
+  },
+  {
+   "ref": "7r.12",
+   "text": "upon the earth: judgement on the unbelievers"
+  },
+  {
+   "ref": "7r.13",
+   "text": "with eternal damnation, as Saint John writes: He who does not"
+  },
+  {
+   "ref": "7r.14",
+   "text": "believe is already judged. He will also do righteousness"
+  },
+  {
+   "ref": "7r.15",
+   "text": "to the righteous with the eternal reward. Hosea, chapter [2]."
+  },
+  {
+   "ref": "7r.16",
+   "text": "Et erit in die illa, exaudiam, dicit Dominus, etc. That says this: It"
+  },
+  {
+   "ref": "7r.17",
+   "text": "shall be on that day, I will hear, says our Lord. I will hear"
+  },
+  {
+   "ref": "7r.18",
+   "text": "the heavens, and the heavens will hear the earth, and the earth"
+  },
+  {
+   "ref": "7r.19",
+   "text": "will hear wheat and wine and oil, and I will have mercy on"
+  },
+  {
+   "ref": "7r.20",
+   "text": "her who was without mercy, and say to him who is not my"
+  },
+  {
+   "ref": "7r.21",
+   "text": "people: You are my people. And he will say: You are my"
+  },
+  {
+   "ref": "7r.22",
+   "text": "God. Gloss. He says: On that day. That is, when I betroth you"
+  },
+  {
+   "ref": "7r.23",
+   "text": "to me, says our Lord, to Christendom, then I will"
+  },
+  {
+   "ref": "7r.24",
+   "text": "hear the heavens, that is, the apostles, for God dwelt in their"
+  },
+  {
+   "ref": "7r.25",
+   "text": "hearts as in the heavens. Then the heavens hear the earth"
+  },
+  {
+   "ref": "7r.26",
+   "text": "when the holy apostles the earth, that is, the"
+  },
+  {
+   "ref": "7r.27",
+   "text": "people on the earth, moisten with the teaching of the heavenly rain,"
+  },
+  {
+   "ref": "7r.28",
+   "text": "and the earth hears wheat and wine and oil. That"
+  },
+  {
+   "ref": "7r.29",
+   "text": "is, that the people, from the teaching of God's word, bear fruit, as the earth [does]:"
+  },
+  {
+   "ref": "7r.30",
+   "text": "one a hundredfold yield of good works, one sixtyfold,"
+  },
+  {
+   "ref": "7r.31",
+   "text": "one thirtyfold. But this saying belongs especially"
+  },
+  {
+   "ref": "7r.32",
+   "text": "to the holy apostles, who with their preaching and with their signs"
+  },
+  {
+   "ref": "7r.33",
+   "text": "began at Jerusalem and made many a heart fruitful"
+  },
+  {
+   "ref": "7r.34",
+   "text": "in good works, when they God's word to the people everywhere"
+  },
+  {
+   "ref": "7v.1",
+   "text": "sowed, as the Psalter says: Into all the world their sound went out, and their"
+  },
+  {
+   "ref": "7v.2",
+   "text": "words to the end of the world. Likewise Hosea, chapter 6."
+  },
+  {
+   "ref": "7v.3",
+   "text": "Quasi diluculum praeparatus est egressus eius. That says this: As"
+  },
+  {
+   "ref": "7v.4",
+   "text": "the beginning of the light his going forth is prepared, and he comes"
+  },
+  {
+   "ref": "7v.5",
+   "text": "to us as a morning rain and as an evening rain of the earth."
+  },
+  {
+   "ref": "7v.6",
+   "text": "Gloss. By the morning rain, which gives the sown seed"
+  },
+  {
+   "ref": "7v.7",
+   "text": "warmth, our Lord Jesus Christ is signified, who is to us"
+  },
+  {
+   "ref": "7v.8",
+   "text": "a sweet morning rain whenever he kindles right faith with his"
+  },
+  {
+   "ref": "7v.9",
+   "text": "Holy Spirit in us. He is also a gentle"
+  },
+  {
+   "ref": "7v.10",
+   "text": "and a mild evening rain whenever he, in the evening, that"
+  },
+  {
+   "ref": "7v.11",
+   "text": "is, after the end of our life, brings us into his barn of eternal joys."
+  },
+  {
+   "ref": "7v.12",
+   "text": "Our Lord Jesus Christ is likened to the sweet and mild rain,"
+  },
+  {
+   "ref": "7v.13",
+   "text": "for as mild weather quickens the dead grain,"
+  },
+  {
+   "ref": "7v.14",
+   "text": "so his mercy and his goodness quicken the man"
+  },
+  {
+   "ref": "7v.15",
+   "text": "who was dead in sins. He says: As the beginning of the"
+  },
+  {
+   "ref": "7v.16",
+   "text": "light his going forth is prepared; for as the beginning of the light,"
+  },
+  {
+   "ref": "7v.17",
+   "text": "with which the day breaks forth, drives away the darkness and gladdens all the"
+  },
+  {
+   "ref": "7v.18",
+   "text": "world, so the birth of our Lord Jesus Christ [has] the dreadful"
+  },
+  {
+   "ref": "7v.19",
+   "text": "darkness of our sins with his mercy driven away,"
+  },
+  {
+   "ref": "7v.20",
+   "text": "in which we were dead before his birth, and has us with his"
+  },
+  {
+   "ref": "7v.21",
+   "text": "graces healed, when he of the pure maiden Saint Mary"
+  },
+  {
+   "ref": "7v.22",
+   "text": "was born. Likewise Hosea, chapter 11."
+  },
+  {
+   "ref": "7v.23",
+   "text": "Sicut mane transit, sic pertransiat rex Israel. That says this: As"
+  },
+  {
+   "ref": "7v.24",
+   "text": "the morning passes, so passes the king of Israel. Gloss."
+  },
+  {
+   "ref": "7v.25",
+   "text": "As if the prophet said: As gently and as mildly"
+  },
+  {
+   "ref": "7v.26",
+   "text": "lovely to look at as the dawn is when it rises, so lovely"
+  },
+  {
+   "ref": "7v.27",
+   "text": "and so gently and so joyfully will the heavenly king"
+  },
+  {
+   "ref": "7v.28",
+   "text": "be born into this world. Habakkuk, chapter 3."
+  },
+  {
+   "ref": "7v.29",
+   "text": "Domine, in medio duorum animalium cognosceris, etc. That says this:"
+  },
+  {
+   "ref": "7v.30",
+   "text": "Lord, between two beasts you will be known. Gloss."
+  },
+  {
+   "ref": "7v.31",
+   "text": "That happened when he, as a man, in his childhood, lay before"
+  },
+  {
+   "ref": "7v.32",
+   "text": "the ox and before the ass; then he became known to people,"
+  },
+  {
+   "ref": "7v.33",
+   "text": "as a prophet says: The ox knew its lord, and"
+  },
+  {
+   "ref": "7v.34",
+   "text": "the ass knew the manger of its lord. The two beasts knew"
+  },
+  {
+   "ref": "8r.1",
+   "text": "that is, in hell. His rod will be sent out of Zion, for"
+  },
+  {
+   "ref": "8r.2",
+   "text": "he is born of the royal lineage of Jerusalem, which is called"
+  },
+  {
+   "ref": "8r.3",
+   "text": "also Zion, after the mountain that lies by it. He says: I"
+  },
+  {
+   "ref": "8r.4",
+   "text": "have begotten you before the morning star. That is, that he before all"
+  },
+  {
+   "ref": "8r.5",
+   "text": "creation, without any beginning, has been in the eternal Godhead. Psalm."
+  },
+  {
+   "ref": "8r.6",
+   "text": "Signatum est super nos lumen vultus tui, etc. That says this:"
+  },
+  {
+   "ref": "8r.7",
+   "text": "Lord, the light of your countenance is signified over us."
+  },
+  {
+   "ref": "8r.8",
+   "text": "you have given joy in my heart. Gloss. The light"
+  },
+  {
+   "ref": "8r.9",
+   "text": "of the almighty God's countenance is our Lord Jesus Christ, who"
+  },
+  {
+   "ref": "8r.10",
+   "text": "is, and was signified over us when he was born into this world."
+  },
+  {
+   "ref": "8r.11",
+   "text": "For the almighty God could not be known by the people"
+  },
+  {
+   "ref": "8r.12",
+   "text": "until he sent the radiance of his countenance, Jesus Christ, onto this"
+  },
+  {
+   "ref": "8r.13",
+   "text": "world. From that, joy has come into the hearts of all believing people"
+  },
+  {
+   "ref": "8r.14",
+   "text": "who keep his commandment, to the eternal joys. For this may the pure"
+  },
+  {
+   "ref": "8r.15",
+   "text": "God be praised eternally. Amen."
+  },
+  {
+   "ref": "8r.16",
+   "text": "That our Lord Jesus Christ willed to be born as a man from the pure virgin Saint Mary's"
+  },
+  {
+   "ref": "8r.17",
+   "text": "body,"
+  },
+  {
+   "ref": "8r.18",
+   "text": "of this there is a fine testimony in the Old Law. For when Moses at one"
+  },
+  {
+   "ref": "8r.19",
+   "text": "time wished to go to the holy mountain, the holy"
+  },
+  {
+   "ref": "8r.20",
+   "text": "angel told him to stand still. Then he saw a fair bush burning bright and"
+  },
+  {
+   "ref": "8r.21",
+   "text": "clear, and when the fire vanished from it, the same"
+  },
+  {
+   "ref": "8r.22",
+   "text": "bush stood whole and fair, without any blemish. Gloss. The bush signifies"
+  },
+  {
+   "ref": "8r.23",
+   "text": "the pure and eternal virgin, our Lady Saint Mary,"
+  },
+  {
+   "ref": "8r.24",
+   "text": "who was kindled with the fire of the Holy Spirit, so that"
+  },
+  {
+   "ref": "8r.25",
+   "text": "she conceived the Son of the living God and bore him as a pure virgin,"
+  },
+  {
+   "ref": "8r.26",
+   "text": "and after the blessed birth has remained a pure and eternal virgin."
+  },
+  {
+   "ref": "8r.27",
+   "text": "Therefore she rightly has the highly praised names, that she is called"
+  },
+  {
+   "ref": "8r.28",
+   "text": "the mother of mercy, lady of heaven and of the"
+  },
+  {
+   "ref": "8r.29",
+   "text": "holy angels, mother of grace, daughter of the eternal God, and"
+  },
+  {
+   "ref": "8r.30",
+   "text": "mother of the heavenly King. May she also deign, through her"
+  },
+  {
+   "ref": "8r.31",
+   "text": "great goodness and through her countless virtues, to ask her dear Son, our"
+  },
+  {
+   "ref": "8r.32",
+   "text": "Lord Jesus Christ, on our behalf. AMEN."
+  },
+  {
+   "ref": "8v.1",
+   "text": "Gospel. Luke, chapter [2]. A."
+  },
+  {
+   "ref": "8v.2",
+   "text": "Factum est autem in diebus illis, exiit edictum a"
+  },
+  {
+   "ref": "8v.3",
+   "text": "Caesare Augusto, etc. That says this: It hap-pened"
+  },
+  {
+   "ref": "8v.4",
+   "text": "in those days that the emperor Augustus commanded"
+  },
+  {
+   "ref": "8v.5",
+   "text": "that all the world should be enrolled. This"
+  },
+  {
+   "ref": "8v.6",
+   "text": "first enrolment was made by the governor Cyrinus"
+  },
+  {
+   "ref": "8v.7",
+   "text": "in Syria. And all people went, each"
+  },
+  {
+   "ref": "8v.8",
+   "text": "person to his own town, to declare themselves there and present themselves. Now"
+  },
+  {
+   "ref": "8v.9",
+   "text": "Joseph also went from Galilee, from the town of Nazareth, into Judea, into"
+  },
+  {
+   "ref": "8v.10",
+   "text": "the town of King David that is called Bethlehem, because"
+  },
+  {
+   "ref": "8v.11",
+   "text": "he was of David's house and of his family, so that he"
+  },
+  {
+   "ref": "8v.12",
+   "text": "might declare and present himself there with Saint Mary, his wife,"
+  },
+  {
+   "ref": "8v.13",
+   "text": "who was pregnant. Now it happened, while they were there, the days were"
+  },
+  {
+   "ref": "8v.14",
+   "text": "fulfilled that she should give birth, and she bore her firstborn son, and wrapped him"
+  },
+  {
+   "ref": "8v.15",
+   "text": "in cloths and laid him in a manger, for she could find no room"
+  },
+  {
+   "ref": "8v.16",
+   "text": "under the roof. Now there were shepherds in the same region"
+  },
+  {
+   "ref": "8v.17",
+   "text": "who watched and kept guard over their flock. See, then our Lord's"
+  },
+  {
+   "ref": "8v.18",
+   "text": "angel stood by them, and God's brightness shone around them, and they were afraid"
+  },
+  {
+   "ref": "8v.19",
+   "text": "with great fear. Then the angel said to them: Do not be afraid;"
+  },
+  {
+   "ref": "8v.20",
+   "text": "take note, for I announce to you a great joy that shall be to all the people,"
+  },
+  {
+   "ref": "8v.21",
+   "text": "for today a saviour is born to you in David's town, that is"
+  },
+  {
+   "ref": "8v.22",
+   "text": "Christ, our Lord. And this shall be the sign to you: you will find the child"
+  },
+  {
+   "ref": "8v.23",
+   "text": "wrapped in cloths and laid in a manger. And suddenly there was with"
+  },
+  {
+   "ref": "8v.24",
+   "text": "the angel the multitude of the heavenly host, who praised God"
+  },
+  {
+   "ref": "8v.25",
+   "text": "and said: Praise and honour be to God in the highest heights, and on"
+  },
+  {
+   "ref": "8v.26",
+   "text": "earth peace to people of good will. And it happened, when the angels"
+  },
+  {
+   "ref": "8v.27",
+   "text": "departed from them into heaven, the shepherds said to one"
+  },
+  {
+   "ref": "8v.28",
+   "text": "another: Let us go as far as Bethlehem and see the word that has"
+  },
+  {
+   "ref": "8v.29",
+   "text": "happened there, that God has done and shown us. And they came"
+  },
+  {
+   "ref": "8v.30",
+   "text": "in haste, and found Saint Mary and Joseph and the child"
+  },
+  {
+   "ref": "8v.31",
+   "text": "that was laid in the manger, and they saw and recognised the truth"
+  },
+  {
+   "ref": "8v.32",
+   "text": "of the word that had been told them about the same child. And"
+  },
+  {
+   "ref": "8v.33",
+   "text": "all who heard it wondered, and also at what"
+  },
+  {
+   "ref": "9r.1",
+   "text": "darkness. The angels signify priests and teachers who announce to the people the"
+  },
+  {
+   "ref": "9r.2",
+   "text": "joy of the eternal kingdom of heaven. Bethlehem means"
+  },
+  {
+   "ref": "9r.3",
+   "text": "a house of bread, because the living bread was born there."
+  },
+  {
+   "ref": "9r.4",
+   "text": "The shepherds hastened there; so should we hasten to the living"
+  },
+  {
+   "ref": "9r.5",
+   "text": "bread, that is, to our Lord's body, who for our sake became"
+  },
+  {
+   "ref": "9r.6",
+   "text": "man. To him we should hasten, so that we give up all sin and"
+  },
+  {
+   "ref": "9r.7",
+   "text": "do good works; then we shall become worthy of the living bread of heaven."
+  },
+  {
+   "ref": "9r.8",
+   "text": "Amen. Many other signs also happened at once when our"
+  },
+  {
+   "ref": "9r.9",
+   "text": "Lord was born, which give true testimony to his birth,"
+  },
+  {
+   "ref": "9r.10",
+   "text": "that he is the Son of the living God. Some of them are written above;"
+  },
+  {
+   "ref": "9r.11",
+   "text": "the others are written further on. Our Lady stayed eight"
+  },
+  {
+   "ref": "9r.12",
+   "text": "days in Bethlehem. Many people came there who saw this truth"
+  },
+  {
+   "ref": "9r.13",
+   "text": "and heard [it] and praised God. That could not bend the hearts of the accursed"
+  },
+  {
+   "ref": "9r.14",
+   "text": "Jews; so they are still blind in right"
+  },
+  {
+   "ref": "9r.15",
+   "text": "faith. Christ's creation was like this. The"
+  },
+  {
+   "ref": "9r.16",
+   "text": "first creation of man is from the earth. And the second creation"
+  },
+  {
+   "ref": "9r.17",
+   "text": "from the man's rib. The third is from woman and"
+  },
+  {
+   "ref": "9r.18",
+   "text": "from man. The fourth is this: that without a man the man Jesus"
+  },
+  {
+   "ref": "9r.19",
+   "text": "Christ was born of the pure maiden, and therefore he calls"
+  },
+  {
+   "ref": "9r.20",
+   "text": "himself in the Gospel the Son of Man, because he was born only"
+  },
+  {
+   "ref": "9r.21",
+   "text": "of one human being and not of two, like other"
+  },
+  {
+   "ref": "9r.22",
+   "text": "people. The first and the second creation fell from God's favour"
+  },
+  {
+   "ref": "9r.23",
+   "text": "through their disobedience. In the third creation we are born"
+  },
+  {
+   "ref": "9r.24",
+   "text": "from the fall, and in the fourth creation we are revived"
+  },
+  {
+   "ref": "9r.25",
+   "text": "out of the fall. Signs of our Lord's birth."
+  },
+  {
+   "ref": "9r.26",
+   "text": "So that the blessed Christians may be the more strengthened in Christian faith,"
+  },
+  {
+   "ref": "9r.27",
+   "text": "and the false Jews and"
+  },
+  {
+   "ref": "9r.28",
+   "text": "heretics be put to shame, who would not believe in the birth of our Lord Jesus Christ"
+  },
+  {
+   "ref": "9r.29",
+   "text": "and still do not believe, hear the"
+  },
+  {
+   "ref": "9r.30",
+   "text": "signs and the wonders that happened at the time when our"
+  },
+  {
+   "ref": "9r.31",
+   "text": "Lord Jesus Christ was born. At that same rich birth"
+  },
+  {
+   "ref": "9r.32",
+   "text": "of our Lord Jesus Christ, the Son of the living God,"
+  },
+  {
+   "ref": "9r.33",
+   "text": "the heavenly angels rejoiced with great joy and sang"
+  },
+  {
+   "ref": "9r.34",
+   "text": "praise and honour to God in the high kingdom of heaven. People on earth also"
+  },
+  {
+   "ref": "9v.1",
+   "text": "rejoiced, that is, the shepherds, when they"
+  },
+  {
+   "ref": "9v.2",
+   "text": "heard the angelic song and praised God. The"
+  },
+  {
+   "ref": "9v.3",
+   "text": "senseless beasts, ox and ass, also rejoiced, for they well recognised their lord"
+  },
+  {
+   "ref": "9v.4",
+   "text": "and their creator, and praised and honoured him, and knelt"
+  },
+  {
+   "ref": "9v.5",
+   "text": "before the manger where he lay, and stood back"
+  },
+  {
+   "ref": "9v.6",
+   "text": "and ate nothing meanwhile. That is written in the book of a master"
+  },
+  {
+   "ref": "9v.7",
+   "text": "who was called Bartholomew. Eusebius also writes"
+  },
+  {
+   "ref": "9v.8",
+   "text": "in his chronicle that at that time, when farmers in the field"
+  },
+  {
+   "ref": "9v.9",
+   "text": "went ploughing with oxen, the oxen spoke to the farmers:"
+  },
+  {
+   "ref": "9v.10",
+   "text": "\"People will decrease, and the ears of grain will increase.\""
+  },
+  {
+   "ref": "9v.11",
+   "text": "The insensible creation also praised our Lord's birth."
+  },
+  {
+   "ref": "9v.12",
+   "text": "For in the land of Engaddi, where the vineyards"
+  },
+  {
+   "ref": "9v.13",
+   "text": "lie that bear balsam, those same vineyards revealed"
+  },
+  {
+   "ref": "9v.14",
+   "text": "the birth of the heavenly king, for that same night, although"
+  },
+  {
+   "ref": "9v.15",
+   "text": "it was winter, they blossomed beautifully and grew green, and the"
+  },
+  {
+   "ref": "9v.16",
+   "text": "balsam even ripened that same night. That was a great"
+  },
+  {
+   "ref": "9v.17",
+   "text": "power of God. And so all creatures, the heavenly and the earthly,"
+  },
+  {
+   "ref": "9v.18",
+   "text": "the sentient and also the senseless, proclaimed our Lord's birth"
+  },
+  {
+   "ref": "9v.19",
+   "text": "and praised him, except the false Jews alone."
+  },
+  {
+   "ref": "9v.20",
+   "text": "No sign can soften their hard hearts to the right faith;"
+  },
+  {
+   "ref": "9v.21",
+   "text": "therefore they too are eternally accursed. The holy"
+  },
+  {
+   "ref": "9v.22",
+   "text": "Pope Innocent writes that in heathen times,"
+  },
+  {
+   "ref": "9v.23",
+   "text": "long before our Lord's birth, there was such exceptional peace in Rome"
+  },
+  {
+   "ref": "9v.24",
+   "text": "for a good twelve years that no one remembered such peace, and"
+  },
+  {
+   "ref": "9v.25",
+   "text": "therefore they built in honour of Romulus, who had first founded Rome,"
+  },
+  {
+   "ref": "9v.26",
+   "text": "an exceptionally beautiful temple, and called that"
+  },
+  {
+   "ref": "9v.27",
+   "text": "same temple a temple of peace. Now there was also at that time"
+  },
+  {
+   "ref": "9v.28",
+   "text": "an idol in Rome called Apollo; that was a devil, and he often"
+  },
+  {
+   "ref": "9v.29",
+   "text": "gave the people answers out of the column that had been built in his honour."
+  },
+  {
+   "ref": "9v.30",
+   "text": "The Romans held the devil as a god, for they were heathens. Therefore"
+  },
+  {
+   "ref": "9v.31",
+   "text": "they asked him how long the beautiful building of the temple would remain and"
+  },
+  {
+   "ref": "9v.32",
+   "text": "endure. Then the idol answered them and said: \"It will stand as long as"
+  },
+  {
+   "ref": "9v.33",
+   "text": "until a virgin bears a child.\" Then the Romans said:"
+  },
+  {
+   "ref": "9v.34",
+   "text": "\"By this speech it will remain and stand forever,\" for it"
+  },
+  {
+   "ref": "10r.1",
+   "text": "seemed impossible to them that a virgin should ever bear a child."
+  },
+  {
+   "ref": "10r.2",
+   "text": "And therefore they had written on the temple's door: \"This is an eternal"
+  },
+  {
+   "ref": "10r.3",
+   "text": "temple of peace.\" Now mark what happened. Exactly on the night when"
+  },
+  {
+   "ref": "10r.4",
+   "text": "our Lady Saint Mary bore our Lord Jesus Christ, then"
+  },
+  {
+   "ref": "10r.5",
+   "text": "that same temple fell completely down, to the very foundation, and on that same spot"
+  },
+  {
+   "ref": "10r.6",
+   "text": "a beautiful church has been built in our Lady's honour; it is called"
+  },
+  {
+   "ref": "10r.7",
+   "text": "the New Church of Saint Mary. Our Lord's birth was also"
+  },
+  {
+   "ref": "10r.8",
+   "text": "proclaimed by the heavenly creation, for that same night when our Lord"
+  },
+  {
+   "ref": "10r.9",
+   "text": "saviour was born, it changed its gloom and its darkness"
+  },
+  {
+   "ref": "10r.10",
+   "text": "into the radiance of bright day. Pope Innocent also writes"
+  },
+  {
+   "ref": "10r.11",
+   "text": "that in Rome there was a spring which changed its flow of water"
+  },
+  {
+   "ref": "10r.12",
+   "text": "that same night into a flow of oil, and all the day of our"
+  },
+  {
+   "ref": "10r.13",
+   "text": "Lord's birth it was so overflowing that it flowed through the city as far as the"
+  },
+  {
+   "ref": "10r.14",
+   "text": "Tiber; for Sibyl had once prophesied: when a spring of oil"
+  },
+  {
+   "ref": "10r.15",
+   "text": "should spring forth, then the saviour of all the world would be born. Again, another"
+  },
+  {
+   "ref": "10r.16",
+   "text": "testimony of our Lord's birth: in the land of the Orient,"
+  },
+  {
+   "ref": "10r.17",
+   "text": "that is, where the sun rises, before our Lord's birth, after the emperor"
+  },
+  {
+   "ref": "10r.18",
+   "text": "Julius' time, so Eusebius writes, there appeared three beautiful suns"
+  },
+  {
+   "ref": "10r.19",
+   "text": "together in the sky, and afterwards they slowly went"
+  },
+  {
+   "ref": "10r.20",
+   "text": "together and became one sun. That signifies that the Father and the"
+  },
+  {
+   "ref": "10r.21",
+   "text": "Son and the Holy Spirit are one true Godhead. Pope Innocent"
+  },
+  {
+   "ref": "10r.22",
+   "text": "also writes: when the emperor Octavian with his"
+  },
+  {
+   "ref": "10r.23",
+   "text": "power was ruler of nearly all the world, he pleased the high"
+  },
+  {
+   "ref": "10r.24",
+   "text": "lords so well that they would have called upon him as a god. But"
+  },
+  {
+   "ref": "10r.25",
+   "text": "the emperor was wise and understood well that he was mortal like any other"
+  },
+  {
+   "ref": "10r.26",
+   "text": "man, and would not take the name of the immortal God upon himself."
+  },
+  {
+   "ref": "10r.27",
+   "text": "Yet the princes pressed him so hard that on their advice he sent for Sibyl"
+  },
+  {
+   "ref": "10r.28",
+   "text": "the prophetess and bade her find out for him whether in the world there would ever"
+  },
+  {
+   "ref": "10r.29",
+   "text": "be born one mightier than he was. Now it happened that this"
+  },
+  {
+   "ref": "10r.30",
+   "text": "same Sibyl was in the emperor's chamber on the day of our Lord's birth,"
+  },
+  {
+   "ref": "10r.31",
+   "text": "and wanted to find out the matter with her art and her wisdom. Then"
+  },
+  {
+   "ref": "10r.32",
+   "text": "exactly at midday there appeared a golden circle around the sun, and"
+  },
+  {
+   "ref": "10r.33",
+   "text": "in the midst of the circle was an exceedingly beautiful virgin,"
+  },
+  {
+   "ref": "10r.34",
+   "text": "and she had a little child in her lap. Sibyl showed that to the emperor;"
+  },
+  {
+   "ref": "10v.1",
+   "text": "he marvelled at this sight beyond measure and greatly. Then he heard a"
+  },
+  {
+   "ref": "10v.2",
+   "text": "voice that spoke thus: \"This virgin is the altar of heaven.\" Then Sibyl said"
+  },
+  {
+   "ref": "10v.3",
+   "text": "to the emperor: \"This child is greater and mightier than you.\" And"
+  },
+  {
+   "ref": "10v.4",
+   "text": "because of that, that same chamber was afterwards consecrated in our Lady's honour,"
+  },
+  {
+   "ref": "10v.5",
+   "text": "and is still called to this day Saint Mary of the Altar of Heaven."
+  },
+  {
+   "ref": "10v.6",
+   "text": "Orosius also writes that in the time of this same emperor Octavian,"
+  },
+  {
+   "ref": "10v.7",
+   "text": "one day, around the hour of terce, when the sky was bright and"
+  },
+  {
+   "ref": "10v.8",
+   "text": "clear, a circle appeared like a beautiful rainbow"
+  },
+  {
+   "ref": "10v.9",
+   "text": "in the sky, and had encompassed all the world. By this"
+  },
+  {
+   "ref": "10v.10",
+   "text": "the emperor understood that he was born who had created all the world,"
+  },
+  {
+   "ref": "10v.11",
+   "text": "and would no longer let himself be called a god. Also"
+  },
+  {
+   "ref": "10v.12",
+   "text": "Timothy, who has written much history, writes that he found in the"
+  },
+  {
+   "ref": "10v.13",
+   "text": "old chronicles of the Roman emperors that when Octavian"
+  },
+  {
+   "ref": "10v.14",
+   "text": "in the thirty-fifth year had been emperor, then"
+  },
+  {
+   "ref": "10v.15",
+   "text": "he went one day to where his gods were, and asked them who after him"
+  },
+  {
+   "ref": "10v.16",
+   "text": "would bear the open power. Then he heard a voice that spoke"
+  },
+  {
+   "ref": "10v.17",
+   "text": "to him: 'A heavenly child is born of the living God before all"
+  },
+  {
+   "ref": "10v.18",
+   "text": "time; it will shortly be born as a man on this world of a"
+  },
+  {
+   "ref": "10v.19",
+   "text": "pure and clear maiden; he has power over all the world.'"
+  },
+  {
+   "ref": "10v.20",
+   "text": "When the emperor heard that, he made at that same place an altar"
+  },
+  {
+   "ref": "10v.21",
+   "text": "and named it thus: 'This is the altar of the living God's son.'"
+  },
+  {
+   "ref": "10v.22",
+   "text": "This same Octavian also remitted to the Romans all their debts and"
+  },
+  {
+   "ref": "10v.23",
+   "text": "their dues at the time when our Lord was born, and yet this same"
+  },
+  {
+   "ref": "10v.24",
+   "text": "emperor knew nothing at all of our Lord's birth. See, that was a"
+  },
+  {
+   "ref": "10v.25",
+   "text": "sign that the Lord was born who has power to forgive all the world"
+  },
+  {
+   "ref": "10v.26",
+   "text": "its sins. Saint Jerome also writes that in"
+  },
+  {
+   "ref": "10v.27",
+   "text": "the night when Christ was born, all those died who against human"
+  },
+  {
+   "ref": "10v.28",
+   "text": "nature had sinned, such as sodomites, male and female."
+  },
+  {
+   "ref": "10v.29",
+   "text": "See what great testimony of the pure Christ's birth from the"
+  },
+  {
+   "ref": "10v.30",
+   "text": "eternal and pure maiden, Saint Mary. Our"
+  },
+  {
+   "ref": "10v.31",
+   "text": "Lord's birth has also arisen profitable to the human race,"
+  },
+  {
+   "ref": "10v.32",
+   "text": "for our enemy the devil no longer has power as he had before."
+  },
+  {
+   "ref": "10v.33",
+   "text": "Therefore one reads that the holy abbot Saint Hugh of Cluny"
+  },
+  {
+   "ref": "10v.34",
+   "text": "on the holy eve of Christmas saw our Lady Saint Mary"
+  },
+  {
+   "ref": "11r.1",
+   "text": "carrying her son on her arm, and she said: 'Here is the day"
+  },
+  {
+   "ref": "11r.2",
+   "text": "on which the prophecy of all the prophets is renewed. Where now is"
+  },
+  {
+   "ref": "11r.3",
+   "text": "the enemy who formerly prevailed over this human race?'"
+  },
+  {
+   "ref": "150r.1",
+   "text": "[poverty], for according to his humanity he had nothing with which he could"
+  },
+  {
+   "ref": "150r.2",
+   "text": "have paid the small tax; but according to the Godhead, which dwells in him and with him,"
+  },
+  {
+   "ref": "150r.3",
+   "text": "and was and is eternal, he had whatever he wanted and whenever he wanted."
+  },
+  {
+   "ref": "150r.4",
+   "text": "Yet it was so ordained by the eternal Godhead that according to his humanity"
+  },
+  {
+   "ref": "150r.5",
+   "text": "he had to suffer poverty and the passion. To be understood spiritually:"
+  },
+  {
+   "ref": "150r.6",
+   "text": "Christ is the fish, the world is the sea, and the hook is death; and"
+  },
+  {
+   "ref": "150r.7",
+   "text": "the penny in the fish's mouth is the reward of our redemption, which Christ"
+  },
+  {
+   "ref": "150r.8",
+   "text": "proclaimed with his mouth. Therefore the penny was found in the fish's"
+  },
+  {
+   "ref": "150r.9",
+   "text": "mouth: that is, from the mouth of our Lord Jesus Christ is proclaimed to us"
+  },
+  {
+   "ref": "150r.10",
+   "text": "and revealed the reward of the eternal kingdom of heaven, so that if we keep his commandment"
+  },
+  {
+   "ref": "150r.11",
+   "text": "and his teaching, then we too become free and released"
+  },
+  {
+   "ref": "150r.12",
+   "text": "from the tax to which we were bound to the devil by our sins."
+  },
+  {
+   "ref": "150r.13",
+   "text": "One may also interpret it in another way, thus: the person who wishes to become free from the devil's"
+  },
+  {
+   "ref": "150r.14",
+   "text": "tax should go to the sea, that is, with the bitterness of the recognition"
+  },
+  {
+   "ref": "150r.15",
+   "text": "of his sin, and cast the hook with the whole contrition of his heart,"
+  },
+  {
+   "ref": "150r.16",
+   "text": "and open his mouth in pure confession, and give the penny of complete"
+  },
+  {
+   "ref": "150r.17",
+   "text": "penance; then the sinner becomes free of the tax which he owed"
+  },
+  {
+   "ref": "150r.18",
+   "text": "to the devil. The Pharisees and the hypocrites took counsel how they might speak with our"
+  },
+  {
+   "ref": "150r.19",
+   "text": "Lord so that they might catch him therein, and they asked him"
+  },
+  {
+   "ref": "150r.20",
+   "text": "whether it was right to give tax to the emperor or not. Matthew 22 D."
+  },
+  {
+   "ref": "150r.21",
+   "text": "Then the Pharisees went away and took counsel how they might catch Jesus in [his] speech."
+  },
+  {
+   "ref": "150r.22",
+   "text": "Mark 12 d. And they send to him some of the Pharisees."
+  },
+  {
+   "ref": "150r.23",
+   "text": "Luke 20 c. And watching, they sent spies, etc."
+  },
+  {
+   "ref": "150r.24",
+   "text": "Then the Pharisees and the masters turned away from Jesus"
+  },
+  {
+   "ref": "150r.25",
+   "text": "and knew well that he had spoken the parable about them, and they took"
+  },
+  {
+   "ref": "150r.26",
+   "text": "counsel how they might catch him out in his speech, so that they might seize him and"
+  },
+  {
+   "ref": "150r.27",
+   "text": "hand him over to the princes and the authorities; and they sent hypocrites"
+  },
+  {
+   "ref": "150r.28",
+   "text": "to him together with Herod's servants, and they said: 'Master, we know well"
+  },
+  {
+   "ref": "150r.29",
+   "text": "that you are truthful and that you teach the way of God in truth,"
+  },
+  {
+   "ref": "150r.30",
+   "text": "and you regard no one, for you do not look at people's appearance."
+  },
+  {
+   "ref": "150r.31",
+   "text": "Therefore tell us: what do you think? Is it right that one should"
+  },
+  {
+   "ref": "150r.32",
+   "text": "give tribute to the emperor, or not?' Jesus recognised their wickedness and said:"
+  },
+  {
+   "ref": "150r.33",
+   "text": "'Why do you tempt me, you hypocrites? Now show me the tribute"
+  },
+  {
+   "ref": "150r.34",
+   "text": "penny.' Then they brought him a penny, and Jesus said"
+  },
+  {
+   "ref": "150v.1",
+   "text": "to them: 'Whose is this image and the inscription?' They said to him:"
+  },
+  {
+   "ref": "150v.2",
+   "text": "'The emperor's.' Then Jesus said to them: 'Therefore give back to the emperor"
+  },
+  {
+   "ref": "150v.3",
+   "text": "what is the emperor's, and give to God what is God's.' And those who"
+  },
+  {
+   "ref": "150v.4",
+   "text": "heard it marvelled, and left him and went on. Gloss."
+  },
+  {
+   "ref": "150v.5",
+   "text": "In the time of the emperor Augustus, who ordered the enrolment at the time"
+  },
+  {
+   "ref": "150v.6",
+   "text": "when our Lord was born, that all the world should be enrolled,"
+  },
+  {
+   "ref": "150v.7",
+   "text": "at that same time the land of Judaea first became tributary"
+  },
+  {
+   "ref": "150v.8",
+   "text": "to Rome; and Herod was appointed to collect that same tribute,"
+  },
+  {
+   "ref": "150v.9",
+   "text": "the son of Antipater, and he was also made king over the"
+  },
+  {
+   "ref": "150v.10",
+   "text": "Jews; that too the emperor Augustus did. And yet Herod had been a heathen"
+  },
+  {
+   "ref": "150v.11",
+   "text": "and became a proselyte through circumcision. And over"
+  },
+  {
+   "ref": "150v.12",
+   "text": "that same tribute there was great division and strife among the people."
+  },
+  {
+   "ref": "150v.13",
+   "text": "Some said one should rightly give the tribute to the emperor,"
+  },
+  {
+   "ref": "150v.14",
+   "text": "since he created peace and ease for them and fought for them against their enemies."
+  },
+  {
+   "ref": "150v.15",
+   "text": "But the wicked Pharisees said that God's people, that is"
+  },
+  {
+   "ref": "150v.16",
+   "text": "the Jews, should give no other tribute, and should no longer be subject to worldly commands"
+  },
+  {
+   "ref": "150v.17",
+   "text": "except as was commanded them in the Law. And because of this"
+  },
+  {
+   "ref": "150v.18",
+   "text": "strife the Pharisees sent to our Lord and bade them ask him in falseness"
+  },
+  {
+   "ref": "150v.19",
+   "text": "about the tribute; for if he had said one should"
+  },
+  {
+   "ref": "150v.20",
+   "text": "not give tribute to the emperor, they could say he was"
+  },
+  {
+   "ref": "150v.21",
+   "text": "a firebrand and the leader of the strife; but had he flatly"
+  },
+  {
+   "ref": "150v.22",
+   "text": "said one should give tribute to the emperor, they would have said"
+  },
+  {
+   "ref": "150v.23",
+   "text": "he acted and spoke against the commandment of the Law and the Law's ordinance. Our"
+  },
+  {
+   "ref": "150v.24",
+   "text": "Lord knew this well and well understood their hypocrisy, and answered them so that they"
+  },
+  {
+   "ref": "150v.25",
+   "text": "could not catch him out, as is written above. At the time"
+  },
+  {
+   "ref": "150v.26",
+   "text": "when the Pharisees took counsel how they might catch our Lord out"
+  },
+  {
+   "ref": "150v.27",
+   "text": "in his speech, Prince Herod too had come to the feast"
+  },
+  {
+   "ref": "150v.28",
+   "text": "day, and had brought heathen knights there with him; these"
+  },
+  {
+   "ref": "150v.29",
+   "text": "asked our Lord about the emperor's tribute, for the Jews were now in doubt"
+  },
+  {
+   "ref": "150v.30",
+   "text": "whether they should give the tribute or not; and for that same"
+  },
+  {
+   "ref": "150v.31",
+   "text": "matter they were afterwards attacked by the Romans. When"
+  },
+  {
+   "ref": "150v.32",
+   "text": "the tempters had shown our Lord the penny, he said:"
+  },
+  {
+   "ref": "150v.33",
+   "text": "'Give the emperor what is his', such as toll and customs and other"
+  },
+  {
+   "ref": "150v.34",
+   "text": "dues. Let those mark this who gladly evade customs and toll"
+  },
+  {
+   "ref": "151r.1",
+   "text": "if they can, and claim to have done no wrong. He also said:"
+  },
+  {
+   "ref": "151r.2",
+   "text": "'Give God what is God's', such as tithe and offering. Let those mark this who, when"
+  },
+  {
+   "ref": "151r.3",
+   "text": "they are to give the tithe, give as little as they can"
+  },
+  {
+   "ref": "151r.4",
+   "text": "and say: 'Shall I give my labour to the priest or to the layman?"
+  },
+  {
+   "ref": "151r.5",
+   "text": "I will not do that. Let him be content with this much, if he will.' Such a one has"
+  },
+  {
+   "ref": "151r.6",
+   "text": "transgressed God's commandment and his teaching. Then some say: 'I will not"
+  },
+  {
+   "ref": "151r.7",
+   "text": "make offerings to the priest; he has too much already; I will give it to poor people.' He thinks"
+  },
+  {
+   "ref": "151r.8",
+   "text": "and does great wrong, for one does not make offerings to the priests for"
+  },
+  {
+   "ref": "151r.9",
+   "text": "love of them, but for God's justice. One should not cut short the offering for the sake of alms,"
+  },
+  {
+   "ref": "151r.10",
+   "text": "nor the alms for the sake of the offering. When our Lord"
+  },
+  {
+   "ref": "151r.11",
+   "text": "had put the Pharisees to shame, as stands in the previous Gospel"
+  },
+  {
+   "ref": "151r.12",
+   "text": "and [when] they tested him about the tribute, whether they could catch him out,"
+  },
+  {
+   "ref": "151r.13",
+   "text": "that was a wretched folly, that they thought to catch him"
+  },
+  {
+   "ref": "151r.14",
+   "text": "in his speech, in whom the heavenly wisdom was and is. All that was caused by"
+  },
+  {
+   "ref": "151r.15",
+   "text": "their false greed. The penny which they showed our Lord"
+  },
+  {
+   "ref": "151r.16",
+   "text": "was at that time worth ten common pennies, and the emperor's"
+  },
+  {
+   "ref": "151r.17",
+   "text": "image was on it, and his name was written around it. Our"
+  },
+  {
+   "ref": "151r.18",
+   "text": "Lord said: Show me the *numisma*. That is properly the stamp that"
+  },
+  {
+   "ref": "151r.19",
+   "text": "is on the penny; we call that a *gebræche* [stamp]."
+  },
+  {
+   "ref": "151r.20",
+   "text": "Our Lord asked whose the image and the inscription were. He did not do that"
+  },
+  {
+   "ref": "151r.21",
+   "text": "because he did not know it, but so that they could not"
+  },
+  {
+   "ref": "151r.22",
+   "text": "gainsay his answer. Then the Jews said: It is the emperor's."
+  },
+  {
+   "ref": "151r.23",
+   "text": "Saint Jerome says: Tiberius was emperor at the time when our"
+  },
+  {
+   "ref": "151r.24",
+   "text": "Lord was martyred, for all Roman kings are called emperor,"
+  },
+  {
+   "ref": "151r.25",
+   "text": "that is from the first and high emperor Augustus. Our Lord"
+  },
+  {
+   "ref": "151r.26",
+   "text": "bade [them] give the emperor what is his, that is, worldly service, and give"
+  },
+  {
+   "ref": "151r.27",
+   "text": "God what is his, that is, spiritual services. Saint Ambrose says:"
+  },
+  {
+   "ref": "151r.28",
+   "text": "Just as the earthly king demands the penny that is struck after his"
+  },
+  {
+   "ref": "151r.29",
+   "text": "image, so our Lord God demands the soul of man, which is"
+  },
+  {
+   "ref": "151r.30",
+   "text": "stamped after his divine image. Therefore, if you do not"
+  },
+  {
+   "ref": "151r.31",
+   "text": "want to become indebted to the emperor, you should keep nothing"
+  },
+  {
+   "ref": "151r.32",
+   "text": "that belongs to the world; so you should also give God all that"
+  },
+  {
+   "ref": "151r.33",
+   "text": "belongs to him, and then you may also well be called our Lord's disciple"
+  },
+  {
+   "ref": "151r.34",
+   "text": "and his, when for his sake you leave all that the world"
+  },
+  {
+   "ref": "151v.1",
+   "text": "belongs to. Well for him who does that. To our Lord came the Sadducees"
+  },
+  {
+   "ref": "151v.2",
+   "text": "and asked him, and said: a woman who had been wife to seven men,"
+  },
+  {
+   "ref": "151v.3",
+   "text": "and when [they] rose again, whose wife she would then be. With Matthew 22, L."
+  },
+  {
+   "ref": "151v.4",
+   "text": "\"On that day the Sadducees came to Jesus, who say there is no resurrection.\""
+  },
+  {
+   "ref": "151v.5",
+   "text": "Mark 12: \"And the Sadducees come to him, who say there is no resurrection.\""
+  },
+  {
+   "ref": "151v.6",
+   "text": "Luke 20, D: \"But some of the Sadducees came, who deny that there is a resurrection.\""
+  },
+  {
+   "ref": "151v.7",
+   "text": "On the same day the"
+  },
+  {
+   "ref": "151v.8",
+   "text": "Sadducees went to Jesus, who do not believe in the resurrection, and declare the resurrection is"
+  },
+  {
+   "ref": "151v.9",
+   "text": "not, and they asked our Lord and said: \"Master, Moses has"
+  },
+  {
+   "ref": "151v.10",
+   "text": "written to us and said: if someone dies without heirs and leaves a"
+  },
+  {
+   "ref": "151v.11",
+   "text": "wife, his brother may well take her as wife, so that he"
+  },
+  {
+   "ref": "151v.12",
+   "text": "may raise up a seed for his brother. Now there were among us seven brothers,"
+  },
+  {
+   "ref": "151v.13",
+   "text": "and the first took a wife and died without children. Then she was taken by"
+  },
+  {
+   "ref": "151v.14",
+   "text": "the second brother; he too died without children; likewise the third, and"
+  },
+  {
+   "ref": "151v.15",
+   "text": "even the seventh also died without heirs. At the very last"
+  },
+  {
+   "ref": "151v.16",
+   "text": "the woman died too. Therefore at the resurrection, whose wife will she be among the"
+  },
+  {
+   "ref": "151v.17",
+   "text": "seven, for they have all had her?\" Then Jesus answered him and said:"
+  },
+  {
+   "ref": "151v.18",
+   "text": "\"You are in error, and know neither the Scripture nor God's power. For at the"
+  },
+  {
+   "ref": "151v.19",
+   "text": "last resurrection they marry no more, neither man nor woman, but"
+  },
+  {
+   "ref": "151v.20",
+   "text": "they are as the angels of God. The children of this world marry and are given"
+  },
+  {
+   "ref": "151v.21",
+   "text": "in marriage, but those who are held worthy in that world, when"
+  },
+  {
+   "ref": "151v.22",
+   "text": "they rise from death, do not wed, and they are not joined"
+  },
+  {
+   "ref": "151v.23",
+   "text": "in marriage, and they also die no more, for they are like the"
+  },
+  {
+   "ref": "151v.24",
+   "text": "angels of God in the heavens, and become children of God, since they are"
+  },
+  {
+   "ref": "151v.25",
+   "text": "children of the resurrection. And have you not read, concerning the resurrection of the dead, what"
+  },
+  {
+   "ref": "151v.26",
+   "text": "is written in the book of Moses which he wrote, about the burning"
+  },
+  {
+   "ref": "151v.27",
+   "text": "bush, that God spoke to him thus: I am the God of Abraham, the God of Isaac,"
+  },
+  {
+   "ref": "151v.28",
+   "text": "and the God of Jacob? He is not the God of the dead, but of the living. Therefore"
+  },
+  {
+   "ref": "151v.29",
+   "text": "you go badly astray, for all live to him.\" When the tax-gatherers heard that,"
+  },
+  {
+   "ref": "151v.30",
+   "text": "they all marvelled at his teaching. Gloss: On the same day, when the question"
+  },
+  {
+   "ref": "151v.31",
+   "text": "about the tax had taken place, the Sadducees went to our Lord"
+  },
+  {
+   "ref": "151v.32",
+   "text": "and asked him about the resurrection, as stands in the Gospel. Now there were"
+  },
+  {
+   "ref": "151v.33",
+   "text": "at that time two heretical sects among the Jews: these were the Pharisees and"
+  },
+  {
+   "ref": "151v.34",
+   "text": "the Sadducees. The Pharisees kept the statutes which their forefathers had laid down for them,"
+  },
+  {
+   "ref": "152r.1",
+   "text": "and left our Lord's commandment aside, and yet they believed in the resurrection"
+  },
+  {
+   "ref": "152r.2",
+   "text": "of the soul and of the body. But the Sadducees declared that when a person died,"
+  },
+  {
+   "ref": "152r.3",
+   "text": "soul and body were dead forever, like those of a beast, or else the dead"
+  },
+  {
+   "ref": "152r.4",
+   "text": "person's soul passed into another body. And in that belief there are still"
+  },
+  {
+   "ref": "152r.5",
+   "text": "some whom logic leads astray, and they are thus in heretical belief."
+  },
+  {
+   "ref": "152r.6",
+   "text": "In the old Law, according to the Scripture, people were compelled to marry,"
+  },
+  {
+   "ref": "152r.7",
+   "text": "but in the new Law chastity is praised and commended before God. The Sadducees"
+  },
+  {
+   "ref": "152r.8",
+   "text": "told our Lord a tale about the seven brothers, just as if"
+  },
+  {
+   "ref": "152r.9",
+   "text": "they wished to prove by it that there was no resurrection. But that our Lord"
+  },
+  {
+   "ref": "152r.10",
+   "text": "answered these same heretics, he did for the sake of the pure who stood by,"
+  },
+  {
+   "ref": "152r.11",
+   "text": "so that they should not be neglected in right belief. For although"
+  },
+  {
+   "ref": "152r.12",
+   "text": "people at the general resurrection no longer marry, nor have sinful"
+  },
+  {
+   "ref": "152r.13",
+   "text": "dwelling with one another, and yet have the same form of body there"
+  },
+  {
+   "ref": "152r.14",
+   "text": "as here, still no will nor desire carries them to sins."
+  },
+  {
+   "ref": "152r.15",
+   "text": "For God created the human race for this, that they should,"
+  },
+  {
+   "ref": "152r.16",
+   "text": "according to the Law, multiply in this world until the number of the elect is fulfilled."
+  },
+  {
+   "ref": "152r.17",
+   "text": "After that, when this happens and God has judged, then God will"
+  },
+  {
+   "ref": "152r.18",
+   "text": "not need the increase of mankind; so the desire for sins is also gone,"
+  },
+  {
+   "ref": "152r.19",
+   "text": "as is written here in this Gospel, that there they then neither man"
+  },
+  {
+   "ref": "152r.20",
+   "text": "nor woman take [spouses] with any sinful desire. Our Lord"
+  },
+  {
+   "ref": "152r.21",
+   "text": "tells the Sadducees what is written in the old Law about the resurrection, thus:"
+  },
+  {
+   "ref": "152r.22",
+   "text": "I am the God of Abraham, and the God of Isaac, and the God of Jacob. Three"
+  },
+  {
+   "ref": "152r.23",
+   "text": "times the name God is written there; by that the Holy Trinity is"
+  },
+  {
+   "ref": "152r.24",
+   "text": "signified: the Father, and the Son, and the Holy Spirit. Our Lord said: God"
+  },
+  {
+   "ref": "152r.25",
+   "text": "is not the God of the dead, but of the living. This is to be understood thus: the living"
+  },
+  {
+   "ref": "152r.26",
+   "text": "are those who come to eternal life; the dead are those who come to eternal"
+  },
+  {
+   "ref": "152r.27",
+   "text": "hell, for they are called dead because they are eternally dead to"
+  },
+  {
+   "ref": "152r.28",
+   "text": "all joys and to all graces. Of these same dead our Lord"
+  },
+  {
+   "ref": "152r.29",
+   "text": "God is not God, for they are rejected and cast out from his graces."
+  },
+  {
+   "ref": "152r.30",
+   "text": "Yet by his power and by his command he is lord and ruler"
+  },
+  {
+   "ref": "152r.31",
+   "text": "of heaven and earth, and of hell too. That is to be understood thus:"
+  },
+  {
+   "ref": "152r.32",
+   "text": "in his name and in his power every knee bows,"
+  },
+  {
+   "ref": "152r.33",
+   "text": "of the heavenly, and of the earthly, and of the hellish. The heavenly:"
+  },
+  {
+   "ref": "152r.34",
+   "text": "that is, of the holy angels; the earthly: that is, of the people on earth;"
+  },
+  {
+   "ref": "152v.1",
+   "text": "the hellish: that is, of the devils in hell. They honour and fear"
+  },
+  {
+   "ref": "152v.2",
+   "text": "this name Jesus, all of them. \"On the same day,\" says the Gospel:"
+  },
+  {
+   "ref": "152v.3",
+   "text": "that was on Monday, when the fig tree withered. As Chrysostom"
+  },
+  {
+   "ref": "152v.4",
+   "text": "says, on one day many disputes and attacks took place against"
+  },
+  {
+   "ref": "152v.5",
+   "text": "our Lord, for this reason: since they could not overcome him with truth,"
+  },
+  {
+   "ref": "152v.6",
+   "text": "that they might yet have made him so weary with questions that they"
+  },
+  {
+   "ref": "152v.7",
+   "text": "would thereby have overcome him. That too was a foolish notion"
+  },
+  {
+   "ref": "152v.8",
+   "text": "on their part, for he never wearied of anything that belongs to the salvation"
+  },
+  {
+   "ref": "152v.9",
+   "text": "of man's soul. The Sadducees and their followers do not believe in the resurrection,"
+  },
+  {
+   "ref": "152v.10",
+   "text": "or that angel or soul is anything, and yet seemed holy people. The"
+  },
+  {
+   "ref": "152v.11",
+   "text": "Sadducees asked our Lord about the woman who had had the seven brothers as"
+  },
+  {
+   "ref": "152v.12",
+   "text": "husbands, whose wife she would be among the seven in that world,"
+  },
+  {
+   "ref": "152v.13",
+   "text": "as if they were saying: by whatever right she is the wife of one,"
+  },
+  {
+   "ref": "152v.14",
+   "text": "by the same right she is the wife of the other; thus she would be wife of them all,"
+  },
+  {
+   "ref": "152v.15",
+   "text": "wife of seven there; that cannot be. Therefore they would have it that the resurrection"
+  },
+  {
+   "ref": "152v.16",
+   "text": "did not exist. Our Lord broke their question with his answer, as is written"
+  },
+  {
+   "ref": "152v.17",
+   "text": "above, for people are in that world as the angels, that is,"
+  },
+  {
+   "ref": "152v.18",
+   "text": "immortal and impassible. Rabanus says: those who with the glory of the"
+  },
+  {
+   "ref": "152v.19",
+   "text": "resurrection are renewed are thenceforth immortal and without all desire"
+  },
+  {
+   "ref": "152v.20",
+   "text": "for bodily things. Chrysostom also says: O, how foolish are those who"
+  },
+  {
+   "ref": "152v.21",
+   "text": "suppose that it is in that world as in this. For because"
+  },
+  {
+   "ref": "152v.22",
+   "text": "we die in this world, for that reason we are also born in this world,"
+  },
+  {
+   "ref": "152v.23",
+   "text": "and for that reason this world marries, so that if one dies off, the other may be"
+  },
+  {
+   "ref": "152v.24",
+   "text": "born. But in that world no one dies; therefore there is no need to marry"
+  },
+  {
+   "ref": "152v.25",
+   "text": "in that world, for people are then without desire for any sins,"
+  },
+  {
+   "ref": "152v.26",
+   "text": "but they are as the angels of God. When our Lord had silenced the Sadducees,"
+  },
+  {
+   "ref": "152v.27",
+   "text": "then one of the masters of the Pharisees asked him which was the first and the greatest"
+  },
+  {
+   "ref": "152v.28",
+   "text": "commandment in the Law. Of this Matthew 22, F says:"
+  },
+  {
+   "ref": "152v.29",
+   "text": "\"But the Pharisees, hearing that Jesus [had put the Sadducees to] silence.\" Matthew 12, D."
+  },
+  {
+   "ref": "152v.30",
+   "text": "\"And one of the scribes came up.\" Luke 20, D. \"And some of the scribes"
+  },
+  {
+   "ref": "152v.31",
+   "text": "answering.\" And when the Pharisees had gathered, Jesus proved"
+  },
+  {
+   "ref": "152v.32",
+   "text": "to them with the Scripture that Christ was not David's son. Matthew 25, B."
+  },
+  {
+   "ref": "152v.33",
+   "text": "\"Now when the Pharisees were gathered together, Jesus asked them, saying: What"
+  },
+  {
+   "ref": "152v.34",
+   "text": "[do you think].\" Mark 12, E. \"And Jesus answering said, while teaching in the temple,\" etc."
+  },
+  {
+   "ref": "153r.1",
+   "text": "Luke 20, E. \"And he said to them: How do they say that Christ is the son of David?\""
+  },
+  {
+   "ref": "153r.2",
+   "text": "And when the Pharisees heard that Jesus had"
+  },
+  {
+   "ref": "153r.3",
+   "text": "silenced the Sadducees in this way, and they dared not question him any more, they"
+  },
+  {
+   "ref": "153r.4",
+   "text": "agreed together, and one, who was a teacher of the Law, tested him with a question and said:"
+  },
+  {
+   "ref": "153r.5",
+   "text": "\"Master, you have spoken well. Now what is the first and the greatest commandment"
+  },
+  {
+   "ref": "153r.6",
+   "text": "in the Law?\" Jesus said to him: \"Now hear and mark, Israel: your Lord"
+  },
+  {
+   "ref": "153r.7",
+   "text": "God is one God. Love your Lord God with all your soul, with all"
+  },
+  {
+   "ref": "153r.8",
+   "text": "your heart, and with all your mind, and with all your"
+  },
+  {
+   "ref": "153r.9",
+   "text": "strength. That is the first commandment and the greatest. And the second is like"
+  },
+  {
+   "ref": "153r.10",
+   "text": "it: love your neighbour as yourself. No higher and"
+  },
+  {
+   "ref": "153r.11",
+   "text": "greater commandment is there than these two, and on these two commandments hang the Law and"
+  },
+  {
+   "ref": "153r.12",
+   "text": "the prophets.\" Then the master said to Jesus: \"Master, you have spoken well,"
+  },
+  {
+   "ref": "153r.13",
+   "text": "with truth, for there is only one God, and there is no other besides"
+  },
+  {
+   "ref": "153r.14",
+   "text": "him, and it is right that one should love him with all the heart, with all the mind, and"
+  },
+  {
+   "ref": "153r.15",
+   "text": "with all the soul, and with all the strength, and that one should love one's neighbour"
+  },
+  {
+   "ref": "153r.16",
+   "text": "as oneself. That is above all sacrifice.\" Jesus saw that he had answered"
+  },
+  {
+   "ref": "153r.17",
+   "text": "wisely, and said to him: \"You are not far from the kingdom of God.\" And no one"
+  },
+  {
+   "ref": "153r.18",
+   "text": "dared question him any more then. And when they had gathered, Jesus asked them"
+  },
+  {
+   "ref": "153r.19",
+   "text": "and said: \"What do you think of Christ? Whose son is he?\" They"
+  },
+  {
+   "ref": "153r.20",
+   "text": "answered him and said: \"David's son.\" Jesus said to them: \"How do"
+  },
+  {
+   "ref": "153r.21",
+   "text": "the Pharisees call him, and they say Christ is David's son? How does David in"
+  },
+  {
+   "ref": "153r.22",
+   "text": "the spirit call him Lord? And he says thus: The Lord said to my Lord: Sit"
+  },
+  {
+   "ref": "153r.23",
+   "text": "at my right hand, until I make your enemies the footstool of your feet."
+  },
+  {
+   "ref": "153r.24",
+   "text": "Since David then calls him Lord, how, or from where, is he then"
+  },
+  {
+   "ref": "153r.25",
+   "text": "his son?\" And no one could answer him a word. Nor did anyone dare"
+  },
+  {
+   "ref": "153r.26",
+   "text": "from that same day question him any more. And Jesus said openly, so that"
+  },
+  {
+   "ref": "153r.27",
+   "text": "the people heard it: \"Beware of the masters who like to walk in the"
+  },
+  {
+   "ref": "153r.28",
+   "text": "marketplaces and want to be greeted, and want to sit uppermost in the"
+  },
+  {
+   "ref": "153r.29",
+   "text": "schools and at the feasts, and devour the houses of widows through their"
+  },
+  {
+   "ref": "153r.30",
+   "text": "long prayers. They will receive the longer damnation.\" Gloss:"
+  },
+  {
+   "ref": "153r.31",
+   "text": "When our Lord Jesus Christ had silenced the Pharisees, still one of the"
+  },
+  {
+   "ref": "153r.32",
+   "text": "masters of the Jews asked him what was the greater commandment in the Law. Our Lord answered"
+  },
+  {
+   "ref": "153r.33",
+   "text": "as the Gospel says. This means that we should with all our heart"
+  },
+  {
+   "ref": "153r.34",
+   "text": "confess the living God: the Father, and the Son, and"
+  },
+  {
+   "ref": "153v.1",
+   "text": "the Holy Spirit; that is, with heart, with soul, and with mind. That is"
+  },
+  {
+   "ref": "153v.2",
+   "text": "the greatest and the first commandment in the Law. The second is like it: that"
+  },
+  {
+   "ref": "153v.3",
+   "text": "we love our neighbour as ourselves, for we cannot show the love of God"
+  },
+  {
+   "ref": "153v.4",
+   "text": "otherwise than to our neighbour, in God's stead, for"
+  },
+  {
+   "ref": "153v.5",
+   "text": "our Lord has no need of our goods; therefore we must fulfil the commandment of love"
+  },
+  {
+   "ref": "153v.6",
+   "text": "toward our neighbours. Our Lord told the Jews beforehand how King"
+  },
+  {
+   "ref": "153v.7",
+   "text": "David speaks in the Psalter thus: The Lord said to my"
+  },
+  {
+   "ref": "153v.8",
+   "text": "Lord; that is, the Father said to the Son: Sit at my right side; that"
+  },
+  {
+   "ref": "153v.9",
+   "text": "is, in my divine power, in the humanity; until I"
+  },
+  {
+   "ref": "153v.10",
+   "text": "make your enemies the footstool of your feet; that is, those who do not believe in Jesus"
+  },
+  {
+   "ref": "153v.11",
+   "text": "Christ, that they will be trodden down into eternal hell. For"
+  },
+  {
+   "ref": "153v.12",
+   "text": "our Lord Jesus Christ will on the Last Day, in his human"
+  },
+  {
+   "ref": "153v.13",
+   "text": "form and in full divine power, be judging. Such"
+  },
+  {
+   "ref": "153v.14",
+   "text": "scripture the Jews have as well as we, and will not understand it."
+  },
+  {
+   "ref": "153v.15",
+   "text": "When the tax collectors heard our Lord's answers, they marvelled at his wisdom"
+  },
+  {
+   "ref": "153v.16",
+   "text": "and his teaching, says Rabanus. The tax collectors, who went on the way of"
+  },
+  {
+   "ref": "153v.17",
+   "text": "simplicity, honoured our Lord because of his signs; but the wicked Pharisees"
+  },
+  {
+   "ref": "153v.18",
+   "text": "suspected him and spoke many false things against him. And"
+  },
+  {
+   "ref": "153v.19",
+   "text": "yet when they heard that he had silenced the Sadducees in this way, the Pharisees"
+  },
+  {
+   "ref": "153v.20",
+   "text": "rejoiced at it. And though they were not of one order and one faith,"
+  },
+  {
+   "ref": "153v.21",
+   "text": "yet they united with one another against our Lord Jesus Christ, so"
+  },
+  {
+   "ref": "153v.22",
+   "text": "that, since they could not overcome him with falsehood,"
+  },
+  {
+   "ref": "153v.23",
+   "text": "they might yet have overcome him with their numbers. But they chose one out"
+  },
+  {
+   "ref": "153v.24",
+   "text": "of them all to question him about the greatest commandment, with the intent that if our"
+  },
+  {
+   "ref": "153v.25",
+   "text": "Lord prevailed over that one, yet they would not all have been defeated;"
+  },
+  {
+   "ref": "153v.26",
+   "text": "but if that one had prevailed over our Lord, they would all claim to have"
+  },
+  {
+   "ref": "153v.27",
+   "text": "won. Now see what false counsel and intent! The very one who"
+  },
+  {
+   "ref": "153v.28",
+   "text": "questioned our Lord, says Saint Jerome, did not question him to learn from him,"
+  },
+  {
+   "ref": "153v.29",
+   "text": "but because he wanted to deceive him, and said: \"Master, which"
+  },
+  {
+   "ref": "153v.30",
+   "text": "is the great commandment in the Law?\" See: he calls him master and yet did not want"
+  },
+  {
+   "ref": "153v.31",
+   "text": "to be his disciple; he asks after the greatest commandment and yet did not keep"
+  },
+  {
+   "ref": "153v.32",
+   "text": "the least. Says Saint Jerome: the master of the Jews"
+  },
+  {
+   "ref": "153v.33",
+   "text": "asks in enmity, for whatever our Lord God has commanded, that is all"
+  },
+  {
+   "ref": "153v.34",
+   "text": "great and mighty. Our Lord answered him and said: Love your"
+  },
+  {
+   "ref": "154r.1",
+   "text": "Lord God with all your heart, that is, with understanding, without error;"
+  },
+  {
+   "ref": "154r.2",
+   "text": "with all your soul, that is, with all the will, without contradiction; and with"
+  },
+  {
+   "ref": "154r.3",
+   "text": "all your mind, that is, with constant remembrance, without forgetting."
+  },
+  {
+   "ref": "154r.4",
+   "text": "So Saint Augustine interprets it. Our Lord told the master the"
+  },
+  {
+   "ref": "154r.5",
+   "text": "first and the greatest commandment of the Law, so that by it he might"
+  },
+  {
+   "ref": "154r.6",
+   "text": "set aside and silence the falsehood of them all. The second commandment, our Lord said, is like this one:"
+  },
+  {
+   "ref": "154r.7",
+   "text": "that one should love one's neighbour, for man is formed after God's image."
+  },
+  {
+   "ref": "154r.8",
+   "text": "And that is signified by the two tablets on which the ten"
+  },
+  {
+   "ref": "154r.9",
+   "text": "commandments are written. That our Lord asked the Pharisees what"
+  },
+  {
+   "ref": "154r.10",
+   "text": "they understood about Christ, whose son he is, Cyprian says: our"
+  },
+  {
+   "ref": "154r.11",
+   "text": "Lord asks about the one whom the Jews still await, for they would not"
+  },
+  {
+   "ref": "154r.12",
+   "text": "believe in the true Christ who was among them. Then the Jews said:"
+  },
+  {
+   "ref": "154r.13",
+   "text": "He is the son of David the king, that is, of David's lineage. For"
+  },
+  {
+   "ref": "154r.14",
+   "text": "King David says in the Psalter, as if the Holy Spirit had said to him:"
+  },
+  {
+   "ref": "154r.15",
+   "text": "Of the fruit of your body I will set upon your throne."
+  },
+  {
+   "ref": "154r.16",
+   "text": "From this the Jews suppose that the Messiah, that is, Christ, is only"
+  },
+  {
+   "ref": "154r.17",
+   "text": "a man alone and not God. Therefore our Lord refutes the Jews"
+  },
+  {
+   "ref": "154r.18",
+   "text": "with the scripture of the Psalter, and said: Since he is of David's lineage,"
+  },
+  {
+   "ref": "154r.19",
+   "text": "why then does he call him Lord? As if he said: no father"
+  },
+  {
+   "ref": "154r.20",
+   "text": "calls his son lord who is only of his nature and of his stock. Yet"
+  },
+  {
+   "ref": "154r.21",
+   "text": "King David calls Christ Lord, because he is not only of"
+  },
+  {
+   "ref": "154r.22",
+   "text": "human nature; so he must also be of a higher nature, on account of which he"
+  },
+  {
+   "ref": "154r.23",
+   "text": "calls him Lord, that is, the divine nature. Therefore Christ is God and man,"
+  },
+  {
+   "ref": "154r.24",
+   "text": "and not only man, as the Jews suppose, who are waiting for the Antichrist."
+  },
+  {
+   "ref": "154r.25",
+   "text": "Our Lord praises the poor widow's gift, which she lays in the treasury"
+  },
+  {
+   "ref": "154r.26",
+   "text": "of the Temple, more than many great gifts of the rich. Of this"
+  },
+  {
+   "ref": "154r.27",
+   "text": "the Gospel speaks, Mark 12, G."
+  },
+  {
+   "ref": "154r.28",
+   "text": "And Jesus, sitting opposite the treasury, watched how [the crowd] cast"
+  },
+  {
+   "ref": "154r.29",
+   "text": "Luke 21, A. And Jesus, looking up, saw those who"
+  },
+  {
+   "ref": "154r.30",
+   "text": "Jesus sat opposite the box, or chest, which"
+  },
+  {
+   "ref": "154r.31",
+   "text": "is called gazophylacium, and watched those who laid their gifts in it; and the rich"
+  },
+  {
+   "ref": "154r.32",
+   "text": "threw great gifts into it. Then a poor widow came and threw"
+  },
+  {
+   "ref": "154r.33",
+   "text": "in two small copper things. Jesus called his disciples to him and"
+  },
+  {
+   "ref": "154r.34",
+   "text": "said: I tell you truly that this poor widow has thrown more into the"
+  },
+  {
+   "ref": "154v.1",
+   "text": "treasury than all those who have put [anything] in, for they"
+  },
+  {
+   "ref": "154v.2",
+   "text": "have all given from what they have to spare; but the widow"
+  },
+  {
+   "ref": "154v.3",
+   "text": "out of her poverty has put in everything she had, and with which she"
+  },
+  {
+   "ref": "154v.4",
+   "text": "should have kept herself, all her living. Gloss:"
+  },
+  {
+   "ref": "154v.5",
+   "text": "Our Lord saw rich people laying their gifts in the gazophylacium. The gazophylacium"
+  },
+  {
+   "ref": "154v.6",
+   "text": "is a chest or a box in which one collects what"
+  },
+  {
+   "ref": "154v.7",
+   "text": "is meant for the upkeep of the house of God. So too there was in Jerusalem"
+  },
+  {
+   "ref": "154v.8",
+   "text": "at that time a chest which had a hole on top, and it stood at the right hand"
+  },
+  {
+   "ref": "154v.9",
+   "text": "by the altar in the Temple. There was also a separate chest there, into which"
+  },
+  {
+   "ref": "154v.10",
+   "text": "only the priests threw their gifts; it was called Corbona. There was also a"
+  },
+  {
+   "ref": "154v.11",
+   "text": "third chest, into which only kings threw their gifts; it was called Misach. Also"
+  },
+  {
+   "ref": "154v.12",
+   "text": "Corban means a gift that is promised to God. It is said"
+  },
+  {
+   "ref": "154v.13",
+   "text": "that at that time whatever had been vowed to God was put into that same chest Corbona;"
+  },
+  {
+   "ref": "154v.14",
+   "text": "into the chest gazophylacium was put whatever one"
+  },
+  {
+   "ref": "154v.15",
+   "text": "otherwise offered at other times freely, without a vow. And yet each of them"
+  },
+  {
+   "ref": "154v.16",
+   "text": "is called gazophylacium, and even the place where the chest stood was called"
+  },
+  {
+   "ref": "154v.17",
+   "text": "gazophylacium, as Saint John writes in one place thus: Our"
+  },
+  {
+   "ref": "154v.18",
+   "text": "Lord Jesus spoke in the gazophylacium; that was in the building where the chest"
+  },
+  {
+   "ref": "154v.19",
+   "text": "stood. One also finds in the book of Ezekiel that the priests' book or"
+  },
+  {
+   "ref": "154v.20",
+   "text": "prayer [chamber] is called gazophylacium. What the poor widow threw into the treasury"
+  },
+  {
+   "ref": "154v.21",
+   "text": "was about two Berner pennies, and yet she had more reward than the rich"
+  },
+  {
+   "ref": "154v.22",
+   "text": "who had thrown great gifts into it, for it was all her goods and"
+  },
+  {
+   "ref": "154v.23",
+   "text": "indeed all her livelihood. To be understood spiritually: the Jews are the rich,"
+  },
+  {
+   "ref": "154v.24",
+   "text": "who exalt themselves in their hearts with pride and think themselves"
+  },
+  {
+   "ref": "154v.25",
+   "text": "righteous because Moses brought them the Law from God. The poor"
+  },
+  {
+   "ref": "154v.26",
+   "text": "widow is Christendom, which scorns the pride of worldly things and"
+  },
+  {
+   "ref": "154v.27",
+   "text": "worldly riches. She is a widow because her husband Jesus Christ"
+  },
+  {
+   "ref": "154v.28",
+   "text": "has died for her and been taken from her eyes into heaven, and is"
+  },
+  {
+   "ref": "154v.29",
+   "text": "hidden from her. Christendom offers our Lord two small"
+  },
+  {
+   "ref": "154v.30",
+   "text": "offerings, that is, faith and devout prayer. They are called"
+  },
+  {
+   "ref": "154v.31",
+   "text": "small because they are easy to obtain and also to do,"
+  },
+  {
+   "ref": "154v.32",
+   "text": "and yet they are far more pleasing to our Lord than the pride of the Jews, which"
+  },
+  {
+   "ref": "154v.33",
+   "text": "is their great wealth that they think to offer our Lord when before God they"
+  },
+  {
+   "ref": "154v.34",
+   "text": "make themselves righteous, as the Pharisee did of whom it is written above."
+  },
+  {
+   "ref": "293r.1",
+   "text": "laid on [him], and that they have mistreated him cruelly and shamefully, and have"
+  },
+  {
+   "ref": "293r.2",
+   "text": "tortured him so that he must die now; then I will bring him here, so that he must be"
+  },
+  {
+   "ref": "293r.3",
+   "text": "subject to me and to you. Then Hell spoke again to the devil: You have"
+  },
+  {
+   "ref": "293r.4",
+   "text": "told me he is the one who has taken and drawn the dead away from me. For"
+  },
+  {
+   "ref": "293r.5",
+   "text": "there are many here inside with me who took the dead [from me] while they were on earth"
+  },
+  {
+   "ref": "293r.6",
+   "text": "still living; and yet that did not happen by their own power, but by"
+  },
+  {
+   "ref": "293r.7",
+   "text": "the divine command, and their almighty God drew them away from me. Now"
+  },
+  {
+   "ref": "293r.8",
+   "text": "who is the Jesus who with his word has taken and drawn the dead from me"
+  },
+  {
+   "ref": "293r.9",
+   "text": "without any prayer? It is perhaps the one who brought Lazarus back to life, whom"
+  },
+  {
+   "ref": "293r.10",
+   "text": "I held in my power, who had also already lain four days in the grave."
+  },
+  {
+   "ref": "293r.11",
+   "text": "Then Satan the devil answered and said: It is that same Jesus. Then"
+  },
+  {
+   "ref": "293r.12",
+   "text": "Hell answered the devil and said: I adjure you by your great"
+  },
+  {
+   "ref": "293r.13",
+   "text": "powers not to bring him here, for when at that time I heard"
+  },
+  {
+   "ref": "293r.14",
+   "text": "the word of his command, I trembled and was terrified, and all"
+  },
+  {
+   "ref": "293r.15",
+   "text": "my horrible servants were stunned together with me, and could"
+  },
+  {
+   "ref": "293r.16",
+   "text": "in no way keep Lazarus. He shook himself like an eagle"
+  },
+  {
+   "ref": "293r.17",
+   "text": "and went from us faster than anything in the world, and even the"
+  },
+  {
+   "ref": "293r.18",
+   "text": "earth that held his body had to give him back alive. Therefore"
+  },
+  {
+   "ref": "293r.19",
+   "text": "I know well that this same Jesus, who could do this thing, is"
+  },
+  {
+   "ref": "293r.20",
+   "text": "the strong God and is a mighty saviour of the human race."
+  },
+  {
+   "ref": "293r.21",
+   "text": "And if you bring him here, he will set free and redeem here"
+  },
+  {
+   "ref": "293r.22",
+   "text": "those who are bound here with horrible and eternal bonds. And"
+  },
+  {
+   "ref": "293r.23",
+   "text": "while the devil and Hell were talking thus with each other, there came a voice as loud"
+  },
+  {
+   "ref": "293r.24",
+   "text": "as great thunder. In the voice the holy angels spoke the words"
+  },
+  {
+   "ref": "293r.25",
+   "text": "that are written in the Psalter: Open your gates, you princes, and you"
+  },
+  {
+   "ref": "293r.26",
+   "text": "eternal gates, unlock yourselves, and the King of glory will go in. Then"
+  },
+  {
+   "ref": "293r.27",
+   "text": "Hell answered, as though she did not know, and also spoke the words that"
+  },
+  {
+   "ref": "293r.28",
+   "text": "are written in the Psalter, thus: Who is the King of glory? Then"
+  },
+  {
+   "ref": "293r.29",
+   "text": "the angels said, as again is written in the Psalter: He is the strong and"
+  },
+  {
+   "ref": "293r.30",
+   "text": "mighty Lord, the Lord mighty in battle. Then Hell said to"
+  },
+  {
+   "ref": "293r.31",
+   "text": "her prince Satan: Go out from me; if you are mighty, then fight"
+  },
+  {
+   "ref": "293r.32",
+   "text": "with the King of glory. What did you want to have to do with him?"
+  },
+  {
+   "ref": "293r.33",
+   "text": "And Hell said to her servants: Shut fast the horrible"
+  },
+  {
+   "ref": "293r.34",
+   "text": "gates, and bolt the bronze bars hard across them, and defend yourselves stoutly, so that we"
+  },
+  {
+   "ref": "293r.35",
+   "text": "are not taken captive for ever, and that our captives are not taken"
+  },
+  {
+   "ref": "293v.1",
+   "text": "from us. Then the holy angels said together with an angry voice:"
+  },
+  {
+   "ref": "293v.2",
+   "text": "Hell, open your gates, so that the King of glory may go in. Then"
+  },
+  {
+   "ref": "293v.3",
+   "text": "King David said with a loud voice: When I was still alive in the world,"
+  },
+  {
+   "ref": "293v.4",
+   "text": "I prophesied and said, as it is still written in the Psalter,"
+  },
+  {
+   "ref": "293v.5",
+   "text": "thus: He has smashed the bronze gates and broken the iron"
+  },
+  {
+   "ref": "293v.6",
+   "text": "bars. That must now be fulfilled. Then Isaiah"
+  },
+  {
+   "ref": "293v.7",
+   "text": "the prophet said: I too prophesied of this redemption when I was still"
+  },
+  {
+   "ref": "293v.8",
+   "text": "living on earth, and said thus: Those who are dead will rise,"
+  },
+  {
+   "ref": "293v.9",
+   "text": "and those who are in the graves will rise up, and those who are in"
+  },
+  {
+   "ref": "293v.10",
+   "text": "the earth will be glad, for the dew that comes from our Lord is"
+  },
+  {
+   "ref": "293v.11",
+   "text": "salvation to them. And you, Hell, where is the power of your victory? For our Lord draws"
+  },
+  {
+   "ref": "293v.12",
+   "text": "the land of the giants away into eternal ruin. The land of the giants is Hell;"
+  },
+  {
+   "ref": "293v.13",
+   "text": "the giants are the devils, whom our Lord Jesus Christ with his death"
+  },
+  {
+   "ref": "293v.14",
+   "text": "has overcome. And when the holy fathers and the prophets had brought forth"
+  },
+  {
+   "ref": "293v.15",
+   "text": "these words, and many other words that they had prophesied while still living in this world,"
+  },
+  {
+   "ref": "293v.16",
+   "text": "with joy, there came again a voice like a mighty"
+  },
+  {
+   "ref": "293v.17",
+   "text": "thunder, and said: You princes of hell, open your gates, and you eternal gates"
+  },
+  {
+   "ref": "293v.18",
+   "text": "of hell, unlock yourselves, and the King of glory will go in. Then"
+  },
+  {
+   "ref": "293v.19",
+   "text": "Hell said: Who is the King of glory? Then King David answered"
+  },
+  {
+   "ref": "293v.20",
+   "text": "Hell and said: He is the King of virtues and of powers; he is"
+  },
+  {
+   "ref": "293v.21",
+   "text": "the King of glory, and he has looked down from heaven to hear"
+  },
+  {
+   "ref": "293v.22",
+   "text": "the sighing of those who have long been captive here, and to free from here"
+  },
+  {
+   "ref": "293v.23",
+   "text": "the children of the dead. Therefore, unclean Hell, open your gates,"
+  },
+  {
+   "ref": "293v.24",
+   "text": "so that the King of glory may come in. When King David had said that,"
+  },
+  {
+   "ref": "293v.25",
+   "text": "then came Christ, the King of glory, in human form, and lit up the"
+  },
+  {
+   "ref": "293v.26",
+   "text": "eternal darkness, and broke the eternal bonds, and took heed of us who in the"
+  },
+  {
+   "ref": "293v.27",
+   "text": "darkness of death were sitting, with his divine power. Then cried out"
+  },
+  {
+   "ref": "293v.28",
+   "text": "Hell with all its princes, when they saw the brightness of the eternal light,"
+  },
+  {
+   "ref": "293v.29",
+   "text": "and said: See, who are you, so great and so small, so humble"
+  },
+  {
+   "ref": "293v.30",
+   "text": "and so high, knight and emperor in the form of a servant, a wondrous"
+  },
+  {
+   "ref": "293v.31",
+   "text": "warrior and King of glory, dead and living, whom the cross"
+  },
+  {
+   "ref": "293v.32",
+   "text": "[when] dead has borne up? You lay dead in the grave, and are now"
+  },
+  {
+   "ref": "293v.33",
+   "text": "come down to us living, and are now unbound and free from all"
+  },
+  {
+   "ref": "293v.34",
+   "text": "mortality. Whence are you, Jesus, a strong man, light and"
+  },
+  {
+   "ref": "293v.35",
+   "text": "bright, without any stain of sin? You are perhaps the Jesus of whom"
+  },
+  {
+   "ref": "294r.1",
+   "text": "our prince Satan said that you were to take eternal death on the cross;"
+  },
+  {
+   "ref": "294r.2",
+   "text": "he has not told us rightly about you. At once the"
+  },
+  {
+   "ref": "294r.3",
+   "text": "King of glory, with his divine might, tore apart the powers of Hell"
+  },
+  {
+   "ref": "294r.4",
+   "text": "and of the devil and of death, and seized Satan and gave him to Hell, into"
+  },
+  {
+   "ref": "294r.5",
+   "text": "its power. Then Hell took the devil Satan, its prince, with great contempt,"
+  },
+  {
+   "ref": "294r.6",
+   "text": "and said to him: You prince of damnation, mockery of the holy"
+  },
+  {
+   "ref": "294r.7",
+   "text": "angels, you Beelzebub, a disgrace to the righteous, what have you"
+  },
+  {
+   "ref": "294r.8",
+   "text": "taken upon yourself? Did you want to crucify and kill the King of glory? See now,"
+  },
+  {
+   "ref": "294r.9",
+   "text": "he has [broken] our strong prison and the eternal bonds, and takes"
+  },
+  {
+   "ref": "294r.10",
+   "text": "and leads away from us our captives, who long and piteously have lamented here"
+  },
+  {
+   "ref": "294r.11",
+   "text": "and sighed. Now our kingdom is overcome, and their lament will"
+  },
+  {
+   "ref": "294r.12",
+   "text": "never be heard here, those who without any comfort have been with us in torment."
+  },
+  {
+   "ref": "294r.13",
+   "text": "And when Hell spoke thus to Satan, Jesus Christ, the King of glory, said"
+  },
+  {
+   "ref": "294r.14",
+   "text": "to Hell: Hell, your prince Satan shall eternally be in your captivity"
+  },
+  {
+   "ref": "294r.15",
+   "text": "without any end. And with these words Satan was thrown and bound"
+  },
+  {
+   "ref": "294r.16",
+   "text": "at the very bottom in the pit of Hell, and will never again be freed from there,"
+  },
+  {
+   "ref": "294r.17",
+   "text": "except when the Antichrist comes and begins to reign; at that time he will"
+  },
+  {
+   "ref": "294r.18",
+   "text": "be freed, so that he may cause the world all the more misery and distress"
+  },
+  {
+   "ref": "294r.19",
+   "text": "by his guidance and his teaching. And when Satan was bound"
+  },
+  {
+   "ref": "294r.20",
+   "text": "by the divine power, our Lord Jesus Christ stretched out his hand"
+  },
+  {
+   "ref": "294r.21",
+   "text": "toward Adam. Then Adam said with joy such as no one can imagine:"
+  },
+  {
+   "ref": "294r.22",
+   "text": "O, happy am I today and forever more! I see the hand that made"
+  },
+  {
+   "ref": "294r.23",
+   "text": "me. Then our Lord took Adam by his right hand and said to him: Peace be"
+  },
+  {
+   "ref": "294r.24",
+   "text": "to you and to all your children who have lived righteously. Then cried out and"
+  },
+  {
+   "ref": "294r.25",
+   "text": "said all the saints with a loud voice of joy: O, happy are we today"
+  },
+  {
+   "ref": "294r.26",
+   "text": "and forever more that you have come to us, whom we have longed for in our"
+  },
+  {
+   "ref": "294r.27",
+   "text": "distress, and for whom we have waited in this darkness, that you tonight, on this"
+  },
+  {
+   "ref": "294r.28",
+   "text": "night, lead us out of the cell of misery and out of the bonds of distress."
+  },
+  {
+   "ref": "294r.29",
+   "text": "We have for a long time and many years called out for you with plaintive"
+  },
+  {
+   "ref": "294r.30",
+   "text": "sighs and with bitter weeping. You have become a comfort and a hope"
+  },
+  {
+   "ref": "294r.31",
+   "text": "to those who had despaired in the torments and in the distress of bitter Hell. Then Adam knelt"
+  },
+  {
+   "ref": "294r.32",
+   "text": "before our Lord and worshipped him and praised him with the psalm that"
+  },
+  {
+   "ref": "294r.33",
+   "text": "King David, still living in this world, had spoken thus: Lord,"
+  },
+  {
+   "ref": "294r.34",
+   "text": "I exalt you with praise, for you have received me and have not let my enemies"
+  },
+  {
+   "ref": "294r.35",
+   "text": "rejoice over me. Lord, my God, I have called to you, and"
+  },
+  {
+   "ref": "294v.1",
+   "text": "you have healed me. Lord, you have redeemed my soul from bitter Hell,"
+  },
+  {
+   "ref": "294v.2",
+   "text": "and have freed me from those falling down into the lake. Likewise spoke"
+  },
+  {
+   "ref": "294v.3",
+   "text": "also all the saints who were there, and fell before our Lord's feet and said:"
+  },
+  {
+   "ref": "294v.4",
+   "text": "You have come to us, redeemer of all the world, as you promised"
+  },
+  {
+   "ref": "294v.5",
+   "text": "through the mouth of your prophets; that you, God rich in virtue, have fulfilled, and have"
+  },
+  {
+   "ref": "294v.6",
+   "text": "redeemed [us] with your bitter death, and from eternal death. Then our Lord raised"
+  },
+  {
+   "ref": "294v.7",
+   "text": "his hand and made the sign of the holy cross over Adam and"
+  },
+  {
+   "ref": "294v.8",
+   "text": "over all the other saints, and took Adam by his right hand and led him out of"
+  },
+  {
+   "ref": "294v.9",
+   "text": "Hell, and all the other saints followed him with full and loud"
+  },
+  {
+   "ref": "294v.10",
+   "text": "sound of joy. Then King David spoke the psalm which he had spoken long before,"
+  },
+  {
+   "ref": "294v.11",
+   "text": "thus: Sing to our Lord a new song, for he has done great wonders"
+  },
+  {
+   "ref": "294v.12",
+   "text": "with us. Then the rest of the throng of saints answered and said: This glory is for all"
+  },
+  {
+   "ref": "294v.13",
+   "text": "his saints. Amen. Alleluia. That is: our God eternally; he governs"
+  },
+  {
+   "ref": "294v.14",
+   "text": "and leads us ever and ever, without any end. Amen. Then our Lord took"
+  },
+  {
+   "ref": "294v.15",
+   "text": "Adam by the hand and handed him over to Saint Michael, who led them"
+  },
+  {
+   "ref": "294v.16",
+   "text": "all together into paradise, into eternal grace. See, then there met"
+  },
+  {
+   "ref": "294v.17",
+   "text": "them two old men. The saints asked them who they were, since they had not been"
+  },
+  {
+   "ref": "294v.18",
+   "text": "with them in Hell, and were not dead, and yet were with soul and"
+  },
+  {
+   "ref": "294v.19",
+   "text": "with body in paradise. Then one of the two answered and said:"
+  },
+  {
+   "ref": "294v.20",
+   "text": "I am Enoch, and by God's word I have come here. And the one"
+  },
+  {
+   "ref": "294v.21",
+   "text": "who is here beside me is Elijah the prophet, who was brought here on a fiery"
+  },
+  {
+   "ref": "294v.22",
+   "text": "chariot. And we have not yet tasted death,"
+  },
+  {
+   "ref": "294v.23",
+   "text": "and are kept here thus until the Antichrist comes. With him"
+  },
+  {
+   "ref": "294v.24",
+   "text": "we shall fight with divine signs and wonders; he will then"
+  },
+  {
+   "ref": "294v.25",
+   "text": "kill us in Jerusalem, and after three and a half days we shall rise again, and"
+  },
+  {
+   "ref": "294v.26",
+   "text": "be carried up to heaven in the clouds. And when Elijah and"
+  },
+  {
+   "ref": "294v.27",
+   "text": "Enoch spoke thus, see, there came walking along a wretched and ill-"
+  },
+  {
+   "ref": "294v.28",
+   "text": "bred man, and carried a cross over his shoulder. When the other saints"
+  },
+  {
+   "ref": "294v.29",
+   "text": "saw him, they said to him: Who are you? For you look just like"
+  },
+  {
+   "ref": "294v.30",
+   "text": "a robber. Now what is it that you carry this wood on your shoulder? Then"
+  },
+  {
+   "ref": "294v.31",
+   "text": "he answered and said: You have spoken truly, for I was a robber,"
+  },
+  {
+   "ref": "294v.32",
+   "text": "and did many unjust and evil things on earth,"
+  },
+  {
+   "ref": "294v.33",
+   "text": "and the Jews crucified me with Jesus. Then [I] saw the great"
+  },
+  {
+   "ref": "294v.34",
+   "text": "signs that happened at his passion, and therefore I believed that he"
+  },
+  {
+   "ref": "294v.35",
+   "text": "was the creator of all creation and an almighty king, and I begged"
+  },
+  {
+   "ref": "295r.1",
+   "text": "him and said: Lord, remember me when you come into your kingdom. At once"
+  },
+  {
+   "ref": "295r.2",
+   "text": "he heard my prayer and said to me: Truly I tell you, you"
+  },
+  {
+   "ref": "295r.3",
+   "text": "will be with me today in paradise; and he gave me the sign of the"
+  },
+  {
+   "ref": "295r.4",
+   "text": "cross and said: Carry this with you and go into paradise, and if"
+  },
+  {
+   "ref": "295r.5",
+   "text": "the angel who is the keeper of paradise does not let you in, show him the"
+  },
+  {
+   "ref": "295r.6",
+   "text": "cross and say to him: Jesus Christ, the Son of God, who has just now been crucified,"
+  },
+  {
+   "ref": "295r.7",
+   "text": "has sent me here. That I did, and spoke thus with the angel. Then"
+  },
+  {
+   "ref": "295r.8",
+   "text": "the angel said to me: Wait a little while; then there will come walking in"
+  },
+  {
+   "ref": "295r.9",
+   "text": "the father of all humankind, Adam, with all his children,"
+  },
+  {
+   "ref": "295r.10",
+   "text": "the saints and the righteous. These words of the robber all the"
+  },
+  {
+   "ref": "295r.11",
+   "text": "saints, patriarchs and prophets heard, and said with one voice: Praised"
+  },
+  {
+   "ref": "295r.12",
+   "text": "and blessed are you, Father, almighty Lord, and Father of mercy,"
+  },
+  {
+   "ref": "295r.13",
+   "text": "that you have given such grace to sinners, and have brought them back"
+  },
+  {
+   "ref": "295r.14",
+   "text": "into the glory of paradise and into the imperishable eternal life."
+  },
+  {
+   "ref": "295r.15",
+   "text": "Amen. These are the divine and holy mysteries which we two"
+  },
+  {
+   "ref": "295r.16",
+   "text": "brothers, Leucius and Karinus, have heard and seen; and further"
+  },
+  {
+   "ref": "295r.17",
+   "text": "we are not permitted to make known God's mysteries, as Saint Michael,"
+  },
+  {
+   "ref": "295r.18",
+   "text": "the holy angel, has commanded us, and he told us to go to Jerusalem, so that"
+  },
+  {
+   "ref": "295r.19",
+   "text": "we might make known the resurrection of our Lord Jesus Christ, who together with himself"
+  },
+  {
+   "ref": "295r.20",
+   "text": "has revived us from death. He told us to speak with no person,"
+  },
+  {
+   "ref": "295r.21",
+   "text": "and that we should be like the mute, until the time came when our"
+  },
+  {
+   "ref": "295r.22",
+   "text": "Lord permitted us to make his divine mysteries known to you. And he told us"
+  },
+  {
+   "ref": "295r.23",
+   "text": "to go across the Jordan; there we were baptised, and there we received"
+  },
+  {
+   "ref": "295r.24",
+   "text": "the white garments; and he charged us to keep Easter for three days in Jerusalem"
+  },
+  {
+   "ref": "295r.25",
+   "text": "with our friends, as a testimony to the resurrection of our Lord Jesus Christ."
+  },
+  {
+   "ref": "295r.26",
+   "text": "And after the three days all those were caught away who with our"
+  },
+  {
+   "ref": "295r.27",
+   "text": "Lord had risen, and were led across the Jordan, and after that"
+  },
+  {
+   "ref": "295r.28",
+   "text": "no one has seen them any more. These are the mysteries, said Leucius and"
+  },
+  {
+   "ref": "295r.29",
+   "text": "Karinus, which have been revealed to us. Therefore praise our Jesus Christ and do penance;"
+  },
+  {
+   "ref": "295r.30",
+   "text": "then God will have mercy on you. Peace be to you from our Lord Jesus Christ,"
+  },
+  {
+   "ref": "295r.31",
+   "text": "who is the saviour of all the world. Amen. And when Leucius and Karinus"
+  },
+  {
+   "ref": "295r.32",
+   "text": "had finished writing this text, as you have heard it here, they stood up,"
+  },
+  {
+   "ref": "295r.33",
+   "text": "and Karinus gave his letter to Annas and Caiaphas and Gamaliel, into"
+  },
+  {
+   "ref": "295r.34",
+   "text": "their hands; and Leucius gave his letter to Nicodemus and Joseph, into their"
+  },
+  {
+   "ref": "295r.35",
+   "text": "hands. And all at once they were transformed and became white and bright, and after that"
+  },
+  {
+   "ref": "295v.1",
+   "text": "they were seen no more. Then the letters were held up against each other, and"
+  },
+  {
+   "ref": "295v.2",
+   "text": "it was seen that in one letter there was not a single letter more than"
+  },
+  {
+   "ref": "295v.3",
+   "text": "in the other, so wholly was it one account and one meaning in both"
+  },
+  {
+   "ref": "295v.4",
+   "text": "letters. All these wonders which Leucius and Karinus had written,"
+  },
+  {
+   "ref": "295v.5",
+   "text": "as they saw and heard it there in the other world, in Hell and in paradise,"
+  },
+  {
+   "ref": "295v.6",
+   "text": "were read to all the Jews in their synagogue, and the Jews were greatly amazed;"
+  },
+  {
+   "ref": "295v.7",
+   "text": "and they were indeed mighty wonders and signs. Therefore the Jews said:"
+  },
+  {
+   "ref": "295v.8",
+   "text": "Truly these things have come from God and happened; for this may his"
+  },
+  {
+   "ref": "295v.9",
+   "text": "name be blessed and praised forever. Amen. And with that the Jews all went"
+  },
+  {
+   "ref": "295v.10",
+   "text": "out of the synagogue in great sorrow and in fear, and beat"
+  },
+  {
+   "ref": "295v.11",
+   "text": "their breasts, and each man went home to his house. See and"
+  },
+  {
+   "ref": "295v.12",
+   "text": "mark: all that happened there, and that was heard and seen there"
+  },
+  {
+   "ref": "295v.13",
+   "text": "in the Jews' synagogue, Nicodemus and Joseph made known to Pilate; and"
+  },
+  {
+   "ref": "295v.14",
+   "text": "Pilate wrote all that the Jews had done to our Lord in an open"
+  },
+  {
+   "ref": "295v.15",
+   "text": "letter, and laid the letter in his court chamber; and after that"
+  },
+  {
+   "ref": "295v.16",
+   "text": "Pilate also wrote a letter and sent it to Rome to the emperor Tiberius,"
+  },
+  {
+   "ref": "295v.17",
+   "text": "and said: It has recently happened, and I have also seen it well myself,"
+  },
+  {
+   "ref": "295v.18",
+   "text": "that the Jews out of sheer envy have killed a holy man,"
+  },
+  {
+   "ref": "295v.19",
+   "text": "and yet they had in their scripture, and still have, that their God would"
+  },
+  {
+   "ref": "295v.20",
+   "text": "send them his holy one from heaven, who would rightly be called their king, and who was"
+  },
+  {
+   "ref": "295v.21",
+   "text": "promised to be born of a virgin into this world. This same king of the Jews,"
+  },
+  {
+   "ref": "295v.22",
+   "text": "when he came, when I was king in Judaea, and when they saw that"
+  },
+  {
+   "ref": "295v.23",
+   "text": "he made the blind see, and the lepers clean, and the paralysed whole,"
+  },
+  {
+   "ref": "295v.24",
+   "text": "and drove the devils out of people, and revived the dead, and that"
+  },
+  {
+   "ref": "295v.25",
+   "text": "he commanded the winds and they obeyed him, and that he walked on the sea with"
+  },
+  {
+   "ref": "295v.26",
+   "text": "dry feet, and that he did many more and manifold wonders and signs,"
+  },
+  {
+   "ref": "295v.27",
+   "text": "and when all the Jewish people in Judaea called him the Son of God, that"
+  },
+  {
+   "ref": "295v.28",
+   "text": "was anger and grief to the princes of the Jews, and they seized him and handed him over to me,"
+  },
+  {
+   "ref": "295v.29",
+   "text": "and laid before me one thing after another falsely against him, and claimed he was a"
+  },
+  {
+   "ref": "295v.30",
+   "text": "sorcerer and had broken their Law. Then I thought it was so, and ordered him"
+  },
+  {
+   "ref": "295v.31",
+   "text": "to be beaten with scourges, and handed him over to the Jews so that they might do to him"
+  },
+  {
+   "ref": "295v.32",
+   "text": "as they wished. Then they crucified him, and when he was buried, they set"
+  },
+  {
+   "ref": "295v.33",
+   "text": "guards at the tomb; and while my knights were guarding his tomb, he rose"
+  },
+  {
+   "ref": "295v.34",
+   "text": "on the third day. Now the wickedness of the Jews was so great that they gave the guards"
+  },
+  {
+   "ref": "295v.35",
+   "text": "money and said to them: You shall say, his disciples have stolen him away;"
+  },
+  {
+   "ref": "296r.1",
+   "text": "you slept through it. But when these same guards had received the money,"
+  },
+  {
+   "ref": "296r.2",
+   "text": "they could not keep silent about the truth, and told whatever had happened there, and were"
+  },
+  {
+   "ref": "296r.3",
+   "text": "indeed witnesses that he had risen; they had seen it, and had taken money from"
+  },
+  {
+   "ref": "296r.4",
+   "text": "the Jews so that they should keep silent about it. I have made this known to your imperial"
+  },
+  {
+   "ref": "296r.5",
+   "text": "majesty for this reason, that no one else may be deceived by the Jews'"
+  },
+  {
+   "ref": "296r.6",
+   "text": "untruth, and that no one may hold that the Jews' lie should be believed."
+  },
+  {
+   "ref": "296r.7",
+   "text": "Prophecy concerning the Holy Spirit. Wisdom, chapter one."
+  },
+  {
+   "ref": "296r.8",
+   "text": "Into a malicious soul wisdom shall not enter, nor dwell in a man subject"
+  },
+  {
+   "ref": "296r.9",
+   "text": "to sins; for the spirit of wisdom is good, and the spirit of God has filled the earth, and that which contains all things"
+  },
+  {
+   "ref": "296r.10",
+   "text": "has knowledge of the voice. That says this: into the evil-willing soul"
+  },
+  {
+   "ref": "296r.11",
+   "text": "wisdom does not come; that is, into the person who applies himself to evil things and"
+  },
+  {
+   "ref": "296r.12",
+   "text": "sins the Holy Spirit does not come; he does not dwell in the body"
+  },
+  {
+   "ref": "296r.13",
+   "text": "that is subject to sins. For the spirit of wisdom is kindly, and God's"
+  },
+  {
+   "ref": "296r.14",
+   "text": "spirit has filled the earth, and that which has enclosed all things has"
+  },
+  {
+   "ref": "296r.15",
+   "text": "knowledge of the voice. The Gloss: with these words King Solomon prophesied"
+  },
+  {
+   "ref": "296r.16",
+   "text": "that the Holy Spirit was given to the holy apostles, for with their"
+  },
+  {
+   "ref": "296r.17",
+   "text": "preaching they have filled the earth, as the Holy Spirit taught and guided them."
+  },
+  {
+   "ref": "296r.18",
+   "text": "For our Lord Jesus Christ taught them thus: When you stand to answer before kings,"
+  },
+  {
+   "ref": "296r.19",
+   "text": "before princes, before judges, you shall not think beforehand what you will say,"
+  },
+  {
+   "ref": "296r.20",
+   "text": "but what is put into you at that same time, say that. By this"
+  },
+  {
+   "ref": "296r.21",
+   "text": "he signified the Holy Spirit, who would give them skill and understanding. King"
+  },
+  {
+   "ref": "296r.22",
+   "text": "Solomon also signifies the tongues of every kind which were given to the holy apostles"
+  },
+  {
+   "ref": "296r.23",
+   "text": "with the coming of the Holy Spirit on the day of Pentecost."
+  },
+  {
+   "ref": "296r.24",
+   "text": "For he says: and that which has enclosed all things; that is the"
+  },
+  {
+   "ref": "296r.25",
+   "text": "eternal God in his Trinity, who has power over all things; he has knowledge"
+  },
+  {
+   "ref": "296r.26",
+   "text": "of the voice, that is, he gives to his own who fear him skill and wisdom"
+  },
+  {
+   "ref": "296r.27",
+   "text": "to speak all languages. That happened on the holy day of Pentecost"
+  },
+  {
+   "ref": "296r.28",
+   "text": "to the apostles: they all came to speak every language, as if they had spoken it all their days."
+  },
+  {
+   "ref": "296r.29",
+   "text": "And it shall be on that day: I will pour out my spirit upon Joel, chapter two."
+  },
+  {
+   "ref": "296r.30",
+   "text": "all flesh, and your sons and your daughters shall prophesy; your old men shall dream dreams,"
+  },
+  {
+   "ref": "296r.31",
+   "text": "and your young men shall see visions. But also upon my servants and"
+  },
+  {
+   "ref": "296r.32",
+   "text": "my handmaids on that day I will pour out my spirit, and I will give signs in heaven, and on earth"
+  },
+  {
+   "ref": "296r.33",
+   "text": "blood and fire and vapour of smoke, etc. That says this:"
+  },
+  {
+   "ref": "296r.34",
+   "text": "it shall be on that day, I will pour out my spirit upon all"
+  },
+  {
+   "ref": "296r.35",
+   "text": "humankind, and your sons shall prophesy, and your daughters"
+  },
+  {
+   "ref": "296v.1",
+   "text": "your old men shall dream dreams, and your young men shall see visions."
+  },
+  {
+   "ref": "296v.2",
+   "text": "And even upon my menservants and maidservants in those days I will pour out"
+  },
+  {
+   "ref": "296v.3",
+   "text": "my spirit, and will give signs in heaven and on the earth,"
+  },
+  {
+   "ref": "296v.4",
+   "text": "blood and fire and vapour of smoke. The Gloss: he says, I"
+  },
+  {
+   "ref": "296v.5",
+   "text": "pour out, that is, generously, upon all and not upon a few, as in the"
+  },
+  {
+   "ref": "296v.6",
+   "text": "old Law, when there were few in whom the grace of the Holy Spirit dwelt, but"
+  },
+  {
+   "ref": "296v.7",
+   "text": "into all believers, be they Jews or heathens or Greeks. He says:"
+  },
+  {
+   "ref": "296v.8",
+   "text": "your old men shall dream dreams; those are they who have come to old"
+  },
+  {
+   "ref": "296v.9",
+   "text": "age, as happened to Saint Paul, whom our Lord in a dream bade go to"
+  },
+  {
+   "ref": "296v.10",
+   "text": "Macedonia. He says: and your young men shall see visions,"
+  },
+  {
+   "ref": "296v.11",
+   "text": "as happened to Saint Paul in his youth, that he was as"
+  },
+  {
+   "ref": "296v.12",
+   "text": "if he were caught up, and was led into paradise and heard there the"
+  },
+  {
+   "ref": "296v.13",
+   "text": "secrets of God. He says: upon my menservants and upon my maidservants I"
+  },
+  {
+   "ref": "296v.14",
+   "text": "pour out my spirit, that is, upon all those who are baptised and believing"
+  },
+  {
+   "ref": "296v.15",
+   "text": "become. That is signified by the fire, which enlightens the believers"
+  },
+  {
+   "ref": "296v.16",
+   "text": "and consumes sin. By the vapour of smoke the contrition of tears is"
+  },
+  {
+   "ref": "296v.17",
+   "text": "signified, which comes from the grace of the Holy Spirit. How the Holy"
+  },
+  {
+   "ref": "296v.18",
+   "text": "Spirit came into the apostles. Acts of the Apostles 23."
+  },
+  {
+   "ref": "296v.19",
+   "text": "And when the days of Pentecost were fulfilled, they were all"
+  },
+  {
+   "ref": "296v.20",
+   "text": "together in the same place, and suddenly there came a sound from heaven, etc."
+  },
+  {
+   "ref": "296v.21",
+   "text": "That says this: and when the fifty days were"
+  },
+  {
+   "ref": "296v.22",
+   "text": "fulfilled, they were all together in the same"
+  },
+  {
+   "ref": "296v.23",
+   "text": "place, and suddenly there came a rushing from heaven, as"
+  },
+  {
+   "ref": "296v.24",
+   "text": "of a sudden spirit coming, and it filled all the"
+  },
+  {
+   "ref": "296v.25",
+   "text": "house where they were sitting, and there appeared to them divided tongues as of"
+  },
+  {
+   "ref": "296v.26",
+   "text": "fire, and it sat upon each of them, and they were all filled with the Holy Spirit,"
+  },
+  {
+   "ref": "296v.27",
+   "text": "and began to speak with many tongues, according as the Holy"
+  },
+  {
+   "ref": "296v.28",
+   "text": "Spirit gave them to speak. Now there were dwelling in Jerusalem Jews, devout men,"
+  },
+  {
+   "ref": "296v.29",
+   "text": "from every nation that is under heaven. And when the voice had"
+  },
+  {
+   "ref": "296v.30",
+   "text": "sounded, the multitude came together and were confounded in their minds,"
+  },
+  {
+   "ref": "296v.31",
+   "text": "for each one heard them speaking his own tongue. Now they were"
+  },
+  {
+   "ref": "296v.32",
+   "text": "all astonished, and marvelled, and said to one another: Are not all these"
+  },
+  {
+   "ref": "296v.33",
+   "text": "who are speaking Galileans? Now how then do we hear, each one,"
+  },
+  {
+   "ref": "296v.34",
+   "text": "his own tongue in which we were born? Parthians and Medes and Elamites,"
+  },
+  {
+   "ref": "296v.35",
+   "text": "and those who dwell in Mesopotamia, in Judea, in Cappadocia,"
+  },
+  {
+   "ref": "297r.1",
+   "text": "in Pontus and in Asia, in Phrygia, in Pamphylia, in Egypt and in"
+  },
+  {
+   "ref": "297r.2",
+   "text": "the parts of Libya that lie near Cyrene, and newly arrived Romans,"
+  },
+  {
+   "ref": "297r.3",
+   "text": "Jews and circumcised heathens, from Crete and from Arabia: we have heard"
+  },
+  {
+   "ref": "297r.4",
+   "text": "them speaking in our tongues the great wonders of God. Then they were"
+  },
+  {
+   "ref": "297r.5",
+   "text": "all astonished and marvelled and said to one another: What may this thing be? But"
+  },
+  {
+   "ref": "297r.6",
+   "text": "others mocked and said: They are full of new wine. Then Peter stood with the"
+  },
+  {
+   "ref": "297r.7",
+   "text": "eleven and lifted up his voice and spoke to them: You men of Judea and all"
+  },
+  {
+   "ref": "297r.8",
+   "text": "who are in Jerusalem, let this be made known to you, and hear my words with"
+  },
+  {
+   "ref": "297r.9",
+   "text": "your ears. These men are not drunk, as you suppose, and it is only the third hour of the day,"
+  },
+  {
+   "ref": "297r.10",
+   "text": "but it is what was spoken through the mouth of the prophet Joel: It"
+  },
+  {
+   "ref": "297r.11",
+   "text": "shall be in the last days, says our Lord, I pour out of my"
+  },
+  {
+   "ref": "297r.12",
+   "text": "spirit upon all humankind, and your sons shall prophesy,"
+  },
+  {
+   "ref": "297r.13",
+   "text": "and your daughters, and your young men shall see visions, and your old men shall"
+  },
+  {
+   "ref": "297r.14",
+   "text": "dream dreams. Also in those same days I will pour out"
+  },
+  {
+   "ref": "297r.15",
+   "text": "of my spirit upon my menservants and upon my maidservants, and they shall"
+  },
+  {
+   "ref": "297r.16",
+   "text": "prophesy, and I will give signs above in heaven, and wonders"
+  },
+  {
+   "ref": "297r.17",
+   "text": "here below on the earth, blood and fire and vapour of the earth."
+  },
+  {
+   "ref": "297r.18",
+   "text": "The sun shall be turned into darkness and the moon into blood, before the great"
+  },
+  {
+   "ref": "297r.19",
+   "text": "and manifest day of our Lord comes. And everyone who calls on our Lord's"
+  },
+  {
+   "ref": "297r.20",
+   "text": "name shall be saved. You men of Israel, hear these words: You"
+  },
+  {
+   "ref": "297r.21",
+   "text": "have Jesus of Nazareth, a man approved by God with mighty works and"
+  },
+  {
+   "ref": "297r.22",
+   "text": "with signs among you, which God did through him in your midst, as you know."
+  },
+  {
+   "ref": "297r.23",
+   "text": "Him you have, by united counsel, by God's permission, with the hands of wicked people"
+  },
+  {
+   "ref": "297r.24",
+   "text": "killed. Him God has raised up, untouched by all the pains of hell, as"
+  },
+  {
+   "ref": "297r.25",
+   "text": "it was also impossible that Hell should hold him. For David says of"
+  },
+  {
+   "ref": "297r.26",
+   "text": "him: You will not leave my soul in Hell, nor let your holy one corruption"
+  },
+  {
+   "ref": "297r.27",
+   "text": "suffer in the grave, and my body shall rest in hope of the resurrection."
+  },
+  {
+   "ref": "297r.28",
+   "text": "You have made known to me the ways of life; you will"
+  },
+  {
+   "ref": "297r.29",
+   "text": "fill me with eternal joy with your countenance. These words and"
+  },
+  {
+   "ref": "297r.30",
+   "text": "many more the prophet did not speak of his own person, for he"
+  },
+  {
+   "ref": "297r.31",
+   "text": "was only God's prophet, and is dead like any other man, and his grave is"
+  },
+  {
+   "ref": "297r.32",
+   "text": "still today on the earth. Therefore know that he spoke of our Lord Jesus"
+  },
+  {
+   "ref": "297r.33",
+   "text": "Christ these words, and they are also fulfilled in him, for he is risen,"
+  },
+  {
+   "ref": "297r.34",
+   "text": "and God's right hand has exalted him, and of that we are all his witnesses."
+  },
+  {
+   "ref": "297r.35",
+   "text": "And he has poured out upon us the promised Holy Spirit from the Father,"
+  },
+  {
+   "ref": "297v.1",
+   "text": "as you now hear and see. Therefore know with full truth, all the Jewish"
+  },
+  {
+   "ref": "297v.2",
+   "text": "people, that he is God and Christ, whom you have crucified. When the"
+  },
+  {
+   "ref": "297v.3",
+   "text": "Jews heard that, they became contrite of heart and said to Saint Peter and to the"
+  },
+  {
+   "ref": "297v.4",
+   "text": "other apostles: Brothers, what shall we do? Saint Peter said to them:"
+  },
+  {
+   "ref": "297v.5",
+   "text": "Repent of your sins and do penance, and let each one be baptised"
+  },
+  {
+   "ref": "297v.6",
+   "text": "in the name of our Lord Jesus Christ for the forgiveness of your sins; then you shall receive"
+  },
+  {
+   "ref": "297v.7",
+   "text": "the gift of the Holy Spirit, for grace is to you and to your children"
+  },
+  {
+   "ref": "297v.8",
+   "text": "promised, and also to all those who are far off, whom our Lord Jesus Christ has invited"
+  },
+  {
+   "ref": "297v.9",
+   "text": "and called. With such and with many more other words"
+  },
+  {
+   "ref": "297v.10",
+   "text": "Saint Peter was our Lord's witness, of his passion and of his resurrection, and he exhorted"
+  },
+  {
+   "ref": "297v.11",
+   "text": "the people and taught them and said: Turn away from this wicked generation."
+  },
+  {
+   "ref": "297v.12",
+   "text": "And so those who took his words and his teaching to heart were baptised."
+  },
+  {
+   "ref": "297v.13",
+   "text": "And on that same day there were drawn into the company of our Lord, those who were converted"
+  },
+  {
+   "ref": "297v.14",
+   "text": "and baptised, fully three thousand people, and they remained steadfastly in the"
+  },
+  {
+   "ref": "297v.15",
+   "text": "holy apostles' teaching, and were fed with God's body, as"
+  },
+  {
+   "ref": "297v.16",
+   "text": "our Lord Jesus Christ had fed them at the supper, and they said"
+  },
+  {
+   "ref": "297v.17",
+   "text": "their prayers gladly. There came upon all the people in Jerusalem, and elsewhere too,"
+  },
+  {
+   "ref": "297v.18",
+   "text": "great fear, for many wonders and signs were done by the holy apostles'"
+  },
+  {
+   "ref": "297v.19",
+   "text": "hands. Now mark: all those who now believed in our Lord"
+  },
+  {
+   "ref": "297v.20",
+   "text": "were at all times together, and whatever they had, they had"
+  },
+  {
+   "ref": "297v.21",
+   "text": "all in common with one another. They sold all their inheritance and other goods too,"
+  },
+  {
+   "ref": "297v.22",
+   "text": "and divided it among them all, according as each one had"
+  },
+  {
+   "ref": "297v.23",
+   "text": "need. And daily they were together in God's temple, and ate"
+  },
+  {
+   "ref": "297v.24",
+   "text": "their bread and their food with joy and in simplicity of heart, and served"
+  },
+  {
+   "ref": "297v.25",
+   "text": "and praised God, and had favour with all people. Also our"
+  },
+  {
+   "ref": "297v.26",
+   "text": "Lord daily increased the company of the people that was saved in"
+  },
+  {
+   "ref": "297v.27",
+   "text": "our Lord Jesus Christ. May the sweet God of heaven grant this to us too,"
+  },
+  {
+   "ref": "297v.28",
+   "text": "our Lord Jesus Christ. Amen."
+  }
+ ]
+}

@@ -1,0 +1,1467 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg5022.tlg002",
+ "edition_urn": "urn:cts:greekLit:tlg5022.tlg002.ai-claude",
+ "source_edition": "tlg5022.tlg002.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Scholia in Euclidis Data: AI translation (Claude)",
+  "author": "Scholia in Euclidem",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg5022.tlg002.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.head": "∠ in the edition's text is read throughout as Δ (a scanning error). 'ε8' in no. 31 is read as ε΄ (Book V). No. 40 ends with the heading 'Ad prop. X.', which has been run into the line in the edition; it is kept there. No. 44 is badly corrupt (numerals and words garbled: 'λγ τὴν ῑ τοῖς δοθεῖσι γδ', 'ἴσους τῶν δοθέντων τῶν γα'); only the fragments that can be read are translated, and the sense must be recovered from no. 45 that follows: 23 exceeds 10 by the given 3 'than in ratio', since 20 has a given ratio to 10. In no. 36 'ὡς ἄλλο τι' is obscure, and the rendering is tentative.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.6": "The sign ∠ throughout stands for the letter Δ (a scanning/typographic substitution) and is rendered Δ. Scholium 45 (second half) is badly confused: in the case where the given equals AB, the numbers (8, 4, then 'the whole AΓ of 20 units', '18', '8', 'AΔ two') do not cohere, and several clauses (e.g. 'the remainder AB too' without predicate, 'from AΓ itself as well') seem displaced or corrupt; translated as transmitted. In 45 'the remainder ΔB, the 8' reads τὰ ἢ, evidently η (8). In 55 the argument about rational/irrational is muddled in the Greek; 'ratio' there is taken as 'given ratio'. In 56 '??' stands in the edition for an unprinted sign. In 50 Μδετὰ is read μετὰ.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.24.5": "57: δοθείς at the end is grammatically loose, probably '[the ratio] given'; ΔK may be an error for ΔE. 61, 62, 66, 68: the clauses as transmitted are elliptical; 61 assumes τῷ ΑΓ ἴσον and 'proposition' reading. 66: οὐ in 86 read as οὗ ('whose'), as in 87. 73: 'ΓΔ to ΓΔ' as transmitted; the text is probably corrupt (perhaps 'AB to ΓΔ'). 75: the last clause is garbled. 88: λβλ΄ read as λβ΄ (32nd). 71: the sign 'P' is as printed. 79: ἕσαι read as ἴσαι, τετραγώύνου as τετραγώνου. 83: ἐντὸς/ἐκτὸς presumably 'along the line inward/outward'.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.40.head": "Throughout, the scan prints ∠ for the letter Δ; Δ is given. 'Ad prop. XI.' is evidently a misreading of XL (the scholia run in order between XXXIX and XLIII). In 113 'p. 06, 5' read as p. 106, 5. In 93 the clause 'the half is the centre of the circle' is loose in the Greek; the sense is that the midpoint is the centre. In 117 the syntax of 'ὃς προστιθέμενος ὅμοιον ποιεῖ, προσετέθη παραλληλογράμμῳ, τὸ γενόμενον…' is broken (probably corrupt or a relative ᾧ lost); the rendering gives the evident sense; ταραλληλογράμμων read as παραλληλογράμμων. In 100 the 1st, 2nd and 3rd are three straight lines in proportion, as 105 says.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.53.head": "125: the argument is garbled as transmitted (\"from the point\" lacks a letter; the step about \"double ratio\" and \"fourfold\" is confused; the last sentence, \"the [square on] ∠Γ is greater than that contained by ΓB\", seems corrupt). Translated as it stands. 128: \"∠B, B∠\" in the question should evidently be \"∠B, BΓ\", as the proof shows. 130: \"Ὡρ\" read as Ὡς. 132: \"ΑΙ\" read as ΑΓ; \"that contained by EA, AΓ\" should evidently be BA, AΓ, as the next clause has it.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.58.4": "144: 'two squares' (τετραγώνων) does not fit the sense; parallelograms are surely meant, and the text may be corrupt. 148: 'β' in 'that is, β to ΓK' is unclear; it may be a corruption (perhaps for ∠, the line just named). 141: the citation of Elements I, 14 is abbreviated in the text with 'and so on'.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.65.head": "Throughout, ∠ in the scanned text stands for the letter Δ and has been rendered as Δ. In 174, ἐξωχιῇ is unclear; taken as 'margin' (perhaps for ἐξοχῇ); the signs '??' stand for marks not reproduced in the edition. In 175, ὑπὸ φῶ is corrupt; rendered as ZΘH, which the argument requires. In 164 the final 'ΔE' of the text is read as ΔB, as the argument requires.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.70.head": "∠ in the scanned text stands for Δ throughout and is so rendered. 178: the rule is stated very confusedly and the sense is uncertain. 178.3: προσκληθεῖσαν read as προσληφθεῖσαν. 178.4: the second half ('or, if you like … thus') is muddled and probably corrupt; translated literally. 193: the edition's sign is unprinted ('??'), and the footnote mark '1)' is omitted. 201: the sentence breaks off; one expects '[so is AΓ to ΓE]'.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.8": "As before, the edition's ∠ is rendered Δ. 208: 𝔮β΄ read as the numeral 92 (ϙβ΄). Appendix 3: Τῶν read as τὸν. Appendix 8: the text has 'ταῖς ∠, γωνίαις' and 'αἱ ∠, ∠ γωνίαι'; the sense requires Δ, Γ in both places, and the English gives that. Appendix 18: κλ, a parallel not otherwise introduced, presumably refers to the scholiast's figure.",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.head": "The sign ∠ throughout is a scanning error for the letter Δ and is translated as Δ. In 33 the text runs on without a number into a further scholium ('That is, the [rectangle] contained by EΓB…'), evidently no. 34; it is kept on this line as the edition has it. In 24 'ΔA in a straight line with AΔ' is as printed; the letters seem confused. In 26 δὲς is read as δὶς ('twice'). In 40 the sign after 'this' is illegible in the scan (α??).",
+  "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.13.2": "Note 42: the theorem cited is Elements III.36 in modern numbering; the scholion's 'third [book]... 34th theorem' is kept as written. In note 44 the subject of 'bisects' is unstated and supplied as '[the line]'. Note 46: the equalities as transmitted (e.g. 'remaining EBA equal to BZΔ') are rendered as they stand; the lettering may be confused. In note 47 the final 'ΔZB' is as printed; one might expect ΔBZ. Note 49: ΔΓA likely stands for ΔΓA = angle at Γ; the exterior angle ΔΓZ assumes Z on AΓ produced."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.head",
+   "text": "SCHOLIA."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.1.head",
+   "text": "On the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.1.1",
+   "text": "1. Of things given, some are given in position, some in magnitude, and some both in position and in magnitude."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.2.1",
+   "text": "2. 'Given' is said in four ways: a thing is said to be given either in magnitude, or in form, or in ratio, or in position. What each of these means he himself teaches clearly. But in general that is called given to which it is possible to find and to provide an equal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.3.1",
+   "text": "3. The treatise on things given must be assumed to concern things lying in one plane, just as the first six books of the Elements do."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.4.1",
+   "text": "4. Things given are things determinate, that is, those whose limits are given either to the mind or to the senses; for we can provide things equal to them, likewise either to the mind or to the senses. Both a rational and an irrational [magnitude] can be given, as Pappus says at the beginning of his [commentary] on the tenth [book] of Euclid: for what is rational is also given, but what is given is not in every case also rational."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.5.head",
+   "text": "On def. 5."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.5.1",
+   "text": "5. So that it may be determinate in magnitude."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.6.head",
+   "text": "On def. 6."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.6.1",
+   "text": "6. So that it may be determinate both in place and in magnitude."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.7.head",
+   "text": "On def. 8."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.7.1",
+   "text": "7. These must be understood as in one plane."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.8.head",
+   "text": "On def. 9."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.8.1",
+   "text": "8. For what has undergone the subtraction is greater by what was subtracted."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.9.head",
+   "text": "On def. 10."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.9.1",
+   "text": "9. The one before this [is] from the greater, but here from the less."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.10.head",
+   "text": "On defs. 9–10."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.10.1",
+   "text": "10. 6 is greater than 4 by a given [amount], namely by 2; and 4 is less than 6 by a given [amount], again by the given 2."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.11.head",
+   "text": "On def. 11."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.11.1",
+   "text": "11. 'Than in ratio' stands for 'than that by which [they are] in ratio'. It refers back to the greater: for the two magnitudes fail to have a given ratio to the extent that the one exceeds the other by some given magnitude; when this is taken away, the given ratio of the two magnitudes is also found. For if 'than in ratio' is missing, then when the excess is taken away from the greater, the remainder is equal to the other. But if 'than in ratio' is added, then when the excess is taken away, the remainder is no longer equal to the other, but has some ratio [to it]. So the one magnitude is greater than the other [by more] than [would] make a ratio. If, then, the excess is given, the ratio is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.12.head",
+   "text": "On def. 12."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.12.1",
+   "text": "12. For the added [amount], if absent, would spoil the relation of the given ratio."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.13.head",
+   "text": "On defs. 13–15."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.13.1",
+   "text": "13. They say these three definitions are Apollonius'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.14.head",
+   "text": "On def. 13."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.14.1",
+   "text": "14. That is, immovable, so that it may be agreed by me what sort of angle it is."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.15.head",
+   "text": "On prop. I."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.15.1",
+   "text": "15. One must know that where the philosopher says 'given magnitudes' without qualification, he means given in magnitude."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.15.2",
+   "text": "16. Ratio follows on quantity, but position [comes] not through quantity, but through lying [somewhere]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.15.3",
+   "text": "17. P. 6, 2] It is given also because of the converse of the definition. (l. 4) Likewise also Δ; for the same [ratio] has been provided for it in the given magnitudes Γ and Δ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.15.4",
+   "text": "18. 'For the same' p. 6, 8] because of the definitions: a ratio is said to be given to which we can provide the same."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.16.head",
+   "text": "On prop. II."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.16.1",
+   "text": "19. Of given magnitudes the ratio to one another is also given; but it no longer [follows] that, if the ratio of magnitudes to one another is given, these magnitudes too are in every case given. For often their ratio is given, but they themselves are not given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.16.2",
+   "text": "20. This is in a way the converse of the one before it. For it should certainly not be called the converse without qualification. For the converse would be the universal one: if magnitudes have a given ratio to one another, they are given in magnitude. But some, giving a false proof of the theorem, hasten to show it to be the converse of the one before it, and say something like: if magnitudes have some given ratio to one another, they are given in magnitude."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.16.3",
+   "text": "21. 'And let the [ratio] of Γ be' p. 6, 20] The ratio of Γ to Δ is also given, because of the converse of the definition. And the ratio of Α to Γ is given through [prop.] 1. And the ratio of Β to Δ is also given, because of the converse of the definition. For Δ has been provided equal to Β itself in a given ratio."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.16.4",
+   "text": "22. 'Therefore equal' p. 6, 23] through [prop.] 9 of [book] 5. One must know that to say 'equal' and to say 'the same' is one thing. For what is equal to something is also the same as it in respect of equality. But it does not convert: for what is the same as something is not also equal to it; for it may perhaps be the same in respect of quality."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.16.5",
+   "text": "23. If he says 'therefore it is given', clearly he means it is given in magnitude itself. If [it is] given in form, he says 'therefore it is given in form'. If given in position, he says 'therefore it is given in position'. Very rarely, if it is given in magnitude, does he say 'therefore it is given in magnitude'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.17.head",
+   "text": "On prop. III."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.17.1",
+   "text": "24. 'Therefore the whole' p. 8, 11] For if equals are added to equals, the wholes are equal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.18.head",
+   "text": "On prop. IV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.18.1",
+   "text": "25. This too is in a way the converse of the one before it; for the converse proper would be: if a given magnitude is divided into any number [of parts], each of those into which it has been divided is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.18.2",
+   "text": "26. 'Therefore the remainder' p. 8, 24] For if equals are subtracted from equals, the remainders are equal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.19.head",
+   "text": "On prop. V."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.19.1",
+   "text": "27. For instance, 15 has to its part 10 the sesquialter ratio, and to the remainder 5 it has the triple ratio."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.19.2",
+   "text": "28. This seems to amount to having a given ratio also by conversion."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.19.3",
+   "text": "29. 'Let the same be provided for it' p. 10, 10] For it is possible, given three magnitudes, to find a fourth proportional."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.19.4",
+   "text": "30. 'Therefore the ratio of ΔΖ' p. 10, 14] For the ratio of given magnitudes to one another is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.19.5",
+   "text": "31. 'Therefore by conversion' p. 10, 16] through the definition of [book] 5: conversion of a ratio is the taking of the antecedent in relation to the excess by which the antecedent exceeds the consequent."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.19.6",
+   "text": "32. 'Therefore the ratio also' p. 10, 19] For we provided the [ratio] of ΔΖ to ΖΕ equal to it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.20.head",
+   "text": "On prop. VI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.20.1",
+   "text": "33. 'Therefore the [ratio] of ΔΕ to ΕΖ' p. 12, 5] For the [ratio] of ΑΓ to ΓΒ is the same as it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.20.2",
+   "text": "34. 'Therefore the ratio of ΔΖ to each' p. 12, 8–9] For the same [ratio] has been provided for it, that of ΔΖ to each of ΔΕ, ΕΖ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.21.head",
+   "text": "On prop. VII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.21.1",
+   "text": "35. 'Therefore the ratio also' p. 12, 24] through [prop.] 6 of the Data."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.21.2",
+   "text": "36. 'Therefore each also is given' p. 14, 1] through [prop.] 2 of the same. For since some magnitude ΑΒ, being given, has a ratio to each of ΑΓ, ΓΒ as to certain other [magnitudes], therefore each of those also is given as something else."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.22.head",
+   "text": "On prop. VII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.22.1",
+   "text": "37. [Ratios] that are the same as the same [ratio] are also the same as one another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.22.2",
+   "text": "38. 'Again, since' p. 14, 12] For since the ratio of Γ to Β is given, the ratio of Β to Γ is therefore also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.22.3",
+   "text": "39. 'Therefore ex aequali' p. 14, 18] An ex aequali ratio is: when there are several [magnitudes] in continued proportion and others equal to them in number, when as the first is to the last among the first magnitudes, so is the first to the last among the second magnitudes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.head",
+   "text": "On prop. IX."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.1",
+   "text": "40. Since he had the same thing shown as a by-product, namely that if the ratio of the proposed [magnitudes] to any chosen magnitudes is the same, the chosen ones too will have a given ratio, he forwent exercising the problem on this. On prop. X."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.2",
+   "text": "41. P. 16, 18 Here the first part of the proposition is concluded."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.3",
+   "text": "42. Here the second part of the proposition begins. The second part of the proposition is again subdivided. So the first part of the subdivision is concluded here."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.4",
+   "text": "43. 'And both together' p. 16, 24] that is, also by composition it is greater by a given [amount] than in ratio."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.5",
+   "text": "44. Let a magnitude be 10 and another 23, and let the given [amount] be 3, and both together 33 [...] than 10 by the given [...] than in ratio. Let [...] equal to the given [...] be taken away, [leaving] 10 to 20 given, as now the [...] of the 2 ratios, as was also said in the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.6",
+   "text": "45. This scholium belongs to the 10th theorem, where this sign is: Ƒ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.7",
+   "text": "For example, let the magnitude AB, by hypothesis 23, be greater by a given [amount] than in ratio than the magnitude BΓ, which is by hypothesis 10. And let the given [amount] be AΔ, being 3. So if from AB, the 23, I take away the given AΔ, the 3, the remainder ΔB, the 20, has a given ratio to BΓ, the 10, because of what was said in the definitions; for [that is what] greater by a given [amount] than in ratio [means]. He then makes this clear and shows that the whole AΓ too is greater by a given [amount] than in ratio than the same BΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.8",
+   "text": "But now let both together, AΓ, be greater by a given [amount] than in ratio than the same ΓB. Now the given [amount] is either equal to AB, or less, or greater. If, then, the given [amount] is equal to AB, AΓ being by hypothesis, say, 8, and the same BΓ being 4, if from AΓ, the 8, I take away the given AB, say 4, the remainder BΓ, the 4, [has] a ratio to the same BΓ, the 4, the whole AΓ of 20 units. The whole AΓ is of 18 units, BΓ of 8, and AΔ of two. It has a given ratio because of what was said in the definitions. Likewise he also shows that the remainder too, AB. For if from AΓ I take away BΓ, the remainder is AB. So he shows that the remainder AB too is greater by a given [amount] than in ratio than the same ΓB. For after the given [amount] has been taken away from AΓ itself as well, the remainder ΔB has a given ratio to BΓ. Again, let both together, AΓ, be greater by a given [amount] than in ratio than the same ΓB, and let the given [amount] AΔ be less than AB, and let it be 2. If then, AΓ being by hypothesis, say, 18, and BΓ being 8, if from AΓ, the 18, I take away AΔ, the 2, the remainder ΔΓ, the 16, has a given ratio to the same ΓB, the 8, because of what was said in the definitions. Likewise he then also shows that the remainder AB too, the 10, has a given ratio to the same ΓB, the 8. And because of this the remainder AB too, the 10, is greater by a given [amount] than in ratio than the same BΓ, the 8; for if from AB, the 10, I also take away the given AΔ, the 2, the remainder ΔB, the 8, has a given ratio to BΓ, the 8; namely the ratio of equality. Again, let both together, AΓ, be greater by a given [amount] than in ratio than the same ΓB; and let the given [amount] AE be greater than AB, and let it be 14. If then, AΓ being by hypothesis, say, 18, and BΓ, say, 8, if from AΓ, the 18, I take away AE, the 14, the remainder EΓ, the 4, has a given ratio to the same ΓB, the 8, because of what was said in the definitions. Likewise through this too he shows that the remainder AB together with BE — for BE is [that] to which the other, BΓ, has a given ratio — is given; for the whole AE is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.9",
+   "text": "46. 'Therefore of the remainder ΔB' p. 18, 4–5] This scholium [belongs] to the 10th theorem, where this sign is: P. How does he say: 'the ratio of the remainder ΔB to BΓ is given'? Since the ratio of ΔΓ to ΓB is given, the ratio of ΔΓ to ΔB will also be given, by the 5th, so that the ratio of each of ΔB, BΓ to ΔΓ is given; and by the 8th the ratio of ΔB to BΓ is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.10",
+   "text": "47. 'Therefore ΓA than ΓB' p. 18, 7] For since the ratio of ΓΔ to ΓB was proved given, let the originally given AΔ be added again; therefore the whole ΓA is greater by a given [amount] than in ratio than ΓB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.11",
+   "text": "48. 'Now the given [amount]' p. 18, 15] For if the given [amount] is equal to AB, the remainder BΓ again has a given ratio to the same BΓ. For I can provide [a magnitude] equal to it by the ratio of equality, as in the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.12",
+   "text": "49. 'Therefore the ratio of the remainder' p. 18, 22] For EΓ is given by the 4th theorem. And since each of AΓ, AE is given, their ratio to one another is also given, by the 1st; so that [the ratio] of AΓ to ΓE [is given] too; but [so is that] of AΓ to ΓB; therefore [that] of BΓ to ΓE too."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.13",
+   "text": "50. 'With the next' p. 20, 2] that is, with BE, to which BΓ has a given ratio."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.14",
+   "text": "51. 'To which BΓ', that is, to BE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.23.15",
+   "text": "52. For BΓ has a given ratio to BE; so AB together with BE is given, [namely] the whole AE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.24.head",
+   "text": "On prop. XI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.24.1",
+   "text": "53. 'And of the whole AΓ too' p. 20, 20] by the 12th of [Book] 5: as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents. For the antecedents are ΓΔ and AΔ, and the consequents ΔB and ΔE. So as AΔ is to ΔE, so is the whole AΓ to the whole EB. For the whole AΓ is the two antecedents, ΔA and ΓΔ, and the whole EB is the two consequents, EΔ and ΔB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.24.2",
+   "text": "54. For since as AΔ is to ΔE, so is ΓΔ to ΔB, also alternately, as AΔ to ΔΓ, so EΔ to ΔB; and by composition, as AΓ to ΓΔ, so EB to ΔB; and alternately, as AΓ to EB, so ΓΔ to ΔB; and the ratio of ΓΔ to ΔB is given; therefore the ratio of AΓ to EB is also given. It is rather shorter to put it thus: as one of the antecedents is to one of the consequents, that is, as ΓΔ to ΔB, so are all the antecedents to all the consequents, AΓ to EB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.24.3",
+   "text": "55. This scholium belongs to the 11th theorem, where this sign is: ⊙. Just as we say that 9 is greater than double 4 by a unit, so we also speak of 'greater than in ratio by a given [amount]'; for example, ΔB having a given ratio to BΓ, if AΔ is given, AB is greater than in ratio to BΓ; for since ΔB has a given ratio to BΓ and AΔ is given, being given and either rational or irrational, the whole AB does not therefore also have [a given] ratio to BΓ; for because AΔ is irrational, AB cannot have [a given] ratio to BΓ. Therefore AB is greater than ΔB, which has a given ratio to BΔ, by the given AΔ. And likewise, just as we say that 7 is less than double 4 by a unit, so we also speak of 'less than in ratio by a given [amount]'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.24.4",
+   "text": "56. 'Let it be made the same as itself' p. 22, 6–7] Scholium on the 11th theorem ??: in the 11th theorem, having taken the magnitude AB greater by a given [amount] than in ratio than both together AΓ, and having taken away the given magnitude AE, and wishing to show that the same AB is also greater by a given [amount] than in ratio than BΓ, he says: let it be made that as AΓ is to EB, so is AΔ to ΔE. If then we wish to make it that as AΓ is to EB, so is AΔ to ΔE, we shall make the construction thus: let AΓ be produced to Z, and let ΓZ be set equal to AE, and let it be made that as ZB is to BE, so is the [line] equal to ZΓ, that is, AE, to EΔ; for it is clear that, in making AE to some other [line] as ZB is to BE, we shall make [it] to [a line] less than BE; so let it be made to EΔ. Since then as ZB is to BE, so is AE to EΔ, by composition, as ZE is to EB, so is AΔ to ΔE. And ZE is equal to AΓ because ΓZ is equal to AE. Therefore as AΓ is to EB, so is AΔ to ΔE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.24.5",
+   "text": "57. Scholium. As AE and BΓ together are to AΓ, so is AE to AΔ. And inversely also, as AΓ is to AE and BΓ together, so is ΔA to AE; and by conversion, as AΓ is to EB, so is AΔ to ΔK, given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.24.6",
+   "text": "58. There will then also be of the remainder ΓΔ p. 22, 13] For since as AΓ is to EB, so is the part taken away AΔ to the part taken away ΔE, therefore the remainder ΓΔ is also to the remainder ΔB as AΓ is to EB; and the ratio of AΓ to EB is given; therefore that of ΓΔ to ΔB is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.25.head",
+   "text": "On prop. XII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.25.1",
+   "text": "59. If there are three magnitudes p. 22, 19] whether they are given or not."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.25.2",
+   "text": "60. And the remainder AE p. 24, 11] For if a given magnitude is taken away from a given [magnitude], the remainder will be given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.25.3",
+   "text": "61. And if BΔ is greater than AΓ, by setting off from BΔ [a magnitude] equal to AΓ and doing the same things, we shall show that ΓΔ is greater than AB by a given [amount]. For this is what the [clause] in the enunciation shows: 'or the one is greater than the other by a given [amount]'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.26.head",
+   "text": "On prop. XII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.26.1",
+   "text": "62. Therefore of the remainder ΔZ p. 24, 25 — 26, 1] as in the definitions; for it is compounded 'greater by a given [amount] than in ratio'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.26.2",
+   "text": "63. And of the remainder HB p. 26, 5] For if as whole is to whole, so is the part taken away to the part taken away, the remainder will also be to the remainder as whole to whole."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.27.head",
+   "text": "On prop. XIV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.27.1",
+   "text": "64. P. 26, 17] whether AE and ΓZ are equal or unequal."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.27.2",
+   "text": "65. Therefore the ratio of EA p. 26, 21–22] For the ratio of given magnitudes to one another is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.27.3",
+   "text": "66. Therefore the ratio of HB also p. 28, 6–7] by the 12th of [Book] 5 and by the converse of the definition. Since the ratio of AB to ΓΔ is given and is the same as that of HA to ZΓ, thus that of HB to ZΔ is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.27.4",
+   "text": "67. And if we make AE to the [line] from Γ towards Z as AB is to ΓΔ, ZΔ will be found greater by a given [amount] than in ratio to EB. On prop. XV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.27.5",
+   "text": "68. This is in a way the converse of the one before it. For having shown [what follows] if given magnitudes are added to [magnitudes] that have a given ratio, now by also taking the same away from the same he shows the same thing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.28.head",
+   "text": "On prop. XVI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.28.1",
+   "text": "69. And of the remainder HB p. 30, 23–24] and it is clear that the remainder HB also has a given ratio to the remainder EΔ, by the 19th of [Book] 5 of the Elements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.29.head",
+   "text": "On prop. XX."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.29.1",
+   "text": "70. Converse of the 15th."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.29.2",
+   "text": "71. And since as AE p. 38, 21] For since as AE is to ΓZ, so is AH to ΓΔ, it is clear that the remainder EH also has a given ratio to the remainder ZΔ, by the 19th of [Book] 5 of the Elements, and in all such cases especially by the scholium on the 10th theorem, where this sign is: P."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.30.head",
+   "text": "On prop. XXII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.30.1",
+   "text": "72. There will also be of the remainder EB p. 42, 21] If as whole is to whole, so is the part taken away to the part taken away, the remainder will also be to the remainder as whole to whole."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.30.2",
+   "text": "73. P. 44, 5] by the 5th of this [book], ΓΔ also has a given ratio to ΓΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.30.3",
+   "text": "74. P. 44, 6] Conclusion: so ΓΔ has a given ratio to each of ΓZ, ZΔ; and AB has a given ratio to ΓZ; therefore AB has a given ratio both to ΓZ and to ZΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.30.4",
+   "text": "75. So that of all to all p. 44, 8] so that AB also has a given ratio to AE and EB, its parts, and again AE to all, and so does EB to all."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.30.5",
+   "text": "76. Since then the ratio of ΓZ to ZΔ has been inferred as given, and the ratio of EB to ZΔ is also laid down as given, therefore the ratio of ΓZ to EB is also given, by the 8th. Again, since the ratio of AE to EB is given, as was shown, and the ratio of EB to ZΔ is also laid down as given, therefore the ratio of AE to ZΔ is also given, by the 8th. And since AE, EB have a given ratio to one another, the whole AB also has a given ratio to each of AE, EB, by the 6th. And likewise ΓΔ also has a given ratio to each of ΓZ, ZΔ. And since AB has a given ratio to ΓΔ, and ΓΔ also has a given ratio to each of ΓZ, ZΔ, therefore AB also has a given ratio to each of ΓZ, ZΔ, by the 8th. And likewise ΓΔ also has a given ratio to each of AE, EB; so that all have given ratios to all."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.31.head",
+   "text": "On prop. XXIV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.31.1",
+   "text": "77. Let there be taken, of Δ, Z p. 44, 20] to find a mean proportional to two given straight lines."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.31.2",
+   "text": "78. And the [rectangle] contained by Δ, Z is given p. 44, 22] For since we learned in the definitions that rectilinear figures are said to be given in form whose angles are each given and the ratios of whose sides to one another are given, if we make a right-angled parallelogram ABΓΔ having AB equal to Δ and BΓ equal to Z, we have each of the angles given because it is right; for every right [angle] is given, since a right [angle] does not differ from a right [angle]. And it is clear that the ratios of the sides are also given; for the ratio of AB to BΓ is given, since the ratio of Δ to Z is also given. And for this reason the [rectangle] contained by Δ, Z is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.31.3",
+   "text": "79. Therefore E is given p. 44, 24] For if the square is given to me, since the parallelogram AΓ equal to it [is given], the straight line that makes it is also given. And otherwise: since the 4 sides of the square are equal, it is clear that the straight line that makes it is given; for they were provided equal; so E is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.31.4",
+   "text": "80. And its converse is true."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.32.head",
+   "text": "On prop. XXV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.32.1",
+   "text": "81. I say that — point p. 46, 17–18] clearly, in position; for points are given only in position."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.33.head",
+   "text": "On prop. XXVI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.33.1",
+   "text": "82. A, B are given in position; for points are given only in position."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.34.head",
+   "text": "On prop. XXVIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.34.1",
+   "text": "83. For if point B shifts either inward or outward, the straight line will not be given in magnitude; and if it shifts either up or down, it will not be given in position."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.35.head",
+   "text": "On prop. XXX."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.35.1",
+   "text": "84. For in every triangle the exterior angle is equal to the two interior and opposite [angles]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.36.head",
+   "text": "On prop. XXXI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.36.1",
+   "text": "85. If a straight line is given in position, it is also given in magnitude; if in magnitude, not yet also in position; for it can shift."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.36.2",
+   "text": "86. Therefore in position p. 52, 23] by the definitions. For a circle is said to be given in position and in magnitude whose centre is given in position and the radius in magnitude."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.36.3",
+   "text": "87. A circle is said to be given in position and in magnitude whose [centre] is given etc., as in the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.37.head",
+   "text": "On prop. XXXIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.37.1",
+   "text": "88. Converse of the 32nd."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.38.head",
+   "text": "On prop. XXXVII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.38.1",
+   "text": "89. And as ZH is to HE p. 64, 9] Whether ZE and ΛN are parallel or not parallel, if we join EN, then as ZH is to HE, so will NΞ be to ΞE, and as NΞ is to ΞE, so is NM to MΛ; so that as ZH is to HE, so is NM to MΛ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.39.head",
+   "text": "On prop. XXXIX."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.39.1",
+   "text": "90. Therefore is given p. 68, 19] Since then KE, EZ are given, their ratio to one another is given, by the 1st. And likewise the ratio of EZ, ZK is given; and further the ratio of ZK, KE is given. Again, since KE, EZ are given in position, they always occupy the same place. And for this reason the angle KEZ is given in magnitude. And likewise the angle EZK is also given in magnitude; and further the angle ZKE is given in magnitude."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.40.head",
+   "text": "On prop. XL."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.40.1",
+   "text": "91. Therefore the triangle ΔZE is given p. 70, 21] Since then each of ΔE, EZ is given, their ratio to one another is also given, by the 1st. Likewise the ratio of EZ, ZΔ is also given; and further the ratio of ZΔ, ΔE is given. And each of the angles Δ, E, Z is also given in magnitude. Therefore the triangle ΔEZ is given in form, as in the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.40.2",
+   "text": "92. Therefore ABΓ is also given p. 70, 23] Since the triangles ABΓ, ΔEZ were shown to have their sides proportional, and the ratio of the sides of triangle ABΓ to one another is given, and its angles are given, for they are equal to those of triangle ΔEZ, it is therefore given in form, as in the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.41.head",
+   "text": "On prop. XLIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.41.1",
+   "text": "93. Therefore the semicircle ΔHE is [given] in position p. 76, 23] For since ΔE is laid down as given in position and in magnitude, it is clear that, if the circle is bisected, the half is [from] the centre of the circle, that is, the radius is given in position and in magnitude, so that the circle is also [given], by the definition."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.42.head",
+   "text": "On prop. XLIV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.42.1",
+   "text": "94. Now let it not be p. 80, 6] For if it were supposed right, it is at once given in form, by the one before it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.42.2",
+   "text": "95. Therefore the ratio of BA p. 80, 11] By the converse of the definition of the Data, by the 40th. For since those things whose angles are given and the ratios of whose sides to one another [are given] are given, so too of things given in form both the angles and the ratios of the sides to one another are given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.43.head",
+   "text": "On prop. XLV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.43.1",
+   "text": "96. And since as BA is p. 82, 21] As in the 6th [book] of the Elements (VI, 3): if an angle of a triangle is bisected, and the line cutting it is drawn to the base, the segments of the base, and so on. If the angle BAΓ has been bisected, as ΓA is to AB, so is ΓΔ to ΔB; and by composition, as ΓA, AB together are to AB, so is ΓB to BΔ; and alternately, as ΓA, AB together are to ΓB, so is AB to BΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.43.2",
+   "text": "97. And therefore as BAΓ together p. 82, 23] For as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.44.head",
+   "text": "On prop. XLVI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.44.1",
+   "text": "98. For if an angle of a triangle is bisected, the segments of the base of the triangle will have the same ratio as the sides of the triangle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.45.head",
+   "text": "On prop. L."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.45.1",
+   "text": "99. So that also of AB p. 92, 6] For since the ratio of AB to ΓΔ is given, and the ratio of ΓΔ to H is also given, it is therefore clear that the ratio compounded of the two given ratios is also a given ratio; or else by the 8th, which is also better."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.45.2",
+   "text": "100. And as AB p. 92, 7] For as the 1st is to the 3rd, so is the figure on the 1st to the similar and similarly described [figure] on the 2nd."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.46.head",
+   "text": "On prop. LII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.46.1",
+   "text": "101. Therefore AZ is given p. 94, 14] For every square is given in form, because both its angles are given, for they are all right, and the ratios of its sides, for they are all equal; for there is a ratio not only of unequal things but also of equal ones. And since the square is set out, for it has been described, I can provide [one] equal to it; and for this reason both the square itself and each of its sides is given in magnitude too."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.47.head",
+   "text": "On prop. LIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.47.1",
+   "text": "102. P. 96, 1] Each given in form by itself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.47.2",
+   "text": "103. And of ΔB p. 96, 8] For it is assumed in the definitions; for they are given in form."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.48.head",
+   "text": "On prop. LIV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.48.1",
+   "text": "104. For it was shown in the scholion among the first scholia of the preceding [proposition], where there is this sign P, that, if a 1st has a given ratio to a 2nd, and a 3rd is also given, and it comes about that as the 1st is to the 2nd, so is the 3rd to some other, the 4th, they will not also have a given ratio alternately; for which reason here too he did not find their ratio given from alternation, but otherwise, as he now says."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.48.2",
+   "text": "105. Therefore as ΓΔ is p. 96, 24] If three straight lines are proportional, as the 1st is to the 3rd, so is the figure on the first to the similar and similarly described [figure] on the second."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.48.3",
+   "text": "106. And therefore of ΓΔ p. 98, 1] Scholion. For it was shown in the 24th that, if three straight lines are proportional, and the 1st has a given ratio to the third, it will also have a given ratio to the second. Or also thus: since the compounded ratio is given, each of the ratios composing it is also given; for each is the same."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.48.4",
+   "text": "107. And A is similar to B p. 98, 2] Instead of: and A, B are given in form. For similar rectilinear figures are those that have their angles equal to one another one by one and the sides about the equal angles proportional; so that similar [figures] are given in form. Similar [figures], then, are also given in form, but [figures] given in form are not in every case similar."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.49.head",
+   "text": "On prop. LVII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.49.1",
+   "text": "108. So that also of EA p. 102, 23] For since two figures EB, BΔ given in form have a given ratio to one another, their sides too will have a given ratio to one another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.49.2",
+   "text": "109. And the breadth of the applied figure is p. 104, 8–9] The true breadth of the parallelogram AΓHB is AΘ, which is at right angles to AB; but of this applied figure AΓHB itself, as regards these four straight lines AB, BH, HΓ, ΓA, with AB being the length, the breadth will be AΓ; for he seeks the breadth among the four straight lines set out, not the true breadth of the area; for that is another [line] besides the four, namely AΘ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.50.head",
+   "text": "On prop. LVIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.50.1",
+   "text": "110. Therefore EΔ is given p. 104, 17–18] For EΔ is half of the given AΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.50.2",
+   "text": "111. Therefore EZ is also given p. 104, 20] For it is similar to the given ΔΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.50.3",
+   "text": "112. And it is equal to AΓ, KΘ p. 104, 23] For since EΓ is equal to ΓZ, let ΓΔ be added in common; therefore the whole KΔ is equal to the whole BZ. But KΔ is equal to AK, since AE is also equal to EΔ, for it has been bisected. Therefore AK is also equal to BZ. Let KB be added in common; therefore the whole AΓ is equal to the gnomon, that is, to BK and BZ. Further let KΘ be added in common; therefore AΓ, KΘ are equal to EZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.50.4",
+   "text": "113. And EΔ is also given p. 106, 5] For EΔ is half of the given AΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.51.head",
+   "text": "On prop. LIX."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.51.1",
+   "text": "114. Therefore about the same diameter p. 106, 17] For it was shown in the Elements that similar parallelograms are about the same diameter."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.51.2",
+   "text": "115. And they are equal to KΛ p. 106, 24] Likewise by the same scholion on the theorem before it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.51.3",
+   "text": "116. And also in form p. 108, 1] For ΓB is assumed given in form."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.52.head",
+   "text": "On prop. LX."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.52.1",
+   "text": "117. For it is similar to AB p. 108, 17] That AB is similar to AH is clear; for every parallelogram has one gnomon only. For a gnomon is any one of the parallelograms about the diameter together with the two complements, which, when added to the parallelogram to which it was added, makes the figure produced from the original parallelogram and the gnomon similar. And likewise even if a gnomon is taken away from a parallelogram; for it is about the same diameter, as in the 6th book of the Elements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.53.head",
+   "text": "On prop. LXI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.53.1",
+   "text": "118. Since the angle ZΓB is given p. 110,22] For AZΓB is assumed given in form."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.53.2",
+   "text": "119. Therefore the parallelogram ZB is given p. 110,23] That the parallelogram ZB is given is clear. For since the angle ZΓB is given, the angle ΓZB is therefore also given; for the straight line ΓZ has fallen on the parallels ZB, ΓB, making the interior angles on the same side equal to two right angles, of which the [angle] ZΓB is given; and therefore the remaining [angle] ΓZH is given; so that the remaining two are also given. And since the ratio of ΓZ to ΓB is given, and ZΓ is equal to HB, and ΓB to ZH, the ratio of the sides is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.53.3",
+   "text": "120. And the ratio of ZB to Γ∠ is given p. 112, 3–4] For since the ratio of the parallelogram ZB to the figure AZBΓ is given, and the ratio of the figure AZBΓ to Γ∠ is given, ex aequali the ratio of ZB to Γ∠ is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.53.4",
+   "text": "121. For equal to the [angle] KΓB p. 112, 14] For since ΓB is parallel to ΛΘ, and the straight line ΓK has fallen on them, the alternate angles are equal to one another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.54.head",
+   "text": "On prop. LXIII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.54.1",
+   "text": "122. One must observe this further, that the squares too will have a given ratio to one another; for he will make use of this next. That it is true is clear. For if each of EB, ZΓ has a given ratio to ABΓ, it is clear that EB, ZΓ too will have a given ratio to one another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.55.head",
+   "text": "On prop. LXIV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.55.1",
+   "text": "123. The twelfth theorem in the second book contributes to the present theorem; and the 13th in turn to the one after this, that is the 65th; and look for them there."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.55.2",
+   "text": "124. Whence [is it] that as A∠ is to ∠B, so is the [rectangle] contained by A∠, BΓ to that contained by ∠B, BΓ? Let some straight line αβ be set out, and let αδ be set equal to A∠, and δβ equal to ∠B, and let δζ be drawn at right angles, and let δζ be set equal to BΓ; and let the figure, the parallelogram αθ, be completed. Since then, as αδ is to δβ, so is αζ to δθ, and αζ is the [rectangle] contained by αδ, δζ, that is, that contained by A∠, BΓ; for BΓ is equal to δζ, and αδ to A∠; and δθ is that contained by δζ, δβ, that is, that contained by ∠B, BΓ; for ζδ is equal to BΓ, and δβ to ∠B; therefore as A∠ is to ∠B, so is that contained by A∠, BΓ to that contained by ∠B, BΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.55.3",
+   "text": "125. But of the [rectangle] contained by ∠A, BΓ p. 118, 13] Let BZ be drawn up at right angles from the point, equal and parallel to A∠, and from the point A let AE be drawn through equal and parallel to ∠Γ, and let EΓ be joined. And since the parallelogram BE is double the triangle; for they are on the same base and in the same parallels; and the parallelogram is contained by ZE, EΓ, and EΓ is equal to A∠, and ZE to BΓ, for this reason the parallelogram has a ratio to the triangle, so that the parallelogram also has a double ratio to the triangle, which is: twice the [rectangle] contained by A∠, BΓ has a given ratio, fourfold, to the triangle. For the [square on] ∠Γ is greater than that contained by ΓB, as in the 2nd [book] of the Elements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.55.4",
+   "text": "126. And it is twice the [rectangle] contained by ∠B, BΓ p. 118, 16] In the 12th theorem of the 2nd [book] of the Elements, on obtuse-angled triangles."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.56.head",
+   "text": "On prop. LXV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.56.1",
+   "text": "127. So that also of the [rectangle] contained by ΓB∠ p. 120, 13] And as B∠ is to ∠A, so is that contained by ΓB, ∠B to that contained by ΓB, A∠."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.56.2",
+   "text": "128. Whence [is it] that as B∠ is to ∠A, so too is that contained by ∠B, B∠ to that contained by BΓ, A∠? Let some straight line εζ be set out, and let εδ be cut off from it equal to B∠, and δζ equal to ∠A, and ηδ at right angles, being equal to BΓ. Since then, as εδ is to δζ, so is εη to ηζ, and εη is that contained by εδ, δη, that is, that contained by B∠, BΓ, and ηζ is that contained by ζδ, δη, that is, that contained by BΓ, ∠A; for δη is equal to BΓ, and δζ to ∠A; there is therefore a ratio, and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.56.3",
+   "text": "129. And it is twice the [rectangle] contained by ΓB, B∠ p. 120, 17–18] As in the 2nd [book] of the Elements, in the 13th theorem, on acute-angled triangles."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.57.head",
+   "text": "On prop. LXVI."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.57.1",
+   "text": "130. And as AB is to B∠ p. 122, 9] Again here too, if we take the straight line εη equal to AB, and ηζ to B∠, and ηθ at right angles, being equal to AΓ; and let the figure be completed; then as εη is to ηζ, that is, as AB is to B∠, so will εθ be to θζ, that is, that contained by θηε, that is, that contained by BAΓ, to θζ, that is, to that contained by θη, ηζ, that is, to that contained by AΓ, B∠; for εη is equal to AB, ηθ to AΓ, and ηζ to B∠."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.57.2",
+   "text": "131. And of the [rectangle] contained by AΓ, B∠ p. 122, 12] For if we draw from B a parallel to AΓ and make a parallelogram, the ratio of that contained by B∠, AΓ to the triangle ABΓ will be given; for it is double."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.57.3",
+   "text": "132. The theorem has been drawn as though the [angle] BAΓ were acute. But if it is right, then directly that contained by BA, AΓ has a given ratio to the triangle BAΓ; for it is double it. And if the [angle] BAΓ is obtuse, let ΓA be produced and the perpendicular BE be drawn. Then [the angle at] E is given; for it is right; but so too is the [angle] BAE, since the [angle] adjacent to it is also assumed [given]; and therefore the remaining [angle] EBA is given. Therefore the triangle EBA is given in form; therefore the ratio of EB to BA is given. But as EB is to BA, so, AΓ being taken as a mean, is that contained by EB, AΓ to that contained by EA, AΓ; therefore the ratio of that contained by EB, AΓ to that contained by BA, AΓ is given. And the ratio of that contained by EB, AΓ to the triangle ABΓ is given; for it is double; for if we draw parallels to EB through A, Γ, and further through B to EΓ, it becomes clear; and therefore the ratio of that contained by BA, AΓ to the triangle BAΓ is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.58.head",
+   "text": "On prop. LXVII."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.58.1",
+   "text": "133. If in an isosceles triangle some straight line is drawn at random to the base, the square on the line drawn, together with the rectangle contained by the segments of the base, is equal to the square on one of the equal sides."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.58.2",
+   "text": "So let ABΓ be isosceles, having AB equal to AΓ, and from A to BΓ let some straight line A∠ be drawn at random. I say that the square on A∠ together with the rectangle contained by B∠, ∠Γ is equal to the square on AΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.58.3",
+   "text": "A∠ is either perpendicular to BΓ or not. Let it first be perpendicular. And since a straight line BΓ has been bisected at ∠, the rectangle contained by Γ∠, ∠B is therefore equal to the square on B∠. Let the square on A∠ be added as common; therefore the rectangle contained by Γ∠, ∠B together with the square on A∠ is equal to the squares on A∠, ∠B. But the square on AB is equal to the squares on A∠, ∠B; therefore the rectangle contained by Γ∠B together with the square on A∠ is equal to the square on AB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.58.4",
+   "text": "But now let A∠ not be perpendicular, and from A to BΓ let the perpendicular AE be drawn. And since a straight line has been cut into equal [parts] at E, and into unequal [parts] at ∠, the rectangle contained by Γ∠B together with the square on ∠E is therefore equal to the square on BE. Let the square on AE be added as common; therefore the rectangle contained by Γ∠B together with the squares on AE∠ is equal to the squares on AEB. And the square on A∠ is equal to the squares on AE∠. Therefore the rectangle contained by Γ∠B together with the square on A∠ is equal to the squares on AE, EB. And the square on AB is equal to the squares on AE, EB. Therefore the rectangle contained by Γ∠B together with the square on A∠ is equal to the square on AB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.58.5",
+   "text": "134. For the triangles ∠AΓ, ∠BE are equiangular."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.58.6",
+   "text": "135. And since as BA p. 124, 18] for AΓ is parallel to BE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.59.head",
+   "text": "On prop. 68."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.59.1",
+   "text": "136. And it is also equiangular p. 128, 3–4] for since the [angle] contained by AEB is equal to Z, but [the angle] contained by AEB [is equal] to Θ, Θ is therefore also equal to Z; and similarly the remaining [angles] too."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.60.head",
+   "text": "On prop. 69."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.60.1",
+   "text": "137. Since each of the [angles] contained by ∠AΓ, AK∠ is given p. 130, 2] since ∠B is parallel to AΓ, and the straight line A∠ has fallen on them, the interior angles contained by B∠A, ∠AΓ are equal to two right angles. But the [angle] contained by B∠A is given, and the remaining [angle] contained by ∠AΓ, which is what is lacking to the right angles, is given. And the [angle] contained by AK∠ is also given, being equal to the [angle] contained by K∠B, which is alternate [to it]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.60.2",
+   "text": "138. For in general, if one angle of a parallelogram is given, the remaining ones are also given. For when one is given, the adjacent one will also necessarily be given, so that the [angles] opposite the given ones will also be given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.61.head",
+   "text": "On prop. 70."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.61.1",
+   "text": "139. Converse to the two theorems before it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.61.2",
+   "text": "140. Converse to the two together, both the sixty-eighth and the 69th theorem."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.61.3",
+   "text": "141. P. 132, 4] Therefore ∠B is also in a straight line with BM. For since AN is parallel to ∠M, the alternate angles contained by ∠BΓ, BΓM are equal to one another. Again, since MB is parallel to AΓ, the [angles] contained by MBΓ, AΓB are equal to one another. Therefore the [angles] contained by AΓB, BΓN are equal to the [angles] contained by ∠BΓ, ΓBM. But the [angles] contained by AΓB, BΓN are right angles; therefore the [angles] contained by ∠BΓ, ΓBM are also right angles. And if with any straight line, and at the point on it, and so on, as in the 1st [book] of the Elements (I, 14)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.61.4",
+   "text": "142. And it is also equiangular p. 132, 6] for since AB is laid down as equiangular with EH, the [angle] contained by AΓB is equal to the [angle] at Z; but the [angle] contained by AΓB [is equal] to the [angle] at N, the exterior to the interior; and therefore the [angle] at N is equal to the [angle] at Z. And similarly the remaining [angles] too."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.61.5",
+   "text": "143. And the [angle] contained by KΓB is also given p. 132, 20] for it is equal to the given [angle] at Z."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.61.6",
+   "text": "144. For again in general, if two angles of two squares are equal, the parallelograms will be equiangular."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.61.7",
+   "text": "145. Therefore the ratio of ΓΛ to ZΘ is given p. 134, 6] more truly because of this: for since the [angle] contained by KΓB is equal to Z, and the sides about the equal angles have a given ratio, by what has just been shown first in the 70th theorem, the ratio of ΓΛ to ZΘ is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.62.head",
+   "text": "On prop. 72."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.62.1",
+   "text": "146. The [lines] drawn to them p. 136, 9] \"be in a given ratio\" [is understood] in common."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.63.head",
+   "text": "On prop. 73."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.63.1",
+   "text": "147. And it is also equiangular p. 140, 4] [We show] that, if two sides of a parallelogram are produced and a parallelogram is completed, the parallelograms will be equiangular. Let AB be a parallelogram, and let AΓ, ∠B be produced, and let the parallelogram ΓΘ be completed; I say that the parallelograms AB, ΓΘ are equiangular. For since A∠, ΓB, KΘ are parallel, the [angle] contained by AΓB is equal to the [angle] contained by ΓKΘ, and the [angle] contained by KΓB to the [angle] contained by ΓA∠, so that they are equiangular."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.63.2",
+   "text": "148. To which AΓ p. 140, 8] let AΓ, for the sake of argument, have a given ratio to ∠, or to any [line] whatever. Therefore as EZ is to ΓK, so is EZ to [the line] to which AΓ has a given ratio, that is, β to ΓK."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.63.3",
+   "text": "149. P. 140, 8–9] Whence [is it] that AΓ has a given ratio to ΓK? We shall show [it] thus: since EH is equal and equiangular to ΓΘ, as ΓB is to ZH, [so is] ZE to ΓK; I say that AΓ has a given ratio to ΓK. For [suppose] not, but, if possible, let AΓ have a given ratio to some other [line] ∠. And since it is supposed [that] as ΓB is to ZH, [so is] ZE to [the line] to which AΓ has a given ratio, therefore as ΓB is to ZH, so is ZE to ∠; but also, as ΓB is to ZH, [so is] ZE to ΓK; therefore ∠ is equal to ΓK. But AΓ has a given ratio to ∠; therefore it also has a given ratio to ΓK, which is equal to it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.63.4",
+   "text": "150. Since it was concluded [that] as EZ is to ΓK, so is EZ to [the line] to which AΓ has a given ratio, for example to ∠, and [magnitudes] to which the same has the same ratio are equal, ΓK is therefore equal to ∠. But AΓ has a given ratio to ∠; so that AΓ also has a given ratio to ΓK."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.63.5",
+   "text": "151. Therefore as ΓB is to ZH p. 140, 22] it is to be shown thus. Since as ΓB is to ZH, so is EZ to ∠, to which AΓ has a given ratio, it will also be [that] as ΓB is to ZH, so is EZ to ∠, to which ΓΛ has a given ratio. And the previous construction will fit; and what follows is also to be shown thus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.63.6",
+   "text": "152. Therefore the ratio of the parallelogram ΓM p. 142, 1–2] for since the sides of ΓM, EH about the equal angles at Γ, Z are so related that as ΓB is to ZH, so is EZ to [the line] to which AΓ has a given ratio, as to ΛΓ, therefore by what was just shown first in the 73rd, the ratio of ΓM to EH is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.63.7",
+   "text": "153. Do not convert [it]; for it is not true."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.64.head",
+   "text": "On prop. 74."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.64.1",
+   "text": "154. Converse to the one before it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.64.2",
+   "text": "155. The 74th theorem is more general than the 56th."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.64.3",
+   "text": "156. Therefore as ΓB p. 144, 14] by what has just been shown first in the 74th."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.64.4",
+   "text": "157. And that as ΓB is to ZH, so is EZ to [the line] to which AΓ again has a given ratio, instead of to [the line] equal to itself, we shall show thus. For let there be applied to ΓB, in the same way as above, a parallelogram ΓΞ equal to EH, and let it be placed so that ΓN is in a straight line with ΛΓ; therefore MB is also in a straight line with BΞ. And since the ratio of AB to EH is given (for it is supposed), but AB is equal to ΓM, and EH to ΓΞ, the ratio of ΓM to ΓΞ is therefore also given; so that the ratio of ΓΛ to ΓN is also given; but the ratio of ΓA to ΓΛ is given because the triangle AΓΛ is given; therefore the ratio of AΓ to ΓN is also given. And since ΓΞ is equal to EH, and is also equiangular, therefore as ΓB is to ZH, so is EZ to ΓN. But also as ΓB is to ZH, so is EZ to [the line] to which ΛΓ has a given ratio, that is, to AΓ, by what has just been shown first in the 74th. Therefore as ΓB is to ZH, so is EZ to each of AΓ, ΓN; therefore AΓ is equal to ΓN."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.65.head",
+   "text": "On prop. 76."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.65.1",
+   "text": "158. But of AB p. 148, 4] for the triangle ABΓ is given in form."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.66.head",
+   "text": "On prop. 77."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.66.1",
+   "text": "159. Therefore also of BH p. 148, 22] for since the ratio of ABΓ to ΔEZ is given, and the ratio of ABΓ to BH is also given, therefore the ratio of BH to ΔEZ is also given. Again, since the ratio of BH to ΔEZ is given, and the ratio of EΘ to ΔEZ is also given, therefore the ratio of BH to EΘ is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.66.2",
+   "text": "160. And it is clear that, even if we do not describe the square on EZ but on some other [line], such as ZΞ, BΓ also has a given ratio to that [line], such as ZΞ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.67.head",
+   "text": "On prop. 78."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.67.1",
+   "text": "161. P. 150, 18–20] but ZH is equal to EK; therefore the ratio of ΓΔ to EK is given, so that because of this the ratio of ΓE to EΘ is also given, by the converse of the 1st of the 6th book of Euclid."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.67.2",
+   "text": "162. P. 152, 5–6] for since the ratio of EΘ to ZΛ is given, but the ratio of EΘ to ΓE is given, therefore the ratio of ΓE to ZΛ is also given. But ZΛ is equal to BZ, for [it is] a square; therefore the ratio of ΓE to ZB is also given. But the ratio of ZB to EΔ is given, for it is supposed; therefore the ratio of ΓE to EΔ is also given. And EΔ is equal to ΓM, for [they are] opposite; therefore the ratio of ΓM to ΓE is also given. So likewise also the remaining sides. And since [the angle] E is given, for [it is] right, so also the remaining [angle] Γ, [making up] two right angles, and the opposite [angles]; therefore ΓΔ is given in form."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.68.head",
+   "text": "On prop. 79."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.68.1",
+   "text": "163. The converse of this is most true, and he used it further on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.68.2",
+   "text": "164. Therefore as AΓ p. 154, 8] that this happens in general in the case of a similar triangle. Let there be a triangle BAΓ, and from B let a perpendicular BΔ be drawn to AΓ, and through Θ let ΘE be drawn parallel to AΓ. Therefore as AΓ is to ΓB, so is ΘE to EB, and alternately as AΓ is to ΘE, so is ΓB to BE. But also as ΓB is to BE, so is ΔB to BM, and ex aequali as AΓ is to ΘE, so is ΔB to BM, and alternately as AΓ is to ΔB, so is ΘE to MB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.68.3",
+   "text": "165. So is HΘ to MΛ [p. 154, 8]. For the triangles are equiangular, and the sides subtending the equal angles are corresponding. And AΓ corresponds to ΘH, for they subtend equal angles, ABΓ and ΘΛH; and BΔ [corresponds] to ΛM, for these too, being corresponding, subtend equal angles."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.68.4",
+   "text": "166. How is ZK equal to ΛM? Since it is supposed that as AΓ is to BΔ, so is ΘH to ZK, and as AΓ is to ΔB, so is ΘH to MΛ, therefore also as ΘH is to MΛ, so is the same ΘH to ZK. But things that have the same ratio to the same thing are equal to one another; therefore ΛM is equal to KZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.head",
+   "text": "On prop. 80."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.1",
+   "text": "167. Therefore AΔB is given p. 156, 7] since the three angles of the triangle ABΔ are equal to two right angles, of which the [angle] AΔB is right, therefore the remaining [angles] ΔAB, ABΔ are equal to one right angle. Since then the [angle] AΔB, being right, is given, and the [angles] ΔAB, ABΔ, being equal to one right angle, are given, of which ΔAB is given, therefore the remaining [angle] ABΔ is also given. For if a given [magnitude] is subtracted from a given [magnitude], the remainder is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.2",
+   "text": "168. How is the [rectangle] contained by BΓ, AE double the triangle ABΓ? Let ΔAZ be drawn through A parallel to BΓ, and through B, Γ [the lines] ΔB, ZΓ parallel to AE; therefore the parallelogram ΔΓ is contained by ΓB, BΔ. But BΔ is equal to AE; therefore ΔΓ is the rectangle contained by BΓ, AE, and it is double the triangle ABΓ. For if a parallelogram has the same base as a triangle and is in the same parallels, the parallelogram will be double the triangle; therefore the parallelogram AΓ is double the triangle ABΓ. So likewise we shall show that the [rectangle] contained by AΓ, BΔ is also double the triangle ABΓ; but doubles of the same thing are equal to one another; therefore the [rectangle] contained by BΓ, AE is equal to that contained by AΓ, BΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.3",
+   "text": "169. And of BΓ to AE p. 156, 6] for as the square on BΓ is to the [rectangle] contained by BΓ, AE, that is, ΓO to ΓP, so is BΓ to AE; but [the ratio of] the square on BΓ to the [rectangle] contained by BΓ, AE is given, for so it was shown a little before; therefore the ratio of BΓ to AE is also given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.4",
+   "text": "170. And let there be described on ZH p. 156, 19] by the 33rd of the 3rd book of Euclid."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.5",
+   "text": "171. Given to AE [p. 158, 4]. For if we draw [lines] through Γ, B parallel to EA, and likewise also through A [one parallel] to BΓ, the parallelogram will be rectangular, because each of its angles comes out equal to the [angle] AEΓ; therefore the parallelogram will be given, and the ratio of BΓ to ΓM will be given, that is, to EA; for ΓM is equal to EA."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.6",
+   "text": "172. That the [line] drawn through K parallel to ZH touches the arc is clear; for indeed, if we circumscribe a segment about the triangle ABΓ, the segments will be similar, and since as BΓ is to EA, so is ZH to HK; and EA touches; so that the [line] through K does too."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.7",
+   "text": "173. For since each of the sides of the triangle ZHΘ is given, the ratio of ZΘ to ΘH is given, by the 1st. Again, since the ratio of AB to BΔ is given, as has been shown, and the ratio of AΓ to BΔ is also given (for as the ratio of BΓ to AE has been shown given, so the ratio of AΓ to BΔ too will be shown given), therefore the ratio of BA to AΓ is also given, by the 8th. Since then the angles BAΓ, ZΘH are equal, and BA has a given ratio to AΓ, and ZΘ to ΘH, they are therefore given in form."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.69.8",
+   "text": "174. An objection to this theorem is set down in the first margin, where there is this sign ??. 175. Objection to the 80th theorem ??. For he says in the 80th theorem: let a straight line HK be drawn from the point H at right angles to ZH; and let it be contrived, he says, that as BΓ is to EA, so is ZH to HK, and let KΘ be drawn through the point K parallel to ZH. Someone will say that the [line] drawn through K parallel to ZH will neither touch nor cut the segment ZΘH, but will fall beyond [it]. Let it then fall beyond, if possible, and let it be KI, and let ZH be cut similarly to BΓ at the point Λ, and let it be that as BE is to EΓ, so is ZΛ to ΛH, and let a straight line ΛΘI be drawn from the point Λ at right angles to ZH, and let IZ, IH, ΘH, ΘZ be joined. Since then as BE is to EΓ, so is ZΛ to ΛH, therefore by composition as ΓB is to BE, so is HZ to ΛZ; therefore inversely as EB is to BΓ, so is ΛZ to ZH. But as BΓ is to EA, so ZH has been made to ΛI; therefore ex aequali as BE is to EA, so is ZΛ to ΛI. And the angle BEA is equal to the [angle] ZΛI. Therefore the triangle ABE is similar to the triangle IZΛ; therefore the angle BAE is equal to the angle ZIΛ. For the same reasons the [angle] ΓAE is also equal to the [angle] HIΛ; therefore the whole [angle] BAΓ is equal to the whole [angle] ZIH. But the [angle] ZΘH is also equal to the [angle] BAΓ, for so it was supposed, because the [angle] ZΘH is in the segment ZΘH; therefore the [angle] ZΘH is also equal to the [angle] ZIH; which is absurd. Therefore the parallel to ZH drawn through the point K will not fall beyond the arc ZΘH. And likewise, even if someone supposes [it to fall] within."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.70.head",
+   "text": "On Prop. 81."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.70.1",
+   "text": "176. But to the [rectangle] contained by A, Γ p. 160, 11–12] for if three straight lines are proportional, the [rectangle] contained by the extremes is equal to the [square] on the mean, by the 17th of the 6th [book] of the Elements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.71.head",
+   "text": "On Prop. 83."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.71.1",
+   "text": "177. And of the [rectangle] contained by A, Δ to the [rectangle] contained by A, E [p. 164, – 16]. Let some straight line AB be set out, and let AΓ be cut off equal to E, and ΓB equal to Δ, and let ΓE be drawn from Γ at right angles to AB, being equal to A. Since then as AΓ is to ΓB, so is the [rectangle] contained by AΓ, ΓE, that is, the [rectangle] contained by A, E, to the [rectangle] contained by EΓ, ΓB, that is, the [rectangle] contained by A, Δ, it is therefore [the case that] as E is to Δ, so is the [rectangle] contained by A, E to the [rectangle] contained by A, Δ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.71.2",
+   "text": "178. He says this: that if there are 4 straight lines and they are so related to one another — and how are they related? So that one may take from them any three one likes, and take in addition a fourth proportional to the three taken — then as the fourth, that is, the one taken in addition, is to the third, that is, the one third after it, so is the second, that is, the one second after the one taken in addition, to which the first has a given ratio, to the one that is fourth after the one taken in addition, to which the first, that is, the original straight line, has a given ratio, it being second to it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.71.3",
+   "text": "Let these be straight lines A, B, Γ, Δ, and let A be 24, B 12, Γ 8, Δ 6. Take then from them three, whichever you like, for instance A and B and Γ; take in addition another proportional to these, namely E, and let it be 4; so that it is proportional to them, that is, [in] the double ratio. The fourth, then, that is, the one taken in addition (for it is counted fourth after the three taken), has to the third, that is, Γ, the one counted third after the one taken in addition, a subdouble ratio. So the second, to which the first has a given ratio, must also be so related; for the one that is second after the one taken in addition has to B, that is, the one that is fourth after the one taken in addition, to which the original first, as to a second, has a given ratio — it has the same ratio, namely the subdouble. For the one second after the one taken in addition, which is 6, is subdouble of the one fourth after the one taken in addition, but second relative to the original first, that is, B, being 12."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.71.4",
+   "text": "So even if you do not take these straight lines but others of the 4, whichever you like, you will find in this way that they keep the order handed down, according to my approach for the present; or, if you like, let them be as set out in the text of the book, in numbers of this sort. But indeed from the numbers thus: and simply take any three you like of the original 4, and you will find according to the explanation given above that the theorem fits."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.72.head",
+   "text": "On Prop. 84."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.72.1",
+   "text": "179. Therefore the remainder ΔB p. 166, 4] for BΓ is greater than BA by the given straight line ΔΓ, as in the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.73.head",
+   "text": "On Prop. 85."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.73.1",
+   "text": "180. And the angle ABΔ is given p. 168, 2]"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.73.2",
+   "text": "since if a straight line set up on a straight line makes angles, it will make either two right angles or [angles] equal to two right angles."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.73.3",
+   "text": "181. And therefore the remainder BΓ p. 168, 10] AB, BΓ together are supposed given, and AB is equal to ΔB, and they are given; so that ΔBΓ too is given; therefore the whole ΔΓ is given. If then from the given ΔΓ the given ΔB is taken away, the remainder too is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.74.head",
+   "text": "On Prop. 86."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.74.1",
+   "text": "182. Therefore of the remainder, the [rectangle] contained by ΔΓB p. 168, 23] for [a thing] is greater by a given [amount] than in ratio when, the given [amount] being taken away, the remainder has a given ratio to the same, as in the definitions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.74.2",
+   "text": "183. And as the [rectangle] contained by ABΓ p. 170, 4] for if we make BΔ in a straight line with AB, [it is] clear; for as the parallelograms are to one another, so too are the bases."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.74.3",
+   "text": "184. For if a straight line such as BΓ is cut at random at Δ, the [square] on the whole is equal to the rectangles contained by the whole and each of the segments, as in the 2nd theorem of the 2nd book of Euclid."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.74.4",
+   "text": "185. And therefore by composition p. 170, 18–19] for if the ratio of BΓΔ together to BΔ is given, then by composition the ratio of BΓΔ together with BΔ to BΔ is given; and BΓΔ together with BΔ are two [times] ΓB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.74.5",
+   "text": "186. And as ΓB is to BΔ p. 170, 21] for if we make ΓB in a straight line with BA and BΔ equal to BE, [it is] clear that as ΓB is to BΔ, so is the [rectangle] contained by ΓBΔ to the [square] on BΔ, that is, EΓ to ΔE; for as the bases, so the parallelograms."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.74.6",
+   "text": "187. And of the [rectangle] contained by ΓBΔ p. 170, 22] for since each of ΓB, BΔ is given, and the [figure] contained by them has a given angle (for it is right-angled), the [rectangle] contained by ΓBΔ is given, as in the definitions. And the [square] on BΔ is also given (for it is a square); therefore the ratio of the [rectangle] contained by ΓBΔ to the [square] on BΔ is given, by the 1st."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.74.7",
+   "text": "188. Therefore AB too is given p. 172, 3] for since the ratio of ΓB to BA is given, the ratio of BΔ to BA is given. And BΔ is given; therefore AB too is given. Therefore each of AB, BΓ is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.75.head",
+   "text": "On Prop. 87."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.75.1",
+   "text": "189. And the [angle] AEΓ is also given p. 172, 16] because [it is] in a semicircle; for AEΓ is supposed to admit a given angle, according to the definition."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.76.head",
+   "text": "On Prop. 89."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.76.1",
+   "text": "190. Since each of B, Δ is given p. 176, 1] B is given from the start, and Δ because the circle is given in position."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.77.head",
+   "text": "On Prop. 90."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.77.1",
+   "text": "191. And it is right p. 176, 18] by the 18th of the 3rd book of the Elements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.77.2",
+   "text": "192. Therefore the [line drawn] on ΔΓ p. 176, 19] by the converse of the 16th theorem of the 3rd book of Euclid."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.78.head",
+   "text": "On Prop. 92."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.78.1",
+   "text": "193. Therefore the [rectangle] contained by ZA, AE is given p. 180, 10–11] these things have been shown in the scholion above, where this sign [is] ??."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.78.2",
+   "text": "194. And it is equal p. 180, 11] as has been shown in the 3rd book of Euclid in the 35th theorem."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.head",
+   "text": "On Prop. 93."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.1",
+   "text": "195. Of the lower p. 180, 20] that is, of the [arc] below the [line] drawn and cutting off the segment that admits the given angle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.2",
+   "text": "196. For the same reasons then p. 182, 11] for the [angle] BAΔ, being half of the given [angle] BAΓ, is given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.3",
+   "text": "197. Therefore as BA is p. 182, 14] by the 3rd theorem of the 6th book of the Elements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.4",
+   "text": "198. And therefore as BAΓ together p. 182, –17] for as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.5",
+   "text": "199. And the [angle] contained by AΓE is also p. 182, 19] for they stand on the same arc AB and are in the same segment BΔΓA."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.6",
+   "text": "200. Therefore as AΓ is p. 182, 22–23] for about the equal angles the sides are proportional."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.7",
+   "text": "201. How is it [that] as AΓ is to ΓE, so are BA, AΓ together to BΓ? Since the angle BAΓ of the triangle BAΓ has been bisected, as BA is to AΓ, so is BE to EΓ, as in the 6th [book] of the Elements. By composition, as BA, AΓ together are to AΓ, so is BΓ to ΓE; and alternately, as BA, AΓ together [are] to BΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.8",
+   "text": "202. How [is it that] as BA, AΓ together are to BΓ, so is AΔ to ΔB? It was shown that as AΓ is to ΓE, so is AΔ to ΔB, and as AΓ is to ΓE, so are BA, AΓ together to BΓ; therefore also as BA, AΓ together are to BΓ, so is AΔ to ΔB; for the magnitudes are in the same ratio."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.79.9",
+   "text": "203. How is the triangle BEΔ equiangular with the triangle AEΓ? The [angle] at Γ is equal to the [angle] at Δ; but the [angles] BEΔ, ΓEA are also vertical; therefore the remaining [angle] ΔBE is equal to EAΓ, because the segment ΔΓ also subtends them.1)"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.80.head",
+   "text": "On prop. XCIV."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.80.1",
+   "text": "204. From where [do we know] that the [line] drawn at right angles to it falls as towards E, and not on H or further in? And to put it more clearly: H being the centre, and NHΞ being at right angles to the diameter BH, it must be shown that the [line] drawn from A at right angles to AΔ falls neither on H nor further in than H. That it will not fall outside the circle is clear; otherwise it will be in a straight line with AΔ. Let it fall inside, anywhere at all in the semicircle, as at K; and let KH be joined and carried through to Θ or anywhere at all. And let AΘ also be joined; KΘ is a diameter, KAΘ is a semicircle; therefore the [angle] KAΘ is right; but the [angle] ΔAK is also right; therefore they are equal to one another, the greater to the less: which is absurd. Therefore the [line] drawn at right angles to AΔ will not fall on the parts inside the circle, as towards K, A, B; therefore [it falls] on those [other parts], as towards E."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.80.2",
+   "text": "205. ΘA is a diameter p. 186, 4] for AE has been drawn at right angles to AΔ, and EZ is parallel to AΔ; therefore the [angles] ΔAE, AEZ are equal to two right [angles]; so that the [angle] at E is also right; therefore it is in a semicircle; therefore AΘ is a diameter."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.80.3",
+   "text": "206. P. 186, 7] for it is so laid down: both Δ is given and the circle is given in position."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.80.4",
+   "text": "207. Therefore, he says, as ZH is equal to HΔ, so also ΘZ to AΔ; for the triangles AΔH, HΘZ are equiangular; for since AΔ, EΘ are parallel, the alternate angles AΔH, HZΘ are equal. And for the same reason the [angles] ΔAΘ, AΘZ are also equal to one another; and the [angles] at H, being vertical, are equal; therefore as HΘ is to HA, [so is] ZH to HΔ. But ΘH is equal to HA; therefore ZH is also equal to HΔ. Likewise ΘZ is also equal to AΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.scholia.80.5",
+   "text": "208. Therefore it is given p. 186, 15] the [rectangle] contained by EZΘ is given, by [proposition] 92."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.head",
+   "text": "APPENDIX OF SCHOLIA."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.1.head",
+   "text": "On prop. XXX, fourth demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.1.1",
+   "text": "1. Therefore it is given p. 196, 8] for since each of the straight lines AE, BΓ is given in position, the angle AEΔ is given in magnitude, as in the definitions; for I can provide [one] equal to it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.2.head",
+   "text": "On prop. XXXIII, alternative demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.2.1",
+   "text": "2. P. 198, 1] that they always occupy the same place. ~ For the straight lines that contain [it] are given in position."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.2.2",
+   "text": "3. For BH, HΔ always occupy the same place."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.2.3",
+   "text": "4. That is, to HB p. 198, 6] for HB, HΔ are equal; for they are radii of the circle; and from the beginning HΔ was set equal to EZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.2.4",
+   "text": "5. Therefore ZΘ is also equal to ΘH p. 198, 7] if a straight line parallel to one of the sides of a triangle cuts the sides of the triangle proportionally, then as EZ is to ZΘ, [so is] BH to HΘ; but EZ is equal to BH; therefore ZΘ is also equal to HΘ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.2.5",
+   "text": "6. And the [angle] ΘHZ [is] given p. 198, 8–9] for the [angle] vertical to it, BHΔ, is given, as was shown above."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.3.head",
+   "text": "On prop. XXXIV, alternative demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.3.1",
+   "text": "7. And as ΘE is to EK p. 200, 3] by the 4th of the 6th; for the triangles KZE, EΘH are equiangular, [and] the sides subtending the equal angles are corresponding."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.4.head",
+   "text": "On prop. XLV, alternative demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.4.1",
+   "text": "8. And it is given p. 200, 12] for since the angle at A is given, and the [angle] at A is equal to the angles Δ, Γ, [since] the exterior [angle] is equal to the two interior and opposite [angles], and the angles Δ, Γ are also equal, therefore the angles Δ, Γ are given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.4.2",
+   "text": "9. For it is half p. 200, 12] for since the [angle] BAΓ is equal to the two interior and opposite [angles] AΔΓ, ΔΓA, which are equal to one another, therefore the [angle] AΔΓ is half of BAΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.5.head",
+   "text": "On prop. XLVI, alternative demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.5.1",
+   "text": "10. And it is double of it p. 202, 5] for the angle at Δ is equal to the [angle] at Γ; and the [angle] BAΓ is equal to the two interior and opposite [angles]; so that it is double of the [angle] at Δ alone. And those are equal to one another because AΔ is equal to AΓ and the triangle has been made isosceles."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.6.head",
+   "text": "On prop. LIV, alternative demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.6.1",
+   "text": "11. Let a given [straight line] be set out p. 202, 12] in magnitude; for he always takes it so, speaking indefinitely."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.6.2",
+   "text": "12. Therefore as A is to B p. 202, 21] for we have learned that, if four straight lines are proportional, the rectilinear figures similar and similarly described on them will also be proportional."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.6.3",
+   "text": "13. And therefore the remaining sides p. 204, 8] since the ratio of ΓΔ to EZ is given, and A is similar to B, and the sides of similar figures are proportional, those to which these are proportional will also be given."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.7.head",
+   "text": "On prop. LV, alternative demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.7.1",
+   "text": "14. Therefore it is given in form p. 204, 19] for we have learned in the definitions that rectilinear figures are said to be given in form whose angles are given, etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.7.2",
+   "text": "15. For the same reasons, then p. 204, 24] as in the scholium on [proposition] 52; for by describing a square on each we shall show [it] likewise."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.8.head",
+   "text": "On prop. LXVII, alternative demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.8.1",
+   "text": "16. So that also of the [rectangle] contained by EΓΔ p. 206, 13] Scholium. Of the things taken with ΓΔ, we shall use the same proof as on [proposition] 64: setting out straightway the [line] αβ, and αγ equal to EΓ, and γβ to AZ, and from γ at right angles γδ, equal to ΓΔ, and the rest as in theorem 64."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.8.2",
+   "text": "17. Scholium. For as EΓ is to AZ, so is the [rectangle] contained by EΓΔ to the [rectangle] contained by AZ, ΓΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.8.3",
+   "text": "18. And of the [rectangle] contained by AZ, ΓΔ to the triangle AΓΔ p. 206, 15] for it is double of it, he says. How? Let some straight line ηθ be set out, and let ηθ be set equal to ΓΔ, and ηκ, drawn at right angles, to AZ, and let the parallelogram κθ be completed, and let θκ be a diagonal in place of AΔ; therefore the [rectangle] contained by θη, ηκ is κθ, and θκ runs through it; therefore it is double of the triangle κηθ; for it is on the same base ηθ and in the same parallels ηθ, κλ; and the parallelogram θκ is equal to the [rectangle] contained by AZ, ΓΔ, and κηθ is equal to the triangle AΓΔ; therefore the [rectangle] contained by AZ, ΓΔ is double of the triangle AΓΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.8.4",
+   "text": "19. How is the [rectangle] contained by AZ, ΓΔ double of the triangle AΓΔ? We shall show [it] thus. Let AH be drawn through A parallel to ΓΔ, and HΘ through H parallel to AZ. Therefore AΘ, AΔ are two parallelograms (for AΓ is also assumed parallel to BΔ) on AH and in the same parallels AH, ZΔ; therefore the parallelogram AΘ is equal to the parallelogram AΔ. And since the [rectangle] contained by AZ, AH is AΘ, and AH is equal to ΓΔ, therefore the [rectangle] contained by AZ, ΓΔ is also AΘ; and AΘ is double of the triangle AΓΔ, since AΔ also is; therefore the [rectangle] contained by AZ, ΓΔ is double of the triangle AΓΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.head",
+   "text": "On Prop. 67, third demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.1",
+   "text": "20. And it is of twice the [rectangle] contained by BAΓ p. 208, 7] for by [proposition] 66 the [rectangle] contained by BAΓ has a given ratio to the triangle; so that twice [it] does too."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.2",
+   "text": "21. Therefore the [squares] on BAΓ p. 208, 11–12] it was shown in Book 2 of the Elements, in the 13th theorem."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.3",
+   "text": "22. Therefore the [squares] on BAΓ p. 208, 14] it was shown in Book 2 of the Elements, in the 4th theorem."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.4",
+   "text": "23. That is, to twice the [rectangle] contained by ΓAΔ together p. 208, 17–18] for if we take βα as one straight line, uncut, and δαγ as also one, but cut at α, the [rectangle] contained by the uncut βα and each of the segments δα, αγ becomes equal to the [rectangle] contained by δαγ together and αβ, by [proposition] 1 of the second book of the Elements; so that twice the [rectangle] contained by βα, αδ together with twice the [rectangle] contained by βα, αγ is also equal to twice the [rectangle] contained by γαδ together and αβ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.5",
+   "text": "24. And therefore of the [rectangle] contained by ΔAΓ together p. 208, 26] for if we make ΔA in a straight line with AΔ, so as [to form] ΔAΓ, and through A set up AΔ at right angles to ΔΓ, ΔA of course remaining equal to ΔA, AΓ to AΓ, and BA to BA, what is said will be clear; for as the bases are, so also are the parallelograms that are under the same height."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.6",
+   "text": "25. And of twice the [rectangle] contained by ΔAΓ together p. 210, 2] let there be a straight line δε, and let δα be set equal to ΔA, and αγ to AΓ, and from α let αβ be set up at right angles to δγ, and let αβ be set equal to AB. Since, then, the ratio of δαγ to γα is given, and as δαγ is to γα, so is the [rectangle] contained by δαγ, αβ to the [rectangle] contained by γα, αβ, therefore there is also a [given] ratio of the [rectangle] contained by δαγ, αβ to the [rectangle] contained by γα, αβ. And there is also a given ratio of the [rectangle] contained by γα, αβ to the triangle αβγ, by the 66th theorem; therefore the [rectangle] contained by δαγ, αβ also has a given ratio to the triangle αβγ, by the 8th theorem."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.7",
+   "text": "26. And to twice the [rectangle] contained by BA, ΓZ p. 210, 21–22] for if we complete the parallelogram contained by βα, αγ, as αη, and draw [a line] through ζ parallel to αβ, and then take away the [rectangle] contained by βαζ, there is left the parallelogram ζη, which is [the rectangle] contained by βα, ζγ; for ζκ is equal to βα."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.8",
+   "text": "27. For if from twice the [rectangle] contained by BAΓ we take away twice the [rectangle] contained by BAZ, what is left is twice the [rectangle] contained by BA, ZΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.9",
+   "text": "28. So that also of the [rectangle] contained by EΓ, AB p. 212, 6] for if we conceive ZΓ in a straight line with EΓ, and BA as a common height, what is said will be clear; for as the base EΓ is to the base ΓZ, so is the parallelogram EA, that is, the [rectangle] contained by EΓ, BA, to the parallelogram AZ, that is, the [rectangle] contained by ZΓ, AB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.10",
+   "text": "29. And of the [rectangle] contained by AB, ΓE to ABΓ p. 212, 7–8] because ΓE is perpendicular to BA produced, and the [rectangle] contained by BA, EΓ becomes double of the triangle ABΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.11",
+   "text": "30. For if we draw [a line] through Γ parallel to EB, and draw [lines] through A, B parallel to EΓ, it will be clear. For the [rectangle] contained by EΓ, AB is AB, and AB is double of the triangle ABΓ, and for this reason it has a given ratio to the triangle ABΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.9.12",
+   "text": "31. For if we draw [a line] through Γ parallel to EB, and draw [lines] through A, B parallel to EΓ, it will be clear; for the [line] from A is equal to EΓ, as the scholium above has it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.10.head",
+   "text": "On Prop. 67, fourth demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.10.1",
+   "text": "32. How can I construct the [angle] contained by ΔEΓ equal to the [angle] contained by AΔΓ without the [works] of Apollonius? Thus. Since the [angle] contained by AΓΔ is equal to the [angle] contained by AΔΓ, the [angle] contained by BΓΔ is greater than the [angle] contained by AΔΓ. Let the [angle] contained by BΔE, then, be set equal to the [angle] contained by BΓΔ, and let BΓ be produced. And the angle at B is common to the triangle ΔBΓ and to ΔBE. Therefore the remaining [angle] contained by BΔΓ is equal to the remaining [angle] contained by ΔEΓ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.10.2",
+   "text": "33. And how is it possible in general to draw down from a given point, such as α, to a given straight line, such as βγ, a straight line making an angle equal to the given [angle] contained by δεζ? We shall show [it] thus. For the [angle] contained by δεζ is either right or acute or obtuse. If, then, [it is] right, [it is] obvious; for I draw from α the perpendicular αη; and [the angle at] ε will be equal to [that at] η. But now let the [angle] contained by δεζ be acute. And let the perpendicular δθ be drawn from δ to εζ, and αη from α to βγ, and on the straight line αη and at the point α on it let the [angle] contained by ηακ be constructed equal to the [angle] contained by εδθ; therefore the remaining [angle] contained by δεζ is equal to the [angle] contained by ακη. But now let the [angle] contained by δεζ be obtuse. Then, when ζε is produced, the [angle] contained by δελ will be acute. Let the perpendicular δλ, then, be drawn, and let the [angle] contained by ηακ be set equal to the [angle] contained by λδε. Therefore the remaining [angle] contained by δελ is equal to the [angle] contained by ακη, so that the adjacent [angle] contained by δεζ is also equal to the adjacent [angle] contained by ακγ. That is, the [rectangle] contained by EΓB p. 214, 6–7] for if a straight line is cut at random, the rectangle contained by the whole and one of the segments is equal to the [rectangle] contained by the segments together with the square on the aforesaid [segment]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.10.3",
+   "text": "35. Is equal to the [square] on BΔ p. 214, 7–8] for if three straight lines are proportional, the [rectangle] contained by the first and third is equal to the [square] on the second."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.11.head",
+   "text": "On Prop. 68, second demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.11.1",
+   "text": "36. How is it possible to make K to Λ as the parallelogram A is to the parallelogram B? Let a third proportional to ΓΔ, EZ be taken. Then as the first is to the third, so is the [figure] on the first to the similar and similarly described [figure] on the second; and for the rest, let it be done as for straight lines, [so that] as the first is to the third, so is K to Λ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.11.2",
+   "text": "37. Therefore A to B p. 218, 3] as has been shown in the 6th book of Euclid, in the 23rd theorem."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.11.3",
+   "text": "38. But moreover K also p. 218, 6] if there are two straight lines, and some one straight line is taken, one of the former has to the other the ratio compounded of the [ratio] which the first has to the line taken outside at random and [that] which the line taken has to the other."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.11.4",
+   "text": "39. Therefore the compounded [ratio] p. 218, 8] and it is laid down that as A is to B, so is K to Λ; so that K also has to Λ the ratio compounded from the sides, of [the ratio] which ΓΔ has to EZ and ΘΓ to EH."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.12.head",
+   "text": "On the lemma of the above, p. 224."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.12.1",
+   "text": "40. How is the [rectangle] contained by ABΓ given, when the angle B is assumed obtuse or acute? You will find the little lemma at the end, where there is this sign α??."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.13.head",
+   "text": "On Prop. 91, second demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.13.1",
+   "text": "41. Therefore the [rectangle] contained by AΔZ is given p. 226, 9] for since AZ, ZΔ are given, the whole AΔ is also given by [proposition] 3, so that each of AΔ, AZ is given. And it is clear that the [rectangle] contained by them is given, as in the definitions; for the ratio of AΔ to ΔZ is given, since each of AΔ, ΔZ is given, by [proposition] 1, and the angles are given; for [they are] right."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.13.2",
+   "text": "42. P. 226, 10] for if we draw a diameter, the rest is clear, as in the third [book] of the Elements, in the 34th theorem; for whole cutting straight lines have the [rectangle] contained by the segments equal to the [square] on the tangent."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.13.3",
+   "text": "43. For each of them is equal to the [square] on the tangent of the circle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.14.head",
+   "text": "On Prop. 93, second demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.14.1",
+   "text": "44. How is [the angle] AΓB double of each of [the angles] AΓΔ, ΓBE? In the theorem before this, [the line] bisects [the angle] AΓB. Since then [the angle] AΓB is exterior to the triangle ΓEB, it is equal to [the angles] ΓEB, EBΓ; and [the angles] ΓEB, EBΓ are double of [the angle] EBΓ; for they are equal to one another, since the side EΓ is also equal to the side BΓ; therefore [the angle] AΓB is also double of [the angle] ΓBE. But it is also double of [the angle] AΓΔ; therefore [the angle] AΓΔ is equal to [the angle] ΓBE."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.14.2",
+   "text": "45. That is, to the [angle] contained by ABΔ p. 226, 19] for the same segment AΔ subtends them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.14.3",
+   "text": "46. And since [the triangle] is equiangular p. 228, 1] for [the angle] ΓAB is equal to [the angle] ΓΔB, and [the angle] ZBΔ is also equal to [the angle] AEB, because [the angle] ΓBE is equal to [the angle] ΓEB, since the side ΓB is also equal to ΓE, and [the angle] ΓBE is equal to [the angle] ΔBZ; so that the remaining [angle], namely EBA, is equal to [the angle] BZΔ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.14.4",
+   "text": "47. For since the angle ZΓB is equal to [the angle] ΓBE, it follows that the whole [angle] ZBE is equal to the two [angles] ZBΓ, ZΓB, that is, to [the angle] ΔZB."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.14.5",
+   "text": "48. Therefore as AΓB together p. 228, 4] again four magnitudes become proportional, AΓB, AB, BΔ, ΔZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.15.head",
+   "text": "On Prop. 93, third demonstration."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.15.1",
+   "text": "49. And the angle ABΔ p. 230, 3] for since the quadrilateral ABΓΔ is in a circle, the opposite angles ABΔ, ΔΓA are therefore equal to two right [angles]. But [the angles] ΔΓA, ΔΓZ are also equal to two right [angles]. When the common [angle] ΔΓA is taken away, [the angle] ABΔ is equal to [the angle] ΔΓZ."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1.appendix.15.2",
+   "text": "50. And similarly to the former we shall show p. 230, 18] for since, as was said in the construction of the 93rd theorem, when the angle A was bisected and the segments of the base had the same ratio as the sides, it followed that, as one of the antecedents to one of the consequents, so all the antecedents to all the consequents, that is, as AB to BE, so BAΓ together to BΓ; but since the triangle ABE is equiangular with the triangle ΓEΔ, as AB is to BE, so is ΓΔ to ΔE; therefore also as BAΓ together is to BΓ, so is ΓΔ to ΔE. Therefore the [rectangle] contained by the first and fourth, that is, the [rectangle] contained by BAΓ together and EΔ, is equal to the [rectangle] contained by the second and third, the [rectangle] contained by BΓ, ΓΔ; and the [rectangle] contained by BΓ, ΓΔ is given; for each of BΓ, ΓΔ is given by [proposition] 88; for BΔ cuts off the segment BAΓΔ having the given angle BAΔ, and ΓΔ the segment having the given angle ΔAΓ; therefore the [rectangle] contained by BAΓ together and EΔ is also given."
+  }
+ ]
+}

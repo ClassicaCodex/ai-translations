@@ -1,0 +1,2173 @@
+{
+ "work_urn": "urn:rem:anonymous:m347",
+ "edition_urn": "urn:rem:anonymous:m347.ai-claude",
+ "source_edition": "urn:rem:anonymous:m347:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Freiburger Urkunden (Karlsruhe, Generallandesarchiv, Urk. 13/448, 23/485, 14/569, 20/880, 24/429, 44/5355, 23/278, 23/154, 13/529, 21/1958, 20/2284, 21/7798a, 21/4537, 20/381, 23/45, 11/4110, 11/4111, 23/257, 21/1911, 23/522, 23/99, 21/4538, 22/54): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m347:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of the library's whole text of this work. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1.1": "1.1: *salman* is a trustee or guardian acting for the minors. 1.5 'ein marc unde drîzic marke' read as 31 marks. 1.8 *anewenter* rendered 'headland' (strip at a field's end); *sanker* is unclear, perhaps a field name or type of plot. 1.20 *schedelær* uncertain (perhaps a maker of boxes or a cupper). 1.21–22: Eve of St James, 24 July 1316. 2.13: 'unserre vrouwen âbende der jungeren' is the eve of the later Lady Day, the Nativity of the Virgin (7 September 1316). 2.7: 'we give' shifts to the plural in the original. 3.15: Count Egino and his son Conrad of Freiburg; 'advocate' renders *voget*, the abbey's protector.",
+  "3.21": "3.21: 'vinke' stands alone, without title; taken as a name (Vinke). 4.4 'Kîchenden' unidentified, kept as spelled. 4.8: 'ze Tennebach' taken as Tennenbach abbey. 4.9 'Tottinchoven' identification uncertain. 4.13: the verb 'begân' completes the clause begun in 4.10–4.11; it is placed on 4.13 as in the original, and the English for 'celebrate the anniversary of the late Hug' is moved there because English order forces it. 5.1 'Pherre' unidentified. 5.10 'ích' is a stray duplication, omitted. 6.1 'Küechelî' rendered Küchlin, a known Freiburg family. 6.6 'Schelei' unidentified; 6.7 'Vockesberc' taken as Vogtsburg, uncertain; 'Wülptal' unidentified; 'sester' is a grain measure. 6.9–6.10 'vünvzic marke unde hundert marke' (fifty and a hundred marks) translated as written; possibly a total of 150 marks. 6.10 'ob si ein wæren' read as 'if they were gone/dead' (ein = without, i.e. deceased); uncertain. 6.13 'Vröulenbach' given as Fröulenbach; identification uncertain. 'Ühtingen' given as Üchtingen.",
+  "6.18": "7.9 'Iuringen' not identified. 8.6ff. 'ze erene' taken as 'for the harvest' (erne, harvest-time dues); uncertain. 8.7/8.9 'abezuc' rendered 'departure-fee'; sense uncertain. 8.20 the verb 'gehenket' for the council's seal is supplied from 8.21. 10.1 'Eistat' taken as Eichstetten; not certain. 10.3 'wünne' rendered 'use-rights'.",
+  "10.5": "10.17: 'der halber' is unclear, perhaps a byname or 'the half-tenant'. 12.8: 'swie' clause is elliptical; read as 'however the thirteen ... walk and divide the marsh, that we shall hold firm'. 12.10: punctuation leaves unclear whether 'von Elzach' belongs to Wernher of Bötzingen or is a separate place; taken with Wernher. Heringheim, Tottinchoven/Tottenhoven unidentified. St. Märgen identified from 'sancte Marîen zelle in dem Swarzwalde'.",
+  "12.23": "13.3 'mannemate' (men's-mowings) is a meadow measure. 'Gylie' and 'halber' (15.3, 15.7) are left as the text gives them; 'der halber' may be a byname or mean 'the half-[share holder]'. 14.14 'der zilige' unclear, kept. 13.9: the text says 'lord Johannes Klingelhuot', though he was not so styled before. 15.5 'gemachet gemachet' is a dittography. 16.2 place identifications (Ehrenstetten, Gütighofen, Wolfsberg, Ambringen) and 'Offemenningen' as Offnadingen are probable, not certain.",
+  "16.8": "17.11: the text repeats 'hêrr Wernher der'; translated once. 17.13: 'unde Offemenningen' read as 'unde von Offemenningen'. 18.7: 'five shillings and eleven pounds' as written, i.e. £11 5s. 19.6: 'ein pfunt unde zweinzic pfunde' = twenty-one pounds. 19.9: *zweiteil* (a land measure or share) is uncertain. Eistat, Slupf, Sluchmate, Liutenwiler and Rînegge are left as spelled; Hevenlær is taken as a surname.",
+  "19.14": "20.23 'Heinrîch meier Niezzen': read as Heinrich, steward (meier) of Niezze; possibly a surname. 20.10–12 field and owner names (Sûtær, Vreidær, Ageleie, Bliuwelmaten) kept as spelled. 21.16 'VÉrstetten' rendered Verstetten (Vörstetten). 'Niuwenhûsern' rendered Neuhäuser (near Kirchzarten). 'der râmener' left as a byname.",
+  "22.2": "22.6: sense of 'ist sîn ein zweiteil' unclear; *zweiteil* kept untranslated. 22.11: 'Niezzen' unidentified; 'zilige' uncertain (perhaps a byname). 24.5: 'pfunt pfunt' is a dittography. 25.7 'von im' read as plural 'by them'. 26.6: 'sîten' read as 'seiten' (declared/stated); Johannes evidently a minor needing kinsmen's consent. 25.19: *malterær* may be a surname.",
+  "26.10": "26.13 'in dem hove': Snewli 'im Hof', a Freiburg family name; 'der Üger' unclear (byname or office), left as is. 27.5 'tolen': read as the street gutter/drain. 27.15 'der kempfe' taken as byname 'the champion'. 28: 'vetern' may be uncle or cousin. 29.1 'Neuershausen' for Niuwershûsen. 29.6 'schedelær' uncertain (occupational name), kept. 29.10 Sigemanneswalde is Simonswald. 29.20 'unserre vrouwen tag der êrren' = the earlier Feast of Our Lady, i.e. the Assumption (15 August), as against the Nativity (8 September)."
+ },
+ "nodes": [
+  {
+   "ref": "1.1",
+   "text": "To all who see this letter or hear it read, we, Conrad Morhart of Endingen, and his children, Walther, Johannes, Elisabeth, Katharina, Adelheid and Margareta, make known"
+  },
+  {
+   "ref": "1.2",
+   "text": "that we all together, unanimously, with the will and consent of Nicholas Morhart, kinsman and *salman* (trustee) of us the aforesaid children, have given in sale and resigned"
+  },
+  {
+   "ref": "1.3",
+   "text": "freely to the honourable religious lords, the provost and the chapter of the house of God of All Saints at Freiburg, of the order of Saint Augustine, the hereditary tenure which we held from them"
+  },
+  {
+   "ref": "1.4",
+   "text": "in the property at Riegel and at Endingen, from which we gave them yearly thirty-two *mütte* (measures of grain) as rent, and also, in full, the property which we"
+  },
+  {
+   "ref": "1.5",
+   "text": "had formerly, before this sale took place, placed into the same hereditary tenure and into the same rent, which is written hereafter, for one mark and thirty marks of silver, pure, of Freiburg weight; and we have been"
+  },
+  {
+   "ref": "1.6",
+   "text": "paid that same silver in full by them. And this is the property which we placed into the aforesaid hereditary tenure and into the rent, as is written above: the farm at Riegel"
+  },
+  {
+   "ref": "1.7",
+   "text": "which Johannes Höllin had, and the property belonging to it, which is written hereafter, and it all lies at Riegel within the district, and is all fields, free allodial property: by the cattle-road"
+  },
+  {
+   "ref": "1.8",
+   "text": "three *juchart* (acres); by the ditches one and a half *juchart*; and further in towards Riegel a headland, which is one and a half *juchart*; and by Riegel a *sanker* of one and a half *juchart*."
+  },
+  {
+   "ref": "1.9",
+   "text": "We, the aforesaid Conrad Morhart and his children, have also renounced for ourselves and for all our heirs and successors, towards the aforesaid religious"
+  },
+  {
+   "ref": "1.10",
+   "text": "lords, all the right which we had in the aforesaid hereditary tenure and in the aforesaid property. We have also pledged for ourselves and for all our heirs and successors"
+  },
+  {
+   "ref": "1.11",
+   "text": "to the same religious lords, to be warrantors to them and to all their successors of this aforesaid sale and of the property, in the right as is written above, forever, against everyone,"
+  },
+  {
+   "ref": "1.12",
+   "text": "as is right. We, the aforesaid Conrad Morhart and his children, Walther, Johannes, Elisabeth and Katharina, and I, the aforesaid Nicholas Morhart,"
+  },
+  {
+   "ref": "1.13",
+   "text": "kinsman and *salman* of the aforesaid children, have also pledged in good faith to the aforesaid religious lords and their successors, if they themselves should be no more, to be warrantors for"
+  },
+  {
+   "ref": "1.14",
+   "text": "the aforesaid two youngest children, Adelheid and Margareta, since they have not yet come of age, that when they come of age they will to the same religious lords"
+  },
+  {
+   "ref": "1.15",
+   "text": "resign the aforesaid hereditary tenure and the aforesaid property, and bind themselves, as they rightly ought, to hold this thing written above firm and to be warrantors,"
+  },
+  {
+   "ref": "1.16",
+   "text": "without any deceit. In witness hereof this letter, at the request of all of us aforesaid on both sides, is sealed with the seal of the honourable knight, lord Heinrich of Munzingen,"
+  },
+  {
+   "ref": "1.17",
+   "text": "the mayor of Freiburg. I, the same knight, Heinrich of Munzingen, mayor of Freiburg, have at the request of the aforesaid"
+  },
+  {
+   "ref": "1.18",
+   "text": "Conrad Morhart and his children, and Nicholas Morhart, and the aforesaid religious lords, hung my seal on this letter in witness of this thing written"
+  },
+  {
+   "ref": "1.19",
+   "text": "above, because I was present and saw and heard when it took place. Present were these witnesses: Hug of Munzingen, son of the aforesaid knight, Burkhart the Schönmüller,"
+  },
+  {
+   "ref": "1.20",
+   "text": "Peter of Selden, Berthold the Streber, Conrad Liutolt the *schedeler*, Affenzagel, Rudolf Scheffel of Endingen, and many other honourable people. This"
+  },
+  {
+   "ref": "1.21",
+   "text": "took place and this letter was given at Freiburg in the year when one counted from God's birth thirteen hundred years and sixteen years, on Saint James's Eve,"
+  },
+  {
+   "ref": "1.22",
+   "text": "in the harvest."
+  },
+  {
+   "ref": "2.1",
+   "text": "To all who see this letter or hear it read, I, Heinrich the *schultheiß* (village headman) of Hausen, a burgher of Freiburg, make known"
+  },
+  {
+   "ref": "2.2",
+   "text": "that a half *juchart* of meadow at Hausen within the district, lying by the Pflugmatte, and one *juchart* of meadow lying at the"
+  },
+  {
+   "ref": "2.3",
+   "text": "Pflugweg, I have given in sale to the honourable religious ladies, the abbess and the convent at Günterstal"
+  },
+  {
+   "ref": "2.4",
+   "text": "near Freiburg, of the Cistercian order, for ten pounds of pennies of Breisgau [coinage], and I have been paid this in full by them, and I have"
+  },
+  {
+   "ref": "2.5",
+   "text": "resigned the aforesaid property to them freely as free allodial property, and have received it back from them, for me and my heirs to"
+  },
+  {
+   "ref": "2.6",
+   "text": "hold and to enjoy as a true heritable tenure, for four *mütte* of rye rent yearly, to be given to them for it at Martinmas;"
+  },
+  {
+   "ref": "2.7",
+   "text": "and whenever it changes hands, we give them a capon as entry-fee. I have also pledged for myself and for all"
+  },
+  {
+   "ref": "2.8",
+   "text": "my heirs and successors to the same religious ladies, to be warrantors to them and to all their successors of the aforesaid yearly"
+  },
+  {
+   "ref": "2.9",
+   "text": "rent, in the right as is written above, forever, against everyone, as is right. In witness hereof"
+  },
+  {
+   "ref": "2.10",
+   "text": "this letter, at the request of us on both sides, is sealed with the seal of the burghers of Freiburg. Present were these witnesses:"
+  },
+  {
+   "ref": "2.11",
+   "text": "lord Heinrich of Munzingen the mayor, lord Johannes the Hofenler, Heinrich Morhart, Peter of Selden, Burkhart"
+  },
+  {
+   "ref": "2.12",
+   "text": "the Schönmüller, the Hase, and many other honourable people. This letter was given at Freiburg in the year when"
+  },
+  {
+   "ref": "2.13",
+   "text": "one counted from God's birth thirteen hundred years and sixteen years, on the eve of the later feast of Our Lady (her Nativity, 8 September)."
+  },
+  {
+   "ref": "3.1",
+   "text": "We, Abbot Gottfried and the whole convent of the house of God of Saint Peter in the Black Forest, in the diocese of Constance, of the order of Saint Benedict,"
+  },
+  {
+   "ref": "3.2",
+   "text": "make known to all who see this letter or hear it read that we, with the common and unanimous counsel and will of us all, for the"
+  },
+  {
+   "ref": "3.3",
+   "text": "need and benefit of our house of God, all the properties, fields, meadows, woodland and open land which we had at Teningen in the village and in the district, which the Stürmer"
+  },
+  {
+   "ref": "3.4",
+   "text": "held from us for thirteen *mütte* of rye and thirteen *mütte* of barley of yearly rent, however and wherever they lie there, are named or constituted,"
+  },
+  {
+   "ref": "3.5",
+   "text": "whether they be cultivated or uncultivated, without any deceit, have given in sale and resigned freely out of our power to Wernher zum Adler,"
+  },
+  {
+   "ref": "3.6",
+   "text": "the wine-seller, a burgher of Freiburg, into his power and into his beneficial possession, for him and all his heirs and successors forever to possess, to"
+  },
+  {
+   "ref": "3.7",
+   "text": "hold and to enjoy as free allodial property, for twenty-three marks of silver, pure, of Freiburg weight, and we have been paid that same silver in full by him"
+  },
+  {
+   "ref": "3.8",
+   "text": "and have turned it to the common necessary use and benefit of us and our house of God. We have also pledged for ourselves and for all our"
+  },
+  {
+   "ref": "3.9",
+   "text": "successors and for our house of God to the aforesaid Wernher to be warrantor to him and all his heirs and successors of the aforesaid properties, in the"
+  },
+  {
+   "ref": "3.10",
+   "text": "right as is written above, in all places where they need it, forever, against everyone, as is right. We have also pledged for ourselves and"
+  },
+  {
+   "ref": "3.11",
+   "text": "for all our successors and for our house of God in good faith to hold this aforesaid sale and this thing firm, and never to come against it"
+  },
+  {
+   "ref": "3.12",
+   "text": "nor act against it, with spiritual or with secular court, nor without court, with words or with deeds, in any way, without any deceit. We also renounce"
+  },
+  {
+   "ref": "3.13",
+   "text": "for ourselves and for all our successors and for our house of God all right and court, spiritual and secular, and all the things with which we"
+  },
+  {
+   "ref": "3.14",
+   "text": "or anyone on our behalf, now or hereafter, could do anything, little or much, against this thing written above, with words or with deeds, in any"
+  },
+  {
+   "ref": "3.15",
+   "text": "way, without any deceit. And we have done this thing written above with the will and consent of our noble lords, Count Egino of Freiburg, our"
+  },
+  {
+   "ref": "3.16",
+   "text": "advocate, and Count Conrad his son, lords of Freiburg. In witness hereof, and that this thing written above may all remain true and firm, this"
+  },
+  {
+   "ref": "3.17",
+   "text": "letter is sealed with the seals of us, the aforesaid abbot and the aforesaid convent, and, at the request of us on both sides, in witness, with the"
+  },
+  {
+   "ref": "3.18",
+   "text": "seals of our aforesaid lords. We, the aforesaid lords, Count Egino and Count Conrad his son, lord of Freiburg, declare in this letter that this"
+  },
+  {
+   "ref": "3.19",
+   "text": "thing written above took place with the will and consent of us both, and we also pledge never to come against it nor act against it, with words or with deeds,"
+  },
+  {
+   "ref": "3.20",
+   "text": "in any way. In witness hereof we have at their request on both sides also hung the seals of us both on this letter. Present were these witnesses:"
+  },
+  {
+   "ref": "3.21",
+   "text": "Lord Johannes the prior, lord Johannes the chamberlain, lord Johannes the sacristan, lord Conrad the cellarer, lord Gottfried of Lötschenbach, Vinke, Burkhart the Schönmüller,"
+  },
+  {
+   "ref": "3.22",
+   "text": "Peter of Selden, and many other honourable people. This letter was given at St Peter in the year when one counted from God's birth thirteen"
+  },
+  {
+   "ref": "3.23",
+   "text": "hundred years and sixteen years, on the day of the Eleven Thousand Virgins."
+  },
+  {
+   "ref": "4.1",
+   "text": "We, brother Hermann of Hachberg, commander, and the brothers in common of the order of St John of the Hospital of Jerusalem, of the house at Freiburg"
+  },
+  {
+   "ref": "4.2",
+   "text": "in the Breisgau, make known to all who see this letter or hear it read, that we, with the common counsel of us all and with unanimous will, one"
+  },
+  {
+   "ref": "4.3",
+   "text": "pound of pennies of customary Breisgau currency, of yearly revenue, of lawful rent at St Martin's Mass, from our corner house, which was the Brenner's, which"
+  },
+  {
+   "ref": "4.4",
+   "text": "lies in the Neuburg, opposite the house of the Kîchende, from the front house and whatever belongs to it, without the back house, without any deceit,"
+  },
+  {
+   "ref": "4.5",
+   "text": "have sold to the honourable lady, Lady Elisabeth of Munzingen, [living] opposite St Nicholas, a burgess of Freiburg,"
+  },
+  {
+   "ref": "4.6",
+   "text": "as free allodial property according to the law of the lordship of Freiburg, for five marks of silver of pure Freiburg weight. And we have been"
+  },
+  {
+   "ref": "4.7",
+   "text": "paid that same silver in full by her, and have turned it to the use and profit of our aforesaid house. And we shall give that same revenue yearly at"
+  },
+  {
+   "ref": "4.8",
+   "text": "St Martin's Mass to brother Conrad of Schnellingen at Tennenbach, her son, and we shall deliver it yearly in his place to Oswald"
+  },
+  {
+   "ref": "4.9",
+   "text": "of Tottikofen and Nicholas Äderlin as a lawful life annuity, as long as the same brother Conrad lives. And when he dies,"
+  },
+  {
+   "ref": "4.10",
+   "text": "then that same yearly revenue is freely and finally fallen to us for ever. And we and all our successors shall, after his death, for evermore, for ever,"
+  },
+  {
+   "ref": "4.11",
+   "text": "yearly, on St Ambrose's day in April, with that same pound"
+  },
+  {
+   "ref": "4.12",
+   "text": "of penny revenue, within the eight days next before the anniversary or within the eight days next after the anniversary, in our"
+  },
+  {
+   "ref": "4.13",
+   "text": "convent, at our table, celebrate the anniversary of the late Hug of Munzingen, son of the aforesaid lady, over and above what would otherwise customarily be given to us, without any deceit. And if we"
+  },
+  {
+   "ref": "4.14",
+   "text": "neglect that same anniversary for eight full days after the anniversary, then the pound of pennies for that year falls to the Hospital of the Holy"
+  },
+  {
+   "ref": "4.15",
+   "text": "Spirit at Freiburg. In true witness hereof and for an everlasting confirmation, we have hung our seals, of the aforesaid commander"
+  },
+  {
+   "ref": "4.16",
+   "text": "and of the aforesaid house, on this present letter. Present were these witnesses: brother Sigebot,"
+  },
+  {
+   "ref": "4.17",
+   "text": "the prior, brother Werner of Staufen, brother Heinrich of Rottweil, priests, brother Heinrich der Zilige, cellarer, brother Johannes"
+  },
+  {
+   "ref": "4.18",
+   "text": "der Nidinger, steward, brothers of the order of St John of the aforesaid house; lord Johannes of Kürnegg, a knight; Heinrich"
+  },
+  {
+   "ref": "4.19",
+   "text": "Meier Niezze, Nicholas of Tüselingen, Peter of Selden, and many other honourable people. This letter was given in the afore-"
+  },
+  {
+   "ref": "4.20",
+   "text": "said house in the year when one counted from God's birth thirteen hundred years and seventeen years, on St Ambrose's day in"
+  },
+  {
+   "ref": "4.21",
+   "text": "April."
+  },
+  {
+   "ref": "5.1",
+   "text": "To all who see this letter or hear it read I, Gertrud of Pherre, a burgess of Freiburg, make known"
+  },
+  {
+   "ref": "5.2",
+   "text": "that purely for God's sake and for the salvation of my soul and my forebears' souls I have given and surrendered,"
+  },
+  {
+   "ref": "5.3",
+   "text": "freely, from my hand, out of my power, to the honourable spiritual lords, the abbot and the convent"
+  },
+  {
+   "ref": "5.4",
+   "text": "at Tennenbach in the bishopric of Constance, of the Cistercian order, the four *juchart* (acre) of field which I"
+  },
+  {
+   "ref": "5.5",
+   "text": "had and which were mine, which lie near Freiburg in their field before the Rotlaub, below the"
+  },
+  {
+   "ref": "5.6",
+   "text": "stone wall, from which they gave me five *mütte* (measures of grain) of rye yearly as rent, to them and all their successors,"
+  },
+  {
+   "ref": "5.7",
+   "text": "those same fields, to possess, to have and to enjoy for ever as an alms. And"
+  },
+  {
+   "ref": "5.8",
+   "text": "they shall evermore yearly discharge and pay the king's rent from those same fields. I"
+  },
+  {
+   "ref": "5.9",
+   "text": "have also renounced, purely and freely, for myself and for all my heirs and successors, towards"
+  },
+  {
+   "ref": "5.10",
+   "text": "the aforesaid spiritual lords and towards all their successors, all the right which I had in"
+  },
+  {
+   "ref": "5.11",
+   "text": "the aforesaid fields and in the aforesaid five *mütte* of revenue, and I declare them free of that same revenue"
+  },
+  {
+   "ref": "5.12",
+   "text": "for ever, in good faith, without any deceit. In witness hereof this"
+  },
+  {
+   "ref": "5.13",
+   "text": "letter has been sealed at our request on both sides with the seals of the honourable knights, lord Heinrich of Munzingen, the mayor,"
+  },
+  {
+   "ref": "5.14",
+   "text": "and lord Snewelin Bernlapp, the *schultheiß* (chief judicial officer of the town). And we, the afore-"
+  },
+  {
+   "ref": "5.15",
+   "text": "said knights, at the request of both aforesaid parties, have hung our seals on"
+  },
+  {
+   "ref": "5.16",
+   "text": "this letter in witness of this thing written above. Present were these witnesses: lord Werner"
+  },
+  {
+   "ref": "5.17",
+   "text": "of Buchheim the priest, Johannes the white shoemaker, Peter of Selden, Nicholas Rinderlin,"
+  },
+  {
+   "ref": "5.18",
+   "text": "Johannes the Malterer, and many other honourable people. This letter was given at Freiburg"
+  },
+  {
+   "ref": "5.19",
+   "text": "in the year when one counted from God's birth thirteen hundred years and seventeen years, on the next"
+  },
+  {
+   "ref": "5.20",
+   "text": "Monday after the close of Easter week."
+  },
+  {
+   "ref": "6.1",
+   "text": "To all who see this letter or hear it read I, Johannes Küchlin of Freiburg, who is called der Üger, make known that all the goods and revenues which were my fiefs, which I formerly had, and which have fallen to me from"
+  },
+  {
+   "ref": "6.2",
+   "text": "my lord, my sister's husband, the late lord Johannes Köppelin, I have granted to lord Heinrich of Munzingen and lord Johannes of Munzingen the Rämener, knights, of Freiburg, those same fiefs, with"
+  },
+  {
+   "ref": "6.3",
+   "text": "me, to have and to enjoy as lawful fief. And these are the goods and revenues which formerly were my fiefs: a quarter of the tithe at Hausen near Biengen, and at Hartheim at the Bäumlein a tenth,"
+  },
+  {
+   "ref": "6.4",
+   "text": "and at Eschbach near Heitersheim sixteen *mütte* of grain revenue, and at Haslach half a hide: all that is a fief from the lordship of Freiburg. And at Merdingen seventeen *mütte* of grain revenue and four *mütte* of oat revenue and"
+  },
+  {
+   "ref": "6.5",
+   "text": "fourteen shillings of penny revenue: all that is a fief from the young lord Werner of Staufen. And at Opfingen ten *mütte* of rye revenue from a mill, and at Freiburg ten shillings of penny revenue from the mint:"
+  },
+  {
+   "ref": "6.6",
+   "text": "both of these are fiefs from the young lord Heinrich, son of the late Margrave Rudolf of Hachberg. And the advocacy at Schelei over people and over goods: that is a fief from lord Walter Brögelin of Geroldseck. And"
+  },
+  {
+   "ref": "6.7",
+   "text": "at Oberbergen and at Vogtsburg a hide which yields yearly a cartload of wine and nine *sester* of rye: that is a fief from lord Burkhart of Üsenberg. And at Wülptal seven fiefs which yield yearly"
+  },
+  {
+   "ref": "6.8",
+   "text": "four pounds of pennies: these are fiefs from the duke of Teck. But should I wish to do anything with these aforesaid fiefs, which formerly were mine, whether I be healthy or sick or on my deathbed, as long as I live,"
+  },
+  {
+   "ref": "6.9",
+   "text": "the aforesaid knights, lord Heinrich and lord Johannes of Munzingen, and their heirs shall not hinder me in that in any way, without any deceit. But should they wish to keep those same fiefs, then they shall give fifty marks and a hundred"
+  },
+  {
+   "ref": "6.10",
+   "text": "marks of silver of pure Freiburg weight wherever I wish, and wherever I bid that same silver be given, whether they be present or not, there they or their heirs, if they were gone, shall give that same silver in full, in good"
+  },
+  {
+   "ref": "6.11",
+   "text": "faith, without any deceit. And these are the fiefs which have fallen to me from my aforesaid late lord, lord Köppelin, which I have also granted to the aforesaid two knights, with me, as lawful fief:"
+  },
+  {
+   "ref": "6.12",
+   "text": "the advocacy at Merzhausen, that is a fief from the lordship of Freiburg; and the tithes at Merzhausen, at Au, at Horben and at Günterstal, these are fiefs from my lady of Wartenberg, the wife of the late Count Heinrich;"
+  },
+  {
+   "ref": "6.13",
+   "text": "and the advocacy at Fröulenbach on St Blasien's property, which is four pounds of penny revenue, that is a fief from the Empire; and at Merzhausen half a farmstead and a wood, and at Üchtingen a tithe: these are fiefs from lord"
+  },
+  {
+   "ref": "6.14",
+   "text": "Burkhart of Üsenberg. In witness hereof, and so that this thing written above may remain true and firm, I, the aforesaid Johannes Küchlin, have hung my seal on this letter. And we, the aforesaid"
+  },
+  {
+   "ref": "6.15",
+   "text": "knights, affirm the truth of this thing written above, and whatever is written above concerning us, we pledge for ourselves and for our heirs and successors to hold firm, in good faith, without any deceit. In"
+  },
+  {
+   "ref": "6.16",
+   "text": "witness hereof, and so that this may remain true and firm, we have also hung the seals of us both on this letter. Present were these witnesses: lord Snewelin in the Hof, the mayor, lord Egenolf Küchlin, lord Conrad"
+  },
+  {
+   "ref": "6.17",
+   "text": "Dietrich Snewelin, lord Lanze of Falkenstein, lord Johannes Küchlin, and many other honourable people. This took place and this letter was given at Freiburg in the year when one counted from God's birth"
+  },
+  {
+   "ref": "6.18",
+   "text": "thirteen hundred years and seventeen years, on the next Wednesday before Saint Margaret's day."
+  },
+  {
+   "ref": "7.1",
+   "text": "We, Katharina of Stoffeln, by God's grace abbess of the convent of Saint Margaret at Waldkirch in the bishopric of Constance, and the"
+  },
+  {
+   "ref": "7.2",
+   "text": "whole chapter of the same convent, make known to all who see this letter or hear it read that we unanimously have granted the half tithe"
+  },
+  {
+   "ref": "7.3",
+   "text": "on the Schlierberg near Freiburg, which was the inheritance of the late lord Conrad Snewelin in the Hof, as we have heard, for five shillings of pennies"
+  },
+  {
+   "ref": "7.4",
+   "text": "of annual rent, to Johannes of Falkenstein, son of the late Rum, a burgher of Freiburg, to him and to all his heirs and"
+  },
+  {
+   "ref": "7.5",
+   "text": "successors, to have and to enjoy forever as a rightful inheritance, for five shillings of the customary Breisgau pennies of annual rent,"
+  },
+  {
+   "ref": "7.6",
+   "text": "at Saint Margaret's mass, to be given from it to us and to all our successors forever; and whenever it changes hands, they shall give five"
+  },
+  {
+   "ref": "7.7",
+   "text": "shillings of the customary Breisgau pennies as entry-fee. In true witness hereof and for an everlasting confirmation, we, the"
+  },
+  {
+   "ref": "7.8",
+   "text": "aforesaid abbess and the aforesaid chapter, have hung our seals on this present letter. Present were these witnesses: lord"
+  },
+  {
+   "ref": "7.9",
+   "text": "Johannes Snewelin, parish priest at Reute; lord Hug of Immendingen, parish priest at Iuringen; lord Snewelin in the Hof; lord Snewelin Bernlapp; lord"
+  },
+  {
+   "ref": "7.10",
+   "text": "Conrad Dietrich Snewelin, knights; Walther of Falkenstein, son of the late Hiltebrand; Snewelin in the Hof; Niklaus Ederlin; Tegge; Peter of"
+  },
+  {
+   "ref": "7.11",
+   "text": "Selden; and many other honourable people. This letter was given at Freiburg in the year when one counted from God's birth thirteen hundred"
+  },
+  {
+   "ref": "7.12",
+   "text": "years and seventeen years, on Saint Margaret's eve."
+  },
+  {
+   "ref": "8.1",
+   "text": "To all who see this letter or hear it read, I, Niklaus of Tüselingen, a burgher of Freiburg, make known that the property and the revenue, entirely, which I"
+  },
+  {
+   "ref": "8.2",
+   "text": "had at Au near Freiburg, which my father-in-law Albrecht Spörlin gave me with his daughter Agnes, my wedded wife, and which is written hereafter in this letter, I have"
+  },
+  {
+   "ref": "8.3",
+   "text": "sold and resigned freely to the honourable religious ladies, the abbess and the convent of the nuns of Günterstal near Freiburg, of the Cistercian order, burghers"
+  },
+  {
+   "ref": "8.4",
+   "text": "of Freiburg, to them and all their successors, to have and to enjoy forever as free allodial property, for a quarter-mark and one mark and forty marks of fine silver of Freiburg"
+  },
+  {
+   "ref": "8.5",
+   "text": "weight; and I have been fully paid this same silver by them. And this is the property and the revenue that I have sold them thus, and it lies at Au near Freiburg: Weltin the chamberlain gives"
+  },
+  {
+   "ref": "8.6",
+   "text": "four shillings of pennies from the Schalun field as rent, and for the harvest six pennies. Elli the miller's wife gives one shilling of pennies and a hen at Wasserschaffen from the little meadow, and for the harvest"
+  },
+  {
+   "ref": "8.7",
+   "text": "a hen. Werlin Swende gives two and a half shillings and a pound of pennies and a capon and a hen, and for the harvest two shillings of pennies, and a pound of pennies as a departure-fee, dead or"
+  },
+  {
+   "ref": "8.8",
+   "text": "alive, from the property in Finsterbach. Conrad Swende gives seventeen shillings of pennies and a capon and a hen, and for the harvest two shillings of pennies, and a pound of pennies as a"
+  },
+  {
+   "ref": "8.9",
+   "text": "departure-fee, dead or alive, from the property in Finsterbach. Uli the chamberlain gives six shillings of pennies, and for the harvest a hen, from the field in Witenegge. The same also gives two shillings"
+  },
+  {
+   "ref": "8.10",
+   "text": "of pennies from the meadow in Ebersbach, and for the harvest a hen. Späte gives thirty shillings of pennies from his orchard, and gives for the harvest five shillings of pennies. The same also gives seven shillings"
+  },
+  {
+   "ref": "8.11",
+   "text": "of pennies and two capons from Kalkmatten, and for the harvest two capons. The Rätin gives nine shillings of pennies from the house and from the orchard, and for the harvest four and a half shillings of pennies."
+  },
+  {
+   "ref": "8.12",
+   "text": "The same Rätin also gives ten shillings of pennies from the vineyard, and for the harvest two capons. The girdler gives fourteen shillings of pennies, and for the harvest four shillings of pennies. And the Swäblin"
+  },
+  {
+   "ref": "8.13",
+   "text": "gives one shilling of pennies from the same vineyards. The Hessin gives fifteen shillings of pennies, and for the harvest two capons. The Rötin gives three shillings of pennies from a little meadow"
+  },
+  {
+   "ref": "8.14",
+   "text": "in the lower Ezzental, and for the harvest a hen. Heini Swäblin gives one shilling of pennies and a hen from the house by the linden, and two hens from the Bünte. The Swäblin gives six"
+  },
+  {
+   "ref": "8.15",
+   "text": "shillings of pennies from the Schöneberg, and for the harvest a hen. Bertschi the Höhinger gives two shillings of pennies from the Schöneberg, and for the harvest a hen. Herman Öribach gives two"
+  },
+  {
+   "ref": "8.16",
+   "text": "shillings of pennies from the Schweineberg, and for the harvest a hen. The grass-cutter gives six pennies from a field that borders his garden. Alber's son gives two shillings of pennies and a capon"
+  },
+  {
+   "ref": "8.17",
+   "text": "from the meadow in the Wolfstal, and gives a capon for the harvest. And Hözelin gives two shillings of pennies. I, the aforesaid Niklaus of Tüselingen, have also pledged for myself and for"
+  },
+  {
+   "ref": "8.18",
+   "text": "all my heirs and successors to the aforesaid religious ladies, to be warrantor to them and all their successors for the aforesaid property and revenue, in the right as written above, forevermore,"
+  },
+  {
+   "ref": "8.19",
+   "text": "against everyone, as is right. In true witness hereof and for an everlasting confirmation, this letter is, with my seal, and at our request on both sides as a witness,"
+  },
+  {
+   "ref": "8.20",
+   "text": "sealed with the seal of the burghers of Freiburg and with the seal of my father-in-law Albrecht Spörlin. And we, the mayor and the council of Freiburg, have [hung] our common seal,"
+  },
+  {
+   "ref": "8.21",
+   "text": "and I, Albrecht Spörlin, have hung my seal at their request on both sides on this letter, in witness of this thing written above. Present were these witnesses: lord Snewelin in the Hof, the mayor;"
+  },
+  {
+   "ref": "8.22",
+   "text": "lord Heinrich of Munzingen, knights; Meinwart and Gottfried of Tottighofen; Johannes of Munzingen, lord Heinrich's son; Klaus Ederlin; Berthold of Cologne; and many other honourable people. This letter"
+  },
+  {
+   "ref": "8.23",
+   "text": "was given at Freiburg in the year when one counted from God's birth thirteen hundred years and seventeen years, on Saint Lucy's eve."
+  },
+  {
+   "ref": "9.1",
+   "text": "We, Abbot Dietmar and the whole convent of Saint Märgen in the Black Forest, in the bishopric of Constance, of the order of Saint Augustine, make known to all who see this letter or hear it read that we, with the common counsel of us all and"
+  },
+  {
+   "ref": "9.2",
+   "text": "with unanimous will, for our need and benefit, have sold thirty *mütte* (measures of grain) of rye-revenue annually, between the two masses of Our Lady's days, the earlier and the later, as rightful rent, from our manor at Waltershofen, on which the steward Berthold"
+  },
+  {
+   "ref": "9.3",
+   "text": "Reinger is settled, and from all the property that belongs to the same manor, however and wherever it lies there, is named or constituted, without any deceit, in the best rye that grows annually on the same property, without any deceit,"
+  },
+  {
+   "ref": "9.4",
+   "text": "to Johannes the White Shoemaker, a burgher of Freiburg, to him and his heirs and successors, to possess, have and enjoy that same annual revenue, in our stead, as free allodial property, for forty marks of fine silver"
+  },
+  {
+   "ref": "9.5",
+   "text": "of Freiburg weight; and we have been fully paid this same silver by him, and have turned it to the common needful use and benefit of us and our convent. And he has done us the favour and the friendship that whenever we, or"
+  },
+  {
+   "ref": "9.6",
+   "text": "our successors if we are no longer living, give to him or his heirs or successors if he is no longer living, all at once, forty marks of fine silver of Freiburg weight within the next nine consecutive years, which begin today, on the day this"
+  },
+  {
+   "ref": "9.7",
+   "text": "letter was given, before Candlemas without the coming year's yield, or after Candlemas with the coming year's yield, then they shall sell back to us that same annual revenue for that same silver. But if we do not buy back that same"
+  },
+  {
+   "ref": "9.8",
+   "text": "annual revenue thus within the aforesaid term, then the aforesaid Johannes the White Shoemaker and all his heirs and successors shall have and enjoy it forever, and shall no longer be bound to us for any repurchase of it"
+  },
+  {
+   "ref": "9.9",
+   "text": "nor liable; and whenever it changes hands, we shall give them two capons as entry-fee. We have also pledged for ourselves and for all our successors and for our convent to the same Johannes the White Shoemaker, to be warrantor to him and all his heirs"
+  },
+  {
+   "ref": "9.10",
+   "text": "and successors for the aforesaid annual revenue, in the right as written above, against everyone, as is right. We have also pledged, and pledge with this letter, for ourselves and for all our successors and for"
+  },
+  {
+   "ref": "9.11",
+   "text": "our convent, in good faith, to hold this aforesaid sale and this thing firm, and never to go or act against it, with spiritual or with secular court, or without court, with words or with deeds, in any way, without"
+  },
+  {
+   "ref": "9.12",
+   "text": "any deceit. We have also openly renounced all things with which we or our successors or anyone on our behalf could do anything against this, now or hereafter, little or much, with words or with deeds, in any way,"
+  },
+  {
+   "ref": "9.13",
+   "text": "without any deceit. In witness hereof, and so that this thing written above may remain wholly true and firm, we, the aforesaid abbot, have hung our seal, and we, the aforesaid convent, our seal, on this present"
+  },
+  {
+   "ref": "9.14",
+   "text": "letter. Present were these witnesses: Rudolf of Au the younger, Henzman of Fürstenberg, Berthold Fink, Johannes Hache, Gottfried of Tiengen, Peter of Selden, and many other honourable people. This took place and this"
+  },
+  {
+   "ref": "9.15",
+   "text": "letter was given in the aforesaid convent in the year when one counted from God's birth thirteen hundred years and eighteen years, on Saint Valentine's day."
+  },
+  {
+   "ref": "10.1",
+   "text": "To all who see this letter or hear it read, I, Ulrich, the free lord of Eichstetten, a knight, make known that the hereditary tenure and all the right entirely that I had in the manor at"
+  },
+  {
+   "ref": "10.2",
+   "text": "Eichstetten that is called the Hausen manor, which belonged to the late lord Hesso and lord Rudolf of Üsenberg, which lies next to my manor, and in all the property and revenue that belongs to the same"
+  },
+  {
+   "ref": "10.3",
+   "text": "manor, however and wherever it lies there, is named or constituted, whether cultivated or uncultivated, without any deceit: fields, meadows, wood, open land, rents, use-rights and pasture, for"
+  },
+  {
+   "ref": "10.4",
+   "text": "which I gave Niklaus Ederlin, as an inheritance, eighty-four *mütte* of the four grains annually as rent, I have sold and resigned as property and freely to the same"
+  },
+  {
+   "ref": "10.5",
+   "text": "Niklaus Ederlin, a burgher of Freiburg, for him and all his heirs and successors to have and to enjoy forever, for twenty-three marks of pure silver of Freiburg"
+  },
+  {
+   "ref": "10.6",
+   "text": "weight; and I have been paid that same silver in full by him. I have also renounced publicly, for myself and for all my heirs and successors, wholly and freely, all"
+  },
+  {
+   "ref": "10.7",
+   "text": "the right and the hereditary tenure that I had or could have in the aforesaid manor and whatever belongs to it, without any deceit. I have also promised, for myself and for all my heirs and"
+  },
+  {
+   "ref": "10.8",
+   "text": "successors, to the aforesaid Niklaus Ederlin, to be warrantor for him and all his heirs and successors of this aforewritten sale and of this transaction, in the right as is written above,"
+  },
+  {
+   "ref": "10.9",
+   "text": "forevermore, against every man, as is right. I have also promised in good faith to hold this aforewritten transaction firm and never to come or act against it, by ecclesiastical"
+  },
+  {
+   "ref": "10.10",
+   "text": "or by secular court, or without court, by words or by deeds, in any way, without any deceit. In witness of this, and so that this aforewritten transaction may remain true and"
+  },
+  {
+   "ref": "10.11",
+   "text": "firm, I have hung my seal on this charter. And I, Rudolf of Eichstetten, son of my aforesaid lord, lord Ulrich of Eichstetten, declare publicly in this charter"
+  },
+  {
+   "ref": "10.12",
+   "text": "that this aforesaid sale and this transaction have taken place with my good will and consent. I have also freely resigned to the aforesaid Niklaus Ederlin the hereditary tenure, and"
+  },
+  {
+   "ref": "10.13",
+   "text": "also the revenue and all the right wholly that I had or could have in the aforesaid manor and whatever belongs to it, and have renounced wholly and publicly all the right that I"
+  },
+  {
+   "ref": "10.14",
+   "text": "had in it, in good faith, without any deceit. I have also promised in good faith to hold this aforesaid sale and this transaction firm, and never to come or act against it,"
+  },
+  {
+   "ref": "10.15",
+   "text": "by ecclesiastical or by secular court, or without court, by words or by deeds, in any way, without any deceit. In witness of this, and so that all this, as is written above"
+  },
+  {
+   "ref": "10.16",
+   "text": "by me, may remain true and firm, I have also hung my seal on this charter. These witnesses were present: lord Snewelin in the Hof, the mayor; Ruolant; Oswald of"
+  },
+  {
+   "ref": "10.17",
+   "text": "Tottinchoven; Konrad Gebe; Ulrich Famel; Konrad the potter; the Halber; Johannes Bitrolf; Berthold Slegellin; Burkhart the doublet-maker; Jakob Eigel; Konrad the Faber; and"
+  },
+  {
+   "ref": "10.18",
+   "text": "many other honourable people. This took place and this charter was given at Freiburg in the year when one counted from God's birth thirteen hundred years and eighteen years, on the"
+  },
+  {
+   "ref": "10.19",
+   "text": "next Monday after Saint Valentine's day."
+  },
+  {
+   "ref": "11.1",
+   "text": "I, Margrave Heinrich of Hachberg, make known to all who see this charter or hear it"
+  },
+  {
+   "ref": "11.2",
+   "text": "read, that the homestead and the pond which were mine, which lie between"
+  },
+  {
+   "ref": "11.3",
+   "text": "Hachberg and Emmendingen, and whatever belongs to the same homestead and to the pond,"
+  },
+  {
+   "ref": "11.4",
+   "text": "I have given freely to my brother, Brother Hermann of Hachberg,"
+  },
+  {
+   "ref": "11.5",
+   "text": "both for love of him and also for God's sake, since he is in the religious life in Saint John's order,"
+  },
+  {
+   "ref": "11.6",
+   "text": "for him to have and to enjoy the same homestead and the pond"
+  },
+  {
+   "ref": "11.7",
+   "text": "as property for as long as he lives; and when he is no more and God calls him,"
+  },
+  {
+   "ref": "11.8",
+   "text": "then the aforesaid homestead and the pond and what belongs to them shall pass, to the order"
+  },
+  {
+   "ref": "11.9",
+   "text": "of Saint John, forever free and fallen to it, for the salvation of my soul and the souls of my forebears,"
+  },
+  {
+   "ref": "11.10",
+   "text": "and neither I nor my heirs nor my successors shall have anything to do with it or"
+  },
+  {
+   "ref": "11.11",
+   "text": "to dispose of it. In witness of this, and so that this may remain true and firm, I have"
+  },
+  {
+   "ref": "11.12",
+   "text": "hung my seal on this charter. This took place and this charter was given"
+  },
+  {
+   "ref": "11.13",
+   "text": "at Hachberg in the year when one counted from God's birth thirteen hundred years"
+  },
+  {
+   "ref": "11.14",
+   "text": "and eighteen years, on the next Tuesday before Saint Matthias's day."
+  },
+  {
+   "ref": "12.1",
+   "text": "We, by the grace of God Abbot Dietmar of St. Märgen in the Black Forest, in the diocese of Constance, of the order of Saint Augustine, and we, Brother Johannes of Falkenstein, commander, and the brothers"
+  },
+  {
+   "ref": "12.2",
+   "text": "in common of the order of Our Lady Saint Mary, of the order of the Teutonic brothers, of the house at Freiburg in the Breisgau, and we, Snewelin, son of the late lord Johannes Snewelin, and Johannes Kolman of Freiburg, and"
+  },
+  {
+   "ref": "12.3",
+   "text": "we, all the people in common of the village communities of the villages of Waltershofen, Merdingen, Harthausen and Wasenweiler, make known to all who see this charter or hear it read, that"
+  },
+  {
+   "ref": "12.4",
+   "text": "we, by the common counsel of us all and with unanimous will, have amicably and kindly come to agreement with one another concerning the dispute that we had with one another over the marsh that lies"
+  },
+  {
+   "ref": "12.5",
+   "text": "between Ihringen and Gottenheim and Wasenweiler and Merdingen, namely that we all unanimously have willingly placed and left the same dispute with the thirteen men who are"
+  },
+  {
+   "ref": "12.6",
+   "text": "written below; in addition, to these same thirteen have been given these four men written below as counsel and helpers, to show and instruct the boundary-walk properly, by their oaths which they have"
+  },
+  {
+   "ref": "12.7",
+   "text": "sworn on the relics for this purpose. Of these, those of Merdingen took Konrad Rueblin the miller and Heinrich the tithe-collector of Wasenweiler; then those of Wasenweiler took Johannes the advocate who is"
+  },
+  {
+   "ref": "12.8",
+   "text": "called of Heringheim, and Johannes the carter of Merdingen; however the aforesaid thirteen, with the aforesaid four's counsel, walk the bounds of and divide the marsh, that we all shall hold firm."
+  },
+  {
+   "ref": "12.9",
+   "text": "And these are the thirteen: of Ihringen, Konrad the *schultheiß* (village headman) and Konrad the vintner; and of Gündlingen, Burkhart the Ebringer, Ulrich the Harthauser, Johannes the glazier, and Wernher"
+  },
+  {
+   "ref": "12.10",
+   "text": "the Lister; and of Gottenheim, Gerung Butin, Berthold the Isenin, Konrad the Küniger, and Gutliep the advocate; and of Bötzingen, Wernher of Elzach; and of Schaffhausen, Hermann the steward"
+  },
+  {
+   "ref": "12.11",
+   "text": "and Heinrich Vögellin. And the aforesaid thirteen men went onto the aforesaid marsh and, unanimously, with the counsel and instruction of the aforesaid four men, who"
+  },
+  {
+   "ref": "12.12",
+   "text": "were also present there, walked the bounds of the same marsh, settled and divided it, by their oaths which they also swore on the relics for this, as the boundary-marks are now made and set which stand on"
+  },
+  {
+   "ref": "12.13",
+   "text": "the same marsh; and whatever of the marsh is beyond the boundary-marks towards Wasenweiler, that those of Wasenweiler and all their successors shall have and enjoy forever, without hindrance from anyone,"
+  },
+  {
+   "ref": "12.14",
+   "text": "without any deceit; and whatever of the marsh is on this side of the boundary-marks towards Merdingen, that those of Waltershofen and those of Merdingen and those of Harthausen and all their successors shall also have forever"
+  },
+  {
+   "ref": "12.15",
+   "text": "and enjoy, without hindrance from anyone, without any deceit. We, the aforesaid abbot of St. Märgen, the commander and the brothers of the Teutonic house, and Snewelin, and Johannes Kolman, and we"
+  },
+  {
+   "ref": "12.16",
+   "text": "the aforesaid village communities of Waltershofen, Merdingen, Harthausen and Wasenweiler in common, have also promised, for ourselves and for all our successors, to hold this aforesaid boundary-walk and"
+  },
+  {
+   "ref": "12.17",
+   "text": "this transaction firm, and never to come or act against it, by words or by deeds, in any way; and we renounce in this, for ourselves and for all our successors, all right and court,"
+  },
+  {
+   "ref": "12.18",
+   "text": "ecclesiastical and secular, town law and territorial law, and custom, and all the things by which we or any of our successors might do anything, now or hereafter, against this aforewritten"
+  },
+  {
+   "ref": "12.19",
+   "text": "transaction, little or much, by words or by deeds, in any way, without any deceit. In true witness of this and as a perpetual confirmation, we, the aforesaid abbot of"
+  },
+  {
+   "ref": "12.20",
+   "text": "St. Märgen, have hung our seal, and the commander and the brothers of the Teutonic house our house's seal, and Snewelin and Johannes Kolman the seals of us both, on this present"
+  },
+  {
+   "ref": "12.21",
+   "text": "charter; and we, the aforesaid village communities, are well content with the same seals of our lords for ourselves on this charter, since we have no seals of our own. Present"
+  },
+  {
+   "ref": "12.22",
+   "text": "were these witnesses: of Freiburg, lord Konrad Dietrich Snewelin, a knight; lord Burkhart of Tottenhoven; Wernher the Niener; Berthold of Cologne; and of Breisach, Rüdeger of Munzenheim,"
+  },
+  {
+   "ref": "12.23",
+   "text": "Vecheli, and of Wasenweiler Klaus the advocate, and many other honourable people. This charter was given at Freiburg in the year when one counted from God's birth thirteen"
+  },
+  {
+   "ref": "12.24",
+   "text": "hundred years and eighteen years, on the next Tuesday after the day of St. John the Baptist at midsummer."
+  },
+  {
+   "ref": "13.1",
+   "text": "To all who see this charter or hear it read, we, Johannes Klingelhuot and Gylie his wedded wife, make known that we both together, with one accord, the meadow and"
+  },
+  {
+   "ref": "13.2",
+   "text": "whatever belongs to it, which we held and which was ours, which lies at Kirchzarten below the village beside the meadow of the lords of Oberried, which belonged to the late Lady Birkedörfin,"
+  },
+  {
+   "ref": "13.3",
+   "text": "twelve men's-mowings [in size], which is called Lady Birkedörfin's *brüel* (enclosed meadow), have given in sale and surrendered freely to Johannes the white"
+  },
+  {
+   "ref": "13.4",
+   "text": "shoemaker, a burgher of Freiburg, to him and to all his heirs and successors, to hold and to enjoy for ever, under the right that nothing else goes from it"
+  },
+  {
+   "ref": "13.5",
+   "text": "but to Heinrich Meier Niezze yearly six shillings of pennies of customary Breisgau [coin] as rent, for eighteen marks of pure silver of Freiburg weight."
+  },
+  {
+   "ref": "13.6",
+   "text": "And we have been fully paid that same silver by him. We have also promised, for ourselves and for all our heirs and successors, to the aforesaid Johannes"
+  },
+  {
+   "ref": "13.7",
+   "text": "the white shoemaker, to be warrantor to him and to all his heirs and successors for the aforesaid meadow and whatever belongs to it, under the right as is written"
+  },
+  {
+   "ref": "13.8",
+   "text": "above, for evermore against every man, as is right. In witness hereof, and so that this thing written above may remain true and firm, this"
+  },
+  {
+   "ref": "13.9",
+   "text": "charter is sealed with my, the aforesaid lord Johannes Klingelhuot's, seal, and at the request of all three of us on both sides, in witness, with the seal of our noble"
+  },
+  {
+   "ref": "13.10",
+   "text": "lord Count Konrad, lord of Freiburg, since we have done it with his will and knowledge. And we, Count Konrad, lord of Freiburg,"
+  },
+  {
+   "ref": "13.11",
+   "text": "have at the request of all three of them on both sides also hung our seal on this charter in witness of this thing written above, since it has happened with our"
+  },
+  {
+   "ref": "13.12",
+   "text": "knowledge and will and by our hand. Present were these witnesses: lord Snewelin in the Hof, a knight; master Wernher the carpenter;"
+  },
+  {
+   "ref": "13.13",
+   "text": "Konrad Töldeli; Berthold Vinke; Borhohe the elder of Falkenstein; Johannes Borhohe his son; Peter of Selden; and many other honourable people. This"
+  },
+  {
+   "ref": "13.14",
+   "text": "charter was given at Freiburg in the year when one counted from God's birth thirteen hundred years and eighteen years, on the next Tuesday"
+  },
+  {
+   "ref": "13.15",
+   "text": "before St. Lawrence's day."
+  },
+  {
+   "ref": "14.1",
+   "text": "We, brother Peter of Hausen, prior, and the whole convent of the order of St. William, of the house at Freiburg in"
+  },
+  {
+   "ref": "14.2",
+   "text": "the Breisgau, make known to all who see this charter or hear it read, that we, with the common counsel of us all and with unanimous"
+  },
+  {
+   "ref": "14.3",
+   "text": "will, for our need and benefit, have given in sale and surrendered freely to the noble man Burkhart Meinwart,"
+  },
+  {
+   "ref": "14.4",
+   "text": "eldest son of the late lord Burkhart Meinwart, a knight of Freiburg, a burgher of Freiburg, ten shillings of pennies"
+  },
+  {
+   "ref": "14.5",
+   "text": "of customary Breisgau [coin] of income, of yearly lawful rent, which he himself gave us yearly as rent from the tithe at Dietenbach,"
+  },
+  {
+   "ref": "14.6",
+   "text": "to him and all his heirs and successors, to hold and to enjoy that same yearly income for ever, under the right as we"
+  },
+  {
+   "ref": "14.7",
+   "text": "held it, without any deceit, for six pounds of pennies of customary Breisgau [coin]; and we have been fully paid those same pennies by him"
+  },
+  {
+   "ref": "14.8",
+   "text": "and have turned them to our common benefit and profit. We also renounce, for ourselves and for all our successors, in good faith,"
+  },
+  {
+   "ref": "14.9",
+   "text": "all the right that we had in the aforesaid yearly income, without any deceit. We also promise in good faith, for ourselves"
+  },
+  {
+   "ref": "14.10",
+   "text": "and for all our successors, to hold this aforesaid sale and this matter firm, and never to come"
+  },
+  {
+   "ref": "14.11",
+   "text": "or act against it, with spiritual or with secular court, nor without court, with words or with deeds, in any way, without any deceit."
+  },
+  {
+   "ref": "14.12",
+   "text": "In true witness hereof and for an everlasting confirmation, we have hung our seals, of the aforesaid prior and of the"
+  },
+  {
+   "ref": "14.13",
+   "text": "aforesaid convent, on this charter. Present were these witnesses: Burkhart of Keppenbach; Burkhart"
+  },
+  {
+   "ref": "14.14",
+   "text": "Meinwart the younger; Konrad the *zilige*; Rudolf the mirror-maker; Peter of Selden; Rudolf of Dietenbach; and"
+  },
+  {
+   "ref": "14.15",
+   "text": "many other honourable people. This happened and this charter was given at Freiburg, in the aforesaid house, in the year when"
+  },
+  {
+   "ref": "14.16",
+   "text": "one counted from God's birth thirteen hundred years and eighteen years, on the eve of St. Catherine."
+  },
+  {
+   "ref": "15.1",
+   "text": "To all who see this charter or hear it read, we, the mayor, the *schultheiß* (the town's chief judicial officer), and the council of Freiburg, make known that"
+  },
+  {
+   "ref": "15.2",
+   "text": "there came before us at Freiburg into our council-house, before our open council, the honourable spiritual lady Sister Anne Lepin, abbess"
+  },
+  {
+   "ref": "15.3",
+   "text": "at Günterstal, and Konrad the potter, the halber, a burgher of Freiburg; and the same abbess there before us renounced, in"
+  },
+  {
+   "ref": "15.4",
+   "text": "her own and her convent's stead, purely and freely, the prebend of a priest which the late lord Konrad the potter had established at Günterstal,"
+  },
+  {
+   "ref": "15.5",
+   "text": "and all the property and income that he gave them for the same prebend; and she surrendered there before us that same prebend"
+  },
+  {
+   "ref": "15.6",
+   "text": "and the property and the income, free, since the charter that was given them about it stated as written that the ladies of Günterstal"
+  },
+  {
+   "ref": "15.7",
+   "text": "had full power to give up the same prebend whenever they wished. And Konrad the potter, the halber, likewise there before us released the aforesaid"
+  },
+  {
+   "ref": "15.8",
+   "text": "ladies, for himself and for all his heirs and successors, from the aforesaid prebend for ever. But should it be that the same ladies kept anything at all of the property"
+  },
+  {
+   "ref": "15.9",
+   "text": "that was given them for the prebend, the heirs of the late lord Konrad the potter might well bring them to account for it."
+  },
+  {
+   "ref": "15.10",
+   "text": "In witness hereof we have, at their request on both sides, hung our community's seal on this present charter."
+  },
+  {
+   "ref": "15.11",
+   "text": "This happened and this charter was given at Freiburg in the council-house before open council, in the year when one counted from God's"
+  },
+  {
+   "ref": "15.12",
+   "text": "birth thirteen hundred years and eighteen years, on the next Saturday after the day of St. Andrew the apostle."
+  },
+  {
+   "ref": "16.1",
+   "text": "To all who see this charter or hear it read, we, Konrad Dietrich Snewelin of Freiburg, advocate and lord of the parish of Kirchhofen and whatever belongs to it, and Otto of Ambringen, knights, and we,"
+  },
+  {
+   "ref": "16.2",
+   "text": "the village communities, poor and rich together, of the villages of Kirchhofen, Ehrenstetten, Gütighofen, Wolfsberg and Ambringen, make known that we, after deliberation, with the common counsel of us all, poor and rich, and with unanimous"
+  },
+  {
+   "ref": "16.3",
+   "text": "will, for our own need and common benefit and profit, have given in sale and surrendered freely out of our power to the honourable spiritual lords, by God's will Abbot Ulrich and the convent"
+  },
+  {
+   "ref": "16.4",
+   "text": "of the monastery of St. Blasien in the Black Forest, in the diocese of Constance, of the order of St. Benedict, the channel and the water, to take and catch into it wherever they wish below the highway, without any deceit,"
+  },
+  {
+   "ref": "16.5",
+   "text": "out of our common land, to lead to their mill at Offnadingen, fully and sufficiently: to them and all their successors the channel and the water for the same mill and for their meadows and their other properties at Offnadingen,"
+  },
+  {
+   "ref": "16.6",
+   "text": "to possess, hold and enjoy for ever as their own, without any hindrance from us and without any deceit. We have also given them, beside the aforesaid channel, as far as it runs below the highway through our common land,"
+  },
+  {
+   "ref": "16.7",
+   "text": "on each side of the channel fourteen feet breadth of field as true property, against future disagreement and dispute that might hereafter arise between them and us; and they may and shall fence it for ever,"
+  },
+  {
+   "ref": "16.8",
+   "text": "and plant, and alter and do on each side of the channel whatever they wish and whatever suits them; and we shall never hinder or delay them in this in any way, without any deceit. But wherever and whenever it is unfenced, [and]"
+  },
+  {
+   "ref": "16.9",
+   "text": "people or cattle then go onto it, without any deceit, no one shall be fined for that, without deceit. They may also move the weir that carries the water into the channel up as far as the highway, whenever they wish"
+  },
+  {
+   "ref": "16.10",
+   "text": "and as often as they wish, and no one shall prevent them. And wherever the aforesaid weir from now on, for evermore, breaks down in our common land, there they shall rebuild it below the highway, wherever it suits them there; and they shall"
+  },
+  {
+   "ref": "16.11",
+   "text": "take for it our turf and our earth and stones, whatever they need of these for it, on our common land; and we shall never hinder or burden them in this in any way, without any deceit. By this, neither the highway nor"
+  },
+  {
+   "ref": "16.12",
+   "text": "the road that goes from Kirchhofen shall be made worse, without any deceit. But wherever the water above the highway should break away from them, there they shall and may well turn it back into their weir and into their channel, wherever they wish there and"
+  },
+  {
+   "ref": "16.13",
+   "text": "as often as they wish, with our turf and with our earth and stones on our common land; and no one shall hinder or burden them in this in any way, without any deceit; and yet it shall not on that account be their property. For"
+  },
+  {
+   "ref": "16.14",
+   "text": "this aforewritten matter the aforesaid spiritual lords have given us twenty-four marks of pure silver by Freiburg weight, and we have been fully paid that same silver by them by way of lawful sale, and have turned it to the"
+  },
+  {
+   "ref": "16.15",
+   "text": "common, evident use and profit of us all, and with it have bought the common land above Birkeberc, which is called the Kirchhofen common land. Should it also happen, which God forbid, that anyone from the Kirchhofen"
+  },
+  {
+   "ref": "16.16",
+   "text": "parish should from now on, for evermore, do the aforesaid spiritual lords any damage or harm to the aforesaid channel or to the water or to the weir, he shall be made to give their messenger undelayed justice for it at Kirchhofen, as concerning"
+  },
+  {
+   "ref": "16.17",
+   "text": "their property; whoever does not do so, they may bring him to justice for it wherever they wish. We, the aforesaid knights, Konrad Dietrich Snewli and Otto of Ampringen, and we, the aforesaid village communities, poor and"
+  },
+  {
+   "ref": "16.18",
+   "text": "rich together, have also promised and promise by this present charter, for ourselves and for all our heirs and successors, to be warrantor to the aforesaid spiritual lords, for them and all their successors, of this aforewritten"
+  },
+  {
+   "ref": "16.19",
+   "text": "sale and this matter, by the right and on the terms as written above, before ecclesiastical and before secular court, whenever they need it and it is demanded of us, for evermore, against everyone, as is"
+  },
+  {
+   "ref": "16.20",
+   "text": "right. We also bind ourselves and all our heirs and successors to hold this aforewritten matter wholly firm and never to go or act against it, by words or by deeds, in any way, without any deceit."
+  },
+  {
+   "ref": "16.21",
+   "text": "In eternal witness of this, and that this aforewritten matter may all remain true and firm, without any deceit, we, the aforesaid knights, have hung both our seals on this present charter. In"
+  },
+  {
+   "ref": "16.22",
+   "text": "addition this same charter has also been sealed, at the request of all of us on both sides, with the seal of our noble, gracious lord, Count Konrad, lord of Freiburg, and with the common seal of the burghers of Freiburg,"
+  },
+  {
+   "ref": "16.23",
+   "text": "in witness of all this aforewritten matter. We, Count Konrad, lord of Freiburg, and we, the mayor and the council of Freiburg, have, at the request of both aforesaid parties on both sides,"
+  },
+  {
+   "ref": "16.24",
+   "text": "hung our aforesaid seals on this present charter in witness of this aforewritten matter. And we, the aforesaid village communities, all together are well content with the seal of our aforesaid"
+  },
+  {
+   "ref": "16.25",
+   "text": "lord, Sir Konrad Dietrich Snewli, for ourselves on this charter, since we have no seals of our own. Present at this were these witnesses: Master Wernher of Rînegge, canon of St Stephen's at Konstanz;"
+  },
+  {
+   "ref": "16.26",
+   "text": "Sir Heinrich of Munzingen, the mayor; Sir Snewli Bernlape, the *schultheiß* (chief magistrate of the town); Sir Snewli in dem Hofe; Sir Johannes Snewli the Grezer, knights; Sir Rudolf of Waldshut, people's priest at Kirchhofen; Otteman of"
+  },
+  {
+   "ref": "16.27",
+   "text": "Kaysersberg; Sir Wernher Hevenlær the priest; Guotman his brother; Johannes the flax-beater; Johannes of Ehrenstetten; Franz and Peter and Johannes, brothers, of Ampringen; Gottfried of Ampringen; Heinrich"
+  },
+  {
+   "ref": "16.28",
+   "text": "Vockenhuser; and from Ehrenstetten: Konrad Smueger; Küeni Stürme; Johannes his brother; Konrad Biengær; Burkhard Stürme; Heinrich Birkedorf; Heinrich in der Mühle; and from Kirchhofen: Burkhard Lieberman; Berthold"
+  },
+  {
+   "ref": "16.29",
+   "text": "the cellarer; Burkhard Stürme; Klaus vor dem Tore; Gerhard Smueger; and from Ampringen: Konrad and Wernher and Burkhard, brothers, called of Zezzinchoven; Konrad the ploughman; and Wernher"
+  },
+  {
+   "ref": "16.30",
+   "text": "his brother; Peter of Selden, the burghers' clerk; and many other honourable people. This charter was given at Freiburg in the year when one counted from God's birth thirteen hundred years and eighteen"
+  },
+  {
+   "ref": "16.31",
+   "text": "years, on St Lucy's day."
+  },
+  {
+   "ref": "17.1",
+   "text": "To all who see this charter or hear it read, I, Otto of Ampringen, a knight, and we, the village community"
+  },
+  {
+   "ref": "17.2",
+   "text": "together of Offnadingen, make known that the sale which has taken place on behalf of the monastery of St"
+  },
+  {
+   "ref": "17.3",
+   "text": "Blasien concerning the water and concerning the weir and concerning the channel to the same monastery's mill and to"
+  },
+  {
+   "ref": "17.4",
+   "text": "its meadows and to its other properties at Offnadingen, with the goodwill and assent and presence of all of us and of all who hold property at Offnadingen"
+  },
+  {
+   "ref": "17.5",
+   "text": "has taken place and been done. And we renounce, and have"
+  },
+  {
+   "ref": "17.6",
+   "text": "renounced, publicly by this charter, the common-land road that runs through the property of the aforesaid monastery of St"
+  },
+  {
+   "ref": "17.7",
+   "text": "Blasien, up along the mill-weir as far as the Kirchhofen common land, since the same monastery had given us, as"
+  },
+  {
+   "ref": "17.8",
+   "text": "a lawful compensation, a footpath through its property up along the same weir as far as the highway."
+  },
+  {
+   "ref": "17.9",
+   "text": "In witness of this, and that this aforewritten matter is true, I, the aforesaid knight, have hung my seal"
+  },
+  {
+   "ref": "17.10",
+   "text": "on this charter; and we, the aforesaid village community, are well content with the same seal for"
+  },
+  {
+   "ref": "17.11",
+   "text": "ourselves on this charter. Present at this were these witnesses: Sir Wernher Hevenlær, the priest;"
+  },
+  {
+   "ref": "17.12",
+   "text": "Guotman his brother; Brother Konrad Niuwelin, administrator at Adelhausen; Brother Berthold the baker, on behalf of the ladies"
+  },
+  {
+   "ref": "17.13",
+   "text": "of Adelhausen; Peter of Selden; and [from] Offnadingen: the Hiuser; Brune the ploughman; Johannes"
+  },
+  {
+   "ref": "17.14",
+   "text": "Steinbrüchel; Johannes the ploughman; the Wigeler; Eberhard of Schallstadt; the Hiunin; and many other honourable"
+  },
+  {
+   "ref": "17.15",
+   "text": "people. This took place, and this charter was given, at Offnadingen in the year when one counted from God's birth"
+  },
+  {
+   "ref": "17.16",
+   "text": "thirteen hundred years and eighteen years, on St Lucy's day."
+  },
+  {
+   "ref": "18.1",
+   "text": "To all who see this charter or hear it read, I, Johannes Æderli, who is called"
+  },
+  {
+   "ref": "18.2",
+   "text": "of Stühlingen, a burgher of Freiburg, make known that nineteen shillings of pennies"
+  },
+  {
+   "ref": "18.3",
+   "text": "of the usual Breisgau [coinage] and three hens of yearly rent at Martinmas as lawful rent,"
+  },
+  {
+   "ref": "18.4",
+   "text": "which I had from the properties written below, I have given in sale and"
+  },
+  {
+   "ref": "18.5",
+   "text": "freely made over to the honourable spiritual ladies, the abbess and the convent"
+  },
+  {
+   "ref": "18.6",
+   "text": "of the nuns at Günterstal, of the Cistercian order, for them and all their successors for ever"
+  },
+  {
+   "ref": "18.7",
+   "text": "to hold and enjoy as free allodial property, for five shillings and eleven pounds"
+  },
+  {
+   "ref": "18.8",
+   "text": "of pennies of the usual Breisgau [coinage], and I have been fully paid those same pennies by them. And"
+  },
+  {
+   "ref": "18.9",
+   "text": "these are the properties from which the rent is due: the widow of the late Konrad Kügelli at Eistat gives yearly"
+  },
+  {
+   "ref": "18.10",
+   "text": "fifteen shillings of pennies and two hens from four men's-mowings at Eistat, which are called"
+  },
+  {
+   "ref": "18.11",
+   "text": "the hide-meadow, [which] lies beside Heinrich of Eistat's meadow. Further, Peter Seckel of"
+  },
+  {
+   "ref": "18.12",
+   "text": "the Slupf gives yearly four shillings of pennies and one hen from one *juchart* (acre) of meadow [which] lies by"
+  },
+  {
+   "ref": "18.13",
+   "text": "the Sluchmate below the slope, in the district of Liutenwiler. I have also promised for myself and"
+  },
+  {
+   "ref": "18.14",
+   "text": "for all my heirs and successors to the aforesaid spiritual ladies, for them and all their successors,"
+  },
+  {
+   "ref": "18.15",
+   "text": "for myself and for all my heirs and successors, to be warrantor of the aforesaid yearly"
+  },
+  {
+   "ref": "18.16",
+   "text": "rent by the right as written above, for evermore, against everyone, as is right."
+  },
+  {
+   "ref": "18.17",
+   "text": "In confirmation of this, this charter has been sealed with my seal and, at the request of us on both sides,"
+  },
+  {
+   "ref": "18.18",
+   "text": "in witness, with the seal of the burghers of Freiburg. Present at this were these witnesses: Sir"
+  },
+  {
+   "ref": "18.19",
+   "text": "Heinrich of Munzingen; Walther of Falkenstein; Rüdiger Kichende; Konrad the malter-measurer; Klaus"
+  },
+  {
+   "ref": "18.20",
+   "text": "Zinge; and many other honourable people. This charter was given at Freiburg in the year when one"
+  },
+  {
+   "ref": "18.21",
+   "text": "counted from God's birth thirteen hundred years and nineteen years, on the eve of St Agnes."
+  },
+  {
+   "ref": "19.1",
+   "text": "To all who see this charter or hear it read, I, Mechthild Schalunin, sister of the late Heinrich Schalune the butcher, of"
+  },
+  {
+   "ref": "19.2",
+   "text": "Freiburg, make known that one pound of pennies of the usual Breisgau [coinage], and one malter of rye, and three *sester* of walnuts of yearly rent"
+  },
+  {
+   "ref": "19.3",
+   "text": "at Martinmas as lawful rent, which I had and which were mine, which I bought from Lady Salguot Werrin, from the"
+  },
+  {
+   "ref": "19.4",
+   "text": "property at Eistat in the district which is written below, I have given in sale and freely made over to the honourable spiritual"
+  },
+  {
+   "ref": "19.5",
+   "text": "ladies, the abbess and the convent of the nuns at Günterstal near Freiburg in the diocese of Konstanz, of the order"
+  },
+  {
+   "ref": "19.6",
+   "text": "of Cîteaux, for them and all their successors for ever to hold and enjoy as free allodial property, for one pound and twenty"
+  },
+  {
+   "ref": "19.7",
+   "text": "pounds of Breisgau pennies; and I have been fully paid those same pennies by them. And this is the property from which the rent"
+  },
+  {
+   "ref": "19.8",
+   "text": "is due: one *juchart* of field at Rickebach; one and a half *juchart* of field at Winberg; four men's-mowings at Phaffenfurt;"
+  },
+  {
+   "ref": "19.9",
+   "text": "two *zweiteil* at the Stegmatte; and two small strips in Lengental. From these Johannes Löuke gives one *mütte* of rye and ten shillings"
+  },
+  {
+   "ref": "19.10",
+   "text": "of pennies, and Hermann Löuke one *mütte* of rye, three *sester* of walnuts and ten shillings of pennies, yearly as rent; and"
+  },
+  {
+   "ref": "19.11",
+   "text": "it is their hereditary tenure. I, the aforesaid Mechthild Schalunin, have also promised for myself and for all my heirs and successors to the aforesaid"
+  },
+  {
+   "ref": "19.12",
+   "text": "spiritual ladies, for them and all their successors, to be warrantor of the aforesaid yearly rent by the right as written"
+  },
+  {
+   "ref": "19.13",
+   "text": "above, for evermore, against everyone, as is right. In witness of this, this charter, at the request of us on both sides,"
+  },
+  {
+   "ref": "19.14",
+   "text": "with the seal of the burghers of Freiburg. Present at this were these witnesses: Sir Heinrich von Munzingen, the mayor,"
+  },
+  {
+   "ref": "19.15",
+   "text": "Sir Snewli in the Hof, knights; Johannes der Lülleche, Rudolf von Au, Konrad Töldeli, Burkhart the goldsmith, Berthold"
+  },
+  {
+   "ref": "19.16",
+   "text": "Statze, and many other honourable people. This took place, and this charter was given at Freiburg, in the year when one counted"
+  },
+  {
+   "ref": "19.17",
+   "text": "from God's birth thirteen hundred years and nineteen years, on Saint Valentine's day."
+  },
+  {
+   "ref": "20.1",
+   "text": "We, Brother Egen von Fürstenberg, commander, and the brothers in common of the order of Saint John of the Hospital of Jerusalem, of the house at Freiburg in the Breisgau, and we, Sister"
+  },
+  {
+   "ref": "20.2",
+   "text": "Anna Lepin, abbess, and the convent in common of the nuns at Günterstal in the diocese of Constance, of the order of Cîteaux, make known to all who see this charter or"
+  },
+  {
+   "ref": "20.3",
+   "text": "hear it read, that we on both sides, with the common counsel of us all and with unanimous will, amicably and kindly, with one another, with the counsel of honourable people, are reconciled and fully settled"
+  },
+  {
+   "ref": "20.4",
+   "text": "concerning the dispute that we on both sides had together about the pasture of the villages and the village communities of Kirchzarten and of Neuhäuser, namely that the"
+  },
+  {
+   "ref": "20.5",
+   "text": "same jurisdictions and the pastures of these same two villages have, with our will and knowledge and presence on both sides, been walked, separated and marked with boundary-marks, with the aforesaid"
+  },
+  {
+   "ref": "20.6",
+   "text": "two village communities' knowledge and will, as is written hereafter and distinguished in words. The first boundary-mark is from the stone that lies on the Engeberg, from below across"
+  },
+  {
+   "ref": "20.7",
+   "text": "straight, below the long meadow, to the old ditch, across to the path at Böschenbrüel. Above the aforewritten boundary-marks it is Kirchzarten's jurisdiction, and below it is Neuhäuser's"
+  },
+  {
+   "ref": "20.8",
+   "text": "jurisdiction. And then from the Neuhäuser church path, as the ditch runs down between Böschenbrüel and the smiths' meadow, as far as the Bliuwelmatte: whatever is beyond the ditch"
+  },
+  {
+   "ref": "20.9",
+   "text": "is Kirchzarten's jurisdiction; whatever is on this side is Neuhäuser's jurisdiction. The same ditch shall be common, and no one shall prevent the other from taking muck for manure out of it, as has been customary. In the"
+  },
+  {
+   "ref": "20.10",
+   "text": "ditch no one shall distrain on the other. And then from the Bliuwelmatte, between Mangold's little meadow and Ageleie's field, as the bank runs down as far as the Sutær's *brüel* (enclosed meadow):"
+  },
+  {
+   "ref": "20.11",
+   "text": "beyond that is the jurisdiction of Kirchzarten, and on this side the jurisdiction of Neuhäuser. And then from Ageleie's field, between the Sutær's *brüel* and Hartmannin's meadow, as the boundary-marks"
+  },
+  {
+   "ref": "20.12",
+   "text": "run down as far as Hug's little meadow, and across there as far as the Freidær's meadow, and down from there as the boundary-marks run as far as Humbellin's willow: whatever lies beyond, as the boundary-marks"
+  },
+  {
+   "ref": "20.13",
+   "text": "divide, is Kirchzarten's jurisdiction, and what is on this side is Neuhäuser's jurisdiction. Those of Neuhäuser have the right that wherever Kirchzarten's herd goes ahead for seven nights, there they shall"
+  },
+  {
+   "ref": "20.14",
+   "text": "follow with their cattle, without any deceit. And whichever party goes into the other's jurisdiction, he shall be distrained for it, as has been customary, without any deceit. We, the aforesaid"
+  },
+  {
+   "ref": "20.15",
+   "text": "commander and the aforesaid brothers, and we, the aforesaid nuns, also promise in good faith for ourselves and for all our successors to hold these aforewritten things"
+  },
+  {
+   "ref": "20.16",
+   "text": "firm, and never to come or act against them, with spiritual or with secular court, nor without court, with words or with deeds, in any way, without any"
+  },
+  {
+   "ref": "20.17",
+   "text": "deceit. In true witness of this and for eternal confirmation, we, the aforesaid commander and the aforesaid brothers, have hung the seal of our aforesaid house,"
+  },
+  {
+   "ref": "20.18",
+   "text": "and we, the aforesaid nuns, the seal of our aforesaid abbess, on this present charter. Moreover this same charter is, at"
+  },
+  {
+   "ref": "20.19",
+   "text": "the request of us on both sides, in witness, sealed with the seals of the honourable knight Sir Snewli Bernlape and of Snewli, the son of his late cousin. And we, the aforesaid"
+  },
+  {
+   "ref": "20.20",
+   "text": "Snewli Bernlape, a knight, *schultheiß* (chief magistrate) at Freiburg, and Snewli, son of the late Sir Johannes Snewli, a knight of Freiburg, have, at the request of both aforesaid parties, our"
+  },
+  {
+   "ref": "20.21",
+   "text": "two seals also hung on this present charter, in witness of this aforewritten matter, since we ourselves were present and saw and heard that they on both sides"
+  },
+  {
+   "ref": "20.22",
+   "text": "came to agreement together on both sides on the aforesaid settlement. And we, the aforesaid convent of Günterstal, are well content with our lady the abbess's"
+  },
+  {
+   "ref": "20.23",
+   "text": "seal for ourselves on this charter, since by our order we are not accustomed to have any other seal. Present at this were these witnesses: Heinrich, Niezze's steward, Konrad der Zilige, Peter"
+  },
+  {
+   "ref": "20.24",
+   "text": "von Selden, and the village communities in common of Kirchzarten and of Neuhäuser, and many other honourable people. This took place, and this charter was given at Neuhäuser,"
+  },
+  {
+   "ref": "20.25",
+   "text": "within the jurisdiction, on the meadows, in the year when one counted from God's birth thirteen hundred years and nineteen years, on the next Tuesday after Saint Ambrose's day, in April."
+  },
+  {
+   "ref": "21.1",
+   "text": "To all who see this charter or hear it read, we, Gregor von Falkenstein, a knight, and Lady Liutgart von Staufenberg, his wedded wife, make known that we"
+  },
+  {
+   "ref": "21.2",
+   "text": "both together, with the unanimous will of us both, have given and surrendered freely from hand three pounds of pennies of yearly rent from the properties that"
+  },
+  {
+   "ref": "21.3",
+   "text": "are written hereafter, to our daughters Sister Anna and Sister Cecilia, who are in the convent at Günterstal, to both of them, and to each of them after the other's death,"
+  },
+  {
+   "ref": "21.4",
+   "text": "to have and enjoy the same yearly rent wholly, to relieve the needs of both of them with it, as a proper life annuity, for as long as they both, or either of them,"
+  },
+  {
+   "ref": "21.5",
+   "text": "live. And when they have both died, then of the same yearly rent two pounds of penny-rent shall be free and fallen to the nuns of Günterstal for ever,"
+  },
+  {
+   "ref": "21.6",
+   "text": "on the condition that they shall with it keep the anniversaries of us both for ever, every year at the time when they fall, at their table, and also with singing and with reading,"
+  },
+  {
+   "ref": "21.7",
+   "text": "without any deceit, for God's sake and for the salvation of our souls and our forebears' souls. If, however, Margaret, daughter of Sir Kuno von Falkenstein, outlives the aforesaid two sisters"
+  },
+  {
+   "ref": "21.8",
+   "text": "both, and comes into the convent at Günterstal, then after both their deaths she shall have, of the aforesaid three pounds of penny-rent, one pound of penny-rent"
+  },
+  {
+   "ref": "21.9",
+   "text": "as a life annuity, to relieve her needs with it, for as long as she lives. And when she dies, that same pound of penny-rent also falls to the ladies of Günterstal,"
+  },
+  {
+   "ref": "21.10",
+   "text": "also for ever, in addition to the aforesaid two pounds of penny-rent, for the anniversaries of us both. If, however, the same Margaret dies before the aforesaid two sisters, or"
+  },
+  {
+   "ref": "21.11",
+   "text": "does not come to Günterstal, then the aforesaid three pounds of penny-rent fall wholly, after the death of those same two sisters, to the aforesaid nuns for ever,"
+  },
+  {
+   "ref": "21.12",
+   "text": "to keep the anniversaries of us both with it, as is written above, without any deceit. And the same three pounds of penny-rent shall be paid in full every year by Saint Martin's"
+  },
+  {
+   "ref": "21.13",
+   "text": "Mass. And these are the properties from which the aforesaid three pounds of penny-rent come yearly: from Ruve's property on the Steige is given yearly"
+  },
+  {
+   "ref": "21.14",
+   "text": "one pound of pennies; and one pound of pennies from an eighth of the toll at Falkenstein, which we bought from the late Heinrich von Falkenstein; then ten shillings"
+  },
+  {
+   "ref": "21.15",
+   "text": "of pennies come from the thirty-five shillings of penny-rent from the property at Attental which der Strube held from us for that same rent; and ten shillings of pennies"
+  },
+  {
+   "ref": "21.16",
+   "text": "are given from the property at Verstetten which we bought from Künzi von Zähringen. In witness of this, and so that this aforewritten matter remain true and firm, I, the"
+  },
+  {
+   "ref": "21.17",
+   "text": "aforesaid knight Gregor von Falkenstein, have hung my seal on this charter; and I, his aforesaid wedded wife, am well content with the same seal for myself"
+  },
+  {
+   "ref": "21.18",
+   "text": "on this charter, since I have no other seal of my own. And we, Johannes von Munzingen, der Ramener, and Kuno von Falkenstein, knights, have also hung the seals of us both"
+  },
+  {
+   "ref": "21.19",
+   "text": "on this charter, in witness of this aforewritten matter, since it took place with the knowledge and will of us both as well. Present at this were these witnesses: Sir Heinrich, people's priest"
+  },
+  {
+   "ref": "21.20",
+   "text": "at Kirchzarten; Werner and Hanman and Kuno, brothers von Falkenstein; Peter von Selden; and many other honourable people. This charter was given at"
+  },
+  {
+   "ref": "21.21",
+   "text": "Baldenweg, in the year when one counted from God's birth thirteen hundred years and nineteen years, on the Wednesday in Easter week."
+  },
+  {
+   "ref": "22.1",
+   "text": "We, Brother Egen von Fürstenberg, commander, and the brothers in common of the order of Saint John"
+  },
+  {
+   "ref": "22.2",
+   "text": "Hospital of Jerusalem, of the house at Freiburg in the Breisgau, make known to all who see this charter"
+  },
+  {
+   "ref": "22.3",
+   "text": "or hear it read, that Johannes Klingelhuot, when he the pound of penny-rent at Kirchzarten"
+  },
+  {
+   "ref": "22.4",
+   "text": "gave to us by sale, came to an agreement with us, by express stipulation, in the same sale concerning the third part"
+  },
+  {
+   "ref": "22.5",
+   "text": "and the rent which was given to us from the little meadow that lies at Kirchzarten, in the Birkedörfin's"
+  },
+  {
+   "ref": "22.6",
+   "text": "*brüel* (enclosed meadow), at the top, [and] is called the Sestrerin's little meadow, and is a *zweiteil* of it, namely: that we for"
+  },
+  {
+   "ref": "22.7",
+   "text": "ourselves and for all our successors have left to him and to all his heirs and successors that same little meadow"
+  },
+  {
+   "ref": "22.8",
+   "text": "forever free, as property, of the third part and of the rent which was given to us from it, and have"
+  },
+  {
+   "ref": "22.9",
+   "text": "renounced the right which we had in it, without any deceit. In witness of this and as a"
+  },
+  {
+   "ref": "22.10",
+   "text": "confirmation we have hung the seal of our aforesaid house on this charter. Present were these"
+  },
+  {
+   "ref": "22.11",
+   "text": "witnesses: Heinrich, headman of Niezzen; Konrad der Zilige; Peter von Selden; and the village communities of Kirchzarten"
+  },
+  {
+   "ref": "22.12",
+   "text": "and of Neuhäuser, and many other honourable people. And the pledge took place at Neuhäuser"
+  },
+  {
+   "ref": "22.13",
+   "text": "in the year when one counted from God's birth thirteen hundred years and nineteen years, on"
+  },
+  {
+   "ref": "22.14",
+   "text": "the Tuesday in Easter week. Thereafter this charter was given on the fourteenth"
+  },
+  {
+   "ref": "22.15",
+   "text": "day, at Freiburg, at Saint John's in the aforesaid house."
+  },
+  {
+   "ref": "23.1",
+   "text": "To all who see this charter or hear it read, I, Mechthild Snewelin, make known that I a"
+  },
+  {
+   "ref": "23.2",
+   "text": "pound of customary Breisgau pennies of rent, yearly, half at Midsummer and half at"
+  },
+  {
+   "ref": "23.3",
+   "text": "Christmas, as lawful rent, from my house and whatever belongs to it, which lies at Freiburg by"
+  },
+  {
+   "ref": "23.4",
+   "text": "the Oberrieders, between Johannes Stürmelin's house and the Opfinger's barn, have"
+  },
+  {
+   "ref": "23.5",
+   "text": "sold to Heinrich der Zendener, the tanner, a burgher of Freiburg,"
+  },
+  {
+   "ref": "23.6",
+   "text": "for him and all his heirs and successors to have and to enjoy forever, first after"
+  },
+  {
+   "ref": "23.7",
+   "text": "the right of the lordship and of the burghers of Freiburg, and after two and a half shillings of penny-rent"
+  },
+  {
+   "ref": "23.8",
+   "text": "which the four minster canons at Freiburg have from it for the soul-gift of the late Vocke,"
+  },
+  {
+   "ref": "23.9",
+   "text": "for sixteen pounds of customary Breisgau pennies, and I have been fully paid those same pennies"
+  },
+  {
+   "ref": "23.10",
+   "text": "by him. And whenever it changes hands, one gives him and his heirs and successors four"
+  },
+  {
+   "ref": "23.11",
+   "text": "Breisgau pennies as entry-fee. I have also pledged for myself and for all my heirs and successors"
+  },
+  {
+   "ref": "23.12",
+   "text": "to the aforesaid Heinrich der Zendener, to be his and all his heirs' and successors'"
+  },
+  {
+   "ref": "23.13",
+   "text": "warrantor of the aforesaid yearly rent, under the right as written above, forevermore,"
+  },
+  {
+   "ref": "23.14",
+   "text": "against every man, as is right. In witness of this this charter has, at the request of us"
+  },
+  {
+   "ref": "23.15",
+   "text": "both, been sealed with the seal of the burghers of Freiburg. Present were these witnesses: Sir Snewli"
+  },
+  {
+   "ref": "23.16",
+   "text": "in the Hof, Heinrich Girsnest, Johannes der Zendener, Klaus von Hochdorf, Peter von Selden,"
+  },
+  {
+   "ref": "23.17",
+   "text": "and many other honourable people. This charter was given at Freiburg in the year when one counted"
+  },
+  {
+   "ref": "23.18",
+   "text": "from God's birth thirteen hundred years and nineteen years, on Saint Urban's day."
+  },
+  {
+   "ref": "24.1",
+   "text": "To all who see this charter or hear it read, I, Konrad, son of the late Konrad the smith of Denzlingen,"
+  },
+  {
+   "ref": "24.2",
+   "text": "a burgher of Freiburg, make known that six *juchart* (acres) of arable which I had and were mine, which I inherited from my late father,"
+  },
+  {
+   "ref": "24.3",
+   "text": "which lie in the jurisdiction of Denzlingen, on the upper height, adjoining, I have sold and surrendered"
+  },
+  {
+   "ref": "24.4",
+   "text": "free and clear and unencumbered to Ulrich the butcher from Glotter, a burgher of Freiburg, for him and all his"
+  },
+  {
+   "ref": "24.5",
+   "text": "heirs and successors to have and to enjoy forever as free allodial property, for eighteen pounds of pennies,"
+  },
+  {
+   "ref": "24.6",
+   "text": "customary Breisgau [coin], and I have been fully paid those same pennies by him. I have also pledged for myself and for"
+  },
+  {
+   "ref": "24.7",
+   "text": "all my heirs and successors to the same Ulrich the butcher, to be his and all his heirs' and successors' warrantor"
+  },
+  {
+   "ref": "24.8",
+   "text": "of the aforesaid property, under the right as written above, forevermore, against every man, as is right. In"
+  },
+  {
+   "ref": "24.9",
+   "text": "witness of this this charter has, at the request of us both, been sealed with the seal of the burghers of Freiburg."
+  },
+  {
+   "ref": "24.10",
+   "text": "Present were these witnesses: Sir Heinrich von Munzingen, the mayor; Sir Snewli in the Hof, knights; Konrad der"
+  },
+  {
+   "ref": "24.11",
+   "text": "Heindinger, advocate at Denzlingen; Heinrich the headman, son of Dietrich the headman of Vörstetten; Burkhart Rüdeger; Heinrich der"
+  },
+  {
+   "ref": "24.12",
+   "text": "Elsässer; Hermann der Krumbacher; Konrad the fiddler; Hermann Krapfe; Konrad von Lauterbach; Peter von Selden;"
+  },
+  {
+   "ref": "24.13",
+   "text": "and many other honourable people. This charter was given at Freiburg in the year when one counted from God's birth thirteen"
+  },
+  {
+   "ref": "24.14",
+   "text": "hundred years and nineteen years, on the octave of Saint Boniface, in June."
+  },
+  {
+   "ref": "25.1",
+   "text": "To all who see this charter or hear it read, I, Heinrich der Bözzinger, son of the late"
+  },
+  {
+   "ref": "25.2",
+   "text": "Heinrich der Bözzinger, a burgher of Freiburg, make known that five *mütte* (measures of grain) of rye-rent, yearly at Saint"
+  },
+  {
+   "ref": "25.3",
+   "text": "Martin's Mass, as lawful rent, which I had from the property in the jurisdiction of Uffhausen that is written below,"
+  },
+  {
+   "ref": "25.4",
+   "text": "I have sold and surrendered free and clear and unencumbered to the honourable religious lords,"
+  },
+  {
+   "ref": "25.5",
+   "text": "Brother Peter von Hausen, prior, and the convent of the brothers of the order of Saint William, of the house"
+  },
+  {
+   "ref": "25.6",
+   "text": "at Freiburg in the Breisgau, for them and all their successors to have and to enjoy forever as free allodial property,"
+  },
+  {
+   "ref": "25.7",
+   "text": "for six and a half marks of refined silver of Freiburg weight, and I have been fully paid that same silver by them."
+  },
+  {
+   "ref": "25.8",
+   "text": "And this is the property from which the aforesaid rent comes, and Walther von Wüere of Uffhausen holds it in hereditary tenure"
+  },
+  {
+   "ref": "25.9",
+   "text": "for the same rent, and whenever it changes hands, he and his heirs and his successors give a goose"
+  },
+  {
+   "ref": "25.10",
+   "text": "as entry-fee: before the Schönberg two and a half *juchart* in one furrow; at Wienbühel two *juchart*;"
+  },
+  {
+   "ref": "25.11",
+   "text": "behind the new meadows two *juchart*; at Birzenacker two and a half *juchart* in one furrow; at Uffhausen"
+  },
+  {
+   "ref": "25.12",
+   "text": "behind the gardens, by the field of the carpenter from Wendlingen, two *juchart*; beside the innkeeper,"
+  },
+  {
+   "ref": "25.13",
+   "text": "by the Glettin's field, one *juchart*; behind Hartmann and beside Breisach one *juchart* of meadow. And"
+  },
+  {
+   "ref": "25.14",
+   "text": "I, the aforesaid Heinrich der Bözzinger, have pledged for myself and for all my heirs and successors"
+  },
+  {
+   "ref": "25.15",
+   "text": "to the aforesaid religious lords, to be their and all their successors' warrantor of the aforesaid yearly"
+  },
+  {
+   "ref": "25.16",
+   "text": "rent, under the right as written above, forevermore, against every man, as is right."
+  },
+  {
+   "ref": "25.17",
+   "text": "In witness of this this charter has, at the request of both of us, been sealed with the seal of the burghers of Freiburg."
+  },
+  {
+   "ref": "25.18",
+   "text": "Present were these witnesses: Sir Snewli in the Hof, a knight; Oswald von Tottinchoven;"
+  },
+  {
+   "ref": "25.19",
+   "text": "Degenlin; Konrad Eigel; Konrad the *malterer* (grain-measurer); Peter von Selden; and many other honourable people."
+  },
+  {
+   "ref": "25.20",
+   "text": "This charter was given at Freiburg in the year when one counted from God's birth thirteen"
+  },
+  {
+   "ref": "25.21",
+   "text": "hundred years and nineteen years, on the next Tuesday before Saint John's day at Midsummer."
+  },
+  {
+   "ref": "26.1",
+   "text": "To all who see this charter or hear it read, we, Gertrud, who was the wedded wife of the late Johannes Diethelm, a burgess of Freiburg,"
+  },
+  {
+   "ref": "26.2",
+   "text": "and Johannes her son, make known that the mill which lies at Freiburg before the Lehener Gate, between the court of the ladies of Saint Agnes and the stone"
+  },
+  {
+   "ref": "26.3",
+   "text": "bridge, on the mill-channel, and whatever belongs to that same mill, without any deceit, we have sold to the honourable religious lords, the abbot and"
+  },
+  {
+   "ref": "26.4",
+   "text": "the convent of Salem in the diocese of Constance, of the order of Cîteaux, for them and all their successors to have and to enjoy forever as"
+  },
+  {
+   "ref": "26.5",
+   "text": "free allodial property, for thirty-six marks of refined silver of Freiburg weight, and we have been fully paid that same silver by them. And we have"
+  },
+  {
+   "ref": "26.6",
+   "text": "completed this sale for them at Freiburg under the court arcade, before open court, by judgment. At that same court my, the aforesaid Johannes's, kinsmen"
+  },
+  {
+   "ref": "26.7",
+   "text": "Dietrich Diethelm and Johannes his brother declared on their oath that it was better done for me than left undone. And at that same court we, the aforesaid"
+  },
+  {
+   "ref": "26.8",
+   "text": "Lady Gertrud and Johannes her son, gave up the aforesaid mill and whatever belongs to it freely to Brother Konrad der Tüsser of Tennenbach, in place of the abbot and convent"
+  },
+  {
+   "ref": "26.9",
+   "text": "of Salem. We have also pledged for ourselves and for all our heirs and successors to the aforesaid religious lords, to them"
+  },
+  {
+   "ref": "26.10",
+   "text": "and to all their successors, to be warrantor of the aforesaid mill and whatever belongs to it, in the right as is written above, forevermore, against every man,"
+  },
+  {
+   "ref": "26.11",
+   "text": "as is right. In witness hereof, since this matter was done by judgment, this letter is sealed with the seal of the burghers of Freiburg. Present here"
+  },
+  {
+   "ref": "26.12",
+   "text": "were these witnesses: Brother Eigel of Tennenbach, the aforesaid lady's son; Walther von Falkenstein, son of the late Hiltebrand, sat there in judgment; Herr Snewli in"
+  },
+  {
+   "ref": "26.13",
+   "text": "the Hof, the mayor; Herr Heinrich von Munzingen; Meinwart von Tottikofen; Johannes Küchli the Üger; Johannes the minter; Johannes Bitrolf; and"
+  },
+  {
+   "ref": "26.14",
+   "text": "many other honourable people. This took place, and this letter was given, at Freiburg, in the year when one counted from God's birth thirteen hundred years and nineteen"
+  },
+  {
+   "ref": "26.15",
+   "text": "years, on the next Monday after Holy Cross Day in autumn."
+  },
+  {
+   "ref": "27.1",
+   "text": "We, Brother Egen von Fürstenberg, commander, and the brothers in common of the Order of Saint John of the Hospital of Jerusalem, of the house at Freiburg in the Breisgau,"
+  },
+  {
+   "ref": "27.2",
+   "text": "make known to all who see this letter or hear it read, that we, with the common counsel of us all and with unanimous will, four pounds of pennies"
+  },
+  {
+   "ref": "27.3",
+   "text": "of the customary Breisgau [coin] in yearly rent, half at Christmas and half at Saint John's Mass at midsummer, as right ground-rent, payable first, according to the lordship's"
+  },
+  {
+   "ref": "27.4",
+   "text": "law of Freiburg, out of the six pounds of penny-rent which we had from the house and whatever belongs to it, which lies at Freiburg on the market"
+  },
+  {
+   "ref": "27.5",
+   "text": "by the gutter, opposite the stone arch, on the corner which is called 'at the Golden Corner', have given in sale and given up freely, rightly and lawfully,"
+  },
+  {
+   "ref": "27.6",
+   "text": "to Gross Volkmar von Munzingen, a burgher of Freiburg, to him and all his heirs and successors, to have and to enjoy forever as free allodial property,"
+  },
+  {
+   "ref": "27.7",
+   "text": "according to the lordship's law of Freiburg, for twenty-four marks of silver, assayed, of Freiburg weight. And we have been paid that silver in full by him,"
+  },
+  {
+   "ref": "27.8",
+   "text": "and have turned it to our use and profit and that of our aforesaid house. And whoever is in the aforesaid house shall pay the aforesaid rent yearly;"
+  },
+  {
+   "ref": "27.9",
+   "text": "and whenever it changes hands, whoever is then in the aforesaid house shall give to the aforesaid Volkmar and to his heirs and his successors"
+  },
+  {
+   "ref": "27.10",
+   "text": "a capon as entry-fee. We have also pledged for ourselves and for all our successors to that same Volkmar, to be warrantor to him and all his heirs and successors"
+  },
+  {
+   "ref": "27.11",
+   "text": "of the aforesaid yearly rent in the right as is written above, forevermore, against every man, as is right. We also pledge for ourselves and for"
+  },
+  {
+   "ref": "27.12",
+   "text": "all our successors, in good faith, to hold this aforesaid sale and this matter firm, and never to go or act against it, with spiritual"
+  },
+  {
+   "ref": "27.13",
+   "text": "or with secular court, or without court, in word or in deed, in any way, without any guile. In true witness hereof and for perpetual"
+  },
+  {
+   "ref": "27.14",
+   "text": "confirmation, we have hung our seals, of the aforesaid commander and of the aforesaid house, on this letter. Present here were these witnesses: Konrad"
+  },
+  {
+   "ref": "27.15",
+   "text": "Snewli the eldest; Volkmar the champion; Johannes his brother; Johannes Klinge; Peter von Selden; and many other honourable people. This letter was given in the"
+  },
+  {
+   "ref": "27.16",
+   "text": "aforesaid house, in the year when one counted from God's birth thirteen hundred years and nineteen years, on Saint Michael's Eve."
+  },
+  {
+   "ref": "28.1",
+   "text": "To all who see this letter or hear it read, I, Gottfried von Staufen,"
+  },
+  {
+   "ref": "28.2",
+   "text": "a knight, make known that I, with the knowledge and will of my cousin Herr Johannes von Staufen,"
+  },
+  {
+   "ref": "28.3",
+   "text": "the half advowson of the church at Griesheim, which I held there and which was mine, have"
+  },
+  {
+   "ref": "28.4",
+   "text": "as an alms to the honourable"
+  },
+  {
+   "ref": "28.5",
+   "text": "religious people, Brother Egen von Fürstenberg, commander, and the brothers"
+  },
+  {
+   "ref": "28.6",
+   "text": "of the Order of Saint John of the Hospital of Jerusalem, of the house at Freiburg in the Breisgau,"
+  },
+  {
+   "ref": "28.7",
+   "text": "to them and all their successors to have and to enjoy forever, for God's sake and"
+  },
+  {
+   "ref": "28.8",
+   "text": "for the salvation of my soul and my ancestors' souls; and I have renounced all the right that"
+  },
+  {
+   "ref": "28.9",
+   "text": "I had in it, and also pledge never to go or act against this in any"
+  },
+  {
+   "ref": "28.10",
+   "text": "way, without any guile. In true witness hereof and for perpetual"
+  },
+  {
+   "ref": "28.11",
+   "text": "confirmation I have hung my seal on this letter. And I, the aforesaid"
+  },
+  {
+   "ref": "28.12",
+   "text": "Johannes von Staufen, a knight, also declare in this letter that this matter written above"
+  },
+  {
+   "ref": "28.13",
+   "text": "was done with my will and knowledge, and also pledge in good faith"
+  },
+  {
+   "ref": "28.14",
+   "text": "never to go or act against it, in word or in deed,"
+  },
+  {
+   "ref": "28.15",
+   "text": "in any way, without any guile. In true witness hereof and for perpetual"
+  },
+  {
+   "ref": "28.16",
+   "text": "confirmation I have also hung my seal on this letter. This took place,"
+  },
+  {
+   "ref": "28.17",
+   "text": "and this letter was given, at Freiburg, in the year when one counted from God's birth"
+  },
+  {
+   "ref": "28.18",
+   "text": "thirteen hundred years and nineteen years, on Saint Martin's Day."
+  },
+  {
+   "ref": "29.1",
+   "text": "To all who see this letter or hear it read, we, Walther von Tüselingen and Giuse, daughter of Albrecht Spörlin, his wedded wife, of Freiburg, make known that we both together unanimously eighteen"
+  },
+  {
+   "ref": "29.2",
+   "text": "pennies and two and a half pounds of pennies of the customary Breisgau [coin] in yearly rent at Saint Martin's Mass, as right ground-rent, which we had and which were ours, from the properties written hereafter,"
+  },
+  {
+   "ref": "29.3",
+   "text": "have given in sale rightly and properly and given up freely out of our control to the honourable religious ladies, the abbess and the convent of the nuns at Günterstal near Freiburg,"
+  },
+  {
+   "ref": "29.4",
+   "text": "in the diocese of Constance, of the Cistercian order, into their control and their beneficial possession, to them and all their successors to have and to enjoy forever as free allodial property, for twelve marks of silver,"
+  },
+  {
+   "ref": "29.5",
+   "text": "assayed, of Freiburg weight, and for one pound of pennies of the customary Breisgau [coin]. And we have been paid that silver and the pennies in full by them. And these are the properties from which the rent comes, and they lie"
+  },
+  {
+   "ref": "29.6",
+   "text": "at Neuershausen in the village and in the jurisdiction: Johannes the *schedeler* gives yearly two shillings of pennies and for the harvest a hen, from his garden by the horse lane. Eblin Genselin gives"
+  },
+  {
+   "ref": "29.7",
+   "text": "two shillings of pennies and for the harvest a capon, from his dwelling and from his garden on the horse lane. Johannes the Scherner gives three shillings of pennies and for the harvest a capon, from"
+  },
+  {
+   "ref": "29.8",
+   "text": "half a man's-mowing lying at the marshes, and from a garden lying next to the Schafhauserin. Negellin gives five shillings of pennies and for the harvest a hen, from a garden at the marshes. The"
+  },
+  {
+   "ref": "29.9",
+   "text": "Huober gives ten shillings of pennies and for the harvest four hens, from his farmstead and from his garden behind Rorsparn's house. Heinrich the fisherman gives six shillings of pennies and for the harvest two"
+  },
+  {
+   "ref": "29.10",
+   "text": "capons, from his farmstead by the church lane. The ladies of Günterstal give ten and a half shillings of pennies and for the harvest as much, from their farm which belonged to the late steward of Simonswald."
+  },
+  {
+   "ref": "29.11",
+   "text": "Riche the Hegenin gives two shillings of pennies and for the harvest two pennies, from her homestead by Rüedin by the brook. Johannes in Hell Lane gives six shillings of pennies and for the harvest six"
+  },
+  {
+   "ref": "29.12",
+   "text": "capons, from his farmstead behind the Künzeler. Those of Tennenbach give five shillings of pennies and for the harvest as much, from their farmstead. And this sale and this matter took place after"
+  },
+  {
+   "ref": "29.13",
+   "text": "I, the aforesaid Walther, had made division with my children, and with the aforesaid rent I and my aforesaid wedded wife could well do whatever we wished. We, the same Walther von Tüselingen"
+  },
+  {
+   "ref": "29.14",
+   "text": "and his aforesaid wedded wife Giuse, have also pledged for ourselves and for all our heirs and successors to the aforesaid nuns, to be warrantor to them and all their successors of the afore-"
+  },
+  {
+   "ref": "29.15",
+   "text": "said yearly rent in the right as is written above, forevermore, against every man, as is right. In witness hereof, and that this matter written above may remain true and firm,"
+  },
+  {
+   "ref": "29.16",
+   "text": "this letter is sealed with my seal, of the aforesaid Walther von Tüselingen, and at the request of all of us on both sides with Albrecht Spörlin's seal in witness. I, Albrecht Spörlin, have"
+  },
+  {
+   "ref": "29.17",
+   "text": "at the request of my aforesaid daughter Giuse and of Walther von Tüselingen her wedded husband, and of the aforesaid nuns, also hung my seal on this letter in witness of this matter written above."
+  },
+  {
+   "ref": "29.18",
+   "text": "Present here were these witnesses: Herr Konrad von Tüselingen; Herr Kotzer, knight; Johannes the Merser; Johannes and Rüetschin, brothers, of Tüselingen, Walther's sons; Klaus Statze; Steward Johannes of"
+  },
+  {
+   "ref": "29.19",
+   "text": "Bottingen; Steward Hermann Genselin of Neuershausen; Peter von Selden; and many other honourable people. This letter was given at Freiburg in the year when one counted from God's birth thirteen"
+  },
+  {
+   "ref": "29.20",
+   "text": "hundred years and twenty years, on the next Monday before Our Lady's earlier day."
+  }
+ ]
+}

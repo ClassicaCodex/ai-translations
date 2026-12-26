@@ -1,0 +1,999 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg2042.tlg044",
+ "edition_urn": "urn:cts:greekLit:tlg2042.tlg044.ai-claude",
+ "source_edition": "tlg2042.tlg044.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Fragmenta in Psalmos 1-150 [Dub.]: AI translation (Claude)",
+  "author": "Origen",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg2042.tlg044.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of the text given here is translated, but it has only the fragments on Psalms 1 to 25, not on 1 to 150 as the title says. It was chosen because we could find no complete English translation of it by a person. About a quarter of it is in English under Evagrius's name: Luke Dysinger, Evagrius: Selected Scholia on Psalms (ldysinger.com).",
+  "statement": "An AI-generated translation of one part of the work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.2.1": "1.2.2: the second quotation of the lemma reads ἡ for ἢ; translated as ἀλλ' ἢ. The sentence 'Τοῦτο γὰρ οὐ μόνον πέφυκεν λογικοῦ...' seems disordered; translated as best the sense allows. The passage on athletes repeats itself, perhaps conflating two versions. 1.6.2: 'as neither are sinners [worthy] of the counsel of the righteous' echoes the LXX of v. 5. 2.1.1: ἔπος taken as 'poem' (the second psalm). 2.3.2: 'ordinances not good' alludes to Ezek. 20:25. The 'Or, as one who himself...' sentence is elliptical, and the text may be corrupt. 2.5.2: the stray καὶ is omitted. 3.4.2: 'κεφαλὴν, Τὴν τουτέστιν' is read as 'Τὴν κεφαλὴν, τουτέστιν'.",
+  "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.5.1": "Ps 4:4 comment ends with a stray Μεγάλη (\"Great\"), apparently the start of a lost sentence. Ps 5:10 comment ('Πρότερον… ἐπιβουλήν') is obscure and may be corrupt; rendered literally. In the Argument, the clause about the other translators' renderings is compressed in the Greek. 'ἐσημειώθη' (Ps 4:7) rendered 'has been marked'. 'κατὰ πρακτικὴν δικαιοσύνῃ' follows the glossary 'the practical life'. 'τοῦ τοίνυν πλήθους' in 5:11 comment probably for κατὰ τὸ πλῆθος.",
+  "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.13.1": "Ps 6 comment: 'ἡμέρου ψυχῆς, κατ’ ἐξοχὴν ἀμύνῃς' is obscure and probably corrupt; ἀμύνῃς read as ἀμύνης ('of retaliation'), and the sense of ἡμέρου ('tamed', 'gentle') is unclear in context. Ps 7.17: 'τ κορυφῇ' read as τῇ κορυφῇ. Ps 8 Origen: 'εἰς τὰ τέλος' read as εἰς τὸ τέλος. Ps 9.6: 'turning you' renders ἐπιστρέφοντες as given; Acts reads 'bringing good news to turn you'. Ps 9.9 plays on οἰκουμένη as 'world' and 'inhabited'.",
+  "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.13.1": "Psalm verse numbers follow the edition's (LXX/Pitra) numbering. 9.33.2: the sense is elliptical ('if he forgot, he must once have known'). 9.36.2: final clause κολάζειν Θεῷ is odd; possibly 'that God punishes [thus]'. 11.1.2: 'Ὁ' read as ἢ ('Or'). 12.2.2: the sentence is broken and the bracketed [τὴν λήθην] is an editorial supplement; βιούντων ... φροντιζόντων seems corrupt, translated by sense. 9.37_38.2: the closing definition of the kingdom is awkwardly phrased in the Greek. Two refs under Ps. 11 (11.1, 11.2) lack verse numbers in the library's references.",
+  "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.1.2": "Line 13.1.2: the opening quotation is not a biblical text; source unclear. Line 14.3.1: \"Vatic. p. 691, 1\" is the editor's manuscript reference, kept. Line 14.3.2: ἔγγιστας read as ἔγγιστα. Line 14.5b.2: ἀντιτελής is rare; rendered \"complete\". Line 16.3.2: ἐν ἡ read ἐν ᾗ; τις read ἥτις. Line 16.7.2: στροβῇ read as στροβείτω/στροβεῖ, \"whirl\"; the construction of the angels and demons clause is loose, as the angels (or God) are the ones wishing all to be saved. Line 17.12.2: the clause εἰ μὴ ... ἀποβάλλει is syntactically awkward and probably corrupt; rendered by sense. Line 17.20.2 and 17.49.2: the Septuagint text has ἀνθρώπων in v. 49 (\"from wrathful enemies\") as given. Line 18.6.2: ἀρτίως possibly for ὁμοίως; rendered \"just so\".",
+  "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.8.1": "Ps. 20:7 note: οὐ γενόμενος looks corrupt (perhaps for οὗ γενόμενος, \"having become his [temple]\"); translated as printed. Ps. 18:8: the first sentence is elliptic and the syntax around \"the commandment … law\" is unclear. Ps. 22:5: the edition's \"...\" marks a gap; \"my tables\" is as printed; the citation of Lk 22 is loose. Ps. 21:21 μονογενῆ rendered \"only one\" to keep the play with Song 6:8–9.",
+  "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.6.1": "23.1.2: συντελειωθείς is passive in form (\"having been perfected\"); rendered as completing the world, with an echo of Prov. 8:31; the sense is uncertain. 24.21.2: ἐστηρημένους (\"established\") read as ἐστερημένους (\"deprived\"); ἄλλους may be corrupt. 25.8.2: ἐγεννήθη (\"was born\") read as ἐγενήθη (\"came to be\"), as in Ps. 75:3. 23.10.2: \"After glory he has sent me\" follows the Septuagint wording of Zech. 2:8."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.2.1",
+   "text": "v. 1, 2. Blessed is the man who has not walked in the counsel of the ungodly, and has not stood in the way of sinners, and has not sat on the seat of the pestilent. But his will is in the law of the Lord, and on his law he will meditate day and night."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.2.2",
+   "text": "Blessed, then, is he who longs for the things that truly are. But how does blessedness lie in the removal of evils? For abstaining from evils is common even to soulless and irrational things. For this reason, then, he added: But his will is in the law of the Lord. For this belongs naturally not only to a rational being; rather, flight from evils is also the beginning of taking up good things. For, he says, Turn away from evil, and do good. For as on a ladder the first step up is leaving the ground, so in progress according to God [the first step] is separation from evil. And in general all inaction is easier than even an ordinary deed; for example, You shall not commit adultery, you shall not fornicate, and what follows, requires of each person inaction and stillness. But You shall love your neighbour, and Sell your possessions, and give to the poor, and If anyone compels you [to go] one mile, go with him two, are already the works of a vigorous soul and of athletes. For if he had set the perfect things before you at once, you would have shrunk from the undertaking; but as it is he accustoms you first to the easier things, so that you may venture on those that follow. Since these are works fitting for athletes, we need an already vigorous soul to accomplish them. So marvel at the wisdom of him who leads us to perfection through the easier and more readily grasped things. One may call the devil the way of sinners; let him who has come to be in it not remain in it, according to the saying: Resist the devil, and he will flee from you. For he who has not stood in it will come to the Lord, who said: I am the way; whoever comes to be in it, and runs towards the goal, will obtain the prizes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.2.3",
+   "text": "Of the ungodly: of those who do not know God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.2.4",
+   "text": "On the seat: the practice of evils, which comes about by being handed on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.2.5",
+   "text": "But in the law: the law of the Gospel, clearly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.2.6",
+   "text": "He will meditate: with his deliberation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.3.1",
+   "text": "v. 3. And he will be like the tree planted by the channels of the waters, which will give its fruit in its season, and its leaf will not fall off, and all that he does will prosper."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.3.2",
+   "text": "Christ is recorded as a tree in the divinely inspired Scripture. Aquila rendered it 'transplanted'; for, being rooted in the roots of the patriarchs, he has been transplanted so that others too may share in his image, the one understood in terms of transplanting; this is also said with reference to the soul of the Saviour, transplanted from here into paradise. For he said to the robber: Today you will be with me in the paradise of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.3.3",
+   "text": "And channels of waters: the divine Scriptures, in which one can find Christ proclaimed everywhere."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.3.4",
+   "text": "You will understand the fruit of the tree as the right faith."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.3.5",
+   "text": "And its leaves: the fulfilment of the commandments. One of the saints used to say that the leaves are the humility of the ascetics, which covers their fruits and never falls. Will prosper: for no deed among those done according to God is without profit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.4.1",
+   "text": "v. 4. Not so the ungodly, not so."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.4.2",
+   "text": "Some put forward the 'not so' a second time; but neither does the Hebrew double the expression, nor did any of the translators use a repetition of the phrase."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.5.1",
+   "text": "v. 5. Therefore the ungodly will not rise up in judgement."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.5.2",
+   "text": "Having said, the ungodly will not rise up, he says 'to judgement', not 'to questioning'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.6.1",
+   "text": "v. 6. For the Lord knows the way of the righteous, and the way of the ungodly will perish."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.1.6.2",
+   "text": "'Knows' stands for 'honours', according to what was said by God to Moses: I know you beyond all, and you have found favour with me. It should be noted in general that only what is good is known by the Lord; for the way of the righteous is good. Indeed, the Lord also knew those who are his, and the way of the righteous, when he said: I am the way. And the way of the ungodly is the one travelled by those who speak ill of the Creator, who are like chaff blown away by the wind; therefore they are not deemed worthy of the resurrection in judgement, as neither are sinners [deemed worthy] of the counsel of the righteous. For the way of the righteous, being worthy of God's knowledge, is known by him; but the way of the ungodly will perish, as not being known by the Lord. And by saying that the way of the ungodly perishes, he corrected the suppositions of the heretics, who thought that their substances are annihilated into non-being, on the basis of the words: but like the chaff which the wind blows away from the face of the earth. For when the way perishes, ungodliness comes to have no existence, while those to whom it belonged remain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.1.1",
+   "text": "Argument. But since not being ungodly was set first at the beginning of the beatitude, the second poem sets out what has come to be outside ungodliness, foretelling the mystery of the Gospel; so that in a way the first [psalm] is a title of the second psalm. For there it speaks of the birth through flesh of Christ, born 'today' for our sake (and 'today' is a part of time), but always from the Father, and being Son and God in the Father; and [it speaks of] the kingship over those who had no king, who, because they did not serve God, had been enrolled among the nations."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.3.1",
+   "text": "v. 3. Let us burst their bonds, and cast away their yoke from us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.3.2",
+   "text": "For the nations are bound tight by their own sins and are not free; therefore Christ speaks, either to the angels who minister to him, or to the Father and the Holy Spirit, or to the apostles, the servants of the Gospel, urging these things, to tear apart their bonds. The peoples, being bodily under the yoke of the law, which contains ordinances that are not good and commands that are not good, but being brought through Christ to the spiritual law, which has the good ordinances and commands, put off the heavy yoke of the letter that kills, as the Saviour says to the fellow workers mentioned before: Let us cast away their yoke from us, that is, let us do this of ourselves, without waiting for the plea of those weighed down. Or, as one who himself came to be under the law (for it is written: he was circumcised, and he followed their sabbaths), that is, from me and from those who obey; or else, regarding their yoke as our burden, because of our love for them, let us cast it away. These things, then, concern human beings, both those from the nations and those of the people."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.4.1",
+   "text": "v. 4. He who dwells in the heavens will laugh them to scorn, and the Lord will mock them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.4.2",
+   "text": "And He who dwells in the heavens will laugh them to scorn [is said] against the kings of the earth, whom the Lord in the heavens will laugh to scorn, since they have an earthly mind and have not understood the wisdom of the Saviour's becoming man. And he will mock the rulers too. It was fitting for the Son of God to say: as if, even though the nations raged and the peoples meditated vain things, yet let us burst the bonds of the one and cast away the yoke of the other, since they no longer readily accept the cure. For they were not willing to come within the holy dragnet, of which it is written: The kingdom of heaven is like a dragnet cast into the sea."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.5.1",
+   "text": "v. 5. Then he will speak to them in his wrath."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.5.2",
+   "text": "The wrath of God is a painful punishment for the benefit of the one who has sinned. But at the time of judgement all the enemies of the saving Word will experience the wrath of God and be troubled by his anger. He did not say, he will punish them, but he will speak to them in his wrath; for he did not punish those who repented, as with the Ninevites. For God threatens for the sake of salvation, he said, and he sent Jonah to the Ninevites."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.7.1",
+   "text": "v. 7. Today I have begotten you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.7.2",
+   "text": "'Today' means 'always'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.8.1",
+   "text": "v. 8. Ask of me, and I will give you nations, your inheritance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.8.2",
+   "text": "The kingdoms of these and their glory the devil showed to the Saviour in a moment of time."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.12.1",
+   "text": "v. 12. Lay hold of instruction."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.2.12.2",
+   "text": "Instruction is moderation of the passions, which naturally results from the practical life; and the practical life is a spiritual teaching that cleanses the passible part of the soul."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.2.1",
+   "text": "v. 2. Lord, why have those who afflict me multiplied?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.2.2",
+   "text": "Those who make progress have many who afflict them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.4.1",
+   "text": "v. 4. But you, Lord, are my helper, my glory, and the one who lifts up my head."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.4.2",
+   "text": "The mind is lifted up at the moment when it applies itself to the manifold wisdom of God. God is the glory of the saint. And everyone whose glory God is, is lifted up by him. The head, that is, the elevation of the soul. For as the head of one who is tall in body is raised above the heads of lesser men lying below, so too when the soul of the blessed man rises up, the head is lifted up, with God working together with it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.5.1",
+   "text": "v. 5. And he heard me from his holy mountain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.5.2",
+   "text": "Consider whether the Only-begotten can be the holy mountain, from which God will hear."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.8.1",
+   "text": "v. 8. Arise, Lord, save me, my God, for you have struck all who are hostile to me without cause. You have broken the teeth of sinners."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.3.8.2",
+   "text": "God has a certain disposition toward each person: for those for whom he has arisen, these he also saves; but those who are hostile without cause he strikes. — Of those hostile without cause: such is the saying, \"They hated me without a cause.\" And of the same kind as the teeth of sinners broken by the Lord are those concerning which it is said, \"There will be weeping and gnashing of teeth\"; and, \"The teeth of him who has eaten the sour grape shall be set on edge.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.1.1",
+   "text": "v. 1. To the end, among psalms, of David."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.1.2",
+   "text": "Argument. Since many psalms have, according to the Seventy, the title \"To the end\", while according to the others the expressions corresponding to \"To the end\" are given here, it is worth tracing out, as far as we are able, the sense indicated by the expression. One must know that, just as every art and science has its end, toward which he who genuinely pursues the art or the science hastens, so too the rational nature must have an end. And this is to be made alive in Christ, according to what was said by the most wise Paul in the First Epistle to the Corinthians: \"For as in Adam all die, so also in Christ shall all be made alive, but each in his own order.\" — But inasmuch as he says \"in his own order\", he does not describe one end for all; for it is likely that each will be made alive according to the worth of what he has done, either coming to this without torment, or after punishments. And Christ, having made alive in himself all who die in Adam, reigns over those made alive. — We think, then, that the psalms titled \"To the end\" set down a certain sense of the end, and summon those who understand what is said toward it. — For everyone who contends, victory too is an end. Many, then, are the victories in particular matters, and [so too] the end, as when Paul at one time says: \"In all these things we are more than conquerors through him who loved us,\" and at another: \"I have fought the good fight, I have finished the course, I have kept the faith; henceforth there is laid up for me the crown of righteousness, which the Lord, the righteous judge, will give me on that day, and not only to me, but also to all who have loved his appearing.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.2.1",
+   "text": "v. 2. When I called, the God of my righteousness heard me; in affliction you gave me room."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.2.2",
+   "text": "He heard me not after I called, but while I was calling. — When we recognise the reasons for afflictions and temptations, then above all we are given room. Even if the prophet, as a man, calls, and because he calls is heard by the God of his righteousness — I mean the righteousness of the speaker — and for this reason comes into a broad place in times of affliction, yet such a one, compared with God, is below. For the eyes of the Lord are lofty, but man is lowly, and needs to be pitied by God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.3.1",
+   "text": "v. 3. Sons of men, how long will you be heavy of heart?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.3.2",
+   "text": "The words \"sons of men\" someone will suppose to be said by periphrasis, as it is also the custom of the Greeks to use such a figure, saying \"sons of the Achaeans\" and the like. — Here we learn that wickedness is heavy by nature; therefore the Lord, coming into Egypt, is said to sit upon a light cloud. And a light cloud is a rational nature filled with all virtue and knowledge."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.4.1",
+   "text": "v. 4. And know that the Lord has made his holy one wonderful."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.4.2",
+   "text": "Know therefore, you who trust in multitudes, that he has shown wonderful the one who trusts in him. — David prophesies about Christ in the fifteenth psalm, that he is the true holy one, and the apostles are witnesses concerning him, having understood the words: \"Nor will you give your holy one to see corruption.\" It is possible also to be taught about every holy one; but believing and knowing are not the same, just as it is not the same to believe the truth and to know the truth, and to believe God and to know God. Accordingly the Saviour says to the apostles, who had already believed: \"If you remain in my word, you are truly my disciples, and you will know the truth, and the truth will set you free.\" For as Isaiah says: \"If you do not believe, neither will you understand.\" And David: \"I believed, therefore I spoke.\" And the saying \"Be still and know that I am God\" shows that knowing differs from believing; for this is not said to those who do not believe. And it shows also what kind of knowledge one will need to receive, [and] how the holy ones were made wonderful by God, being led on to the wonders of the ineffable mysteries and of the holy contemplations. Great"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.5.1",
+   "text": "v. 5. Be angry, and do not sin."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.5.2",
+   "text": "He exhorts us not to assent to the mental image, nor to add the deed that would ratify the anger."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.6.1",
+   "text": "v. 6. Offer a sacrifice of righteousness, and hope in the Lord."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.6.2",
+   "text": "The sacrifice of righteousness is the passionlessness of the rational soul, offered to God; and hope is the good expectation of true knowledge."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.7.1",
+   "text": "v. 7. The light of your face has been marked upon us, Lord."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.7.2",
+   "text": "The angels continually see the face of God, but men the light of his face. For the face of the Lord is the spiritual contemplation of all things that have come to be on earth; and the light of the face is the partial knowledge of these same things, if indeed, according to the wise woman of Tekoa, \"David was like an angel of God, knowing all things on the earth.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.8.1",
+   "text": "v. 8. You have put gladness into my heart, from the fruit of grain and wine and oil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.4.8.2",
+   "text": "These things are promised to the saints in many places of Scripture, and the deprivation of them is threatened to sinners — that is, of things intelligible and not perceptible by the senses. Some, thinking them evil because of the smallness of the promise, chose to worship another god fashioned by themselves; but each soul, partaking of the better things, is sanctified and grows strong so as to be able to accomplish the works that fall to it. And Paul brought these things into the age to come: \"Let no one judge you in food or in drink, or in respect of a feast, or new moon, or sabbaths, which are a shadow of the things to come.\" — Grain and wine and oil multiply sinners; but the gladness of God gladdens the righteous."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.1.1",
+   "text": "v. 1. To the end, for her who inherits."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.1.2",
+   "text": "The inheritance of Christ is the rational nature."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.8.1",
+   "text": "v. 8. I will worship toward your holy temple in fear of you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.8.2",
+   "text": "The holy temple of God is Christ, because God was in Christ reconciling the world to himself. — In the fear of God everyone turns away from evil; and in fear of the Lord one worships the temple, which is Christ: \"Destroy,\" he says, \"this temple, and in three days I will raise it up.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.9.1",
+   "text": "v. 9. Lord, lead me in your righteousness, because of my enemies."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.9.2",
+   "text": "In the righteousness of the practical life, in Christ. — Of the enemies: the intelligible ones, clearly; for many are those who plot against the God-loving soul, envying its progress toward God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.10.1",
+   "text": "v. 10. For there is no truth in their mouth; their heart is vain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.10.2",
+   "text": "First, there is no truth other than Christ; and perhaps, second, he brought forward their plotting. Their throat is an open grave: filled with dead works."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.11.1",
+   "text": "v. 11. Judge them, God; let them fall from their counsels; according to the multitude of their ungodly deeds cast them out, for they have embittered you, Lord."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.11.2",
+   "text": "For God does not of himself cast anyone out; for \"those who remove themselves far from you,\" it says, \"will perish.\" So, from the multitude of their ungodly deeds cast them out. \"For all these counsels,\" he says, \"they were making against me, opposing my progress toward God\"; for those who persecute the soul that does what is dear to God embitter God, plainly fighting against God. — Cast them out from ungodliness, making them godly. — It is blessedness to fall away from every counsel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.12.1",
+   "text": "v. 12. And let all who hope in you be glad in you; they will exult for ever, and you will dwell among them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.12.2",
+   "text": "When the plotters have been brought down, [there is] gladness, with you dwelling in them for ever. For how is there not exultation for one with whom God is present, dwelling and walking in him as in his own temple? Just as being far from God, when sin takes [one] captive, is worthy of lamentations. And the end of good things is to receive an inheritance and to have as one's lot God dwelling within."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.13.1",
+   "text": "v. 13. You crowned us as with a shield of good pleasure."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.5.13.2",
+   "text": "Our crown, he says, is the grace [given] for our labours, which fences us about to this end, as with a kind of shield."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.6.2_3.1",
+   "text": "v. 2, 3. Lord, do not rebuke me in your anger, nor chasten me in your wrath; have mercy on me, Lord, for I am weak; heal me, for my bones have been troubled."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.6.2_3.2",
+   "text": "Anger is an impulse of the desire of a tamed soul, pre-eminently [a desire] of retaliation. So he says: even if anger rebukes more harshly and wrath chastens more swiftly, I for my part, because of my weakness, need your mercy, and to be rebuked by another treatment, one that does not bring such great pains. For he wishes both not to be rebuked by God's anger, and not to be chastened in his wrath, and to receive mercy, being weak, and to be healed of the trouble of his bones and of his soul. — Symmachus: \"in bitter anger\", \"without delay\"."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.6.6.1",
+   "text": "v. 6. For in death there is no one who remembers you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.6.6.2",
+   "text": "Everyone who remembers the life that said, \"I am the life,\" is not in death."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.6.7.1",
+   "text": "v. 7. Every night I will wash my bed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.6.7.2",
+   "text": "An exhortation to weep at night when praying."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.6.11.1",
+   "text": "v. 11. Let all my enemies be put to shame and greatly troubled."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.6.11.2",
+   "text": "It belongs to demons to work lawlessness always, to men not always, to angels neither always nor not always, which is to say never. — To fall away from wicked counsels is no evil for the one who falls away, since he does not come to their wicked end, just as it is not good not to come to the end of better things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.5.1",
+   "text": "v. 5. If I have repaid those who repaid me with evil, then let me fall away empty from my enemies."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.5.2",
+   "text": "Empty is he who cannot say: \"From his fullness we have all received, and grace for grace.\" Therefore such people are also called reeds, nourishing within themselves the beasts of which it is said: \"Rebuke,\" it says, \"the beasts of the reed\"; and: \"The devil,\" says Job, \"sleeps beside trees of every kind, beside papyrus and flowering rush and reed; for he is king of all the things in the waters.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.6.1",
+   "text": "v. 6. Then let the enemy pursue my soul and overtake it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.6.2",
+   "text": "So that I might become earthly instead of heavenly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.10.1",
+   "text": "v. 10. Let the wickedness of sinners be brought to an end, and you will direct the righteous."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.10.2",
+   "text": "If the wickedness of sinners is brought to an end, the righteous man directs his own way, no longer warred against by them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.13.1",
+   "text": "v. 13. If you do not turn back, he will burnish his sword."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.13.2",
+   "text": "The sword is spiritual: a spiritual word separating the soul from the body, or from vice, or from ignorance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.14.1",
+   "text": "v. 14. He has prepared instruments of death; his arrows for those who are burning."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.14.2",
+   "text": "Those burning are those who receive the fiery darts of the devil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.17.1",
+   "text": "v. 17. And his injustice will come down upon his own crown."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.7.17.2",
+   "text": "The crown of the head here signifies the mind, since the crown of grace, according to Solomon, which is wisdom, is bound upon the crown of the head."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.8.1.1",
+   "text": "v. 1. To the end, concerning the winepresses."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.8.1.2",
+   "text": "Punitive and retributive."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.8.1.3",
+   "text": "Of Eusebius. Here \"to the end\" is said because the things prophesied in the present psalm have come about at the consummation of the ages; and \"concerning the winepresses\" because of the peoples gathered together in all the earth, and the churches of God, which scripture is accustomed to call winepresses allegorically. Long ago, then, when there was one people, called Israel, it was named a vineyard. And the temple among them [was] the tower, and the altar before the temple the vat before the winepress, according to the prophecy of Isaiah. But now scripture mentions not one winepress but several winepresses, because of the many altars established through Christ in his churches throughout the whole earth. Therefore also in the 83rd psalm, which is itself also entitled \"concerning the winepresses\", many altars, very many dwellings and many courts are foretold; by which are plainly shown the altars set up in the churches of God throughout the whole earth; hence it too contains the title \"concerning the winepresses\"."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.8.1.4",
+   "text": "Or[igen]. The eightieth too is entitled \"To the end, concerning the winepresses, for Asaph\", whose beginning is: \"Rejoice in God our helper.\" And in the 83rd psalm you will find the title \"Concerning the winepresses\"; and in addition to these let us take the passage about Noah planting a vine; and the blessing on Judah from Jacob: \"Binding his colt to the vine\"; and that of Issachar, who, seeing that rest was good and that the land was rich, put his shoulder to the work and became a farmer. And Uzziah was a farmer, having vinedressers in the hill country. And the wife of every righteous man is like a vine flourishing on the sides of his house, for whom there comes wine that gladdens the heart of man. And the Preacher: \"He planted vineyards, he dug a winepress.\" And Solomon says: \"And let your winepresses gush with wine.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.8.3.1",
+   "text": "v. 3. Because of your enemies, to destroy the enemy and avenger."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.8.3.2",
+   "text": "Or[igen]. As enemy, Satan forces us to sin; as avenger, he punishes those handed over [to him]. So, having himself made Hymenaeus and Alexander blasphemers, he in turn chastened them for their blasphemies against God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.8.6.1",
+   "text": "v. 6. You made him a little lower than the angels; you crowned him with glory and honour."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.8.6.2",
+   "text": "Of Eusebius. How the God of all crowned man with glory and honour you will understand [from this], that of man alone is God recorded to have said: \"Let us make man according to our image and likeness\"; and God made man, according to the image of God he made him. And he counted him worthy of his own appearances, and to one clothed in flesh he granted divine converse, at times through angels, at times also himself, through himself, appearing to the saints and giving oracles; and besides this he made him a sharer of the divine Spirit and of heavenly power, so as to foretell things to come, and to heal every kind of disease, and even to raise the dead; such things as prophets and apostles are recorded to have done. And if to all that has been said you add the incarnate dispensation of the Only-begotten Son of God, you will see how it is said: \"You crowned him with glory and honour,\" that is, man."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.1.1",
+   "text": "v. 1. I will confess to you, Lord, with my whole heart; I will recount all your wonders."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.1.2",
+   "text": "Others say the present psalm is sung to him, not about him, the prophet confessing on behalf of human nature, saying that it is proper to the perfect to dedicate the whole heart to God: \"For you shall love,\" it says, \"your God with all your heart\" etc. This is what \"with my whole heart\" now indicates; and this he does, having foreseen with prophetic eyes the things to come, and he recounts them, making his hearers partners in the confession, having joy, the fruit of the Spirit, and recounting the wonders of God in exalted contemplations."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.6.1",
+   "text": "v. 6. You rebuked the nations, and the ungodly one perished; you blotted out their name for ever and ever."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.6.2",
+   "text": "On behalf of human nature held under tyranny you laid so bitter a punishment on him. You rebuked the nations, that is, handing down to them the divine teachings through the apostles and the teachers after them; when they received these, [the ungodly one] perished, no longer having those who worshipped [him] in error. So too Paul and Barnabas rebuked the Lycaonians when they tried to sacrifice, saying: \"Men, what are you doing? We too are men of like passions with you,\" turning you from these vain things. And Paul rebuked the Galatians too: \"O foolish Galatians, who has bewitched you, before whose eyes Jesus Christ was publicly portrayed among you as crucified?\" So to the Corinthians: \"It is actually reported that there is fornication among you, and such as is not even named among the nations.\" Therefore his name was blotted out for ever. For every rite has been quenched among the men of the present who were ignorant of the mysteries of godliness; so much too [is meant by]: \"The way of the ungodly will perish.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.8.1",
+   "text": "v. 8. And the Lord abides for ever; he has prepared his throne for judgement."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.8.2",
+   "text": "Not only in the present life has he shown his own power, but in the life to come also he will show his dread tribunal to all men, judging, and assigning to each according to desert."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.9.1",
+   "text": "v. 9. And he will judge the world in righteousness; he will judge peoples in uprightness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.9.2",
+   "text": "By \"world\" (oikoumenē) you will understand the Church, inhabited (oikoumenē) by both the Father and the Son, according to: \"I and my Father will come, and make our abode with him\"; and by \"peoples\", those others besides the Church, or those of the circumcision. For as many as sinned under the law will be judged by the law, while those who sinned without law perish without law. Such a judge, then, is to be feared by those who have blameworthy deeds and an ungodly mind."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.13.1",
+   "text": "v. 13. He did not forget the prayer of the poor."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.13.2",
+   "text": "What sort was it? The one made with lamentations and dirges, holding as it were a petition about the troubles that beset [them]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.14.1",
+   "text": "v. 14. You who lift me up from the gates of death."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.14.2",
+   "text": "So that the gates of Hades too may not prevail against him; these are the vices that lead down to the depth of Hades."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.16.1",
+   "text": "v. 16. The nations are stuck fast in the destruction they made; in this snare which they hid their foot was caught."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.16.2",
+   "text": "And indeed, as against virtue, which is called incorruption, as in: \"Grace be with those who love our Lord in incorruption\", the vice that is its opposite might fittingly be called destruction and corruption. At any rate it is said: \"If anyone corrupts, God will corrupt him.\" And in the prophet: \"Because of uncleanness you have been destroyed with destruction.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.17.1",
+   "text": "v. 17. The Lord is known as he executes judgements."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.17.2",
+   "text": "There are times when a man, led by the hand by the judgements too, comes to know the Lord."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.18.1",
+   "text": "v. 18. Let the sinners be turned back into Hades, all the nations that forget God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.18.2",
+   "text": "The sinners are turned back into Hades, so that they may see the soul of Jesus descending and ascending. For those who awaited it were looking, as it were, outside: first the sinners among us, then the nations. Why did the nations forget the Lord? For forgetting comes second to knowing; so from this the saying too is clear: \"I planted you a fruitful vine, wholly true: how have you turned to bitterness, the alien vine?\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.28_29.1",
+   "text": "v. 28, 29. His mouth is full of cursing... He sits in ambush with the rich in secret places."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.28_29.2",
+   "text": "The righteous man blesses the Lord at all times, but the sinner sits in ambush."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.30_32.1",
+   "text": "v. 30–32. He lies in wait in secret, like a lion in his den; he lies in wait to seize the poor, to seize the poor when he drags him into his snare; he will humble him, he will stoop, and he will fall when he has gained mastery over the poor."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.30_32.2",
+   "text": "Just as a lion turns its eye this way and that, seeking prey, so by night and by day he devises a scheme of robbery and greed; but nevertheless he will stoop, and he will fall. He drags by means of thought, and seizes by means of sin in act."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.33.1",
+   "text": "v. 33. Do not forget the poor."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.33.2",
+   "text": "If the Lord forgot the poor, the Lord [once] knew the poor."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.34.1",
+   "text": "v. 34. For he said in his heart: He will not seek [it] out."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.34.2",
+   "text": "But even if that man reckons these things ten thousand times, you see: for this is how it must be understood."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.36.1",
+   "text": "v. 36. Break the arm of the sinner and the wicked."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.36.2",
+   "text": "A sinner is one who sins out of soft living and licentiousness; a wicked man is one who does evil willingly. — By \"arm\" he meant the soul that has worked wicked things. The breaking of the arm wipes out the sins; and to be freed from sins is the benefit of having one's arm broken: so I too am persuaded that it is for God to punish."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.37_38.1",
+   "text": "v. 37, 38. The Lord is king for ever and for ever and ever; you will perish, nations, from his land; the Lord has heard the desire of the poor."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.9.37_38.2",
+   "text": "For the Lord must reign through the ages, until the Lord has heard the desire of the poor, until he puts all his enemies as a footstool for his feet. For his kingdom is the contemplation of all the ages that have been and that will be; through which contemplation even the enemies become friends; and the land of the Lord is the contemplation of the ages that have been; and the kingdom, we say, is this: the Lord hears the desire at the moment when he grants the thing desired to the soul that has desired it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.10.4.1",
+   "text": "v. 4. His eyes look upon the poor; his eyelids examine the sons of men."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.10.4.2",
+   "text": "If the eyes of the Lord look upon the poor, let us become poor, so that the eyes of the Lord may look upon us. But if the rich are not poor, the eyes of the Lord do not look upon the rich. — When you hear from the holy Scripture that God is in the heavens, and dwells as a sojourner, or is within the veil, do not understand any boundaries and local dwellings, and movings, and goings up, and goings out; for since our nature is beggarly, the Holy Spirit speaks to it as it is able to hear. And a witness to this statement is the Mosaic writing, which contains crude words unworthy of God, the uncircumscribed; these Moses did not set forth of himself, but God through his angels on Mount Sinai declared them beforehand at the tabernacle; hence, since an angel spoke these things, Moses did not set his name at all in the record of it, as the other prophets [did] in the books of their own prophecies. — By \"eyelids\" [you will understand] his judging providence, which examines affairs."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.10.5.1",
+   "text": "v. 5. But he who loves injustice hates his own soul."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.10.5.2",
+   "text": "If he who loves injustice hates his own soul, clearly he who hates injustice loves his own soul."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.10.6.1",
+   "text": "v. 6. Fire and brimstone and a stormy wind, the portion of their cup."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.10.6.2",
+   "text": "Here he calls punishment a cup, in which a drink of vice and ignorance has been mixed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.11.1.1",
+   "text": "v. 1. Save me, Lord, for the holy man has failed, for truths have dwindled from among the sons of men."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.11.1.2",
+   "text": "Since the gift of truth is in danger of being quenched, the holy have failed and the truths have dwindled; truths are not only in the holy, and holiness [is] in the true. Or: since the holy have failed, for this reason the truths have dwindled; and perhaps the scarcity of the holy has become the cause of the many heresies."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.11.6.1",
+   "text": "v. 6. Because of the misery of the poor and the groaning of the needy, now I will arise, says the Lord; I will set [him] in safety, I will speak boldly in it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.11.6.2",
+   "text": "If \"because of the misery of the poor now I will arise\", he says, \"says the Lord\", who does not fear the Lord as he rises? And: \"Arise, Lord my God, be exalted.\" Let us pray to be spared such an exaltation, and let us not wish to see the hand raised against the disobedient, still more let loose upon the harder ones. And \"he did not forget the cry of the poor, and the poor man will not be forgotten to the end.\" Or else thus: the poor and needy who have become so for my sake by your spirit groan always, being humbled, attending to my word and preserving unswerving faith; for their sake I will arise, and, as is fitting, by my resurrection I will set salvation for all men."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.11.1",
+   "text": "v. 8, 9. You, Lord, will guard us and preserve us... The ungodly walk round about."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.11.2",
+   "text": "Since the circle is the opposite of the straight line, as crookedness to straightness, and the ungodly walk round in a circle, the godly then walk straight. For this reason he says: \"You will guard us\", since the ungodly encircle and encircle us, plotting against our salvation; and these would be the opposing powers."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.12.1.1",
+   "text": "v. 1. To the end, a psalm of David."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.12.1.2",
+   "text": "Argument Of Eusebius. For the sake of the end, which is with God, he contended manfully in all things before the end; and the end is the fruit of the labours, procuring eternal life and the kingdom of heaven for those who contend genuinely. Since, then, David too was one of these, he sent up the psalm and the song to God \"to the end\". But at the beginning, as one still contending, he uttered his first cries:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.12.2.1",
+   "text": "v. 2. How long, Lord, will you forget me to the end? How long will you turn your face from me?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.12.2.2",
+   "text": "Of the same. Teaching that at some time [forgetfulness] had fallen away from the remembrance of God (for God forgets those who escape his notice; and everyone who sins escapes his notice); but also, since he turns his face away from those who do something shameful, living unworthily of his eyes, that is, of his contemplative and overseeing power, [he speaks as one] greatly concerned about the judgement of God, and in anguish over what he knew against himself, stricken by his conscience and grieved in soul by his thoughts, he adds:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.12.3.1",
+   "text": "v. 3. How long shall I set counsels in my soul, pains in my heart day and night?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.12.3.2",
+   "text": "Of the same. For which Symmachus translated, saying: \"anxiety in my mind daily\". These things, he says, were written for our admonition, so that we too, with the disposition of the one who spoke them, should we need repentance and confession for things not rightly done by us, may use the same methods, like saving medicines of the soul, using at the right time the present words of confession."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.1.1",
+   "text": "v. 1. They are corrupt, and have become abominable in their practices."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.1.2",
+   "text": "\"Having come,\" says the Lord, \"I found not one worker of goodness, but [each] answerable for every outrageous deed.\" If they are corrupt in their practices, then perhaps it is not the base thought that corrupts, but the very accomplishment of this thought."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.3.1",
+   "text": "v. 3. And the way of peace they have not known; there is no fear of God before their eyes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.3.2",
+   "text": "\"I am the way,\" says the Saviour, and he is our peace. — For by the fear of the Lord everyone turns aside from evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.4.1",
+   "text": "v. 4. Who devour my people as they eat bread."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.4.2",
+   "text": "When evildoers draw near against me to eat my flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.6.1",
+   "text": "v. 6. You have put to shame the counsel of the poor, because the Lord is his hope."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.13.6.2",
+   "text": "For for our sake the Lord became poor, though he was rich, so that we by his poverty might become rich."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.14.3.1",
+   "text": "v. 3. And he has not taken up a reproach against his neighbours. Vatic. p. 691, 1."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.14.3.2",
+   "text": "He who lives blamelessly does not take up a reproach against his neighbours."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.14.5.1",
+   "text": "v. 5. He has not given his money at interest."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.14.5.2",
+   "text": "This must be said to the moneylenders, as something that bars [them] from dwelling on the holy mountain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.14.5b.1",
+   "text": "Ibid. He who does these things shall not be shaken for ever."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.14.5b.2",
+   "text": "Of Eusebius. He, indeed, who has accomplished all the things enumerated above together, having become complete, and has kept the whole body of the way of life according to God entire, as if sound and fully furnished with all good things of words and deeds, shall not be shaken for ever."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.15.4.1",
+   "text": "v. 4. I will not gather their assemblies from blood, nor will I remember their names through my lips."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.15.4.2",
+   "text": "Gathering, he says, assemblies from the nations, I will not gather them through blood, nor will I have them come before me through the worship of the law, but rather through praise and the bloodless sacrifice. Of old, he says, they bore titles worthy of their deeds, being named idolaters, polytheists; but now I will no longer remember those names, naming them godly and holy, called and elect."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.15.9.1",
+   "text": "v. 9. And my tongue rejoiced."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.15.9.2",
+   "text": "By \"tongue\" he now means the gift of the Spirit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.16.3.1",
+   "text": "v. 3. You have tested my heart, you have visited [it] by night."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.16.3.2",
+   "text": "If tribulation works patience, and patience testing, then tribulation works testing. And if the testing went on in the night, the night here signifies tribulation, in which the rational soul, stumbling, is darkened. — \"Enter through the narrow gate and the afflicted way\", that is, of the practical life, which at first seems to bring pain and not joy, yet afterwards yields the fruits of righteousness to those trained by it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.16.7.1",
+   "text": "v. 7. Make wonderful your mercies, you who save those who hope in you; from those who resist your right hand guard me, as the apple of the eye."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.16.7.2",
+   "text": "Just as Job calls the power that struck him the hand of God — \"It is your hand,\" he says, \"do not whirl me about so\" — so David too calls the enemies of the beneficent hand of God the sword of God. And the beneficent hand of God are the angels, through whom he provides for the sensible world; to them the demons are opposed, while they wish all men to be saved and to come to the knowledge of the truth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.9.1",
+   "text": "v. 9. Smoke went up in his anger, and fire blazed from his face, coals were kindled from him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.9.2",
+   "text": "He was angered, he says, and cast down the fire, by which in turn he set men ablaze. The coals are the choir of the apostles: for having received a share of this fire on the day of Pentecost, and having received fiery tongues upon their heads, they were fittingly called coals, at once enlightening and purifying the nations. That these things happened, learn from what is added next:"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.10_11.1",
+   "text": "v. 10, 11. And he bowed the heaven, and came down, and darkness was under his feet, and he mounted upon the Cherubim."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.10_11.2",
+   "text": "\"Cherubim\" is interpreted \"knowledge and understanding\"; so he says [this] of the righteous."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.12.1",
+   "text": "v. 12. And he made darkness his hiding place; around him was his tent."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.12.2",
+   "text": "He made the darkness his hiding place, setting it between himself and us, as Moses of old [set] the veil between himself and the hardening of Israel, lest a darkened nature should easily see; [for] not easily attaining the hidden beauty, it also easily casts it away, because of the facility of creation. For this reason this bodily darkness stands between us and God, as the cloud of old [stood between] the Egyptians and the Hebrews; and this perhaps is \"he made darkness his hiding place\". Therefore Paul too says: \"He who alone has immortality, and dwells in unapproachable light.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.20.1",
+   "text": "v. 20. He will deliver me, because he willed me."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.20.2",
+   "text": "So I, who have been delivered by your providence, hope to overcome all the hostile, and not to withdraw before I make them subject again; for he indicated this too in saying: \"They shall fall under my feet.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.36.1",
+   "text": "v. 36. And your instruction etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.36.2",
+   "text": "The [reading] \"And your instruction itself will teach me\" is Theodotion's, instead of \"And your instruction has set me upright to the end\", as said by the Seventy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.40.1",
+   "text": "v. 40. You have fettered all who rise up against me beneath me."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.40.2",
+   "text": "And yet we do not know that David reigned over his enemies; therefore the prophecy is fulfilled through the one born from him according to the flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.41.1",
+   "text": "v. 41. And you gave me the back of my enemies."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.41.2",
+   "text": "That is: you turned [them] to flight. For it is characteristic of those fleeing to give their backs."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.49.1",
+   "text": "v. 49. My deliverer from wrathful enemies."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.17.49.2",
+   "text": "In whom passion prevails, in them there is also wrathfulness. And if our enemies are wrathful, then our enemies are passionate; for \"their passion,\" he says, \"is after the likeness of the serpent\", and \"when his passion was angered against us\"."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.3_4.1",
+   "text": "v. 3, 4. Day to day pours forth speech, and night to night proclaims knowledge. There are no speeches nor words whose voices are not heard."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.3_4.2",
+   "text": "Of Eusebius. Night and day, being appointed measures of their seasonal withdrawal, by decrease and increase, and keeping their proportion to each other continually, proclaim through their works the one who set both apart. For perpetuity and freedom from confusion do not belong to things that happen by chance; rather, harmony is the offspring of wisdom. And the voices of their words are not among those that are not heard; for everywhere in the world they are heard through the sight of the heavens as they are seen, and of night and day. Paul applied these sayings to the apostles; which is why he also spoke without specifying, and not as he is accustomed to say in the preceding [passages]: \"And Isaiah cries out concerning Israel\"; and again: \"As Isaiah foretold\"; and again: \"As it is written\"; and again: \"For the scripture says.\" Symmachus rendered it more clearly: \"And night to night proclaims knowledge, not by sayings, nor by words whose voices are not heard, but into all the earth their sound has gone out.\" Or according to Aquila: \"Their rule\"; for they utter neither word nor voice; but showing their rule and their proper order, they call every land and sea to the divine hymnody. — And the day of the resurrection pours forth speech to the day of the cross, how he who was crucified on that one rose on this one as God, and raised the dead. And the night that came before the cross proclaims to the night of Christ's betrayal such knowledge: how he who on that one was fearful and praying, and afterwards was also betrayed, on this one has been shown master of the elements, so as even to bring on night in the middle of the day."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.6.1",
+   "text": "v. 6. In the sun he set his tabernacle, and he, like a bridegroom coming out of his chamber, will rejoice like a giant to run his course. Of Athanasius."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.6.2",
+   "text": "He called the Virgin a chamber, from whom Christ the bridegroom came forth, pure of all defilement, proceeding from a pure bridal chamber. And the holy Virgin is the bridal chamber of Christ, since, having given birth without a man, she fittingly had as bridegroom the very one born, who brought about the birth by invisible power. — \"Giant\" is interpreted \"one who falls upon\", and it is taken of the Lord: for he rejoiced at the time of the dispensation, working out our salvation, and fell upon the demonic phalanxes, abolishing their dominion over us. And understand the \"course\" as the Lord's becoming man, in which, like a giant, he ran rejoicing on account of the strength exercised in the cross and in death. Just so he rejoiced in the Gospel over the finding of the one sheep. For he left the ninety-nine sheep that had not strayed, that is, the angelic powers, on the mountains, that is, in the heavens, and came to the sheep that had strayed, and finding it he rejoiced. Or he ran the course to the heavens rejoicing, or else he ran from earth to the regions below the earth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.8.1",
+   "text": "v. 8. The law of the Lord is blameless, turning souls."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.8.2",
+   "text": "Or. It must be asked whether it would turn [them] from vice to virtue, or from the things of sense to the things of the mind; and perhaps the second: for the first is what the commandment naturally does; [it means] the law, clearly the evangelical [law], since those from the nations, already instructed by the elements mentioned before that there is one creator, are taught next the evangelical law as well, so that it also turned the souls of all the nations to the truth. — Because of his boundless love for us, he passes by neither fornicator nor robber, those who have fled his love utterly and have reached the furthest extremes of sin."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.10.1",
+   "text": "v. 10. The judgements of the Lord are true, justified all together."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.10.2",
+   "text": "He added the third verse as a necessary one to the two before: for the judgements of God are fearful and to be shunned for those who sin and transgress; but to those who work and keep the law of God they appear more precious than all wealth, because of the hope of the reward, and indeed sweeter than all pleasure."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.12.1",
+   "text": "v. 12. For indeed your servant keeps them; in keeping them there is great reward."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.12.2",
+   "text": "This too has been shown clearly to us in the foregoing psalm: they are called true and just, justified by the true God and righteous judge; and \"all together\" means by the same reason: for by the reason by which they are true, by this they are also just. — If your servant keeps them, he who does not keep [them] is not your servant. And he keeps the desirable things of God who desires nothing else than them; therefore he has a great reward of the things to come with God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.13_14.1",
+   "text": "v. 13, 14. Who will understand transgressions? Cleanse me from my secret [faults], and from strange [ones] spare your servant."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.18.13_14.2",
+   "text": "Aquila rendered \"strange [ones]\" as \"proud [ones]\". For in those who succeed this passion sometimes follows, the mind growing conceited over it; and again they are thrown headlong in another way, such as the apostolic [saying], \"lest being puffed up he fall into the condemnation of the devil.\" Having necessarily said first, \"For indeed your servant keeps them,\" he begs to be rescued from pride; \"cleansed from which, since it is a great sin, I shall be blameless from pride, cleansed at the same time from the secret [faults] too; for now I am not yet confident.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.19.3_4.1",
+   "text": "v. 3, 4. May he send you help from the holy [place], and from Zion may he support you; may he remember all your sacrifice, and let your whole burnt offering be made fat."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.19.3_4.2",
+   "text": "He will rescue [you], he says, as you offer him a spiritual sacrifice in thanksgiving; \"all\" indicates a great amount; for he does not remember a small one. And a whole burnt offering is made fat when it is given over whole to the intelligible fire, the Spirit; and this will be when those who offer are spiritual."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.19.8.1",
+   "text": "v. 8. Some in chariots and some in horses."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.19.8.2",
+   "text": "Understand as horses the leapings of the passions, on which the demons mount; and as chariots the concert of the impulsive passions, in which they are equipped against us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.19.10.1",
+   "text": "v. 10. Lord, save your king, and hear us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.19.10.2",
+   "text": "But now for the present save David the king for us."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.20.7.1",
+   "text": "v. 7. For you will give him blessing for ever and ever; you will gladden him with joy with your face."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.20.7.2",
+   "text": "Saying to him: \"Come, blessed of my Father.\" Just as grace and peace itself are given from God the Father and the Lord Jesus Christ, so [here] from God and his face; and the face of God is the imprint of his substance, with whom the king is gladdened, offering a foretaste of the things awaited. Or [it means] that with the image, God the Word, the king, not having come into being [as such], is called his temple, and, having become conformed to him, is gladdened."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.20.9.1",
+   "text": "v. 9. May your hand be found by all your enemies; may your right hand find all who hate you."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.20.9.2",
+   "text": "It is a kindness to fall away from sins and wicked thoughts; for a wicked thought is the seed of sin."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.4.1",
+   "text": "v. 4. But you dwell in the holy [place], the praise of Israel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.4.2",
+   "text": "From this we learn that the Lord is praise itself and is praised by Israel, or is himself praise."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.7.1",
+   "text": "v. 7. But I am a worm."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.7.2",
+   "text": "He says as from the person of God made flesh, even if [it is] not taken according to the Godhead but according to what appears and the lowliness of the flesh, the [words]: \"I am the worm.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.19.1",
+   "text": "v. 19. And they considered and looked upon me."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.19.2",
+   "text": "Feeling, as is likely, his whole body and measuring each of the bones, so as to see where the nails had to be fixed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.21.1",
+   "text": "v. 21. Rescue my soul from the sword."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.21.2",
+   "text": "And to the holy Mother of God Simeon says: \"And a sword will pierce through your own soul too.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.21.3",
+   "text": "And my only one from the hand of the dog."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.21.21.4",
+   "text": "Now he calls in the singular, by reason of their kind, those he called dogs above. — And he called his own soul \"only one\", as alone not knowing sin; but also because it alone had at all times union with God the Word. But perhaps he calls \"only one\" the church presented to him, having no spot or wrinkle, filled up perfectly from the blameless, divided according to progress into various ranks: \"there are sixty queens, and eighty concubines, and maidens without number\"; but above all is the perfect dove, being the only one of her mother,\" the Jerusalem above."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.1_2.1",
+   "text": "v. 1, 2. The Lord shepherds me, and I shall lack nothing. In a place of green pasture, there he made me encamp; by the water of rest he nourished me."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.1_2.2",
+   "text": "Perfect is he who is known [to be] according to the image and likeness of God, for whom the Lord is inscribed as king, but not shepherd; but he who is progressing in the introductory stage may be called a sheep of God, and is shepherded by him, and grazes on the Gospel, and drinks the water of which whoever drinks does not thirst, but not yet the wine of the true vine; and he rests through the washing of rebirth, putting off the burden of sins. And otherwise, he who has achieved the gentleness and steadiness of Christ is shepherded by him onto the green pasture, which is moral teaching, in which \"he made me encamp,\" he says, but not \"settle\". And elsewhere he says: \"He shepherds us for ever.\" Look and understand the green pasture, and its intelligible place, and the intelligible water of rest, given to the one still being shepherded, until one can partake of the rational table and cup. If there is still some letter that does not kill, that will be green pasture; but for those shepherded spiritually there is a table prepared, for those who endure afflictions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.3.1",
+   "text": "v. 3. He turned my soul back; he led me on paths of righteousness for his name's sake."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.3.2",
+   "text": "For he went ahead like the shepherd and trod out paths beforehand, so that his own sheep might follow in the footprints. Righteousness, then, is the practical habit of just things, whose paths are those in activity. But if one should call righteousness generic virtue, he will call its paths the particular virtues, to which he leads the one who bears his name. \"He turned my soul back,\" he says, when it had strayed from its own or fallen down; or the Lord turns back the soul that has fallen away, and restores it after shepherding, and it is made to encamp in a place of green pasture; then, having turned it back, he leads it on paths of righteousness and virtue."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.4.1",
+   "text": "v. 4. For even if I walk in the midst of the shadow of death, I will not fear evils."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.4.2",
+   "text": "You might also call the natural and common death a shadow of death, distinguished from the death of the soul; according as it has been said that the soul that sins dies, as he who believes in the Son of God will never die for ever, having passed from death into life; for they do not endure a shadow of death, either dangers or the dissolution of the body."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.5.1",
+   "text": "v. 5. You prepared a table before me, over against those who afflict me; you anointed my head with oil, and your cup intoxicating, as the best."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.5.2",
+   "text": "What does \"over against those who afflict me\" mean? It holds some secret mystery, that one should pray to be afflicted. Consider with me: just as in the great contests prizes are set for each event, so for each affliction; whenever something afflicting is present, and the afflicting powers, the opposing ones, understand with me a spiritual and intelligible table prepared on account of this affliction. So as often as you are afflicted, so often is a spiritual table set before you. Only have eyes that see my tables, so that in thanksgiving you may say with the apostle: \"And not only so, but also boasting in afflictions.\" At the beginning we said that he who is in progress encamps in a place of green pasture; since, then, he who progresses, if he should reach the end, no longer remaining a sheep but shown to be rational, has a table of rational foods made ready by the Lord... But consider whether, as long as one is in this life, seeing through a mirror and in a riddle, he is a sheep led under a shepherd; but having passed to the age to come, meeting the truth face to face, he comes to a spiritual table, according to: \"And I will make a covenant with you, to eat and drink at the table of the Father in the truth.\" Hence also \"you prepared\" is said, for from here God prepared \"what eye has not seen,\" etc. And \"before me\" shows that the table has been revealed to me and made known to me, \"over against those who afflict me,\" many wishing to be hostile to me. And the Lord, wishing me to stand up strongly against these who afflict me, prepared a table before me, on which solid food is set, so that, filled with it like an athlete, I may be able to stand nobly against those who afflict me. For indeed when we attain perfect goods, we have the opponents stronger and more numerous, says the apostle: \"For a great door has opened to me, and the opponents are many.\" — He whose head is anointed with oil by the Lord will say: \"But let not the oil of a sinner anoint my head,\" as Christ is anointed by God with the oil of gladness. And I think that one who fasts is thus anointed on the head and washes the face. — And since not only a table, etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.6.1",
+   "text": "v. 6. And your mercy will pursue me all the days of my life, and my dwelling in the house of the Lord [will be] for length of days."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.22.6.2",
+   "text": "Who is the one who pursues [with] mercy? I have learned from the apostle that Christ is the power of God and the wisdom of God, and that he was made for us wisdom from God, and righteousness and sanctification and redemption. He himself says: \"I am the way and life and truth.\" Learn that he is also the mercy that pursues: a living mercy pursues you. Those who flee less he overtakes and holds fast, and leads them into the church, so that he may have mercy and they may dwell in the house of the Lord for length of days, and in the holy church in the heavens, and may become long-lived."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.23.1.1",
+   "text": "v. 1. The earth is the Lord's, and its fullness, the world and all who dwell in it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.23.1.2",
+   "text": "He means this world, in which he rejoiced when he had completed [it]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.23.4.1",
+   "text": "v. 4. Innocent in hands and pure in heart."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.23.4.2",
+   "text": "We have often spoken about the lifting up of the hands: Moses lifted up his hands, and Israel prevailed, but when he let down his hands, Amalek prevailed. And: \"Lifting up holy hands without anger and disputing.\" And: \"The lifting up of my hands, an evening sacrifice.\" I would say, then, that our hands are our deeds, those done in godliness: if we store up treasure in the heavens, we have our hands lifted up towards God, and we conquer the enemy. But when our hands come down, we must necessarily be conquered. So when I lift up my hands towards God, and through the hands of the soul am raised up to him, Amalek is conquered by me and is nowhere; therefore one must lift up hands towards the holy temple of God; and the temple of God is the glory of God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.23.10.1",
+   "text": "v. 10. Who is this king of glory? The Lord strong and mighty, the Lord of hosts."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.23.10.2",
+   "text": "The title \"Almighty\" may fittingly be predicated of the Saviour: for if all things came to be through him, and he himself is before all things, and all things hold together in him, and he rules providentially over all things that came to be through him, and is before all things that hold together in him, he is consequently called Almighty. It is at any rate his person that speaks in Zechariah: \"Thus says the Lord Almighty: After glory he has sent me,\" and \"you will know that the Lord Almighty has sent me to you.\" For the one sent as Almighty by the Almighty is the Son, sent by the Father. And most clearly in the Revelation of John the Saviour is called Almighty: \"For thus says the Lord, the faithful and true witness, who was and who is and who is to come, the Lord, God the Almighty.\" Beyond dispute these things are said about the Son."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.24.4.1",
+   "text": "v. 4. Remember your compassions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.24.4.2",
+   "text": "For whatever sort a man may be, he needs the mercy that comes from God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.24.19.1",
+   "text": "v. 19. See my enemies, that they have multiplied, and they have hated me with an unjust hatred."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.24.19.2",
+   "text": "Those who hate the righteous as righteous hate them with an unjust hatred."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.24.21.1",
+   "text": "v. 21. The innocent and upright clung to me, because I waited for you, Lord."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.24.21.2",
+   "text": "You might also call innocent, in another sense, those deprived of evil, or the simpler ones, and upright the perfect; or innocent those from among men, and upright the angels above them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.25.4.1",
+   "text": "v. 4. I did not sit with an assembly of vanity, and I will not go in with those who act lawlessly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.25.4.2",
+   "text": "These things should be said to those who watch horse races and theatres, and further also to those who have become partners of the heresies."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.25.8.1",
+   "text": "v. 8. Lord, I have loved the beauty of your house, and the place of the tabernacle of your glory."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.25.8.2",
+   "text": "The place of the Lord is peace of soul: for, it says, \"his place came to be in peace.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.25.11.1",
+   "text": "v. 11. But I have walked in my innocence."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg2042.tlg044.1st1K-grc1.25.11.2",
+   "text": "The one who eagerly preserves the passionlessness of the soul says these words."
+  }
+ ]
+}

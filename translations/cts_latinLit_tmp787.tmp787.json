@@ -1,0 +1,691 @@
+{
+ "work_urn": "urn:cts:latinLit:tmp787.tmp787",
+ "edition_urn": "urn:cts:latinLit:tmp787.tmp787.ai-claude",
+ "source_edition": "tmp787.tmp787.opp-lat1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Contra Haeresim Nestorianam Nestorii Blasphemiarum Capitula XII: AI translation (Claude)",
+  "author": "Incertus",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tmp787.tmp787.opp-lat1, from Open Greek and Latin's Patrologia Latina (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: the twelve counter-anathemas, in Henry R. Percival, The Seven Ecumenical Councils (Nicene and Post-Nicene Fathers, second series, 14, 1900).",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's Patrologia Latina and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:latinLit:tmp787.tmp787.opp-lat1.head": "The edition prints the manuscript and printed-book versions of Nestorius's anathematisms in parallel columns, and the scan has run them together. Line 9 is missing words through column overlap (bracketed supplies). Line 17 opens with a doubled 'Si quis in Verbi Dei'; the second 'Si' is given on line 16. Stray footnote letters have been left out. In 5a, 'Emmanu' and 'het' render Hebrew 'immanu ('with us') and El ('God'); 'het' is evidently a misprint for 'el'. The Greek quotation in 9a is badly garbled in the scan; it is translated in its evident sense (αὐτόν τε τὸν θεὸν λόγον εἰς σάρκα ἐάν τις εἴποι τετράφθαι...). Baluze's 'prestio' in 9a is unclear and possibly corrupt (perhaps praestigium, 'illusion'). In 7, 'habitu' (Philippians 2:7) is rendered 'in form' throughout to keep Mercator's contrast between σχῆμα and σχηματισμός. The Psalm reference as printed (80:8) corresponds to Vulgate Psalm 80:10.",
+  "urn:cts:latinLit:tmp787.tmp787.opp-lat1.18": "The edition prints the manuscript and printed versions of Nestorius's anathemas in parallel columns, and the scan interleaves them: lines .18 (continuing the manuscript version of the second anathema), .35–.36 and .44–.45 mix the two columns, producing repetitions, which are translated as they stand. In .18 'divina sententia' is read as 'divinae essentiae' and 'accipiendum' as 'ad capiendum'; 'cum extenderent' is garbled. In .42 the verb is missing (supplied from the printed version). In .2c 'Deum rerum' is read as 'Deum verum'; scanning errors (esi, c(??)lie, coetis, θεο(??)όρον, cathotico, sermod) corrected silently. In .52/.54 Nestorius denies that the 'form of the servant' is uncreated; the sense of 'et non potius ab ipso creatam' is clear.",
+  "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2d": "Lines 80–81: the printed column is garbled in the scan, with the end of the manuscript version ('communes simul... anathema sit', belonging after line 78) run into the middle of the printed version; the printed text's word 'spiri-' is completed by line 81 'tuum'. Translated in the order given. Line 90: 'si quis unitus' is evidently corrupt for 'et ei qui unitus [est]'. Line 64: 'versuram solvit' is proverbial (borrowing to pay a debt, i.e. trading one error for another). Line 1: 'consempiternum el' read as 'ei'.",
+  "urn:cts:latinLit:tmp787.tmp787.opp-lat1.98": "Line 99 (the printed-book text) is badly corrupt from 'Et subjungit' onward ('ac non pronuntiatum est', 'hoc autem modo et specialiter custodit'); it has been rendered literally and its sense is uncertain. 'canaliter' read as 'carnaliter'; 'care' as 'caro'. In line 104 the opening 'Si' is missing and has been supplied. In line 3d 'escendentem' read as 'ascendentem', and the sentence rendered as the Gospel's question. In line 4b, 'Non peperit Deum Maria, vir optime' carries a stray reference '(Ibid.)'; 'Baluz. separet' appears to be a misprint for 'saperet'.",
+  "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2f": "1g: 'asteriseorum' read as asteriscorum; stray letters a, b, c, d, e in several lines are footnote marks and are omitted. 3e: 'ερτυπόστατον' read as ἐνυπόστατον. 5c: 'prius eum Patret posuissent Christum' is corrupt; translated as if 'prius nomen posuissent Christum' (they first set down the name Christ). θεοτόχον/θεοτόχος read as θεοτόκον/θεοτόκος; 'άπβ τής χρίσιως' read as ἀπὸ τῆς χρίσεως. 8b: the sentence 'Si natus ita est … tantum tenus placuit confiteri' is obscure and possibly corrupt; rendered tentatively. 1: the second 'prophet' quotation (Et homo est et quis cognoscit eum) is Jer. 17:9 in the Old Latin/LXX form. 11a: the clause 'Qui tametsi factus est homo …' is grammatically incomplete in the text.",
+  "urn:cts:latinLit:tmp787.tmp787.opp-lat1.12a": "12: 'cura vult' read as 'cum vult'. 13: 'atque (??)ia ait' read as 'atque ita ait'; 'a Photini' as 'a Photino'. 17: the garbled Greek is evidently υἱοπάτορα, 'Son-Father'. 23: 'dicut et ho(??)ent; mathema' read as 'dicat et hominem, anathema'; Mercator's Latin of the counter-anathema seems compressed. 24: 'vatum more' (after the manner of prophets) is uncertain in sense. 25: 'interta' read 'incerta', 'Itabitasse' 'habitasse', 'Eunonium' 'Eunomium'. 26: 'longe et ultra quam longe' is awkward and possibly corrupt. Stray letters a–e are footnote marks.",
+  "urn:cts:latinLit:tmp787.tmp787.opp-lat1.27a": "In 29, 'Deam' and 'dicator' read as Deum and dicatur; 'non sit, nisi natura' rendered as 'is [so] only by nature'."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.head",
+   "text": "THE TWELVE CHAPTERS OF NESTORIUS'S BLASPHEMIES."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.1",
+   "text": "With these he contradicts the letters sent to him by the holy Celestine, bishop of the city of Rome, and Cyril of Alexandria, and, answering in very brief arguments, he tries to refute the twelve chapters of the faith which had been sent to him."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2",
+   "text": "Here we have placed first the chapters of Bishop Cyril, which the Roman Church approved by a true judgement, and after them those of Nestorius, both translated from Greek into Latin."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.3",
+   "text": "FIRST ANATHEMATISM OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.4",
+   "text": "Cyril said: If anyone does not confess that he who is Emmanuel is God in truth, and, for this very reason, that the holy Virgin is Mother of God, for she bore according to the flesh the Word which is from God, made flesh (according to what is written: And the Word was made flesh (John 1:14)), let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.5",
+   "text": "ANATHEMATISM OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.6",
+   "text": "In the manuscripts."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.7",
+   "text": "Against this Nestorius said: If anyone says that he who is Emmanuel is God the Word, and not rather God with us, that is, that he dwelt in the nature which is like ours, through the fact that he was united to our lump, which he took up from the Virgin Mary; and also calls the holy Virgin mother of God the Word, and not rather of him who is Emmanuel, and says that God the Word himself was turned into flesh, which he took for the show of his Godhead, so that he might be found in form as a man (Philippians 2:7), let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.8",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.9",
+   "text": "If anyone says that he who is Emmanuel is true God, and not rather God with us, that is, that he dwelt in the [nature] which [is like ours,] through the fact that he was united to our [lump], which he took up from the Virgin Mary; and also calls [her] mother of God the Word, and not rather of him who is Emmanuel; and [says] that the Word of God himself was turned into flesh, which he took for the show of his Godhead, so that he might be found in form as a man, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.10",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.1a",
+   "text": "1. To these perverse sayings the catholic replies thus: This man says these things as though God the Word had not dwelt among us, which is quite foreign to a godly understanding. And it is full of singular folly and impiety to say that the Word of the Father is not Emmanuel, but that he is the one who was born of Mary, who [Baluze: because he] dwelt in the nature of our lump, which he took up from the Virgin: since the whole human race holds in its confession that Emmanuel, as we did not invent ourselves but learned with Scripture as teacher and interpreter [Baluze omits: Scripture], means God [Baluze: God] with us."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2a",
+   "text": "2. Again, what human mind could doubt that this is how it should be understood, that is, God with us? For when we pray and call upon God to be with us, what else do we desire than that the majesty of his power be present [Baluze omits: we desire to be present]? Though it is everywhere whole and nowhere divided, yet we ask to be aided by his help, and we wish him to be with us, that is, helping us."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.3a",
+   "text": "3. So if, according to this eminent, or rather perverse, teacher, this does not befit God the Word, that is, to be the one who is invoked as with us, let him look to his own blasphemy. But if, as he wishes, it is rather this one who is with us to whom the name Emmanuel belongs, that is, the one who had the first-fruits of our lump, then there were without doubt two gods [Baluze omits: gods], according to his most prudent, or rather most senseless and most impious, definition: one, who is not Emmanuel, that is, God with us; and another, who some four hundred years ago and a little more, a recent and brand-new God, began to be with us."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.4a",
+   "text": "4. He also adds that if anyone calls the holy Virgin mother of God the Word, let him be anathema. But [Baluze: much], as his supporters claim, after being admonished he corrected his first wicked opinion, by which he caused scandal to the whole world, denying that she is θεοτόκος (Mother of God); for they say that after the admonition he said or proclaimed θεοτόκος. So it has become clear to you both how he spoke then and how far he has now advanced for the worse."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.5a",
+   "text": "5. So, as he would have it, the Virgin is mother not of God the Word but of Emmanuel; so, according to his most wise reasoning, he wants this one to be called 'with us' because he was united to our lump, which he took up. What will he do when he is called God? For he was not called Emmanu alone, that is, 'with us', but also El, that is, God. So this God [Baluze omits: God], whom the erring teacher forces us to confess, of what authority, of what power will he be, being temporary and recent? While Scripture cries out: Israel, there shall be no recent and new God in you (Psalm 80:8)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.6a",
+   "text": "6. Next, that ancient one of his, whom he will not have to be with us, does he call him God, or only the Word of the Father? (Perhaps he understands him not as substantial but, as Paul of Samosata once did, as uttered and commanding.) Who then would not understand from this, who would not notice, that he most evidently savours of the heresy of that same Paul, who, under pretext of preaching one God, that is, the monarchy, defines God the Father alone as true God, and his Word as a word that presides over works by command, like the uttered word of a man, which carries out the works he has decided on?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.7a",
+   "text": "7. And Emmanuel he calls God not by nature but by the grace of God, by participation in or fellowship with that Word, and, as he usually says more explicitly, by conjunction, or even by union, and sometimes by unity: and this unity, when he very rarely mentions it in order to deceive unskilled hearers, keeping his own meaning intact, he understands in the way that was said in the Gospel: Holy Father, grant that these too may be one in us, as we also are one (John 17:21). When this crafty unity of his has sounded in the ears of the unskilled people, he is applauded, and we are called slanderers and envious: 'Look,' they say, 'he said one; what more do you want?'"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.8a",
+   "text": "8. To this is added his empty argument, by which he thinks he shuts out the catholic faith, which, according to the evangelist John, says and holds: The Word was made flesh (John 1:14); so that he thinks it follows from this that, if this is said, God the Word is declared to have been turned into flesh, which is indeed very foreign to the right faith. For God the Word, remaining always in the nature and essence of the Father, in one and the same essence in which he was and is unchangeably, for our salvation became man, which he was not, so that he might make us individually his sons, which we were not. This the sense of the creed and of the Nicene faith, this the definition of all the ancient commentators has held and has handed down to us."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.9a",
+   "text": "9. And this man adds that God the Word took up the lump for his own show, that is, so that, he says, he might be found in form as a man, God by show: and his Greek wording makes plain these empty and impious things: 'And if anyone says that God the Word himself was turned into flesh, which he took as a σχηματισμός (outward show) of his own Godhead, so that he might be found in σχῆμα (form) as a man, let him be anathema.' That is: If anyone says that the Word of God was turned into flesh, which he took, for the show of his Godhead, so that he might be found in form as a man, let him be anathema. All Greeks know that σχηματισμός and σχῆμα differ: for by σχηματισμός the Greeks understand a case where there is not truth but rather [Baluze: prestio] a pretence or fiction [Baluze: paint] adopted to deceive certain senses; while σχῆμα signifies the very truth of the form: these two we can call 'show' and 'form', so that show is deceptive, while form is the whole manifestation of a nature."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.10a",
+   "text": "10. What then this new and empty teacher means, we should like to know. By what σχηματισμός (show) did this new God of his make himself seen? For he must be called his God, not the Christians'. And in what σχῆμα (form) was he found as a man? Do you see that this man, whether from most wicked will or from foolish ignorance, has slipped even into the opinion of Mani, who will not have Christ the Son of God believed to be a true man, but a phantasmal, that is, a supposed one?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.11",
+   "text": "SECOND ANATHEMATISM OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.12",
+   "text": "Cyril said: Whoever does not confess that the Word of the Father is substantially united [Baluze: one] to the flesh [Baluze: in the flesh]; and also that Christ with his own flesh is one, and that this same one is without doubt God and man at once, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.13",
+   "text": "SECOND ANATHEMATISM OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.14",
+   "text": "In the manuscripts."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.15",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.16",
+   "text": "Nestorius said: If"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.17",
+   "text": "anyone says that in the union of the Word of God which was made with the flesh a change of the divine essence from place to place took place, and that the flesh is capable of his divine nature, or [that it is] partially united to the flesh, or again extends the flesh to be coextensive with the divine nature, infinite and uncircumscribed, so as to contain God, and calls the same one both God and man by nature [Baluze: and calls the same nature both God and man], let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.18",
+   "text": "union which was made with the flesh says that a change of the divine essence from place to place took place, and says that the flesh is capable of his nature, and [that it is] partially united to the flesh, or again, extending the flesh to [the measure of] a nature infinite and uncircumscribed, so as to receive God, and calls the same one both God and man by nature, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.19",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.1b",
+   "text": "1. The Catholic refutes [this]: As though it followed, and compelled us to understand, that if anyone says the Son of God is substantially united to our lump, that absurdity at once presses on him which would compel him to confess, after the manner of bodies, a change of God, and an extension, and an enclosure. But it is not so, since not even the human soul undergoes this in its own body: how much less is this to be thought of the divine nature."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2b",
+   "text": "2. Next he says that the same Christ is not God and man by nature, but one Son, Christ. What is this novelty, so unheard of, which is obscured by so many windings, as it were, of a labyrinth? He lays down that one Son must be spoken of, and against his will, indeed with it stifled by this clever little argument of his, two come forth. For if Christ, whom he also wants to be Emmanuel, is not the Son of God by nature, but the Word of the Father is Son according to nature, there are without doubt two Sons [Baluze omits Sons]: one by nature [Baluze: naturally], the other not by nature but by grace; one from eternity, the other from time. But [they are] one, he says, for this reason, that [the one] was taken into partnership, or conjunction, by him who is [Son] by nature [Baluze adds: the one by the other]. How empty and how impious all this is, let any Catholic who reads it observe."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.3b",
+   "text": "3. For according to the right and true faith there is one Son of God, God the Word with his man, whom, when he willed, he assumed out of a rational soul and a true and solid body; nor is he divided or double, as this man dreams, but one, and, so to speak, whole and the same, God and man, indeed, to put it more pointedly, God-man and man-God."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.20",
+   "text": "THIRD ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.21",
+   "text": "Cyril said: If anyone in the one Christ divides the substances after the union, connecting them by partnership alone, according to dignity, authority or power, and not rather by a coming together into natural unity, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.22",
+   "text": "THIRD ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.23",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.24",
+   "text": "Nestorius said: If anyone says that Christ, who is also Emmanuel, is one not according to conjunction but according to nature, and does not confess, out of both substances, that of God the Word and that of the man assumed by him, the one connection of the Son, which they keep even now unconfused, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.25",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.26",
+   "text": "If anyone says that Christ, who is also Emmanuel, is one not according to conjunction but according to nature, [and] does not confess, out of both substances, that of God the Word and that of the man taken up by him, in one connection of the Son, which we keep even now unconfused, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.27",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.28",
+   "text": "It is refuted. He is wholly consistent with himself, and never departs from his own most wicked intention, by which he strives to bring in one Son by nature, and another joined by partnership, who would be called either Son or God not by nature but by imposition, and yet would not be [God] in truth [Baluze adds: God]."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.29",
+   "text": "FOURTH ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.30",
+   "text": "Cyril said: If anyone distributes [Baluze: assigns] to two persons or substances the sayings which are contained in the Gospel and apostolic writings, or also those which are said of Christ by the saints, or by Christ himself of himself, and believes that some of them are to be applied as to a man apart from the Word of God, who should be understood as it were separately, and assigns others, as befitting God, to the Word of God the Father alone, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.31",
+   "text": "FOURTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.32",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.33",
+   "text": "Nestorius said: If anyone takes the sayings which are written in the Gospel and apostolic writings about Christ, who is of both natures [Baluze omits natures], as though about one nature, and to God the Word himself attempts to attribute"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.34",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.35",
+   "text": "If anyone takes the sayings which are written in the Gospels and in the apostolic epistles about Christ, who is of both, as though about one nature, and attempts to attribute sufferings to the Word of God himself, both according to the flesh and sufferings attempts, both in the flesh and also in the Godhead, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.36",
+   "text": "sufferings, both in the flesh and also in the Godhead, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.37",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.1c",
+   "text": "1. It is refuted: He thinks it follows that one is forced to confess the divine nature passible, if anyone says that the Son of God, God, suffered for us. Does he not know that when a whole common man, made of soul and body, suffers in the nature of the body [Baluze corrects: in the nature of the body], he suffers nothing from the pain in the nature of the soul?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2c",
+   "text": "2. Next, he is not wiser than the Fathers assembled at the Council of Nicaea, who, setting out more fully the faith of the creed handed down to us by the apostles, because of the impiety of Arius which had then arisen, pronounced thus: We believe, saying after the confession of God the Father, also in one Lord, our Jesus Christ, the Son of God, true God from true God, light from light, consubstantial with the Father, which the Greeks call ὁμοούσιον, begotten, not made, through whom God the Father made all things, who for us and for our salvation in the last times came down from heaven, was incarnate, suffered, was crucified, died, was buried, rose on the third day, [and] will come to judge the living and the dead, and the rest."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.3c",
+   "text": "3. By no means [Baluze: Surely not] did these men understand one Jesus Christ, who would be Emmanuel and passible, and another [Baluze corrects: another], the Word of the Father, impassible, but one and the same eternal God, with his body assumed in the last times, impassible in Godhead, passible in body; in which for us, and with which as his own, he would be born, be seen, suffer, and rise on the third day, and will come again with it from heaven to judge the living and the dead."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.38",
+   "text": "FIFTH ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.39",
+   "text": "Cyril said: If anyone dares to call Christ ἄνθρωπον θεοφόρον, that is, a man using, or carrying, God, and not rather God in truth, as the only Son, who by nature, inasmuch as the Word was made flesh, shared in flesh and blood like us, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.40",
+   "text": "FIFTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.41",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.42",
+   "text": "Nestorius said: If anyone after the assumption of the man [dares to call] the Son of God by nature"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.43",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.44",
+   "text": "If anyone dares to say that after the assumption of the man the Son of God by nature is one, dares to say [he is] one, since he is Emmanuel, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.45",
+   "text": "one, since he is Emmanuel, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.46",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.47",
+   "text": "The Catholic refutes [this]: So then, most foolish and most impious man, according to you there are two Sons [Baluze corrects: Sons]: one who is [Son] by nature, and another who is so by imposition; and how is this not impious?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.48",
+   "text": "SIXTH ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.49",
+   "text": "Cyril said: If anyone says that the Word of the Father is God or Lord of Christ, and does not rather confess the same one to be God and man at once, inasmuch as the Word was made flesh, according to the Scriptures, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.50",
+   "text": "SIXTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.51",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.52",
+   "text": "Nestorius said: If anyone after the incarnation names God the Word as someone other than Christ, and attempts to say that the form of the servant has no beginning together with God the Word, and that it is uncreated, as he is, and does not rather confess it created by him, as by its natural Lord and Creator and God, which he also promised to raise by his own power, saying to the Jews: Destroy this temple, and in three days I will raise it up (John 2:19), let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.53",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.54",
+   "text": "If anyone after the incarnation names God the Word as someone other than Christ, [and] attempts to say that the form of the servant indeed has no beginning together with God the Word, and is uncreated, as he is, and does not rather confess it created by him, as by [one who is] Lord by nature and Creator and God, which he also promised to raise by his own power, saying: Destroy this temple, and in three days I will raise it up, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.55",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.1d",
+   "text": "1. The Catholic refutes [this]. This talk seems [like that] of foolish ostriches, who think themselves hidden up to the neck, and leave the rest of the body exposed to danger. He says Christ is one, and does not see his own earlier most impious statements, having quickly forgotten his Emmanuel."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2d",
+   "text": "2. Then, from whom has he ever heard that the body of the Lord is co-everlasting with him? (although from the time he deigned to assume it, it is perpetual) as though, because it is his, it were also coeternal with him. Would that this man [Baluze: so] understood the one Son of God, God the Word, according to the creed of the faith, together with the perfectly assumed man, of rational soul and body, who, as it is written, himself bore our infirmities, and suffers for us (Isa. 53:4), that is, hanging them in his own body upon the tree (1 Pet. 2:24); and did not descend to this empty impiety of Paul of Samosata, by dividing the merits of two natures and persons!"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.56",
+   "text": "SEVENTH ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.57",
+   "text": "Cyril said: If anyone says that God the Word was at work in Jesus as in a man, and that the dignity of the Only-begotten is to be attributed [to him] as to another existing besides him, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.58",
+   "text": "SEVENTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.59",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.60",
+   "text": "Nestorius said: If anyone says that the man who was created from the Virgin is the Only-begotten who was born from the womb of the Father before the morning star (Ps. 109:4), and does not rather confess that, because of the union with him who is by nature the Only-begotten of the Father, he was made a sharer in the title of Only-begotten; [and] also calls Jesus someone other than Emmanuel, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.61",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.62",
+   "text": "If anyone says that the man who was created in the Virgin is the Only-begotten who was born from the womb of the Father before the morning star, and does not rather confess that, because of the union, he was made a sharer in the title of the Only-begotten of the Father, him who is by nature the Only-begotten; [and] also calls Jesus someone other than Emmanuel, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.63",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.64",
+   "text": "The Catholic refutes [this]. Turning over the same things by the same means [Baluze: wishing], he pays off one debt by another in the same mud; for again he comes out of the twisting caverns of his father, hissing, in the manner of a serpent. For he puts forward an Only-begotten whom he wants to be understood as Son of God by nature, whom nevertheless he does not hold to be God with us, since he does not grant him the name Emmanuel as natural, but only the signifying appellation of a mere word; just as he also by no means bestows the name of Only-begotten as natural on his temporal Emmanuel, but because of the coupling or conjunction with that natural Only-begotten has left [him] an empty title."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.65",
+   "text": "EIGHTH ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.66",
+   "text": "Cyril said: If anyone dares to say that the assumed man ought to be co-worshipped with God the Word, and co-named God, as one with another (for the addition of this syllable 'co-' compels this to be understood), and does not rather venerate Emmanuel with one reverence and render [him] one glorification, inasmuch as the Word was made flesh (John 1:14), let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.67",
+   "text": "EIGHTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.68",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.69",
+   "text": "Nestorius said: If anyone says that the form of the servant is to be worshipped in itself, that is, according to the principle of its own nature, and that it is the mistress of all things, and does not rather venerate [it] because of [Baluze: through] the partnership by which it is conjoined and connected to the blessed nature of the Only-begotten, by itself naturally mistress [Baluze: of the Lord], let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.70",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.71",
+   "text": "If anyone says that the form of the servant is to be worshipped for itself, that is, according to the principle of its own nature, and [is] not the mistress of all, and does not rather venerate [it] through the partnership by which it is conjoined to the blessed nature of the Lord, the Only-begotten, naturally [so] by himself, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.72",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.73",
+   "text": "The Catholic refutes [this]. No Christian ever separated and divided, by distance or difference of merits, the one and same God, the Son of God, Jesus Christ, so as to show him double in relation to himself in differing dignity, and thus [Baluze: if] unequal."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.74",
+   "text": "NINTH ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.75",
+   "text": "Cyril said: If anyone says that the one Lord Jesus Christ was glorified by the Holy Spirit, as by a power foreign [to him], which he used through him, and received from him the ability to act against unclean spirits, and through him accomplished the divine signs, and does not rather say that the Holy Spirit, through whom he worked the signs, is his own, as also the Father's, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.76",
+   "text": "NINTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.77",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.78",
+   "text": "Nestorius said: If anyone says that the form [Baluze: of the form] of the servant is consubstantial with the Holy Spirit [Baluze: the Holy Spirit], and does not rather say that through his mediation it had from conception itself the coupling or conjunction with God the Word, through which among men"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.79",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.80",
+   "text": "If anyone says that the form of the servant is consubstantial with the Holy Spirit, and does not rather say that through his mediation it had from conception itself the conjunction which is with God the Word, through which it at times performed on men cures common [to all] and wonderful, and from this came the power of curing spir- it performed cures at times both common and wonderful [Baluze: pitiable], and from which came the power to put spirits to flight, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.81",
+   "text": "its; let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.82",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.83",
+   "text": "The Catholic refutes [this]. What mediation between God the Word and the Holy Spirit he brings forward, unheard of in all ages and by all men, we cannot know, since the divine Scriptures testify that there is one mediation, in these words of the apostle Paul: For there is one mediator of God and men, the man Jesus Christ (1 Tim. 2:5). And again: For he himself, who made both one, and broke down the middle wall of partition, the enmities, in his flesh, making void the law of commandments in decrees, so that he might create the two in himself into one new man, making peace (Eph. 2:14). And the rest, which it would take long to insert. What then does this unheard-of novelty mean, unless he wants also to separate Christ from the substance of the Holy Spirit, and [to say] that he could not of himself work signs and mighty works without its mediation, or even its help?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.84",
+   "text": "TENTH ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.85",
+   "text": "Cyril said: Holy Scripture shows that Christ was made high priest [Baluze adds: and apostle] of our confession: for he offered himself to God the Father for us as a fragrant odour (Eph. 5:2). If anyone therefore says that our high priest and apostle was made someone other than God the Word of God himself, when he was made flesh and man like us, but as another besides him, specifically a man from a woman; and if anyone says that he offered himself as an offering for himself, and not rather for us alone, for he who knew no sin did not need an offering, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.86",
+   "text": "TENTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.87",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.88",
+   "text": "Nestorius said: If anyone says that the Word [that was] in the beginning was made high priest and apostle of our confession, and offered himself for us, and does not rather say that the apostleship is Emmanuel's, and [does not] divide the offering according to the same principle between him who united and him who was united, into the one partnership of the Son, that is, not assigning to God the things that are God's and to man the things that are man's, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.89",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.90",
+   "text": "If anyone says that the Word [that was] in the beginning was made high priest and apostle of our confession, and offered himself for us, and does not say that the apostle is Emmanuel's, and attributes the offering according to the same principle to him who united, if anyone [to him who was] united, into the one community of the Son, that is, to God the things that are God's and to man the things that are man's, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.91",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.92",
+   "text": "The Catholic refutes [this]. See again how plainly he has shown himself with his Emmanuel [Baluze: Emmanuel] (for he must always be called his)! To him he assigns his own merits separately, as to one lowest and far inferior to that other whom he decides is not God with us, yet God by nature, who by the favour of conjunction makes him God in word or title, but not by nature."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.93",
+   "text": "ELEVENTH ANATHEMA OF CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.94",
+   "text": "Cyril said: If anyone does not confess that the flesh of the Lord is life-giving, as being the own [flesh] of God the Word himself, but as of someone else besides him, joined [to him] indeed [Baluze: whom to the same] according to dignity, or as having had only a divine indwelling, and not rather, as we have said, life-giving, because it became the own [flesh] of the Word of God, who is able to give life to all things, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.95",
+   "text": "ELEVENTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.96",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.97",
+   "text": "Nestorius said: If anyone says that the flesh united to God the Word [Baluze: of God] is life-giving by the capacity of its own nature, when the Lord and God himself declares: It is the Spirit that gives life; but the flesh profits nothing, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.98",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.99",
+   "text": "If anyone says that the flesh which was united is life-giving by the capacity of its own nature, when the Lord and God himself declares: It is the Spirit that gives life; the flesh profits nothing (John 6:63), let him be anathema. \"And he adds: God is Spirit (John 4:24), and it has not been declared. If anyone, then, says that God the Word was made flesh carnally, according to substance; but in this way he both specially keeps [it], and above all when the Lord Christ after his resurrection says to his disciples: Handle [me] and see, for a spirit does not have bones and flesh, as you see that I have (Luke 24:39), let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.100",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.1e",
+   "text": "1. The Catholic refutes. Christian ears must be shut, so that they do not hear so great and so open a blasphemy. For he says that the flesh of Christ is not life-giving through its own nature, and he brings in a testimony from the Gospel, and thinks it suits his impiety; but how wickedly and violently he has dragged it in, let the very truth of the Gospel strike his eyes. For it was said there: It is the Spirit that gives life; the flesh profits nothing, at the time when Christ [Baluze omits Christ] was teaching the apostles that one must live according to the inner man, that is, not carnally but spiritually, and understand in this way what they were hearing. Where the saying fits rightly: It is the Spirit that gives life; the flesh profits nothing."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2e",
+   "text": "2. And this utter madman [Baluze: most holy man], to persuade [us] that the flesh of Christ is useless, frail and weak, has violently dragged this saying of the Saviour to his own blasphemous meaning, as though he had said of his own flesh that the flesh profits nothing. And where is that saying of the Lord? Unless you eat my flesh and drink my blood, you will not have life in yourselves (John 6:54). We have judged it necessary, and more than useful, to insert this whole context of the Gospel to refute him or his followers."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.3d",
+   "text": "3. Jesus therefore said: Truly, truly I say to you, Moses did not give you bread from heaven; for the bread of God is that which comes down from heaven and gives life to the world. They said therefore to him: Lord, give us this bread always. Jesus therefore said to them: I am the bread of life; whoever comes to me will not hunger, and whoever believes in me will never thirst. But I told you that you have both seen me and not believed. All that the Father gives me will come to me, and whoever comes to me I will not cast out; for I came down from heaven, not to do my own will, but the will of him who sent me, that everyone who sees the Son and believes in him may have eternal life, and I will raise him up on the last day. The Jews therefore murmured about him to Jesus, because he said: I am the bread that came down from heaven; and they said: Is this not Joseph, the son of the carpenter, whose father and mother we know? How then does he say, I came down from heaven? Jesus therefore answered and said: Do not murmur among yourselves. No one can come to me unless the Father who sent me draws him, and I will raise him up on the last day. For it is written in the Prophets: And they will all be taught by God. Everyone therefore who hears from the Father and has learned comes to me; not that anyone has seen the Father except he who is from God; he has seen the Father. Truly, truly I say to you, everyone who believes in me has eternal life. I am the bread of life. Your fathers ate manna in the desert, and died; this is the bread that comes down from heaven, so that whoever eats of it may not die. I am the bread of life, who came down from heaven; if anyone eats of this bread, he will live for ever; and the bread which I shall give is my flesh, for the life of the world. The Jews therefore disputed among themselves, saying: How can this man give us his flesh to eat? Jesus said to them: Truly, truly I say to you, unless you eat the flesh of the Son of Man and drink his blood, you will not have life in yourselves. Whoever eats my flesh and drinks my blood has eternal life, and I will raise him up on the last day; for my flesh is truly food, and my blood is truly drink. Whoever eats my flesh and drinks my blood abides in me, and I in him. For as the Father sent me, and I live through the Father, so whoever eats me, he too will live through me. This is the bread that came down from heaven, not as your fathers ate manna in the desert and died; whoever eats this bread will live for ever. These things he said teaching in the synagogue in Capernaum. Many of his disciples, therefore, hearing [it], said: This is a hard saying; who can listen to it? But Jesus, knowing in himself that his disciples had murmured at this, said to them: Does this offend you? What then if you see the Son of Man ascending into heaven, where he was before? It is the Spirit that gives life; the flesh profits nothing (John 6)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.4b",
+   "text": "4. But why do we wonder that he did this with the testimony of the Gospel, when he likewise violently dragged in that other one too, and abused it for the impiety of his meaning, thinking to lend it strength by the authority of the Gospel, where it is said: What is born of the flesh is flesh; what [is born] of the spirit is spirit (John 3:6)? For he brought in this testimony in that most foolish discourse in which he first argued about the virgin birth. In that place he spoke thus: Mary did not give birth to God, my good sir; for what is born of the flesh is flesh, and what [is born] of the spirit is spirit; but she gave birth to a man, the instrument of the Godhead, and a man carrying God. Whereas at that time the discourse was with Nicodemus, the ruler of the synagogue, who did not then believe the words of the Saviour; and because he thought carnally, when he heard: Unless one is born again, he cannot be saved (John 3:3), he replied: How can this be? Shall I, an old man, enter again into my mother's womb, to be born again? And then, his folly having been marked, by which, as I said, he thought not spiritually but carnally [Baluze: separet], he heard plainly: Unless one is born again of water and the Spirit, he cannot enter the kingdom of God; or, as it is written elsewhere: Unless one is born again; where he added: What is born of the flesh is flesh."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.5b",
+   "text": "5. Since these things are so, where and when did this man think this saying should be brought in: What is born of the flesh is flesh? Clearly so as to deny that Christ, [who is] God, was born of the Virgin. For what does this testimony avail him, except [to show] that he who was born as flesh from the flesh of the Virgin is only a mere [Baluze: as] man, in whom God the Word deigned to dwell?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.101",
+   "text": "TWELFTH ANATHEMA OF ST CYRIL."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.102",
+   "text": "Cyril said: If anyone does not confess that God the Word suffered in the flesh, and was crucified in the flesh, and tasted death in the flesh, and was made the firstborn from the dead, inasmuch as he is both life and life-giver, as God, let him be anathema. TWELFTH ANATHEMA OF NESTORIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.103",
+   "text": "In the manuscript codices."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.104",
+   "text": "Nestorius said: [If anyone], confessing the sufferings of the flesh, attributes these also to the Word of God together with the flesh in which he came to be, without distinguishing the dignity of the natures, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.105",
+   "text": "In the printed books."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.106",
+   "text": "If anyone, confessing the sufferings of the flesh, attributes them also as if to the Word of God, [the sufferings] which he has also applied to the flesh in which he came to be, not distinguishing the dignity of the natures, let him be anathema."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.107",
+   "text": "REFUTATION BY MARIUS MERCATOR."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.1f",
+   "text": "1. The Catholic refutes. Why does he rage to no purpose? Why does he rave in vain? No one, unless out of his mind, so long as he is a Christian, attributes to that ineffable divine nature, according to its very living essence or nature, either the sufferings that our flesh undergoes, or the disturbances and motions that the mind undergoes from things glad or sad; for no one assigns bodily pains even to the human soul; for it is impassible in these, since it is also immortal, although, as we mentioned above, it has its own sufferings arising from its mobility. Yet as long as it lives in partnership with its flesh, it must suffer with its pains through sorrow, while itself, as we said, suffering nothing of pain [Baluze: pains] in its own essence or nature. So, incomparably, inestimably and ineffably, that Word, the Son of God, God bearing a man composed [Baluze: having suffered] of soul and body, is most rightly said to have suffered whatever that humanity endured; for that whole human substance, which he had taken up to heal, was his own, joining it to himself by making his whole self one with it, and with it remaining God, what he was, while existing also as man."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2f",
+   "text": "2. Also God, as man, is to come to judge, according to the prophet's saying, who [Baluze: by which] says that he will come visible: They will see, he says, him whom they pierced (Zech. 12:10). And another prophet: He is both man, and who knows him? And in the Acts of the Apostles the angels [say] to those same apostles: Men of Galilee, why do you wonder, looking into heaven? This Jesus, who has been taken up from you into heaven, will come just as you saw him going into heaven (Acts 1:11)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.108",
+   "text": "DISSERTATION BY MARIUS MERCATOR,"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.109",
+   "text": "OR APPENDIX TO THE REFUTATION (??) OF THE NESTORIAN ANATHEMATISM."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.110",
+   "text": "Which is a refutation of the second sermon and of the two following, and a reconsideration of the second anathematism."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.1g",
+   "text": "1. Further, that statement of his which is read in the preceding sermon or treatise, near the end of the quire, at the place where the sign of asterisks is, ought not to remain unexamined, where he labours to bring in unheard-of notions of great absurdity. For he holds that Christ was proclaimed by Matthew to be of neither nature. If that is so, which God forbid, then he will be of no nature, unless perhaps (be it said at the peril of his own head) of a beast's."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.2g",
+   "text": "2. This extreme folly, together with impiety, is bred in him by his depraved notion, by which he declares a double Christ, as if man and God were divided from each other by nature, he being, as it were, a most cautious debater of clear reasoning; and he does not see another heretic meeting him with a still emptier caution, who would thrust upon him a Christ fabricated in his own mind as triple, namely of soul, body and God."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.3e",
+   "text": "3. What if Apollinaris too were to come face to face with him, who defines any common man as subsisting (ἐνυπόστατον) of soul, body and mind, holding that the mind or reason is one thing and the soul another, namely of a different nature and a different substance? Although he impiously raves that in Christ there was no mind or reason, but a soul without mind, and in its place the Word of the Lord, to fulfil the office of the mind, yet if he had prevailed at all, which God forbid, so that a common man, as we said, were believed to be triple, would not this most insane teacher have brought upon us a quadruple Christ, of soul, body, mind and God?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.4c",
+   "text": "4. Leaving aside these ravings, then, we confess Christ, God, the Word from eternity with the Father, made flesh, that is, made man, of a rational soul and body, the divine nature remaining in him unchangeable and unalterable, with the Father and the Holy Spirit, one whole, undivided from his flesh and his soul, rational as we said; not to be called double, nor triple, since not even a common man, one of rational soul and body, could ever be called double or triple, but in the singleness of his state he is one and one substance. So too that ineffable divine majesty of the Son of God is one in its person and substance, with its assumed soul possessed of its mind or reason, and with its solid and perfect body, admitting none of these double or triple designations from these most empty and most impious men, because of the unity or singleness in which it pleased him both to take up and to bear a man, and to make of himself, God, and of that [man] one Lord Jesus Christ, remaining with the Father and the Holy Spirit one God in the Trinity for ever. Of whom John the apostle says thus in his first Epistle (1 John 1:1): That which was from the beginning, which we have heard and seen with our eyes, which we have looked upon and our hands have handled, concerning the Word of life; and the life was made manifest, and we have seen, and bear witness, and announce to you the eternal life, which was with the Father and has appeared to us; that which we have seen and heard we announce to you, so that you too may have partnership with us, and our partnership may be with the Father and with his Son Jesus Christ."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.5c",
+   "text": "5. Let the cautious and prudent reader also note what is contained as said by him on the second leaf of the ninth quire of this codex (where this sign is). For since this man is of astonishing silliness and madness, and of most absurd impiety, it is a wonder that one so senseless could have had followers or hearers who were men of any sense. So that he may not confess the holy virgin Mary as θεοτόκος (Mother of God), let us carefully see what the empty man says: Nowhere, he says, did the council of Nicaea dare to say that God the Word was born of the virgin Mary; for it says: We believe also in one Lord Jesus Christ. Note that, since they had first set down [the name] Christ, which shows the conjunction of two natures, they did not say 'in one God the Word', but took a name which signifies both, etc."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.6b",
+   "text": "6. Since, then, Jesus Christ is to this very (council) nothing other than the Lord, which Lord is beyond doubt the Word of God and the Son of God, and who, made a complete man with his assumed body and rational soul, formed and begotten in the womb of that holy woman, and coming forth now wholly God and man, is inseparably one whole and one person: on what ground does this insane teacher call Jesus Christ even Lord, if to him he is not the Word of God? For lordship belongs to no one but God alone. Or did this distinguished doctor not know this? If, then, to him Jesus is not also God, from, in and with the very conception and birth, so that she is rightly the Mother of God, that is, according to the most correct definition of the ancient Fathers θεοτόκος, on what ground did he seem to him to be even Lord?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.7b",
+   "text": "7. Next, who told him, or where did he dream, that the name of Christ is a name signifying two natures, when among men this name rather expresses a man? For it is to be understood as said ἀπὸ τῆς χρίσεως, that is, from the anointing, as 'anointed one', which did not befit the nature of God."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.8b",
+   "text": "8. Add to this that piece of his inestimable silliness, in which he says that the holy council said: We believe also in one Lord Jesus Christ, the only-begotten, who was born of God the Father, consubstantial, that is, ὁμοούσιον, with the Father, who came down for our sake. Jesus, surely, as he would have it, is a man; let it be said, I ask, how to him, or in his view, he is consubstantial with God the Father, unless as God begotten of God the Father? Or again, how is he not God to him, who is of Mary? If he was born thus, how did the council of Nicaea think and declare [it], and how was it pleased to confess only so far as this word? What, then, is solid, what sound, what whole in him?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.9b",
+   "text": "9. Add also another raving of impiety, from one who says that those Fathers omitted to declare that they believed in God the Word, the only-begotten Son; but they said, he says, that they believed in one Lord Jesus Christ, consubstantial with the Father, God from true God, light from light, through whom all things were made: as though to him God the Word were not the Son, as is declared more openly in his preceding sermon. What is this emptiness of his? Or what madness? Or rather what absurdity in so inconsistent a discourse, no less foolish than impious? That to him the Word of God is not the Son of God; that to him Jesus is half God, half man, and yet the same cannot be the Word, the Son of God? Now he is consubstantial and born of God the Father, true God from true God, light from light; but afterwards having none of these as his own by nature, but sharing in another's divine dignity by mere naming, as a man born in time."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.10b",
+   "text": "10. Christian ears must surely be closed when it is said that the name of Son does not signify that Word of the Father which is from him and in him. On this, reader, attend to the testimony: God sent, he says, his Son, made of a woman, made under the law (Gal. 4:4); meaning, evidently, that since God is not born of a woman, the Word is not the Son to him, but another, who could be born by a woman's childbirth."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.11a",
+   "text": "11. Certainly earlier the judgement of the Fathers had pleased him, that Jesus Christ is consubstantial with God the Father, God from true God, light from light; and it had most rightly pleased him. What has suddenly struck him again concerning the Word of God, which was in the beginning with God and was God, that he should not be the Son of God? Or that Jesus Christ, who is consubstantial with God the Father, and true God from true God, and light from light, as he was very well pleased that the Fathers of the council of Nicaea had defined, should not be God, so that he must be understood and thought of as wholly and entirely one and the same and one, whatever he is, and whatever is said of him, and in whatever way he is spoken of? Who, although he was made man, as John the evangelist is a most faithful and truthful witness, that the Word was made flesh (John 1:14), and this is not in doubt. What this man feignedly blushes at must not be denied, that he was made under the law and took upon himself all the things that, as one made man, he had to bear; but it must not be denied, rather it must be confessed with all our strength, in such a way that these things are believed to have been taken up by him while the nature of the Godhead remained in him impassible in every respect."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.12a",
+   "text": "12. But who would bear with equanimity this other raving of his too, in which he says that Christ Jesus is his own Lord? His words are these: This I say, he says, so that you may know how surpassingly excellent and supreme a conjunction existed even in the infant himself, when the Lord's flesh was seen; for he was himself both the infant and the infant's Lord. Who was ever said to be his own lord? But since he wishes and strives to introduce a fourth person and substance into the holy Trinity, he is of remarkable stupidity, and stained with the blemishes of impiety."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.13a",
+   "text": "13. We also advise that his fourth treatise, which is contained in this codex, be considered more diligently and carefully; its beginning is this: The teacher who preceded us has set before us a sweet table of charity, etc. To look through the passages of it which we have taken care to set out here, the reader will find signs of labyrinths (that is, asterisks) placed beside them. For there, between Paul of Samosata and Photinus, his masters (striving to clear himself, as though a stranger to their teaching), he has laboured to show what the difference is, and he says: Paul indeed, in that he says Christ is a mere man, and had his beginning then, when he was born of the Virgin, etc. This whole evil of impiety was drawn by Photinus rather from Ebion, a Stoic philosopher."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.14a",
+   "text": "14. This man appeared in Asia while John the apostle was still alive, and dared to preach that Christ was an ordinary man born of Joseph and Mary, and that by the merit of his life he went before the whole human race, and for this was adopted as Son of God, asserting that he followed the authority of the evangelists Matthew, Mark and Luke. At that time John the apostle composed his gospel against him, in whose preface he says that in the beginning was the Word, and the Word was with the Father, and the Word was God (John 1:1). Then, going down below the preface, to show that the one whom those three evangelists had written of as a man is also God, he says: What was made in him is life (ibid., 4). And a little after: And the Word was made flesh (ibid., 14)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.15a",
+   "text": "15. This philosopher Ebion, then, was followed by Marcellus the Galatian; also Photinus, and in most recent times Bonosus of Sardica, who was condemned beforehand by Damasus, bishop of the city of Rome."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.16a",
+   "text": "16. Paul of Samosata, however, who was bishop of Antioch in the times of the emperor Aurelian, does indeed, it is true, define Christ as a man born in the common way, like others, of both parents; but he held and declared the Word of God the Father to be not substantive but uttered, or imperative, not, as the catholic faith holds, the Word in substance or essence consubstantial, that is, homoousios, the Son of God the Father."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.17a",
+   "text": "17. Photinus, however, held a view equal to that of the most insane Nestorius, not denying indeed that the Word of God is in substance, but [holding] that it dwelt from outside in a special way in this Jesus, who was born of Mary in the common manner of married people, and through him performed on earth all those miracles which we read in the Gospels. But 'Son-Father', which this most insane man speaks of without knowing what he is saying, Praxeas first, and not long after Montanus with his Prisca and Maximilla, declared."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.18a",
+   "text": "18. After these, Sabellius and Marcellus, at the time when the most impious Arius appeared, thinking that they ought to maintain a monarchy in the substance of the Divinity, deceived by an unspeakable error, dared [to say] that God the Father is himself his own Son, himself his own Father, himself his own Holy Spirit, himself incarnate, suffered, crucified, that he himself endured everything from the Jews, rose from the dead, and accomplished everything which we believe and confess that Christ did in his own person for the salvation of the human race."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.19a",
+   "text": "19. So the difference between the Samosatene and Photinus is this alone: that Paul held the Word of God to be a prophorikos and praktikos and energētikos logos, that is, an uttered Word, effective of power, not substantive, which the Greeks call ousiōdēs. But Photinus, Nestorius's master, does not deny that this Word of God is in substance, but will not have it be the Son of God; and he raves impiously that it dwelt in a special way in, or adhered to, Christ Jesus born of Joseph and Mary, and that he was nothing more than a man, one who surpassed absolutely all men by the merit of his life."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.20a",
+   "text": "20. The Roman Church names Photinus and the sharers in this sort of depravity Homuncionites, but calls the Sabellians, with their like among the older ones, Patripassians, because, as has been said, they hold the Father himself to be the Son himself by name of union, so that one and the same is sometimes Father, sometimes Son to himself, and also Spirit."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.21a",
+   "text": "21. Nestorius indeed differs from Photinus, his author, only in this, that he asserts that Christ was born of the Virgin Mary; but in all other respects he is wholly his follower, standard-bearer and front-line champion, and especially in what was mentioned above, that the Word of God is not the Son of God, nor ought to be called so, and that no one except Jesus born of Mary should be called Son of God, who, having been made the temple of the one dwelling in him, deserved to be called this from the undivided partnership and conjunction between himself and the Word of God, yet is not by nature Son of God, as one who obtained the privileges of the Divinity from this union, having them not by nature but by grace."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.22a",
+   "text": "22. This kind of impiety of his is contained and read not here in this chapter, but in other writings and treatises, inserted nevertheless in this codex. And hence the catholic who reads must be on guard against the changeableness and inconsistency which he uses to entice the hearer, whether from cunning or from witlessness it is not easy to know; but in any case it is clear that he is changeable and contradicts himself. And who would not recognise that such a man either, as a cunning trapper, must be fled from, or, as a witless man, being at odds with himself and confused by his changeableness, must in no way be followed?"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.23a",
+   "text": "23. Indeed, among those twelve chapters in which the holy bishop Cyril, writing to this same Nestorius, set out the right and sound faith, and to which he thought he should reply in contradiction to each one, the second chapter of his refutation must be reviewed. For there he says thus: If anyone says that in the conjunction of the Word of God which was made with the flesh, a change from place to place, or a conversion of the divine substance, took place, and says that the flesh was capable of his divine nature, or that the Divinity was partially united to the flesh; or again extends the flesh to infinity, uncircumscribed, together with the divine nature, so as to contain God, and says that the same one is by nature both God and man, let him be anathema. As if anyone as mad as he would not at least think of the angels themselves, who, as it is written, are fiery spirits; for it was said of them: Who makes his angels spirits, and his ministers a burning flame (Ps. 103:4)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.24a",
+   "text": "24. As for the angels, then, whom we read, and also believe, to have been sent often and at different times to various holy men, it is certain that, so that they could be visible to those to whom they were sent, they bore human form, having taken up bodies. But whether they took up only bodies, in which those spirits, by dwelling there for a time, fulfilled the ministry of rational souls, or whether they inspired animate bodies from outside, after the manner of prophets, it is not easy, and it is rash, to affirm either of these."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.25a",
+   "text": "25. This opinion, presumed as certain among uncertain things, and not at all expressed in the Scriptures, perhaps deceived Apollinaris of Laodicea, and afterwards the Arians (but not Arius himself), and Eunomius too, and lastly Macedonius, so that from this they held and declared that Christ the Son of God took up only the body of a man, not a soul as well, but that in place of a soul the Son of God, the Word of the Father, dwelt in that body he had taken up."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.26a",
+   "text": "26. If this is so, they were truly deceived by a foolish error of their own understanding; for that taking-up of humanity by the Saviour is found to be incomparable with this of the angels, far, and beyond how far can be estimated; for since this was to be for the redemption of the whole human race, it was necessary that the Saviour bear the whole and entire human nature which was to be saved, and raised to heaven with him, and to remain inseparably in eternal life; the whole, I say, of human nature had to be borne by him. But this temporary bodily assumption by the angels, for performing a divinely commanded office, in whichever of the two ways it was done, that is, whether they are said to have had bodies with souls or without souls, in no way harms the catholic faith."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.27a",
+   "text": "27. Although afterwards Apollinaris, as if correcting himself for the worse, confessed indeed that there was a soul in Christ, but raved with impiety that there was no human reason or mind in it, and that in its place God, the Son of God, was present."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.28a",
+   "text": "28. So many angels, then, and so often, as we have said, at various times, whether they took up bodies only or took up animate ones as well, could they ever be said or believed by anyone to have been changed and turned from that spiritual and angelic nature of theirs and made bodily, or even animal? Certainly not. What then is this mad teacher striving to thrust in here, to pour out mists upon the unlearned? So that if anyone says that the Son of God, God the Word, was, according to the Gospel, made flesh, or made man, he is at once charged as most impious, as declaring that the Godhead was turned into flesh."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp787.tmp787.opp-lat1.29a",
+   "text": "29. But let us see how impious and how empty is what he put last in this very chapter. He says, then: And if anyone says that this same one is by nature both God and man, let him be anathema. Wishing to introduce a double Christ, or else thinking incongruously, he did not know what he was saying. For he did not see that it could at once be objected to him that he had said that he is neither God nor man by nature; since the same Christ himself, being God and man, or rather, to say it more pointedly and more carefully, being man God and God man, is [so] only by nature. If, as it seemed to him, he is not by nature (and may so impious a saying be turned back upon his own head), he cannot be anything either, because what cannot be by nature can be nothing at all."
+  }
+ ]
+}

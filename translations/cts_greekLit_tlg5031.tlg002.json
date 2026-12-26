@@ -1,0 +1,1603 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg5031.tlg002",
+ "edition_urn": "urn:cts:greekLit:tlg5031.tlg002.ai-claude",
+ "source_edition": "tlg5031.tlg002.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Scholia et glossae in Nicandri alexipharmaca (scholia vetera et recentiora): AI translation (Claude)",
+  "author": "Scholia in Nicandrum",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg5031.tlg002.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.0.1": "Greek forms whose point turns on the word are transliterated in italics. Line 8: 'Altēs' may be a corruption. Line 22: the aetiology of *kerasai* plays on *keras*, 'horn'. Line 38: 'made it a leopard-strangling fate' echoes the poem's wording loosely. The editor's empty reference brackets '()' are kept.",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.40.1": "Line 87: Callimachus quotation has ἔαρ, apparently for εἶαρ; 'what burns' renders τὸ δαῦον, doubtful. Line 99: 'from the Theodosian Nicander' is obscure, probably a copy or edition. Line 57: ῥάδιξ glossed as 'rod' (branch). Line 103: 'the tip ... which closes the scabbard' renders τὸ κατακλεῖον τὴν θήκην (chape), uncertain. Line 50: ὕδω read as ὕδωρ.",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.106.1": "Line 106: 'cure for his standing still' renders ἴαμα τῆς στάσεως literally; στάσις may mean stagnation (of a horse at the stall, cf. Homeric ἀκοστήσας); sense uncertain. Line 124: φωτός taken as 'man/husband' per the scholion. Line 134: the variant given repeats the lemma in a different form (εὐτροχάλοιο λίνοιο vs λίνου). Line 149: the passage is confused (Meliphyllon/Melitophyllon/Melamphyllos, Phyllis/Phyllas); translated as it stands. Line 151: punctuation suggests 'how then did this man call it horned, not correctly?'. Line 155: 'rose oil' after 'iris ointment' looks inconsistent in the scholion itself.",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.163.1": "165: kepphos is an unidentified sea bird (perhaps a petrel), kept transliterated. 213: read Ἔμπληκτον. 220: the 'howl' of Ida refers to the mountain goddess (Rhea); the bracketed sense is interpretive. 224: βοη θήματα read as βοηθήματα. The empty () are the edition's blank references.",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.225.1": "Line 233: ἐνεψιήματα for ἑψιήματα. Line 260: empty brackets () in the edition mark an omitted reference (Homer, Od. 24.402). Line 282: παὶ read as καί. Line 249: φαρικόν may be a corruption. Line 287: φυσέλου is obscure.",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.288.1": "288: the lemma ἀνομβρήεντος ('rainless') is glossed πολυόμβρου ('of much rain'), apparently contradictory; the Homeric quotation is Od. 6.43 (of Olympus). 293: ἀλεξιφάρμακοι ('antidotal') seems an odd gloss on φαρμακόεις; possibly corrupt. 312: 'διὸ καὶ ἀφρόνως εἶπεν' ('wherefore he also spoke foolishly') is obscure and may be corrupt. 337: χαλινά/χαλινοί taken as the corners of the mouth; λίτρῳ read as νίτρῳ (soda). 329: λίτρη taken as a pound weight. Editorial empty references () kept.",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.351.1": "Line 356: Homeric citation reference is left blank in the edition (). Line 376: *kniphe* as read; the etymology plays on *knizo*/*knyzo* 'itch'. Line 409: 'its pistil' is supplied by sense; the Greek says only 'made [it] like'. Line 410: *lysis* ('raw *lysis*') is unclear, perhaps corrupt for a meal or plaster. Line 418 precedes 417 in the edition's order and is kept as given. *chalina* (418) taken as 'mouths' (lit. 'corners of the mouth/bits').",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.420.1": "424: the lemma's *boukeraos* is taken as fenugreek (βούκερας). 433: the Callimachus fragment is here referred to garlic; text of the derivation μὴ κονεῖν/ἀκονεῖν is as given. 444: πληροῖς seems out of place, perhaps corrupt. 446, 448, 455: empty brackets () kept as in the edition. 459: ἀποοβῶν read as ἀποβοῶν 'shouting'; uncertain. 458: κωμάζειν explanation is odd but rendered as given. 466: στεῖαι uncertain. 481: παρῇτήσατο read as παρῃτήσατο. 455: κύπριον oil taken as henna oil.",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.490.1": "495: 'ο οἶστρος' (the *oistros*, gadfly/frenzy) arising from the leech is obscure; translated as it stands. 515: the explanation 'because it is beneficial' fits θαλερήν rather than θολερήν; text may be disordered. 526: ὅλκους is doubtful (perhaps βώλους). 547: Homer reference is empty in the edition (Il. 2.756).",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.548.1": "548: χαμαίπιτυς rendered 'ground-pine'. 567: the remark on writing τὶς 'with the s' is obscure as transmitted. 570: λαχειδέος may be corrupt; alternative explanations given by the scholia. 578: κέρβερος as a name for the toad is unusual; kept as the text has it. 594: λιθάργυρος = litharge (lead oxide). 604: ὀρεο σελίνου read as ὀρεοσελίνου 'mountain celery'.",
+  "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.605.1": "611: the reference to Theophrastus is left blank in the edition (). 616: the scholiast glosses μοχθήεντα; the transliteration in the English follows the lemma. 609: 'those of the *side*' presumably means the shoots of the pomegranate."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.0.1",
+   "text": "Some entitle the poem 'On Deadly Poisons', others 'Antidotes' (*Antipharmaka*), others 'Remedies against Poisons' (*Alexipharmaka*); for Nicander himself says (4): 'easily [would I tell] you remedies against poisonous drinks'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.1.1",
+   "text": "Even if not of neighbouring lot: it is Nicander of Colophon speaking to Protagoras of Cyzicus, and the sense is: even if we do not hold the allotted lands of our cities near one another in Asia, still I do not think it unfitting to address you. By 'peoples' he means the gatherings both of the ancestors and of the founders."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.2.1",
+   "text": "By 'towers' one must understand the cities, but not the battlements, which is what they properly signify; for the statement is incongruous if the peoples built the walls for the sake of the battlements and not for the sake of the cities. 'Of neighbouring lot' [means] dwelling together with those who hold their own lots. *Teōn* is not correctly placed; for it means 'of whom?'; Homer (): 'and from what (*teōn*) parents are you?'; but he means to say 'of which'. Tzetzes: *teōn*, *tōn*, *hōn* in Doric; it is correct. 'Shoots' [means] the offshoots, the families; for a human being grows like a plant. 'Towers' [means] the cities, from a part, the walls."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.3.1",
+   "text": "Long: extended, great; for Cyzicus and Colophon are far from one another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.4.1",
+   "text": "Remedies against poisonous [drinks]: 'I would tell the defences against poisons', instead of 'I would tell both the harmful and the helpful plants'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.5.1",
+   "text": "And which [poison] men: he should have said 'which [feminine]', [that is] the drinks, but he shifted in the Homeric manner to the neuter of the same word; for with reference to the destructive poisons he said 'I would tell the defences against poisons'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.6.1",
+   "text": "Much-tossing: much-troubled, from *strobein*, 'to toss' the ships, that is to trouble; by insertion of the *i*, [a form of] *polystrophos*, the one that has many turnings."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.7.1",
+   "text": "Under the navelled Bear: for Cyzicus is more northerly than Colophon; and he calls the north pole the 'navel' as being the very middle, or [calls so] the Bear itself on account of the chorus of stars lying beside it; he said 'navelled' because it lies at the middle of the north. Some, since the region under the Bears is thought to be richest in pasture, say that 'navelled' is used for 'nourishing'; for 'navel' (*omphalos*) is named from *omphnē*, which is nourishment, from which Demeter too is [called] *Ompnia*; others [take it as] the Cretan [one]; for Omphalos is a place in Crete, as Callimachus also [says] (): 'it fell, divinity, from [you], whence the Cydonians afterwards call that the Omphalian plain'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.8.1",
+   "text": "Chambers of Lobrine: sacred underground places dedicated to Rhea, where those who worship Attis and Rhea, cutting off their genitals, deposited them; the Lobrina are mountains of Phrygia, or a place of Cyzicus; for there are two mountains at Cyzicus, Dindymon and Lobrinon. Lobrine: so Rhea is called, from the mountain of Cyzicus which is called Lobrinon, where there is a temple of Rhea. Of Attis: it is related that Attis was a Phrygian shepherd, and as he tended his flocks and sang hymns to the Mother of the Gods he was loved by her, and indeed, appearing to him often, she deemed him worthy of honour; Zeus, vexed at this, killed him, not openly, out of respect for the Mother, but by sending a wild boar; she, lamenting him, buried him, and the Phrygians mourn him in spring. Just as from *Altēs* [comes the genitive] *Alteō*, so from *Attēs* [comes] *Atteō*, or as from a circumflexed [form], as *Hermēs*, *Hermeō*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.9.1",
+   "text": "Of Creusa: Ion [was son] of Creusa, daughter of Erechtheus, and of Apollo; from him the Athenians [are called] Ionians, and many cities Ionian; and Colophon is [a city] of Ionia."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.11.1",
+   "text": "Sitting: it is also written 'sitting [feminine] beside the rich temple of the Clarian god'; for Claros is named from the place having been allotted (*keklērōsthai*) to Apollo, or because there Zeus, Poseidon and Pluto cast lots, or because there Manto wept (*eklausen*) with her husband Bacchiades on account of the desolation of the place."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.13.1",
+   "text": "May you learn: instead of 'learn', that is, understand, know; an optative instead of an imperative: hear, learn. Aconite is a little root of a plant like dog's-tooth grass; the drink of it, being bitter, makes the whole mouth pucker, gnaws the heart, and cuts short the breath through chilling of the lung, producing continual hiccups; and so, hindering the stomach, which is ever in motion, it closes it, and fills the belly and the colon with wind; it brings throbbing to the temples, heaviness to the head and sweats to the limbs, and makes [people] senseless and weak. Aconite is a kind of plant which they call, from what befalls, 'leopard-strangler' (*pardalianches*), because the leopard is killed by it, since it has human dung as its antidote; and leopards do not eat [it] unless they have the dung nearby, so that they may take the remedy at once; so the herdsmen hang the excrement from trees, and then, when the leopards have eaten the aconite and rush at the dung, the shepherds pull it up, and leaping about, that is jumping at it, they die; Aristotle relates [this] in the nineteenth [book] On Animals (). May you learn: they say aconite grew from the vomit of Cerberus; for it is related that Cerberus, brought up from Hades, could not bear the rays of the sun and vomited, and from the vomit this plant came into being. The Acheron is a river at Heraclea in Pontus, where Heracles brought out the hound of Hades, and the hill is called Aconitus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.14.1",
+   "text": "Of Eubuleus: [that is] of Hades, by euphemism."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.15.1",
+   "text": "And Astyra: *astyra* are small towns, and [it is also] a place so called; Priolaus was son of Lycus, king of the Maryandeni, who died at Heraclea in Pontus when Heracles was warring against the neighbours; in his name his father named the city, which is near Heraclea."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.16.1",
+   "text": "Heavenly upper lip: either the hair above the lip, or the upper part, that is, the palate (*ouraniskos*), by catachresis."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.19.1",
+   "text": "Distress: by the misery of the affliction the tip of the heart is gnawed. Tip of the lowest: of the lowest belly; the poison rising at the tip and unclosed mouth of the lowest belly; and the mouth of the belly is the stomach; he expressed it poetically. He says the affliction sets upon the mouth of the belly, which indeed is always open."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.21.1",
+   "text": "Of the vessel: of the mouth of the belly, which some call the heart, others the receptacle of the intestines for food; but he means the colon."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.22.1",
+   "text": "And the gate is closed: the entrance of the large intestines is blocked; for this is what he says, that the receiving parts for food are blocked because of the pain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.24.1",
+   "text": "Sweat trickles down from the moist: there always follows in those who have drunk aconite a wet dripping from the eyelids and limbs; and the belly, filled with wind and disturbed, expels most of the winds upwards and sends the rest downwards, and these, settling at the navel, block the belly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.27.1",
+   "text": "And heaviness in the head: [there is] much flatulence, heaviness of the head, and throbbing of the temples. 'Double' instead of 'he sees double', as happens to those darkened by drunkenness; so, he says, the one who drinks the poison is weighed down by it, like a man suffering a hangover."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.30.1",
+   "text": "Wild fruit: here he means the grape, instead of 'making wild', since wine makes [men] wild, just as the wild and mountain [grape] is spoken of. Squeezing out, that is pressing the grape, the Sileni; those whom we call Satyrs the ancients called Sileni, from *sillainein*, which is to revile; and it is written with an *i*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.31.1",
+   "text": "Of the horned: because the ancients used horns in drinking instead of cups, whence 'to mix' (*kerasai*) is also named; or on account of the bull-like [state] of drinkers, that is the strength from wine, as though they had horns; and Dionysus is also called bull-horned."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.32.1",
+   "text": "Armed: instead of 'made drunk'; Hippocrates too called wine-drinking 'arming' (*thōrēxis*) ()."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.34.1",
+   "text": "Along the Nysaean slope: that is, along the slope of the Nysaean mountain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.35.1",
+   "text": "As they are darkened: so, he says, those who have eaten aconite also become senseless."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.36.1",
+   "text": "This one: this plant, aconite, they also call 'mouse-killer', because it kills the mice that lick round it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.37.1",
+   "text": "*Hyrakes*: mice, among the Aetolians; for the pig is called *hys* and *hyrax*, and here he called the mice *hyrakes* because their snouts resemble pigs'. 'Lickers' [means] those that lick round; and *anigroi* [means] grievous."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.38.1",
+   "text": "Aconite is called 'leopard-strangler' because leopards, having tasted it, are choked like those being strangled; human dung cures them. Herdsmen and cattlemen gave it the name leopard-strangler, since for monstrous beasts, that is for great leopards, they made it a leopard-strangling fate; 'cattlemen' (*boupelatai*) are the cowherds, from approaching (*plēsiazein*) the cattle and keeping close to them. One should know that the leopard, if it eats aconite, is killed; so it does not eat of it unless it has human dung nearby; for it uses this as an antidote. So the herdsmen hang the dung on a tree at such a height that the leopard cannot reach it by leaping; the leopard, seeing the dung and confident that it has the antidote, eats the aconite, then rushes to use the antidote and does not reach it because of the height; so, leaping and jumping and unable to get the remedy because of the height, it dies or grows weak; for the animal is weak by nature; and so the herdsmen slaughter it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.40.1",
+   "text": "'On the spurs of Ida': in the regions of Ida; the peaks, that is the heights, of Ida are four, Phalakra, Lekton, Sigeion, Gargaron; Phalakra is a headland of Ida; hence Lycophron too says (): 'the Phalakraean maidens'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.41.1",
+   "text": "'Female-killing', because, if it touches a female part, it destroys the animal; he says that aconite, placed in the genitals of any female animal, becomes food of destruction. *Kammoron*: killing by an evil death. 'And on the Akonai': in the places where whetstones (*akonai*) are produced; these whetstones some say are produced at Heraclea, others at Hermione, others at Tanagra."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.42.1",
+   "text": "*Horonkoi*: the elevated places, from mountainous places having bulks (*onkoi*), or the places that have heights. From here are told the remedies and antidotes for aconite."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.43.1",
+   "text": "'Therefore of lime somewhere': he comes to the remedies for a draught of aconite, and says that a handful of unslaked lime mixed with wine will help the one who has drunk [it]; for *titanos* is unslaked lime."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.44.1",
+   "text": "'When tawny nectar': when you draw off yellow wine into a bowl by measure, meaning having measured [it]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.46.1",
+   "text": "'Of the shrub': either of the bushy one, or of the one having bushy leaves; 'stalks': shoots."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.47.1",
+   "text": "'Of green horehound': there are three kinds of horehound, and he makes clear which he means to speak of; so he says the honey-leaved, and this is bitter; boil its leaves in wine, having filled the hand; or of southernwood, and having filled a cup give [it] to drink."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.48.1",
+   "text": "'Of the evergreen': because the plant called *chamelaia* (ground-olive) is always green; of rue there are two kinds, and it is unclear which he means; but this too, taken to the amount of a half-hollow handful and boiled with wine or honey and drunk to four cups, that is *kotylai*, helps."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.50.1",
+   "text": "'A glowing lump': red-hot iron, that is, heated; quenching [it], he says, drink in water. By 'lees' he means the slag. Every liquid is called a dipping (*bamma*); note that *bamma* alone is vinegar; but if with something, it indicates what it is mixed with. He calls the slag of iron 'lees', which the flame of the fire in the furnace has separated from the iron. 'Of the crucible twofold': for part of what is smelted is pure, and part impure; therefore he also said 'twofold'; and quenching this too in honey, give the patient the quenching-liquid of it to drink, and also the dipping of gold or silver that has been beaten and is boiling-hot. 'And that of furnaces': which within the furnaces of the smelter the flame of the fire drove apart in two. 'At other times of gold': and the quenching-liquid of gold or silver, drunk, helps; *lignys* is properly the smoky part of the fire, but here the flame itself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.55.1",
+   "text": "'Of leaves': *thria* are properly the leaves of the fig, as *oinara* are those of the vine, but here he means those of the ground-pine, which is also called *onogyros* and *sideritis* and wild violet. By *onitis* he means marjoram; there are two kinds of marjoram, the one we use, which is also called cultivated, and the one asses eat, which he has adopted, which is also called *onitis*; he bids [one] take its leaves filling half the hollow of the hand, or of *polyknemon*, or of ground-pine, and give [them] to drink with four *kotylai* of wine."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.57.1",
+   "text": "*Radix*: the rod; *polyknemon* is the name of a certain small plant among the root-cutters, and those who wrote on root-cutting say there are two varieties of it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.59.1",
+   "text": "'Marrowy': the melting-down of fowls' flesh from boiling, or what has become like marrow from boiling; he bids the domestic hen be boiled until its flesh melts and becomes like juice, and then the broth be administered."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.62.1",
+   "text": "'And of an ox': and having boiled the flesh of a calf that is plump and abounding in fat, fill the drink with the broth; for such broth helps exceedingly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.64.1",
+   "text": "'Of balsam': he says one should drink the juice of balsam with woman's milk or with water."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.65.1",
+   "text": "'Of a female foal': of a woman who has borne her first child; for he does not mean a mare at all; that woman's milk is useful, Erasistratus too attests in his [work] On Poisons. The plain order: pouring into the drops of balsam a draught of milk of a female foal, that is, of a woman."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.66.1",
+   "text": "'Pours out': vomits first, having drunk each of these, administered usefully not simply, but after vomiting. *Panaergea*: idle, uncooked, unworked, undigested."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.67.1",
+   "text": "*Derkeunes*: that sees while sleeping; he means of the *derkeunes skinax*, that is the leaping hare, which sees while sleeping, like the lion and the snake."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.69.1",
+   "text": "'At other times also of the mulberry': he directs [one] to take the roots of the mulberry too and pound them together in a wooden mortar, and boil with wine and give to drink with honey; he does not mean simply the roots of the mulberry, but the bark of the root."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.74.1",
+   "text": "The colour of the poison white lead resembles rich milk freshly milked into a cup and still foaming."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.77.1",
+   "text": "*Pellides*: bowls, shepherds' vessels into which the milk is milked. Homer (): 'about the milk-full pails'. *Gronai*: hollow, deep and capacious."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.78.1",
+   "text": "Of him, he says, who takes the poison of white lead, the insides of the jaws, and where the gums are wrinkled, the foam of the white lead approaches, astringing. Otherwise: he means not the outer [jaws], but the inner, where the teeth are; hence they are also easily wrinkled, chilled by the white lead, as if dried; for its foam, being fine-particled, settles round the gums."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.79.1",
+   "text": "'And around the trail': periphrastically, the length and extension of the tongue; the tongue, he says, grows rough, and the lowest isthmus, that is, the last, namely the tonsils, which are said to be near the throat, dries up somewhat or grows rough."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.81.1",
+   "text": "'And dry': coughing, through the *chelys*, that is the chest, he makes the bringing-up of belches ceaseless; Hippocrates too: 'he coughs up and belches frequent wind'; and the sounding-board of the lyre is called *chelys*. *Chellyssetai*: the chest suffers. Otherwise: *chellyssetai*, that is, coughing he brings up [matter] through the chest."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.82.1",
+   "text": "*Ablemes*: meaning feeble, as from *blemainō*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.84.1",
+   "text": "'A wandering of another form': he sees a strange wandering; he says a visual fantasy arises when no actual things are present, and he seems to see with his eyes, imagining things not actually present."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.85.1",
+   "text": "'Drowsy': at other times, as if sleeping, the body grows cold and chilled all over, weighed down with sleep, and yielding to exhaustion he is overcome."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.87.1",
+   "text": "'Of the *premadia*': *premadia*, *orchas* and *myrtine* are kinds of olives, and it makes no difference whether one takes the oil from these or from whatever [kind]; those who have treated these matters at least prescribe [it] plainly, meaning openly. *Eiar*: by the younger [poets], blood, fat; and Callimachus called the blood of the olive what burns: 'often from the lamp they licked the rich *ear*'. And the *myrtine* is an olive having small fruit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.91.1",
+   "text": "'Old woman': skim off the curdled foam of the milk, that is, skim off the curdled part of the milk; *graus* is the skin forming on milk, since it wrinkles, as it happens that old women's bodies are wrinkled; remove what floats on the milk, which the Sicilians call *syphar*, and so give the milk to drink."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.93.1",
+   "text": "'With juice that spins': with the juice of mallow, drawn out like a spun thread, with wine, sate the one who is faring badly, that is, the one who is ill or suffering."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.95.1",
+   "text": "He bids [one] wash ash from vine-twigs and strain it through a reed basket, and having warmed it with water give [it] to drink; for the ash, that is cinders or lye, seems to cleanse from the body all of the white lead that is plastered onto the innards; *rhymma* is the cleansing agent, the sediment, the dirt; and he says the vine-ash is washed and filtered in the folds of a newly woven basket because of the mud."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.99.1",
+   "text": "'Hard things from the *perseia*': it is also written 'dry things from the *perseia*'; in the shells of the *perseai*; most call it a stone; it is like a nut; so Theophrastus in the fourth [book] of the Plants () called it a nut, and all things having a woody shell are called nuts. He said *perseies*, the old [reading] transcribed from the Theodosian [copy of] Nicander."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.101.1",
+   "text": "While the others relate that Perseus planted the *perseia* in Egypt, as Callimachus too: 'and the third, named after Perseus, whose sapling he planted in Egypt', Nicander says it was planted in Mycenae. 'Fertile [neck] of Medusa': since the neck of Medusa the Gorgon, cut off, gave birth to Chrysaor and the horse Pegasus, as Hesiod (); for from her blood these were born."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.103.1",
+   "text": "*Mykes* is properly the tip of the sword, which closes the scabbard. Otherwise: he says Mycenae was named from the sword's cap (*mykes*) having fallen, but some from a heroine Nymph, whom Homer too mentions (): 'Tyro and Alcmene and fair-crowned Mycene'; and Langeia is a spring of Argos. 'For the son of Zeus': for Perseus; seeking the hilt of the sword he chanced upon the spring."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.106.1",
+   "text": "'With *akostai*': with roasted barley; he means to speak of the barley-gruel (*ptisane*); so *akostai* are barley, from making a cure (*akos*) for the sick when drunk; whence also *akostesas*, as if 'having fed on barley', or 'having found a cure for his standing still'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.107.1",
+   "text": "'Gerraean': Arabian; for Gerrha is a city of Arabia. 'The outpouring of frankincense', since the tear of the frankincense lies around the branches."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.108.1",
+   "text": "'Of the nut-tree': some [take it as] the one so called among us, others as some other tree bearing fruit with a woody shell; *karyon* is used by the same name both of the tree and of the fruit, just as *elaia* [is used] both of the wild olive and of the [olive] that is eaten."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.109.1",
+   "text": "'Of the elm': 'the tear' [is understood] in common; at Athens boys with both parents living are called *oschophoroi* (branch-bearers), competing by tribes, who taking vine-branches from the sanctuary of Dionysus used to run to the sanctuary of Athena Skiras; but here Nicander calls the branches of the elm *oschai*. *Oschai* are properly the branches of the vine, but here by extension he has called the branches of the elm too *oschai*. *Kommi* is gum; for such is its consistency, like that of gum."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.111.1",
+   "text": "The sense is this: so that, he says, he may vomit some things and digest others, relaxed in heated waters, that is, in baths; for when sweat moistens the body, that is, after he has sweated in the softening-room, so that he may at once step into the bath, and stay a long time, until he is relaxed and digests thoroughly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.115.1",
+   "text": "'Of the blister-beetle': blister-beetles (*kantharides*) are the dung-bearing and grain-destroying creatures called beetles (*kantharoi*), whose smell is like poured pitch, that is, liquid pitch, and whose taste [is like] cedar-berries; so on no account, he says, should you accept that drink; and the shavings of the cedar he calls cedar chips."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.119.1",
+   "text": "Meaning: sometimes they cause a biting on the lip when the watery drink has been drunk, sometimes about the lowest and furthest parts of the stomach, that is, about its mouth, or about the gullet; now some call the belly the gullet, others the gate, others the receptacle of foods; and from *stomia* by syncope comes *stoma*, as *meria*, *mera*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.123.1",
+   "text": "'Cartilage': the gut of the stomach, whence we also say hypochondria, or a part of the chest, after which are the hypochondria; and 'is bitten' [is understood] in common."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.124.1",
+   "text": "'And a wandering for him (*phin*)': *phin* is redundant; and periphrastically 'the ways of the man' instead of 'the man (*phos*)', that is, the husband."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.126.1",
+   "text": "'Like the down': thus their opinion runs, as the flower of a thistle; *gereia* are the white and grey-looking flowers, and *pappos* their stalk, from which they break off and fall, or the structure itself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.128.1",
+   "text": "To this poisoned man, he says, you, having made a *kykeon* (posset) of pennyroyal with the river nymphs (that is, pennyroyal with water; and *empleden* instead of 'having filled'), should give it, that is, offer it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.130.1",
+   "text": "'Of fasting Deo': one should know that when Kore, that is Persephone, was carried off by Pluto, her mother Deo went about fasting, searching for her, and she was received in the house of Hippothoon, who was the son of Poseidon by Alope daughter of Cercyon, by his wife Metaneira, and this Metaneira set a table before her and mixed wine for her in her affliction, but the goddess did not accept it, saying it was not lawful for her to drink wine in the affliction of her daughter, and she bade her prepare a *kykeon* of barley-meal, which she accepted and drank; and a certain Iambe, a slave of Metaneira, seeing the goddess dispirited, spoke laughable words and certain jests to make the goddess laugh; and the things said by her were set to iambic metre, which she first spoke, and from her iambics too received the name by which they are called; Iambe was the daughter of Echo and Pan, Thracian by race. 'Toilsome drink', the one given in suffering; that Demeter drank the *kykeon* with pennyroyal and the goddess laughed at the mockery of Iambe is told in the hymns attributed to Homer ()."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.132.1",
+   "text": "'With jests': under the playful words of the Thracian Iambe, and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.134.1",
+   "text": "'Of well-rounded flax': that is, the head boiled with seed of flax, that is, with what is called linseed; it is also written 'of well-rounded flax' (*linoio*). *Moroen* either what is made and boiled with toil, or *moridion* instead of 'fitting', which one might take in the sense of 'advantageous', or what suits the affliction. Homer (): 'since he spoke fittingly'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.135.1",
+   "text": "'Of the she-goat': of the wild goat."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.137.1",
+   "text": "'Into vomiting': meaning, eat your fill until you vomit, and bring up the poisons all together from below by reaching in (*emmateon*), sending the fingers down through the mouth into the throat; for *emmattein* is to send the fingers down into a hollow place. Homer (): 'near is a man, who most of all touched (*epemassato*) my heart', that is, laid hold of the soul, and as it were put a hand into it. Otherwise: *emmatein* is to send down into something and to touch certain things; so he means to show that one should force vomiting by sending down the fingers, while what was taken still lies in the belly and has not yet passed through the gate toward distribution; for then the poison will be brought up together with the food itself. 'Polluted meals' instead of 'undigested and foul'; and you should bring up the meals polluted by the venomous poisons in the gate of the belly, sending down the fingers."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.139.1",
+   "text": "Putting newly milked milk in an instrument, give an enema, he says, through the seat, so that you may irrigate the belly; for *aphordia* are excrements, as it were things away from the road, just as *apopatemata* too are things away from the path (*patos*), that is, the road. Homer (): 'avoiding the path of men'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.142.1",
+   "text": "He bids [you] cut green vine-shoots with the leaves and, having boiled them in must or honey, give them to drink; for this should be accepted."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.145.1",
+   "text": "'Little roots of crumbling earth': of stony and mountainous earth; for in such earth the plant grows."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.146.1",
+   "text": "Having roughness throughout. 'It flourishes on high', that is, tall in its shoots; so give such a plant, that is, the scorpion's-tail (*skorpiouron*), to the poisoned man to drink, boiled with honey."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.147.1",
+   "text": "The *molothouros* is a plant, and evergreen; hence Euphorion too says: 'hares used to sleep among the evergreen *molothouroi*'. *Enischna* stalks instead of 'thin': it makes reed-like and slender stalks; for plants that run up to a height make slender stalks."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.149.1",
+   "text": "Parthenia is not the whole of Samos itself, but a certain earth found in it. *Phyllis* is what is called *geophanion* in Samothrace and was called *Meliphyllon*, but Nicander calls it *phyllis*; so he bids [one] take four drachmas of Samian [earth]. For Samos was called Parthenia, and Phyllis is one of the Nymphs. He means the Samian 'star', which a ram is thought to have found in Samos; for Phyllis is Samos; or he calls the plant particularly *phyllas*, which some call *melitophyllon*, whose useful part is called 'star'; or then Phyllas is Melamphyllos."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.150.1",
+   "text": "'Of the Imbrasian': of the Samian (for the Imbrasus is a river in Samos), which a ram is said to have found, and the more useful part of this is called 'star', from which Nicander wants us to take."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.151.1",
+   "text": "A lamb is one not yet having horns; how then did he call it horned? Not correctly. The Chesians first settled in Samos, then the Astypalaeans."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.153.1",
+   "text": "'Double': he bids [one] give a double draught of the four drachmas, that is, of eight drachmas, and with the decoction give sprigs of rue, and rose ointment or iris ointment."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.155.1",
+   "text": "'Kneading' instead of mixing the Parthenian earth, or soaking it with rose oil. Otherwise: with the ointment made from iris, that is, oil; that is, having mixed the rose oil, anoint with sprigs of rue."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.157.1",
+   "text": "'Should taste': he addresses as to a second person about some third; and he speaks of the wild coriander, the plant; for there are two kinds of it, cultivated and wild, of which the cultivated is fragrant and pleasant, and the wild is close to the cultivated, but broader-leaved and taller and having many side-shoots and many roots and many flowers, and this, eaten or drunk or taken in any other way, is deadly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.158.1",
+   "text": "He said 'senselessly', that is, foolishly and without experience; for the juice of the coriander, being foreign to the taste, cannot escape notice when given, unless someone of his own choice should wish to take it in a time of crisis."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.160.1",
+   "text": "'They rave': they cry out violently in public; and Homer (): 'why do you rave before?'; and Aeschylus (): 'do not be loud-mouthed'. *Paraplenges* instead of 'out of their minds', and the order is 'stricken by the gadfly'; the gadfly is a creature like a very large fly, having a long sting."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.161.1",
+   "text": "'Shrill song', the strained and loud one. *Atarmyktoi*: fearless; the word is compounded from *tarbos* (fear) and *myein* (to close the eyes)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.163.1",
+   "text": "Pramnian wine [is wine] from the Pramnian vine, which some also call *psithia*. *Autokrees* instead of 'self-mixed', unmixed, undiluted."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.164.1",
+   "text": "Instead of: the bowl filled with sea water."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.165.1",
+   "text": "It is also written *alalen* ('speechless'), either because it is deprived of speech, or because it gives birth without groaning. *Ortalichoi*: here he means the hens; for it is not the young that lay eggs, but the full-grown; and he bids [you] empty the egg and, mingling sea-foam with it, mix it; this foam, being the food of the *kepphos*, also becomes a cause of its death; for the fishermen, splashing up the sea water with their hands, force it to produce foam, and they hold this out treacherously to the *kepphos*, and it, eager to take the foam, comes into their hands and so is caught; the *kepphos* is a sea bird like the gull, which, as has been said, is caught by the fishermen; for when they stir and make foam, it comes to the foam, and so is caught. 'Gentle birth-pang': the one free of violence, since they give birth without pain"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.171.1",
+   "text": "*Agleuken*: not sweet, and bitter, and deprived of *gleukos*, that is, of sweetness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.172.1",
+   "text": "*Atmeuein*: to be a slave, to be subject; for slaves are [called] *atmenes*. That the sea and fire are slaves to the winds, evidently by divine law, both Heraclitus and Menecrates have said."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.174.1",
+   "text": "*Argestas*, that is to say, the winds. *Achyneton*: the widely poured; for the α is intensive. So Heraclitus too wishes to set out by these [words] that all things are opposed to one another according to him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.175.1",
+   "text": "*Akosmeessa*: the disorderly, the unruly, the one that does not move in order. *Philorgos* because of its currents: the one that loves to rage and to swell and to be mad because of the great waves."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.176.1",
+   "text": "'Rules over ships': for vessels are subject to the sea, and wood to fire. *Emphthoreon aizeon*: of the young men who perish in the sea."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.177.1",
+   "text": "And wood obeys and submits according to the ordinance of hated fire; he does not call fire hated in general, but hated by the wood, because it is destroyed by it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.178.1",
+   "text": "*Atmenion*: much-laboured and much-worked, either what is produced with much toil because of the preparation of the oil, or what slaves and farmers prepared; others [take it as] the sea water, since it was also said above: 'and which is a slave' (172). He bids [you] mix oil with newly trodden wine and drink it, or snow with must."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.180.1",
+   "text": "*Zanklai*: the sickles of the grape-harvesters."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.181.1",
+   "text": "*Rhysaleen*: the wrinkled, that is, the ripened and mellow. *Edanoio*: of the sweetest, of the must. *Psithia* is a kind of vine, which is also called Pramnian. *Elinoio*: of the branch of the vine."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.182.1",
+   "text": "'Cutting': cutting, they tread and press at the season when the bees, falling with a whirr on the grapes of the clusters, feed on the must."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.183.1",
+   "text": "The *pemphredon* is a creature of the wasp kind, larger than an ant but smaller than a bee; it is winged and has its surface variegated with white and black; it feeds in the mountains, plucks all kinds of flowers from the bushes in the glens, and, carrying [them], flies down into hollow oaks. The *bembides* too, of the wasp kind, are a sort of bee, which some call *bembikes*; all these are kinds of bees, which feed on the clusters when they are ripe."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.185.1",
+   "text": "*Kekas*: the fox, that is, harmful, mischief-making, knavish, or mocking; Callimachus: 'with a *kekas* tongue'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.186.1",
+   "text": "Of hemlock. Some call this *koriannon*, others the anise-like [plant]; its sign is heaviness of the head. *Phoinon* instead of 'reddened', or deadly, *phonion*, by pleonasm of the ι."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.189.1",
+   "text": "Stumbling with their legs they walk on their hands, that is, falling they prop themselves on them."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.191.1",
+   "text": "That is, the parts further in and further down from the mouth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.192.1",
+   "text": "The arteries, he says, throb greatly, which before, when strong, contract."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.193.1",
+   "text": "*Atizei* instead of *atenizei* ('gazes'), here 'looks', or 'draws', that is, draws in the air and breathes little, although Homer used it of agitation, saying (): 'dismayed at the dear sight of his father'. It is also written *alyxei*, as: 'he will escape a little air'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.194.1",
+   "text": "*Katebolon*: fainting, having his final fate; he, as if in collapse and looking downward through faintness, drawing in little air with his breath, seeing death, falling down."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.197.1",
+   "text": "'Prepare a vessel, putting in', instead of 'sending in'; by not saying what kind of clyster, it is clear he means an ordinary one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.198.1",
+   "text": "'Of Tempean laurel': Thessalian, because the plant was first found there; and he said 'crowned the Delphic hair' because the maiden, pursued by Apollo, was changed into this plant, from which it also has its name. For the maiden was called Daphne, and Apollo, seeing her changed into the plant, crowned himself from that very plant. And he says: or from laurel give a drink, in common construction, that is, give laurel-oil to drink."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.201.1",
+   "text": "He calls the nettle *knide*; both [names] are said from 'itching'; for *akalephe* too [comes] from *kalphesthai*; there is also a sea creature called *akalephe*. He says, then, that you should grind nettle seed with pepper and give it to use, because it is very heating."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.202.1",
+   "text": "'Staining with pine-bitter juice', instead of mixing with the bitter juice; and he means the Cyrenaic."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.203.1",
+   "text": "The oil produced from the iris plant; and he calls [it] iris-unguent; this plant is fragrant. He has left out the quantity of the dose."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.204.1",
+   "text": "He bids [you] also grind the root of silphium with white oil and give it to drink; some also call silphium Cyrenaic root, from which the juice comes; but here he speaks of the root."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.205.1",
+   "text": "*Melizoros* instead of honey-water."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.206.1",
+   "text": "And of milk the frothy part, that is, the surface part and curdled like foam, give, warming the vessel gently over the fire, that is, heating it, so that you may make it lukewarm."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.207.1",
+   "text": "The construction is thus: and you would ward off and drive away the burden from the deadly *toxikon*. *Paraschedon* instead of 'immediately'; and 'thus' is missing, so that it is: 'thus you would ward off and drive away'. Such a poison is called *toxikon* because, like arrows, it kills immediately when eaten or drunk, or since the Parthians and Scythians, when shooting, smear the points of their arrows with it; for it is not, as some [think], to be regarded as hemlock; or because it kills like the loosing of a bow when eaten or drunk, it is called Scythian by some; others say that it sprang from the blood of the hydra, and Heracles killed the hydra, and for this reason it is called *toxikon*"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.208.1",
+   "text": "When someone who has drunk is weighed down by the pains. *Pachynetai*: swells; and *oidalea*: swollen and puffed up."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.211.1",
+   "text": "Dry, since the poison dries; and the gums of the teeth break from their foundations."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.213.1",
+   "text": "*Empl ekton*: mad, maniacal. *Memoreken*: harmed, from *moira* (fate)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.214.1",
+   "text": "*Mekazei* instead of 'bleats' like a sheep, as if he so shouts and cries, *phlyzon*, babbling under the madness; and the Italiotes called those who write nonsense *phlyzographoi*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.215.1",
+   "text": "Continually, he says, he cries out in distress. *Empeladen*, that is to say, approachingly and impetuously, like some *phos*, that is a man, cut off at the life-holding *kodeia* with a sword; for that is *apametheis*; *kodeia* here [means] the head, and life-holding the head that holds together the whole man; for the head holds together the whole body; and Homer too calls the head *kodeia* (): 'and he, holding up the head, spoke'. Otherwise: for he says that sometimes, when some person comes near him, sick with hatred of men and weighed down, he lets out a cry as if being beheaded; he said this having been misled by the poet and misunderstanding (): 'and as he was still speaking his head was mingled with the dust'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.217.1",
+   "text": "*Kernophoros*: the priestess who carries the mixing-bowls; they call *kernoi* the mystic mixing-bowls, on which they set lamps; *zakoros* is the temple-attendant, and *bomistria* the priestess of Rhea the bowl-bearer."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.218.1",
+   "text": "*Einadi* instead of 'on the ninth' of the month, that is, of the moon; for then they perform her mysteries; or *eikadi*, on the twentieth of the moon; for then they measured the year by the moon."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.220.1",
+   "text": "*Idaies*: of the mountain; for every mountain is loosely called Ida. *Treousi*: that is, the Corybantes, or those who happen to be present, are afraid, when they hear the shuddering howl of the mountain [goddess]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.221.1",
+   "text": "*Brykanaatai*: it is also written *brychanaatai*, 'roars', whimpers, cries like a child, or weeps, as in Menander. *Orydon* instead of 'with howling', like a wolf howling."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.222.1",
+   "text": "Instead of 'just like a bull'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.224.1",
+   "text": "Because he is restless, he says, bind him and apply remedies to him, even when he does not accept them or want them; giving wine little by little, sate him and make him drunk without annoyance, and, gently forcing with your hand, open his shut mouth until he vomits; and after the vomiting of the sweet wine, give him to drink much goose broth, offering him also the flesh of spring apples, wild or cultivated, throwing away their skin; and if these are not at hand, fill him up entirely with the so-called quince-apples (*strouthomela*)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.225.1",
+   "text": "That is, fill his chest, or rather sate him with sweet wine, even when he does not want it, forcing him gently, and do not harm him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.226.1",
+   "text": "*Brykon*, the shut mouth: for he says the *brykon* mouth clenches the teeth together, that is, bound and tightened. *Ochlizois*, as if 'open', so that he may vomit up the bane, subdued and overcome by your giving him drink with your hand."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.229.1",
+   "text": "*Memoremenon* instead of 'divided', and cooked on the fire."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.230.1",
+   "text": "*Meleies*: the *karphe* of the apple tree, that is, the skins or the blossoms. It is also written *rhechodeos* and *trechodeos*, both with the same meaning, 'of the rough [tree]'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.231.1",
+   "text": "*Sinea*: throwing away the harmful thorns, or rather peeling the skins of the apples."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.232.1",
+   "text": "*Epebola*, that is, having a share in our lands, that is, those belonging to our allotments or gardens, as it were our own."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.233.1",
+   "text": "*Enepsiemata*, playthings: for girls play and amuse themselves with apples."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.234.1",
+   "text": "And the *strouthea* are kinds of apples; others say a kind of plant, and he calls it the quince (*kydonion*) apple. *Kydonos*, of the astringent quince, which grows especially in Crete."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.235.1",
+   "text": "*Ekomisan d' anauroi*, that is, the banks of the rivers nourished the quinces."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.236.1",
+   "text": "*Halis* instead of 'sufficiently', and *aollea*, pounding [them] together."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.237.1",
+   "text": "*Osmerea*, having a smell, fragrant."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.239.1",
+   "text": "*Rhodeois*, with roses, or of rose oil. And *thyoen mallloisin aphysson paura lipos* instead of: drip the fragrant oil in the roses, that is, rose oil, with wool into his mouth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.241.1",
+   "text": "*Irineou*, of the perfume made from iris."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.242.1",
+   "text": "*Akrosphales*, extremely perilous."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.244.1",
+   "text": "The Gerrhaeans are a people of Arabia, from Gerrha, one of their cities. *Nomades*, living a nomadic life: with this *toxikon*, he says, those in Gerrha of Arabia and those around the Euphrates *chrainousi* their spear-points, that is, dip them. The Gerrhaeans, wishing to use such a poison and to cure those who have taken it with the remedies mentioned, test the antidotes thus: scratching part of their own foot they let out blood, and at once apply the poison; if then it runs up through the blood, they quickly cleanse it with these remedies, before the venom falls upon the heart."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.248.1",
+   "text": "*Erphos*, the skin, which the Ionians call *sterphos*; for which reason we also say *sterphosai* in common usage."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.249.1",
+   "text": "*Medeies*: that is, the *ephemeron* is a prepared poison, which is called *kolchikon*, which [is] barbarian, which the barbarians also call naphtha; those anointed with it, or wearing a garment or something else smeared with it, if they stand facing the sun, are consumed as if devoured by fire; for it is caustic, and Medea is thought to have discovered its preparation, which is why it is also called *kolchikon*; some call it *iris*, others *pharikon*, others *ephemeron*, because it kills on the very day on which it is drunk; it occurs by the river Hypanis; this springs up at dawn and withers about midday; or [it is so called] because those who drink it cannot last a whole day. This *ephemeron*, then, on tasting at once stirs the inside of the lips to itching, as from fig-juice, or squill or nettle; and when swallowed, eating at the stomach and causing severe gnawing, it puts a heaviness into it; then, scraping it violently, it ulcerates it so much that [the patient] sometimes vomits [matter] like the muddy washing of meat, and sometimes passes excrement. Help for those who have drunk the poison is milk drunk with oak leaves steeped in it; they also apply warmings about the head; or [help comes] by giving cow's milk, drunk warm to satiety and held in the mouth; the shoot of knotgrass also helps, or the root chopped and boiled in milk, or in an infusion of apples, or quinces, or astringent myrtles, or vine tendrils, or bramble twigs; and the leaves of tufted thyme boiled in an infusion of the inner parts of the fennel-giant, or of Sardian acorns, also help when drunk; and the pith of the fennel-giant ground and drunk; and marjoram ground fine also helps."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.252.1",
+   "text": "*Niphoenti*, white, like the juice of the fig."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.253.1",
+   "text": "*Speirodei*, seed-bearing, or covered with many wrappings: for this plant has its seed in its head; or *speirodei*, having many *speira*, that is, coverings."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.254.1",
+   "text": "That is, it inflamed the tender flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.255.1",
+   "text": "*Epischomenoio*, when it has been swallowed."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.256.1",
+   "text": "*Anereptomenon*, that is, belched up through the chafing. *Syrmoi*, with the seething and deadly burning, the stomach being ulcerated."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.257.1",
+   "text": "*Apemese*: just as a cook pours out muddy washing from meat, such, he says, foul and stinking, [is what he vomits]; and the belly also discharges defiled, that is, frothy, excrement."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.260.1",
+   "text": "Often, he says, you may also throw in the foliage of the *phegos* together with the *akyloi*, that is, the fruit. *Oulada*, the healthful (); 'health to you and great joy'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.261.1",
+   "text": "That is, together with the acorns themselves: for, he says, *drys* and *phegos* differ, unless perhaps he called the holm-oak *phegos*; for the *drys* is one, the *phegos* another, and the *prinos* another, but all three are called oaks."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.263.1",
+   "text": "Let the poisoned man be sated with this and hold it in his mouth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.264.1",
+   "text": "Knotgrass is a plant that is binding when drunk; or the roots of knotgrass boiled in milk and ground help."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.266.1",
+   "text": "*Ampeloeis* for *ampeloessas*: the figure is substitution; others say the accusative plural is identical with the nominative, for it is *hai ampeloeis*, as *tas panegyreis*, *hai panegyreis*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.267.1",
+   "text": "Likewise also the twigs of the bramble (*batos*): it is called *batos* because it is impassable (*abatos*)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.268.1",
+   "text": "*Nea terphe* instead of the green husks of the chestnut, which is able to nourish well."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.269.1",
+   "text": "He said *dasyphloioio* because the inner bark is downy, or he said 'shaggy' with regard to the harshness of the husk; it is also written *lachyphloioio*, that is, having very little bark."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.270.1",
+   "text": "*Neiairan* flesh he calls the innermost: for he bids remove both barks; so by *neiairan* he means the inner membrane around the flesh, the astringent one. *Skylos*: the skin or covering, whence also *skyleuo* ('strip'), but here he means the black and dry covering. Strip off, then, from the well-grown nut, or the well-nourishing chestnut, the new husks of the shaggy-barked one; and the covering which is on the innermost flesh around the *skylos*, that is, around the black skin and covering, that is, the one after the prickly husk, that one, he says, boil and give to drink, as being the astringent part."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.271.1",
+   "text": "*Kastanis etrephe*: a city of Thessaly, whence the chestnuts (*kastania*), from the land of Kastanis; or Kastanis a city of Pontus, where the chestnut abounds. Kastanea is a mountain of Thessaly, from which come chestnuts; of chestnuts one kind is Sardian, another easily peeled, another soft, another bare-husked."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.273.1",
+   "text": "That is, of the theft that dwells in the fennel-giant, or of the one that stole the theft of the thief Prometheus: for by 'theft' he means fire itself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.274.1",
+   "text": "He calls tufted thyme *philozoon* ('life-loving') because it always flowers and never sheds its leaves."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.275.1",
+   "text": "*Euphimou*, of that which muzzles by astringency, that is, astringent."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.279.1",
+   "text": "The poison of mistletoe (*ixos*). *Ixia* and *bouprestis* are kinds of black silphium; drunk, they hold back the food, like birdlime."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.280.1",
+   "text": "*Oulophonon*, harming the gums, or wholly deadly. *Okimoeides*, which smells most like basil; *okimon* is a kind of plant similar to mint, but it is not hairy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.282.1",
+   "text": "*Emplazetai etor* instead of 'is carried about in mind', that is, is disturbed and becomes frenzied; and, maddened, that is raving, he chews up his own tongue. *Ixia* is a kind of *silphe*; it is black in colour, and in smell when drunk similar to basil seed, that is having the scent of *basilikon*; when drunk, this poison swells the tongue, inflaming it, and, producing derangement, makes him eat it; like birdlime it holds back the food, causing obstruction of urine and excrement, and choking the wind, it makes it roll about the narrow passages of the intestines, and causes noises through the anus, or lets it be belched through the mouth. This drink often makes him vomit food like birds' eggs without shells, such as those unformed and still in the membrane, that is, newly curdled in their insides and having membranes only."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.285.1",
+   "text": "*Eikei*: it becomes unseparated, he says; aimlessly and without reason the wind rolling about inside produces a noise."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.287.1",
+   "text": "It whirls about in a little blast, that is, it is disturbed by a small wind: for it at once releases a small wind. *Ogmoi*, by the wind brought up, and just now also by that carried along; and he also speaks of the *physelos*, whose excess he likened to thunder, to images of thunder or of sea-sounds; or like the roar that echoes on the rocks; often, he says, being like the thunders of Olympus, and sometimes resembling the sounds of the sea."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.288.1",
+   "text": "*Anombreentos*: of much rain, as Homer says (): 'nor is it ever wetted by rain'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.291.1",
+   "text": "*Streugomenoi*: driven, or afflicted; but the glossographers [say] perishing drop by drop."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.292.1",
+   "text": "*Lymata*, [meaning] of impurity, instead of 'off-scourings'. The poisons that are drunk, he says, make the food corrupted, like eggs laid without a shell and spoiled; for a hen often lays her eggs without the shell because of some blow or mishap."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.293.1",
+   "text": "*Pharmakoeis* instead of *pharmakoessai*, antidotal [sic]; the poisonous drinks, he says, poured out impurities like eggs, such as the grazing hen lays newly curdled and blister-like, without the shell."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.294.1",
+   "text": "*And for warlike chicks*: for cocks, clearly; for these become fighters against one another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.295.1",
+   "text": "For she suffers this both from a blow and from a surfeit stored up in her: the laying of unformed eggs, he says, like a sort of bubbles and shell-less, often comes upon her also from disease."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.297.1",
+   "text": "*Dyspepton gonon* instead of: she lays the brood unchanged, still being in the membrane."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.298.1",
+   "text": "*Eubrecheos*: for one who has drunk this, the draught of wormwood, astringent, with must will relieve the pain; for he is accustomed to call bitter and sharp things 'astringent'; at any rate he called unripe grapes 'puckering': 'when unripe grapes, drunk, pucker the lip'. So he bids soak wormwood in must and so give it to drink; and he also prescribes taking terebinth resin or pine resin, or the tear of the pine with must, and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.299.1",
+   "text": "*Neotriptoi*, that is, newly rubbed, as it were pressed, trodden: that is, the juice of the wormwood with must."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.301.1",
+   "text": "*Goeres* ('mournful'), because it drips much tear, or because on it Marsyas was flayed; for it is told in myth that, since Marsyas, bound to a pine, was flayed by Apollo, the pine, sympathising with him, is mournful. *Tmexai* instead of 'cut' or 'scrape'; or 'mix'. Or: of the pine, he says, where Phoebus stripped the bark of Marsyas from his limbs, that is, where he scraped him; for hanging him on a pine he scraped him and flayed him, and this pine bewailing the much-told fate of Marsyas in the glens, and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.305.1",
+   "text": "Fill him with the flower of the mouse-killing *polion*. He has called it 'mouse-killing' in his own way; for no one has called it so, nor does it kill mice. So he bids take the flower of *polion*, shoots of rue, nard, and beaver's testicle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.307.1",
+   "text": "He called it 'of the marsh' since it lives in rivers and marshes, just as the hippopotamus does; and its testicle seems to be like that of the beaver. This beaver, as they say, when pursued, cuts off its testicles and throws them away, knowing that it is pursued for their sake."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.308.1",
+   "text": "Or an obol of silphium with the notched grater, that is, grind it with a notched [one], as it were scrape, cut with a notched grater, a knife he says, two obols of the juice of the root of silphium, and goat-marjoram, or freshly drawn milk. Goat-marjoram is a mountain [plant], eating which he-goats become lustful; hence it is so called. The root itself is called silphium, and its juice is called Cyrenaic juice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.310.1",
+   "text": "Or let him be filled with milk newly curdling in the freshly milked pail, that is, of cheese newly set."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.312.1",
+   "text": "Bull's blood, Praxagoras says, when drunk curdles in the chest and clots, and then, the breath being held fast, causes death; and it is not unnoticed when drunk, as other poisons often go unrecognised; for it is more vigorous than the blood of other animals, as Aristotle [says] (); wherefore he also spoke foolishly: some who are starving themselves to death drink it and die."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.314.1",
+   "text": "*Eiar* is blood, from its overflowing and abounding in spring (*ear*)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.315.1",
+   "text": "*Thromboutai* instead of 'curdles': bull's blood, when drunk, also blocks the passages of breathing, and so the drinker perishes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.316.1",
+   "text": "The passages of those who drink are blocked, the breath is pressed inside, as it were tightened, the throat being plastered up, as it were blocked and shut off."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.318.1",
+   "text": "*Memorygmenos*, that is, fouled with foam; periphrastically, foaming."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.319.1",
+   "text": "*Apokradiseias*: you might cut from the fig-branch (*krade*), as it were 'pick figs', that is, you might take. *Erinous*: the branches of the fig-tree; for the fig-tree is *erineos* from vying (*erizein*) with every plant; and the *erineos* is the wild fig. Otherwise: you might take away the unripe figs of the wild fig-tree; for these, not yet being ripe, have juice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.320.1",
+   "text": "*To d' athroon*: mix plentiful vinegar all at once with water and give to drink; the vinegar, he says, either that in which the unripe figs of the wild fig were soaked, or simply as a separate remedy; if the former, *empisaio* stands for 'soak'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.322.1",
+   "text": "*Ekphloioio*: you might scour out, squeeze out; wash out the belly with a clyster, he says; or also from the bark (*phloios*) of the fig-tree. *Katachtheos*: bringing down the residues of the belly; or *polyachtheos*, having a great burden, namely of residues. *Katachtheos*: of [the belly] that is full, against that which brings down the heavy-laden flows of the belly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.323.1",
+   "text": "Take, he says, rennet either of a *prox*, that is, a gazelle, or of a kid or fawn or hare, chop it and strain it in a fine cloth, and grind three obols of soda, mix in wine and give to drink. *Polyopei*, that is, in the many-holed fold of the linen."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.328.1",
+   "text": "*Eni deukei Bakchou*: for *eni deukei* is 'sweet', 'sweetly'; in his own way he calls the sweet [wine] *deukea*, or rather the old [wine], as having a bitter taste."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.329.1",
+   "text": "*Silphioessan litren* instead of taking an equal portion of silphium and juice and cabbage seed with vinegar. Otherwise: of silphium, he says, and of Cyrenaic juice and cabbage seed, a pound of the three together, apportioned."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.332.1",
+   "text": "*Katasmoxaio*: grind the soft parts of the bramble; with this you might easily scatter the clotting of the bull's blood, that is, break it up as it stands in the belly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.335.1",
+   "text": "The *bouprestis* is a land creature, and it is named from setting cattle (*boes*) on fire (*empipranai*) when they are bitten, or merely gape round it. Aristotle says in his work on animals () that if a horse too gapes round the so-called *staphylinos*, a creature like the *sphondyle*, it perishes. Others say it is a creature like the blister-beetle. Let not the pain-giving draught of the *bouprestis* escape you, and you will learn and know that the man who drank it is overcome. The *bouprestis* is a creature similar to the *phalangion* spider, which harms cattle badly; so those who drink the *bouprestis*, he says, are followed by pain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.337.1",
+   "text": "The *bouprestis*, touching the corners of the mouth, has a taste like soda. He says a colour like soda arises at the mouth-corners of those who drink it, unless perhaps he means they have soda-like utterances in their perception; and about the belly there are pains and retention of urine, and the bladder roars, that is, makes noise, and it swells like those with dropsy, their skin becoming stretched, as also with cattle when they eat the stalks, that is, the plants in which the creatures are."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.339.1",
+   "text": "Hyperbaton: in the mouths of the stomach the pains have arisen, wandering about."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.341.1",
+   "text": "*Diapimpratai*: is blown up, as by dropsy; there are three kinds of dropsy, of which one is called tympanitic."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.342.1",
+   "text": "*Aphysgetos* is properly the sweepings brought down by rivers, that is, the grassy matter collected; but here he has said it because all the impurity of the body has flowed together into the belly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.345.1",
+   "text": "*Hoppote thera*: that is, when they divide and share out the place of the creatures as they graze. (Instead of the commentator saying here: they divide and share the creature, or rather chew it up, for things chewed and devoured are divided, he spoke badly: the heifers and calves pasturing and grazing the place of the creatures.) Otherwise: it is written 'it is inflamed in the outlying lands, when they eat the stalks'; when, he says, in the outlying lands about the foothills of the mountains they eat its stalks, that is, of the *bouprestis*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.347.1",
+   "text": "*Toi kai eukradees*: the reading and the explanation are twofold. One is thus: *toi kai eukradees tripete en nektari mixais*, and so on, so that it is construed thus: for this reason also mix in nectar the three-split draught of figs from the fine fig-branch, well dried and navelled; *tripete*, then, as it were 'three-leaved', [the draught] from figs split into three leaves; for figs when dried split into three; or because the leaves of the fig-tree are split into three. *Omphaloessan* either [as] sitting at the navel, or [as] from figs that have navels; for figs have holes below like a navel, through which holes their juice flows. It is also written *trietei en nektari* ('in three-year-old nectar'), so that it is: mix the navelled draught from the figs of the fine fig-branch, sufficiently dried, in three-year-old nectar. Otherwise: 'dried', that from dry figs, and *tripete* 'three-split', because the leaves of the fig-tree are split into three. By some *eukradeos* is also written; so he bids boil dry figs with wine and give to drink. Or *omphaloessan* is 'nourishing', from the navel; for the navel is food, since through it all embryos receive nourishment and breathe, the mouth being closed because of the quantity of fluids, so that they do not perish."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.351.1",
+   "text": "*Melizoroio* ('of honey-sweet'). It is ambiguous whether he has called the drink of figs 'honey-sweet', or [means] another [drink] from the *melizoros* plant."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.352.1",
+   "text": "*To de glagos ein heni cheuais* ('and pour the milk into one'), that is, into one vessel."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.353.1",
+   "text": "*Psapharon*, 'parched'; he bids mix dry dates into the milk; and mix, he says, the milk with the dry dates."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.354.1",
+   "text": "*Allote d' auales* ('and at another time of the dried'): 'mix in the fruit' [is understood] in common; *achras* and *bakche* and *myrtine* are kinds of pear, and there is also a kind of olive called *myrtine*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.356.1",
+   "text": "He says the sufferer should suck sometimes at a woman, sometimes at a cow. *Hate de brephos* ('like a babe'): as a new-born babe, so let him approach the *desmos*, that is, the breast. *Moschedon*, 'like a calf', by which he signifies the soft and delicate; for every soft thing is a *moscheuma*. Homer (): 'with soft (*moschoisi*) withies'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.358.1",
+   "text": "*Hoie t' ex hymenon brasei he neales*, that is, the young calf, butting the udder, stirs up from the membranes the eager flow of the teat, and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.360.1",
+   "text": "Take warm oil, he says, and force [him] to vomit, putting in the hands or a feather or [a strip] of papyrus suited to vomiting, the drawer-out, he says, of the ills of the throat. Summary of the treatment for the *bouprestis*: a drink of dry figs from the fig-tree, pounded, with wine; or a sufficient drink of *melizoros*; or a drink mixed of milk and the fruit of dates; or of the cooling wild pear or other pears with wine; or that he suck a woman's breast like a child; or a drink of warm oil to satiety; and after each drink one must relax the fingers, or put papyrus or feathers into the mouth and force [him] to vomit, so that he may be freed from the disease as quickly as possible."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.364.1",
+   "text": "But if the fresh milk, that is, the milk newly drunk, is clotted, that is, curdled, choking follows, the drink, that is the milk, gathering into one [mass]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.366.1",
+   "text": "*Trissas de posias* ('three draughts') instead of 'three parts': the middle one of vinegar, and two of sweet [wine], that is, the two parts of sweet [wine] and the middle of them, that is, the one of vinegar."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.368.1",
+   "text": "But also the roots of the silphium from Libya. *Potoi enknetheo*, that is, grate into the drink."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.369.1",
+   "text": "*Opou* ('of the juice'): he means the Cyrenaic. One should know that this juice is solid and set, like gum or frankincense or mastic or anything of that sort; so for this reason he said 'melting', as it were 'dissolving'. *Eni bammati* instead of 'dissolving in vinegar'; for the Cyrenaic juice dissolves the poisoning; indeed, if one pours it on curdled milk, it will be dissolved; and soda too dissolves milk."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.370.1",
+   "text": "*Konilen*, that is, *konia*, or the fruit of thyme, or the cluster of the *euknemos*, which they call coriander, with wine."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.371.1",
+   "text": "*Allot' amynei* ('at another time it helps'): at another time the cluster of the *euknemos* also helps, as if of the vine that has fine 'shins' (he calls 'shins' the parts between the knots or the bends), the cluster being steeped in wine; or *euknemos* is a kind of plant"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.373.1",
+   "text": "This is worth wonder, how rennet disperses the milk set in the belly, though it curdles other [milk]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.374.1",
+   "text": "And give, he says, balm with vinegar; or he called honey the bee's drink."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.375.1",
+   "text": "*Styphoen de poton*: he called mint 'astringent drink' by euphemism. Minthe was a concubine of Hades so called, whom Persephone tore apart, on whose account Hades sent up the plant of the same name."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.376.1",
+   "text": "The *doryknion*, which is also called balm, is a wild plant; when cut it drips a juice like milk in look and taste and smell, whence it is hard for the drinker to tell whether it is milk or not. Demophon, giving the etymology, says it is so called because it is equal to a spear (*dory*) in killing; Lysimachus the Hippocratean, because the wood produces itching (*knyphe*) in those who take it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.377.1",
+   "text": "*Ope* is the appearance, the look, the form. And in the mouth the eating is likened to milk."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.378.1",
+   "text": "*Lygmoi* ('hiccups') are the risings of the breath."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.382.1",
+   "text": "*Tenesmoi*, 'by the straining': tenesmus and dysentery differ, though they are close to each other; for there is also an affection called *chordapsos*, and tenesmus is what we now call 'forcing'. Otherwise: dysentery follows on those with tenesmus, then the *chordapsos*, which they say [occurs] when the intestine knots together; sometimes tenesmus comes first, sometimes dysentery; *tenesmoi*: straining about the dysentery."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.387.1",
+   "text": "And the flesh of the well-fed breast of a hen, stewed and eaten, helped; the breast, he says, of a fat hen eaten is beneficial; *thorekon*, then, [means] of the breast-meat."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.389.1",
+   "text": "*Chylos halis* ('sufficient broth'), either the broth of the hen's breast, or he means another remedy, barley-gruel; but the former is better."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.390.1",
+   "text": "And whatever creatures graze about the seaweedy *agmoi*, that is, shores: gobies and suchlike."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.393.1",
+   "text": "*Kalches*: a kind of purple-fish, from which women dye *kalchion*; for *kalchainein* is 'to make purple'. And the *strombos*, which the ancients called *ostrakon*, of the shellfish, which they also used instead of a trumpet; and Apollodorus in his [work] on Homer spoke thus (): 'and he sent him spinning like a top (*strombos*)'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.394.1",
+   "text": "*Aithe'entos*: red and tawny in its flesh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.396.1",
+   "text": "*Tethe te*: wild limpets, which we call 'ears', but Aristotle [calls] oysters, and Homer () oysters in general. *To de den esetai*, that is, it will be far off, instead of 'it will be outside'. And *geraiomenon*: growing among the seaweed, or swimming, or caught, or adorned."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.398.1",
+   "text": "The *pharikon* likewise is among the deadly [poisons]; Praxagoras records that it was named after a certain Pharikos, a Cretan, who discovered it. Otherwise: he says it was found at Pharai in Arcadia, and it is also called *medikon*; but some say it was first found in Thessaly at Pherai, others in Lacedaemon. Pharis at any rate is in Laconia: 'Pharis and Sparta' (). This drink is in taste like nard; it filled the jaws of the one who drank it, brought trembling on all the limbs of the body, and put derangement into the thoughts of the mind."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.399.1",
+   "text": "*Geuthmoi*: by taste. *Isaiomenen*: like."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.400.1",
+   "text": "*Enyse de sphalerous*: it made [them] trembling and deranged, and often in a single day led [them] to death; for *monerei aktini* ('with a single ray') instead of 'in one day' it kills the man who is heavy, that is, stout; and he said *monerei* idiosyncratically."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.402.1",
+   "text": "*Stadien de stathmoi*, or instead of 'weighed out'; but he did not say how much."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.403.1",
+   "text": "And *thylakoessan*, the [one] like a bag; he spoke figuratively from the root; for such is the root of nard, bag-like in form; hence by some it is also called the 'little bag' of nard."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.404.1",
+   "text": "The heights of the Kestros, a river of Pamphylia or Cilicia, make [it] grow."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.405.1",
+   "text": "The *smyrneion* is similar to the fennel-giant, but has a mild seed and the smell of myrrh. *Ainyso*: take."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.406.1",
+   "text": "*Irida* ought to be *irin*, like *erin*; or it might be oxytone *iris*, like *bolis*; or as [in] *Kyprida*. *Leirioen kare*: the flower of the lily. *Aphro*: Aphrodite, or 'foam-born', as a diminutive."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.407.1",
+   "text": "*Thriois*: with leaves."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.408.1",
+   "text": "*Oneideien*: disgrace."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.409.1",
+   "text": "*Bromeentos*: of the ass. *Enaldesasa*: making grow. *Korynen*: the genitals of the ass. *Leirioen kare*: the head of the *leirion*; they say *leirion* is the lily; Aphrodite is said to have vied with it over beauty of colour, and in anger to have made [its pistil] like an ass's genitals."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.410.1",
+   "text": "*Skylaio*: shave. *Epesinato*: harmed. *Peri korsea plassois*: plaster the head. *Skylaio kare*: he bids shave his head and plaster it with rue and barley meal, and give him as much nard as possible to drink, and prepared vinegar; and he says rue is harmed by the caterpillar. Otherwise: shave the head, he says, and plaster it with raw *lysis* together with rue; rue (*peganon*) [is named] from the setting (*pegnysthai*) of the seed; for it is also a check on intercourse, which is why initiates use it; or because rue grows in frosts (*pagoi*). Otherwise: *Skylaio*, he says, the head of the rue, and remove its down, that is, the flower, cutting it from below with a keen-edged razor, that is, well-sharpened; and boil freshly-ground barley meal and leaves of rue in vinegar, and make pastilles, and plaster [them] about the head of the sufferer."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.415.1",
+   "text": "Let no one, being inexperienced with henbane, fill the belly [with it], as those disordered in their wits do; he has said *aidreenta* idiosyncratically instead of *aidreentos* ('ignorantly'); he says, then, that if someone ignorantly takes henbane among the tender greens, with its seeds, which are tender, or also when children take it, have it guarded against."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.416.1",
+   "text": "*Parasphalees de sperchontai* instead of 'those who are disordered run and hasten'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.418.1",
+   "text": "*Kouroi*: as children who have just stopped crawling and given up their nurses do in ignorance, putting into their mouths whatever falls in their way or they find."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.417.1",
+   "text": "*Ee neon speirema*: he means the tip of the hair, which is tender, which indeed often happens to children already able to walk and eat without their nurses. Otherwise: *neon speirema*: those still losing the hair from birth; for *speirema* is the seed. *Amphikarena komaon*, that is, the [hair] of the locks round the head. *Sperchontai* is also written *teuchontai*, instead of 'they do'; the sense is this: the children who have just escaped dragging themselves on their bellies and going on all fours, and have given up the hair round the head, that is, those newly shorn and beginning to walk without the nurse; he means those about four and five years old; for these, coming upon henbane, eat it and are harmed; for *oloe herpydon* ('baneful crawling') [means] going on all fours and dragging. *Anis* instead of *aneu* ('without')."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.420.1",
+   "text": "In their folly they nibble the ill-flowering shoots."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.421.1",
+   "text": "For as with those who are newly showing the biting teeth in their jaws, such, he says, is the itching in those who have eaten henbane, as in children when they lose their teeth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.424.1",
+   "text": "*Boukeraos*: a kind of plant; this is curved like an ox's horn, which is why it got this name. And *sitegonou*, of what is produced for feeding and nourishment; *chilogonou* ('fodder-producing') is also written. *Horra keraias*: which fenugreek grows, certain easily bent horns down below under the sheltered leaves. Otherwise: *sitegonou*: *keblegonou* is also written, of what has its seed in its head; for *keble* is the head (*kephale*), with syncope of the α and change of φ into β."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.426.1",
+   "text": "*Atmenioi*: [with] the oil produced with hardship; for *atmenes* are slaves, whom hardship follows; fenugreek, he says, is a great help when it floats and is soaked in the *atmenion* oil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.428.1",
+   "text": "That is, to chew the leaves raw and swallow their juice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.429.1",
+   "text": "*Kichora* and *kardamides* are kinds of vegetables, and *gethyllides* a kind of onion, either the heads or the roots, or what some call wild plants."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.432.1",
+   "text": "And *euaglis*, having fine *aglithes*; *aglithes* are the grains of which heads of garlic are composed, which common usage calls *skelidia* (cloves); the Attic writers call *kichora* *kichoria*, and we *gongylia*; *gathyllis* is the young onion. *Kichora*: we [call them] *gingikidia*, but the Attic writers *kichoria*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.433.1",
+   "text": "*Keblegonou*: of the [plant] that has its offspring, that is its seed, in its head; for β is akin to φ; and Callimachus: 'and round its head (*keble*), enclosed, it has a crisp crown of *aglithes*.' Some [take it as] the poppy with its head bushy; for the poppy is a plant having its seed in its head; and Euphorion of Athena: 'head-born (*keblegonou*) Atrytone'. And *mekon* (poppy) is so called from *me konein*, that is, 'not to be active'; for *konein* means 'to be active', and this hinders the natural activities."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.434.1",
+   "text": "*Kathypneas*: sleeping; for poppy-juice induces sleep; and they derive *mekon* as the [plant] that makes [one] not *akonein*, as has been said, nor be active."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.435.1",
+   "text": "Instead of 'the eyes are not opened'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.436.1",
+   "text": "*Dedeen* instead of *dedetai*, 'is bound'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.437.1",
+   "text": "*Odmeeis*: smelling, having the smell from the juice; for sweat is given off as the body grows cold."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.438.1",
+   "text": "The face becomes pale and the lips swell."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.439.1",
+   "text": "*Pauron*: a little cold breath drawn from the neck passes through, and paralysis of the jaws occurs; and often the nails too, turning livid as the blood withdraws inward, and the nose twisting and the eyes becoming hollow, announce death."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.443.1",
+   "text": "*Meloio*: attend to the treatment and help, giving him sweet hot wine."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.444.1",
+   "text": "*Kekapheota* instead of 'fainting', you would fill."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.445.1",
+   "text": "And *tinthaleoi*: hot, fiery. *Erga melisses* instead of 'mix honey too with hot wine'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.446.1",
+   "text": "*Hymettidos*: Attic, from Hymettus, the mountain of Attica. *Moschou*: the bees, as he himself says (): 'horses are the origin of wasps, bulls of bees.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.448.1",
+   "text": "*Kata dryos*: he sets out an ancient bee-keeping; for the bees, not yet tamed but still wild, built their combs in the hollows of oaks, and even now they sometimes do this. *Ektisanto* instead of 'they built'. Otherwise: this also Hesiod (): 'its top bears acorns, its middle bees.' And Phocylides (): 'the air-roaming bee, best of workers, toils either in the cleft of a hollow rock or in reeds, or within the hollow of an ancient oak, in hives, building wax in vessels pierced a thousandfold for the swarms.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.449.1",
+   "text": "He says that bees first came into being on Hymettus. *Synomerees*: coming together in clusters."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.450.1",
+   "text": "*Polyopeas*: having many holes; for such are the combs. *Ompai* are wheat-grains steeped in honey; and Callimachus: 'and among the gods to burn *ompnai* on the flame.' For they sacrificed these to Demeter; but Nicander has peculiarly called the combs *ompai*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.451.1",
+   "text": "Instead of 'going through the thyme with their feet'. *Anthemoessan* is also written *enemoessan*; *ereike* (heather) is a tree whose leaves initiates strew beneath [them] because they are cooling and chaste; for to be chaste is also to remain without offspring."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.452.1",
+   "text": "The construction is thus: or also, filling a thick tuft of wool with iris [oil], draw, instead of 'draw out the poison', levering, because the mouth closes in its shutting, bound fast at the jaws; opening it, squeeze in with the wool rose or iris oil. *Tot' emyousin* instead of 'when the sufferers droop': into their closed jaws squeeze [it] with the wool for the sake of help."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.455.1",
+   "text": "He means henna (*kyprion*) oil, which is warming. And *moroentos* instead of *moroesses*; and Homer (): 'three-eyed, mulberry-like (*moroenta*)'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.456.1",
+   "text": "*Dia rhethos egreo*: rouse [him] by striking and slapping on the face."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.457.1",
+   "text": "*Palasson* instead of 'raise the sleeper by moving and shaking him', so that, though his head aches, he may throw off the deadly sleep, and with help vomit up the evil suffering."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.458.1",
+   "text": "*Koma*: they call *koma* the drowsiness between sleep and waking, whence also *komazein* is visiting those who sleep."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.459.1",
+   "text": "*Temos exerygeisin* instead of 'then he may vomit out', shouting, the evil pain."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.460.1",
+   "text": "But also *speira*, that is rags, soaking [them] in wine and oil, rub and warm [him] again."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.462.1",
+   "text": "*En pyeloi*: he bids [you] let him down into a tub, that is into a basin of hot water, and pour the hot [water] over him, so that the hardened skin may be loosened. *Embapteo sarka*: the flesh of the sufferer himself, clearly; that is, bring him."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.463.1",
+   "text": "Properly *epaionasthai* is to bathe on the shore (*eion*), but here to be warmed in *tinthaleois*, that is hot, baths."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.464.1",
+   "text": "*Haima d' analyomenos* instead of 'dissolving with the heat of the baths the sufferer's blood clotted through the chill from the poison'. *Esklekota rhinon*: he means the hardened skin."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.465.1",
+   "text": "Of the sea-hare, which is a kind of fish, which Hipponax too mentions; in weakness like foam, black in appearance, deadly when eaten; its smell resembles fish-scales and their washing-water, and its taste is like the taste of rotten fish. *Kakophthoreos*: destroying cruelly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.466.1",
+   "text": "That is, of the sea with many pebbles; for *steiai* are the pebbles of the sea."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.468.1",
+   "text": "*Nepodon*: of fish. And *saprynthenton* instead of *saprothenton* ('rotted')."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.469.1",
+   "text": "*Lopis auxida*: or when the scale defiles the whole *auxis*, from which it signifies 'it destroys'; *auxis* is a kind of fish like the tunny. *Auxida chrainei*, that is, it ruins the body, and *auxis* is the body; for after some fish has been caught, if its scale remains on it, it ruins it and makes it stink."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.470.1",
+   "text": "The hare, newly born, is like the tresses, that is in respect of the tresses, of the squid."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.471.1",
+   "text": "*Teuthou*, that is, of the male. *Hyp' ostligessin*, since it is jelly-like; by *ostlinges* he means the curls, that is, the tresses of squids and cuttlefish, among which the newly born sea-hares live."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.473.1",
+   "text": "*Cholei*: with the ink. *Agrostoros*: for when it sees the fisherman, it discharges its ink into the sea so as to be unseen; and those who drink [it] are followed by a bilious, jaundiced darkening [of sight]; for this is what he says."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.474.1",
+   "text": "*Ton etoi zophoeis*, that is, of those who have eaten the hare."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.475.1",
+   "text": "*Peristoladen* instead of 'not all at once, but as if drop by drop they diminish'; the sense is: as if drop by drop, wasting and trickling away little by little, they perish, and he does not take food."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.476.1",
+   "text": "*Rhinos*: he has said *ho rhinos* in the masculine, that is the skin; and on the surface of the skin a swelling arises, especially about the ankles, and on the cheeks of the face swellings arise with redness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.478.1",
+   "text": "*Kyloidiooontos*: [of one] whose eyes are swollen and hollow; for [they are] hollow."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.479.1",
+   "text": "For there follows also a scantier discharge of urine, sometimes purple, sometimes bloody, because the inner parts are scraped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.481.1",
+   "text": "*Pas d' ellops*, that is, every fish appearing to his eyes is hated; that is, if he sees a fish he turns away (for this is what *emydaxato* means, instead of *emysaxato*, 'he turned up his nose'); he rejected it so much as to be forced by the disgust to feel sick and vomit."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.483.1",
+   "text": "*Ton men phoineessan*. *Ton men Phokeessan* is also written, instead of 'Phocian'; for the drinking of hellebore seems to have been discovered in Phocis; and he bids [you] give the patient hellebore or scammony to drink, so that when the belly is moved the evil of the poison too may burst forth with it. And he has called the draught of black hellebore *phoineessan* ('blood-red')."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.484.1",
+   "text": "*Kamonos* with the σ missing; he means the juice of scammony."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.485.1",
+   "text": "Instead of 'he may expel the dung and excrement'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.486.1",
+   "text": "*Bromeentos*: of the ass, from *bromasthai* ('to bray')."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.488.1",
+   "text": "He means cedar [resin] here, even if he called it pitch; for he calls everything that drips pitch. *Pelanou baros* instead of 'an obol's weight'; for not only the cake, that is the boiled preparation, is called *pelanos*, but also the weight of an obol. Otherwise: of the solidified cedar pitch; he means cedar-oil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.490.1",
+   "text": "*Oinopes*: a kind of pomegranate, also [called] *oinas*. And the *promeneion* too is a kind of pomegranate; he named it after a certain Promenus, a Cretan. And the Aeginetan [kind] too, and all those that cover their hard 'twigs' (that is, by antiphrasis, their single seeds) with a thin veil; or because 'twigs' [means] the husks, the rinds. Otherwise: they fence off with a veil, the thin covering of the seeds; all those, he says, that fence off their hard and blood-red, that is red, 'twigs', that is their red seeds, with a spider-web-like, membranous veil, that is with the membrane inside the skin."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.493.1",
+   "text": "He means the food that is eaten in wine, that is: crush the grape in a *kyrtis* (basket) and, as it were, squeeze it out, and give it to him to drink, as it were must, which in common usage is called *mouston*. A *kyrtis* is a contrivance made of thin cords, which the perfumers also use for pressing out perfumes, calling it a strainer, or also *hylistrion*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.494.1",
+   "text": "A *tripter* is a contrivance suited for pressing. Otherwise: a *kyrtis* is a contrivance in which they crush grapes; and he means: give the pressed grape."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.495.1",
+   "text": "*Hen de tis aualeei*: if anyone, he says, gripped by a dry thirst, and falling down at some river or pool, drinks like a bull, and by the force of his gulping a leech falls in, and so on. One should know that the *oistros* comes from the leech."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.497.1",
+   "text": "*Thria* properly means the leaves of the fig tree, but here he means [those] of mosses, that is, of seaweed-moss."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.498.1",
+   "text": "*Tou men te*: 'drinking' is missing. As this man, he says, drinks noisily, the blood-loving leech, coming to his lips for the sake of food, by the rush of the drink, that is by its flow and impetus, struck forward beside his flank, longing also for slaughter. Otherwise: *rhymei halis*: he means that, carried by the impetus of the water, wherever the stream first brings it after it has been swallowed, it fastens on all at once, sucking the blood."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.501.1",
+   "text": "*He hoth' hypo zophees nyktos*: or when, his gleams, that is his eyes, covered by the murky night, he presses his lips against the lips of the water-jar and, bending himself down, takes the drink heedlessly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.505.1",
+   "text": "*Tas men*: he has passed from the singular to the plural. These leeches, he says, wherever the stream thrusts [them], and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.506.1",
+   "text": "*Amelgomenai* instead of 'being squeezed', or rather 'squeezing'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.507.1",
+   "text": "*Pyleisin*: that is, at the gates of the lung, or at the beginning of the throat, that is the pharynx, or of the liver, or of the stomach."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.509.1",
+   "text": "*Peri d' epenenothe gastros* instead of 'when it lies on the mouth of the belly, taking the food newly brought in'; *epenenothen* is instead of 'lies on'; and again he has run back from the plural to the singular."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.510.1",
+   "text": "*Neen d' epeneimato daita*, that is, [the food] which he has just eaten, it shared out and grazed upon."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.511.1",
+   "text": "*Toi sy*: that is, to the one who swallows the leech, you should *neimeias*, that is give, a cold drink mixed with vinegar."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.512.1",
+   "text": "*Chionoessan*: that is, frozen by snow."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.513.1",
+   "text": "*Kai to neon boreeisi pagentos* instead of 'the ice newly frozen by northern blasts'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.514.1",
+   "text": "*Gyrosaio* instead of 'you should dig, you should excavate'; *kathalmea bolaka*, the brackish clod of earth; he means salt, or mined salt. For the leech does not occur in salty places; therefore salty water works as a counter-agent to it. He bids [him] drink brine of Cappadocian salt."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.515.1",
+   "text": "*Naiomenen*, that is, trodden, travelled over, ploughed. *Thaleren* ('flourishing') is also written *tholeren* ('muddy'), because it is beneficial."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.516.1",
+   "text": "*He auten hala bapte*: or, he says, give the sea itself, that is sea water, to drink, sometimes warming it in the sun, sometimes by fire; for *bapte* is instead of 'draw, fill'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.517.1",
+   "text": "*Kai eelioisin oporinois*, that is, on [autumn] days. *Tot' enekes* instead of 'warming it by fire for a long time'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.518.1",
+   "text": "*Hala pekton*: mined, quarried [salt]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.519.1",
+   "text": "*Kai empisais* instead of 'you should mix in the *achne*'; for he means the foam which the salt-maker gathers. And *neioth' hyphistamenen* instead of 'forming below, from the depth of the mixture of salts, once these have been mixed'. One should know that the salt-makers mix fresh water into sea water and stir both together, as though washing the sea water of its foulness with the fresh; and in the stirring a sort of foam is given off, which they call *achne* ('froth') of salt."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.521.1",
+   "text": "*Me men de zymoma kakon*: for he called the mushroom a 'leaven', since it resembles a leaven of the earth, that is mud; for it is like a clod of earth. Otherwise: he calls mushrooms a bad 'leaven' since they are born from the earth; and sometimes they swell in the chest, and sometimes the harm from them rises about the throat. The mushrooms take effect when they grow in the place where a viper has made its lair. He called them 'leaven' because they ferment within when undigested, or because they are like a leaven of the earth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.522.1",
+   "text": "*Anchou*: some say it is a plant growing near the viper's lair and drawing up its breath, others [that it comes] from the snake's sweat. And *pollaki men sternoisin anoideon*, inasmuch as mushrooms, when eaten, swell in the belly. And *eut' epi pholeuonta* instead of 'when it is nourished around the lurking deep track of the viper', that is, periphrastically, around the viper's deep lair."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.524.1",
+   "text": "*Ion apopneion*, that is, breathing out its venom from the viper's mouth; it is also written *anikmazon*, that is, drawing up and drinking in the venom. And *apopholion*, that is, a grievous breath, that is the grievous breath from the viper's mouth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.525.1",
+   "text": "*Keino poton kai zymoma*: they call mushrooms 'leaven' indiscriminately."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.526.1",
+   "text": "*Pampeden* instead of 'everywhere', most [people]; or in general they call mushrooms *holkoi*, as it were *amanitai*. *Ounoma kekritai allo*: for the 'leaven' has many names; for what is called 'leaven' [is also] *mykes*, *amanites*, *bolos*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.527.1",
+   "text": "*Sy g' e rhaphanoio*: give, he says, the stalk, that is the head of the cabbage, that is the sprout, since he calls cabbage *rhaphanos*; for it is useful as a counter-agent."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.528.1",
+   "text": "*E rhytes*: of *rhyte*, that is rue, cutting a green, flourishing and verdant rod, that is a branch. It is also written *rhadika*, as it were 'shoot'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.529.1",
+   "text": "*Chalkoio d'*, that is, of old copper vitriol; for he prescribes drinking flower of copper."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.530.1",
+   "text": "*Klematoessan*: crumble, he says, ash of vine-twigs in vinegar, that is, put ash of vine-wood into vinegar."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.531.1",
+   "text": "*Pyritis*: the plant called pellitory. And *bammati*: in vinegar."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.532.1",
+   "text": "*To te phyllon*, that is, the leaf of cress too, which grows in the garden-beds."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.533.1",
+   "text": "*Kai Medon*: what is called *Medikon*; it is a kind of plant. It is also written *melon*, and this is the Median apple, which is the bitter orange. And *emprionta sinepi*: being harsh to the taste, or inasmuch as the branches of mustard have roughness."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.534.1",
+   "text": "*Oineren d'* instead of 'lees of wine', and having burned [it] and ground it in vinegar, give it to drink."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.535.1",
+   "text": "*E kai strouthoio paton*: roasted droppings of the house-bird; he has omitted with what it must be drunk, unless, like the things mentioned before, with vinegar."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.536.1",
+   "text": "By 'heavy hand' he means the right; letting this down to vomit, he says, as more suitable and more effective, letting this down into the throat you would check the whole harm."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.537.1",
+   "text": "*Liporrhinoio*: for the salamander is a four-footed creature, small like the lizard, resembling the land crocodile, and cold by nature; therefore it also quenches fire. It has neither skin nor scale, whence he called it *liporrhinos* ('skinless'); for *rhinos* is skin. Or because it gives off fat (*lipos*) from its skin; for it is sticky and fatty, and moisture usually flows from its body, which quenches fire. Otherwise: the salamander is a kind of gecko; and Andreas says: if you anoint either a hand or a garment with its blood, it will be unharmed by fire. *Dysalykton* instead of 'hard to escape'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.540.1",
+   "text": "*Glosses bathos*, periphrastically instead of 'the tongue swelled'; for the tongue of those who drink [it], he says, thickens."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.543.1",
+   "text": "*Tetrapodes*: these, staggering, drag themselves on all fours, like infants; for their minds are darkened and blotted out."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.544.1",
+   "text": "*Sarka d' epitrochoosin* instead of 'a livid colour runs over the flesh, from which [comes] moisture', and as the evil is carried across, that is dispersed or dispersing, and so on. Giving as remedy pine resin, mixing it with honey."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.545.1",
+   "text": "*Smodinges*: these drip as the flesh melts away. If *stizousi* is written, [it means] like people who are tattooed; for *stizousai* is written, so that it signifies being variously discoloured, like those who are tattooed. And *daiomenes* instead of 'being distributed everywhere in the body'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.547.1",
+   "text": "*Tenthrenes*: he called the *tenthredon* *tenthrene*; it is a honey-making creature, which by some is called *bembix*, and it is similar to a bee. Otherwise: *tenthrene* is a kind of bee, or a place where bees dwell, so that it is the apiary; but it can be by syncope of *Tenthredonos*, instead of 'Thessalian'. Homer (): 'Prothoos, son of Tenthredon'. Since the *tenthredon* too, which is a kind of bee, makes combs; he therefore urges taking the honey from these."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.548.1",
+   "text": "*E chamaipityos* [Or of ground-pine]: of the shoot of the ground-pine, with the cones; the cones of the pine are the *strobiloi*. So, he says, having boiled these together with the leaves of the ground-pine, give [it] to drink. *Ee chamaipityos*: he bids one boil down the leaves and the cones of the pine and give the juice to drink; the fruit, the *strobilos* and the cone are called by the same name. Or, he says, having boiled down together the leaves of the sprouting ground-pine and as many cones as the pine has nourished, that is, having boiled them all mixed together."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.550.1",
+   "text": "*Allote de sperados* [At other times the seed]: he bids one pound the seed of nettle and meal of bitter vetch and give [it] to drink, but with what he has not said. *Myloergei* instead of 'to dry and roast with the meal of bitter vetch worked by the mill', and so on."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.552.1",
+   "text": "*Hepsaleen*, that is boiled, dried by the sun; and boiling the nettle itself, give [it] to drink, mixing [it] with meal of bitter vetch or with barley meal, with oil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.555.1",
+   "text": "*Chalbanoessa*: both the resin and honey and root of *chalbane* (galbanum) and eggs of a tortoise; he bids one give [them] boiled over coals."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.556.1",
+   "text": "*Althainei kai genta*: in another [copy] thus: 'it heals then, beneath the fire of the fiercely burning horn-tip'; for 'beneath the fire of the fiercely burning horn-tip' shows that these are boiled very vigorously in the ashes of the horn; for *keraia* means the tip and extremity; and *chalbane* is a juice congealed from the root of the *panakes* (all-heal)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.557.1",
+   "text": "*Halioio*: of the sea, or living in water."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.558.1",
+   "text": "*Tachineisin*: it is written 'which swims with the tips'. And *pterygessi* instead of 'feet'; for with these it swims."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.559.1",
+   "text": "*Oureies*: either of the land tortoise, or of the mountain one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.560.1",
+   "text": "*Audeessan* [voiced] because of the lyre, which he made for Apollo in exchange for the cattle; for Apollo, being the hired man of Admetus, was herding his cattle, which Hermes stole, and when caught he gave him as ransom the lyre made by him from the tortoise, called *chelys*, whence it was also called *lyra*, as being a kind of ransom (*lytra*) for the cattle. *Kytisenomou* [feeding on tree-medick], since there are two kinds of tortoise, mountain and sea, of which the mountain tortoises are filled by the winds, like quails; or [it means] of the one dwelling in the *kytinos*; *kytinoi* are the blossoms of pomegranates."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.562.1",
+   "text": "*Cheleion* instead of 'variegated shell'. And *ankonas* two, that is rods, from which the strings are tied. And *pezais*, the shoulders: to the shoulders of its shell, he says, he fixed two pieces of framing, which he calls *ankones*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.563.1",
+   "text": "*Gerynon*: of frogs. And *laidrous*, the shameless, because they always cry out with rather harsh voice. *Damasaio*: you should boil. He means the parents of the *geryna*, that is of the little frogs, the shameless ones. Applying leeks or roots of eryngo, which is a kind of plant, sprinkling on ammoniac and filling [him], you will heal the sufferer. Otherwise: in a pot scammony; if you fill the man with these, you will save him even when he has come near death."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.567.1",
+   "text": "*Phrynoio*: he discusses the toad (*phrynos*), which is a kind of frog; for the complete sense *tis* must be supplied; some, not understanding, write it with the *s*, making the phrase ill-omened. There are two kinds of frogs, winter and summer, and the winter ones are voiceless and deadly. Or thus: *phrynou* instead of 'voiced'; for there are also mute and voiceless ones, in contrast with which he said *phrynou*, that is 'voiced', as if *phonoio*; it is also similar to a frog, but has larger eyes, and the toad sits at the roots of reeds or of bushes. *Thereiomenou*, that is prepared in summer for a poison; for pricking the surface of the skin they wound it, then taking its ichor they mix it with food or drink, and giving it thus they kill; the creatures are of the same kind, but the mute one is a frog, not a toad."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.568.1",
+   "text": "*Kophoio lacheideos*: of the voiceless and shaggy one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.569.1",
+   "text": "*Prosphyetai*: it clings, not sits by. And *moroeis*, the harmful one, that is the one bringing death (*moros*). And *lichmomenos ersen* instead of 'seeking or licking the dew'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.570.1",
+   "text": "*Kai theroeis*: from which a poison is prepared in summer. *Lacheideos*, shaggy, as the earlier commentators say, or, as Tzetzes thinks, leek-green, vegetable-like, and by syncope *lacheideos*. Otherwise: *lacheideos*, of the shaggy one; or of the small one, if [it is read] *elacheideos*. *Ton etoi theroeis*: he has turned back to the toad; for this is 'summery', since in summer the poison from it is compounded, which is more potent. *E eti kai kophoio*: he has passed from the toad to the frog, since the creatures are of the same kind; for the mute one is a frog, not a toad; and there are two kinds of frogs, and the one that makes sounds is harmless, while the mute one is deadly. *Agei de chloon*: that is, to the one poisoned. *Thapsou*: because those poisoned become pale; and that not every frog is suitable, but the one living in warmer places, Apollodorus also says; and the same drink should be given with wine. *Thapsos* is a kind of yellow-green plant, to which he likens the colour of the sufferer; and his breath is drawn in gasps, and his exhalation is foul-smelling."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.575.1",
+   "text": "*Kai te splen*: and the spleen of the marsh-dwelling and very talkative toad, the one that croaks at the beginning of spring, has availed, has helped, against the evil weight of that deadly poison (for this is missing), when eaten by the sufferer as juice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.577.1",
+   "text": "*Thymarmenon d' eiar*: the most pleasing, suited to the soul."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.578.1",
+   "text": "*Autar hog' aphthongos*: this one is called *kerberos*, being voiceless; for here he treats of the speechless toad, since above he spoke of the vocal one."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.580.1",
+   "text": "*Allote d' hygrainei*: he says thus, that is, it makes men and women barren through the seed being excessively liquefied, so that it flows of its own accord; he says those who drink become barren because the body is dissolved and becomes fluxive. *Choloen stoma*: it moistens the mouth with bile, that is, fills it with bile."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.581.1",
+   "text": "*Kardioonta*: that is, suffering pain in the heart."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.582.1",
+   "text": "*Kai katikmazon* instead of 'making [it] drip without offspring'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.583.1",
+   "text": "*Skedaon guioisin* instead of 'scattering the seed in the limbs it renders the poisoned barren, whether it be a man or a woman'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.584.1",
+   "text": "*Aphysgeton* instead of 'much, abundant, that can be drawn off and drawn up'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.586.1",
+   "text": "*Ee pithou*: he says he must be placed in a jar with two openings and receive a dry sweating, like dropsy patients. *Enalthe*, that is the one in need of treatment; *analthe* is also written."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.587.1",
+   "text": "*Thermasaio* instead of 'warm'. *Nechyton hidro*, that is, so that he may sweat the *nechytos*, as it were the copious, the abundant sweat."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.588.1",
+   "text": "*Auxeron*, that is of the large ones; it is also written thus: *e xeron*, of the parched; Praxagoras says that the green part of reeds, eaten, is beneficial to those poisoned by toads."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.589.1",
+   "text": "*Oino epenkerasaio*: in the wine, he says, in which are the infusions of the roots of the reeds, or of the galingale."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.590.1",
+   "text": "*Tribois panapaston*: rub him down while fasting. *Hypotetrophe*: it lives in the roots of reeds, or was reared beneath a marsh. *Oikeie*, that is each one appropriating [it] to them. *Herpeta nechei*: he means the little frogs; there are two kinds of frogs, the croaking and the voiceless, and both are deadly; and the poisoning done by means of frogs is this: they take and prick the whole body, taking care not to make the pricks deep, striking only the surface of the flesh, and putting [it] into an unpitched jar, sprinkling a little water on it, they mix what runs off from it with food or drink, and thus they kill. *Nechei* instead of 'walks about'. There are two kinds of galingale, male and female; and he calls it 'life-loving' because it has a very firm root. *Tribois*: he compels him to take long walks, offering neither food nor drink, drying the body so that it may be made lean. And *katatrysaio de guia* instead of 'make his limbs lean'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.594.1",
+   "text": "*Echthomene de se*: the drink of litharge too is deadly; Apollodorus and his school especially say it is given with lentil or pea-soup or a flat-cake, for because of this it escapes notice, being of the same colour. He says that heaviness in the belly follows on those who have taken it, and after [it reaches] the middle, rumbling winds roll up, the limbs swell, and the colour resembles lead."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.596.1",
+   "text": "*Pneumat' aneilissonta*, that is it fills with wind like colic or vertigo."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.597.1",
+   "text": "*Eilingoio dysaltheos*: he means the twisting of the bowels."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.599.1",
+   "text": "*Ou men ton ouron*: it is also written *ou men ton g' ouron*, instead of 'for the one harmed by the litharge, the flow of urine too is thus held back, and the parts swell'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.600.1",
+   "text": "And *eidenato chroien* instead of 'became like'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.601.1",
+   "text": "*To d' hote men*: two obols of myrrh."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.602.1",
+   "text": "At other times *oureion*, which is mountain St John's wort; at other times *horminion*, which is a kind of plant; at other times shoots of hyssop."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.604.1",
+   "text": "*Kraden*: the wild fig tree. *Sperados te selinou*: of what is called mountain celery; for such a plant is diuretic."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.605.1",
+   "text": "*Isthmion*: the story of the contest of Melicertes is well known to all. The Sisyphids are the Corinthians. The Isthmian contest is held for Melicertes; in it the crown for the victors was formerly of celery, and later of pine. Some say it arose in connection with Sinis, [and] that Theseus instituted it; others that it is performed for Poseidon, the ancestral god; but most say it is performed for Melicertes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.607.1",
+   "text": "*Rhysimoi*: for *rhysimon* too is a kind of plant, but he has said it in his own way, without the epsilon; some say it is rue. *Enomerea* stands for 'mixing together'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.609.1",
+   "text": "*Kyprou*: some say the *kypros* is a kind of plant, others [that it means] the shoots from the island of Cyprus. And he means the newly flowering shoots of the *kypros*, and those of the *side*, that is, of the pomegranate."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.610.1",
+   "text": "Grind the flowering fruit of the *kytinos* with wine and give it to him to drink. They say the *kytinos* is the flower of the pomegranate, which, when it grows, becomes a pomegranate."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.611.1",
+   "text": "*Me men de smilon*: the *smilos* is a plant like the fir; this is why he also called it 'fir-like'. Concerning the *smilos* Andreas says that it is plentiful around Aetolia, and that those who fall asleep under it die; but Theophrastus () has said nothing about people, only this, that crested-tailed animals die when they taste it; the crested-tailed are oxen [and] mules. And Callimachus [says]: 'creatures whose manes are always grown thick'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.612.1",
+   "text": "*Oitaien*: the one that becomes the cause of doom, or the one growing on Oeta, a mountain of Aetolia."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.613.1",
+   "text": "*Chalikrotere* stands for 'more unmixed': a large draught of wine would cure at once."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.616.1",
+   "text": "*Ta men oun Nikandros*, that is: and these things Nicander set down in his own book, the painful and poisonous [effects] of the mushroom for each man; 'arising' is missing; or 'those of the mushroom', that is, the noxious [effects]. Otherwise: *par' aneri*, or *para* [goes] with 'set down', so that it is 'laid up for each man in his own book' *mochthe enta*, standing for 'painful'. Or thus: for the man suffering harm from a poisonous mushroom; for he set down these remedies in his own book."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.618.1",
+   "text": "*Pros de ti soi*: in addition to these, he says, [the plant] whose branches Dictynna hated also helps; he is speaking of the myrtle. For he says: Dictynna hates it, and this myrtle alone did not receive the crown of Imbrasian Hera, that is, it did not become a crown of Imbrasian Hera, because, when the immortal goddesses were roused to strife over beauty, this myrtle adorned the Cyprian."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.621.1",
+   "text": "*Idaioisin*: on those of Ida, on the mountains near Troy. Otherwise: the myrtle too, he says, helps, whose branches Dictynna hated, and which alone did not receive the crown of Imbrasian Hera, because it adorned Aphrodite when the immortal goddesses quarrelled over beauty. Or thus: the goddesses adorned Ida with the flowers of plants and with the thickets, where they came to be judged in a contest for beauty. Artemis too is called Dictynna. And *teës* [means] 'whose', 'which she hated'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.622.1",
+   "text": "*Tes syg' ap' euhydroio napes*: of this myrtle, then, he says, [take] the fair-flowering help; for its fruit is beneficial to the sufferers, that is, the purple fruit, which grows along with the winter nights, as it were with spring, or which grows along with the winter winds or days; for he says this fruit flowers rather in winter. Taking it from the well-watered glen, and grinding it when warmed by the rays of the sun, that is, grinding it when dried, and pressing out the juice through linen or a *kyrtis* (basket), give a *kotyle* filled to the measure in a ladle, or even more than a *kotyle*. *Eualthes*: the fair-flowering help."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.624.1",
+   "text": "*Kai eelioio bolei*s, that is, with the rays."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.625.1",
+   "text": "*Kai schoinidi kyrtei*: with the [basket] made of rush."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.627.1",
+   "text": "*Oneion*: beneficial."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.628.1",
+   "text": "*Kai arkion*: helpful and most beneficial."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg5031.tlg002.1st1K-grc1.629.1",
+   "text": "*Hymnopoloio*: of one who is occupied with hymns and songs and poems, that is, of a poet. So in remembering us may you keep the law of Zeus the god of guests; for *mnestin* stands for 'remembrance'."
+  }
+ ]
+}

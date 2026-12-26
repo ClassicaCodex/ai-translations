@@ -1,0 +1,800 @@
+{
+ "work_urn": "urn:cts:greekLit:tlg1269.tlg002",
+ "edition_urn": "urn:cts:greekLit:tlg1269.tlg002.ai-claude",
+ "source_edition": "tlg1269.tlg002.1st1K-grc1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Testimonia et Fragmenta: AI translation (Claude)",
+  "author": "Cleanthes",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tlg1269.tlg002.1st1K-grc1, from Open Greek and Latin's First1KGreek (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: the Hymn to Zeus, by Johan C. Thom, Cleanthes' Hymn to Zeus (2005), and others, and many of the other passages in translations of the authors who quote him.",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's First1KGreek and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.463.1": "463.1: the scan has τρισχιλq>ίας for τρισχιλίας (\"three thousand\"). Timon's ὅλμος ἄτολμος is a pun, roughly \"mortar without daring\". 468.1, 471.1, 472.1, 473.1, 476.1, 477.1–2 are from damaged papyrus (Philodemus' Index of the Stoics), and the parenthesised restorations are the editor's. The sense of 473.1 and 476.1 is fragmentary, and several gaps there cannot be read. 471.2 and 476.2: the empty brackets and the dangling \"cf.\" are references lost in the edition. 474.1: \"eighty\" is bracketed in the edition, since another source (475.1) gives ninety-nine. 481.1: περὶ χρειῶν may mean \"On Maxims\" or \"On Uses\".",
+  "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.482.1": "482: the stray markup 'type=\"subhead\" rend=\"center\">' is an encoding artefact and is left out. 485: 'nom' read as 'non'; 'os tendit' as 'ostendit'. 486: papyrus text (Philodemus, On Music); 'ψειλοῦ' read as ψιλοῦ. 487: 'sensus' rendered 'thoughts'. 490.1: 'τοίνυνλέγει' read as τοίνυν λέγει. 493: the title 'On Atoms' is as transmitted; some editors doubt it. 502.2: the text of the Scythinus quotation is uncertain.",
+  "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.503.1": "504: 'agumentis' at 513 read as 'argumentis'. 510: the clause 'ἀλλ’ ὅτι … ἐκπύρωσιν' is grammatically incomplete; translated as a conditional ('But [if]'), which the sense requires. 514: 'τῆς ὀμφῆς' plays on Omphale and ὀμφή 'voice, divine utterance'; the text of this sentence is difficult. 518: 'de speculo' ('as from a mirror') is doubtful in the transmitted text of Tertullian and may be corrupt (editors have proposed 'de semine' and other readings).",
+  "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.518.2": "518.2: τεμνομένφ read as τεμνομένῳ. 526.1: the subject of 'signifies' (the moly of Odyssey 10) is not in the excerpt; 'μωλύονται' plays on moly. 527.2: 'Vs. 1 affert … Vs. 1. 2' gives the editor's source citations with the authors' names lost; 'riri' read as 'viri'. 529.1: 'ἄλληλης' read as 'ἄλλης'. 531.3: 'huuc' read as 'hunc'. 532.2: 'Theoprastus' read as 'Theophrastus'. 535.1: Iliad 16.233 and the Ida epithet (Iliad 3.276).",
+  "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.537.1": "537: ἤχου μίμημα ('imitation of sound') is corrupt; editors emend (e.g. θεοῦ μίμημα, 'likeness of god'). ᾧ σὺ τόσος γεγαὼς ὕπατος βασιλεὺς διὰ παντός is also generally thought corrupt and lacks a verb. 538: the claim that Cleanthes called pleasures the good is from a hostile doxography and contradicts his known views. 539: κοιηταῖς read as ποιηταῖς. 545.2: the editor who proposed Νεάνθης is not named in the text. 552: * marks a lacuna in the edition.",
+  "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.554.1": "554: εὔροια βίου, 'good flow of life', a standard Stoic definition. 557.2: the Latin editorial note names a source by an omitted reference ('Hunc locum exscribit [...]'); the author is missing in the text. 561, 562.2: references to sources omitted in the edition text are given as [...]. 566: 'half-iambic lines' (ἡμιαμβεῖα) refers to incomplete verses. 576x: ellipses are in the source. 577: the bracketed [Cleanthes] is deleted by the editor and left untranslated.",
+  "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.580.1": "583: κριθιῶντος, literally 'barley-sick', of horses over-fed on barley, hence lustful. 590: papyrus text heavily restored; sense uncertain. 591: the second quotation is obscure and probably corrupt (εὑρήματα, συνιστόρει). 593: ποιῆσαι likely corrupt; 'sailed with him to [a land]' supplies a missing noun (Italy). 596: ἀγαππῶνται read as ἀγαπῶνται.",
+  "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.608.1": "610: the quotation is from Euripides, Orestes 140 ('hush, hush, [set down] the light print [of your shoe]'); the joke turns on ὑποτίθεσθαι, 'advise' and 'set down'. 611: the line quoted is Homer, Odyssey 4.611. 613: the play is on the coined verbs γαστρίζειν and μηρίζειν; διαμηρισμοί refers to intercrural sex. 618: the closing Latin and Greek are the editor's cross-reference; δείνων is read as δεινῶν ('clever men'). The trailing 'Cf.' in several lines are editorial references whose targets are missing in the text."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.463.1",
+   "text": "Cleanthes, son of Phanias, of Assos. He was at first a boxer, as Antisthenes says in his Successions. Having come to Athens with four drachmas, as some say, and having joined Zeno, he practised philosophy most nobly and remained in the same doctrines. He was renowned for his love of toil, since, being very poor, he set out to work for wages; and by night he drew water in the gardens, while by day he exercised himself in arguments; for which reason he was also called Phreantles [\"Well-drawer\"]. They say that he was also brought into court, to give account of how, being in such fine bodily condition, he made his living, and then was acquitted, having produced as witnesses the gardener for whom he drew water and the barley-meal seller for whom he baked the meal. And [they say] that the Areopagites, approving of him, voted that ten minas be given [to him], but Zeno prevented him from taking them. They say too that Antigonus gave him three thousand [drachmas]. And that, while leading the ephebes to some spectacle, he was stripped by the wind and seen without a tunic; at which he was honoured with applause by the Athenians, as Demetrius of Magnesia says in his Homonyms. So he was admired for this too. They say also that Antigonus, who was his pupil, asked him why he drew water; and he said: \"Do I only draw water? Do I not dig? Do I not irrigate and do everything for the sake of philosophy?\" For Zeno too trained him in this and told him to bring an obol as a share of his earnings. And once he brought the collected coins into the midst of his acquaintances and said: \"Cleanthes could support even another Cleanthes, if he wished; but those who have the means of being supported seek their necessities from others, although they practise philosophy in a slack way.\" For this reason Cleanthes was called a second Heracles. He was industrious, but without natural gifts and exceedingly slow; and so Timon too speaks of him thus (fr. 24 W.): \"Who is this who, like a ram, ranges over the ranks of men, a sluggard in words, a friend from Assos, a mortar without daring?\" And when mocked by his fellow pupils he bore it, and accepted hearing himself called an ass, saying that he alone was able to carry Zeno's load (apophthegms follow). — They say that he wrote on potsherds and the shoulder-blades of oxen what he heard from Zeno, for lack of coins to buy papyrus. Being such a man, he prevailed, though there were many other notable pupils of Zeno, to succeed to the school himself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.464.1",
+   "text": "Just as Cleanthes and Xenocrates, seeming to be slower than their fellow students, did not run away from learning or grow weary of it, but were the first to joke at their own expense, comparing themselves to narrow-mouthed vessels and bronze tablets, as taking in the arguments with difficulty but keeping them securely and firmly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.465.1",
+   "text": "How great the man's spirit, to write about gods and moon and stars and sun from the mill and the kneading-trough, with a hand that baked and ground!"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.466.1",
+   "text": "Cleanthes drew water and hired out his hands for watering a garden. — Cleanthes would not have reproduced Zeno if he had only heard him; he shared in his life, saw into his private ways, watched him, whether he lived by his own rule."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.467.1",
+   "text": "since contributions were made to Socrates too for his living, and Zeno, Cleanthes and Chrysippus accepted fees from their pupils."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.468.1",
+   "text": "\"You have not brought what was required,\" he said, and he spoke in similar terms also on the following [day], until he got him to bring even the whole; then, having given it back, he told [him] to send it to his parents. Therefore some too blamed him, though he was not rich, as a lover of money..."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.468.2",
+   "text": "The philosopher who demands a fee from his pupil is Cleanthes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.469.1",
+   "text": "From Aelian's sixth [book] of the Miscellaneous History: Chrysippus of Soli made his living from very little, and Cleanthes from even less."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.470.1",
+   "text": "And Arcesilaus barred Baton from the school when he composed a line against Cleanthes in a comedy, but when he had won Cleanthes over and repented, he was reconciled."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.471.1",
+   "text": "(that he begged him off, so as to allow [him] again) to use the school; and that he conversed with Arcesilas and said that the first part of good fortune is this, to examine what concerns oneself. And that it befitted Arcesilas to point out the [...]. And that both should not meddle at all, not even concerning Sositheus. And he was... etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.471.2",
+   "text": "It concerns Baton the comic poet; when he had abused Cleanthes in a comedy, Arcesilaus barred him from the school, but on the intercession of Cleanthes himself, when he had apologised for the insult, readmitted him. Similar is the case of Sositheus."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.472.1",
+   "text": "and for this reason associating with more people. And when someone was reported to have said: \"This was Cleanthes, as if at libations offering a small first-portion to each, but never willing or not able to broaden his argument,\" when he saw him present, having said something in reply to what was first put forward, ... etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.472.2",
+   "text": "These too I refer to Arcesilas, avenging a malicious poem made against Cleanthes."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.473.1",
+   "text": "... to fight in a manner of the same kind, it has been said also by Zeno about such things, and it has been written also by Zeno, though he spoke graciously and with good words towards the older philosophers; and ... having shown favour"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.473.2",
+   "text": "It seems to be held as a reproach against Cleanthes that in his lectures or books he abused the ancient philosophers; for this was not to be defended by the example of Zeno his master."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.474.1",
+   "text": "And he (Cleanthes) died in this way. His gum swelled up; and when the doctors forbade it, he abstained from food for two days. And he somehow became well, so that the doctors allowed him everything he was used to; but he did not accept it, but saying that the road had already been travelled for him, and abstaining for the remaining [days], he died in the same way as Zeno, as some say, having lived [eighty] years and having heard Zeno for nineteen years."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.475.1",
+   "text": "Cleanthes, the pupil and successor of Zeno, at the age of ninety-nine had a growth on his lip, and while starving himself, when letters came to him from some companions, he took food and did what his friends asked, then abstaining from food again he departed life."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.476.1",
+   "text": "(since ...), and it happened to him a little before his death that an eruption arose on his lip, which seemed to the doctors to be malignant ... and to endure the unseemliness, he said to Dionysius that it was the right moment to end his life; and [to his] intimates and acquaintances ... about the ... — to seek, lest it be unworthy of him, but life-loving or base. And having said this and remained happy... etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.476.2",
+   "text": "On Cleanthes' last illness cf. On col. XXVII Buecheler notes: Cleanthes instructs them to seek a successor not desirous of life and pursuing base things, but worthy of his character. To me Cleanthes seems to be speaking about himself, e.g. \"he said that he feared seeking to survive\" etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.477.1",
+   "text": "and having suffered not a little, he departed life in the archonship of Jason."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.477.2",
+   "text": "that Cleanthes was born in the archonship of Aristophanes and held the school for thirty-two years."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.477.3",
+   "text": "What I have set down I think was rightly supplied by Comparetti; the rest of this column, since it is more uncertain, I did not wish to copy out."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.477.4",
+   "text": "Aristophanes was archon in 331/0; that δύο (\"two\") was written at the end, Gomperz has proved."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.478.1",
+   "text": "I say that one must not consider what has a thing and what is had to be one and the same; for neither was Cleanthes a growth, since this had befallen him in the course of his illness, nor Chrysippus, nor again Epicurus, strangury, since it happened to them to end their life from this affliction. Therefore neither is a blow of the air air, etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.479.1",
+   "text": "From here (i.e. from Assos) was Cleanthes, the Stoic philosopher, who succeeded to the school of Zeno of Citium, and left it to Chrysippus of Soli."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.480.1",
+   "text": "Who does not rank this philosopher (i.e. Democritus) above Cleanthes, Chrysippus and the rest of the later age? who, compared with him, seem to me to be of the fifth class."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.481.1",
+   "text": "He left very fine books, which are these: On Time; On Zeno's Natural Philosophy, two [books]; Interpretations of Heraclitus, four; On Perception; On Art; Against Democritus; Against Aristarchus; Against Herillus; On Impulse, two; Antiquities; On Gods; On Giants; On Marriage; On the Poet; On Appropriate Action, three; On Good Counsel; On Gratitude; Exhortation; On Virtues; On Natural Ability; On Gorgippus; On Envy; On Love; On Freedom; The Art of Love; On Honour; On Reputation; The Statesman; On Deliberation; On Laws; On Judging; On Upbringing; On Reason, three; On the End; On Things Beautiful; On Action; On Knowledge; On Kingship; On Friendship; On the Drinking-Party; On the Thesis that the Virtue of Man and Woman is the Same; On the Wise Man Teaching as a Sophist; On Maxims; Discourses, two; On Pleasure; On Properties; On Insoluble Problems; On Dialectic; On Modes; On Predicates. These are his books."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.482.1",
+   "text": "Cleanthes says there are six parts (i.e. of philosophical discourse): dialectical, rhetorical, ethical, political, physical, theological."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.483.1",
+   "text": "This suffices, that they (i.e. the logical [disciplines]) are discriminating and examining of the rest and, as one might say, measuring and weighing. Who says these things? Only Chrysippus and Zeno and Cleanthes? Does Antisthenes not say [them]?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.484.1",
+   "text": "Presentation, then, is according to them an imprinting in the soul. And about this they at once disagreed: for Cleanthes understood the imprinting as by indentation and protrusion, just like the imprinting made in wax by signet rings. — For if presentation is an imprinting in the soul, either it is an imprinting by protrusion and indentation, as Cleanthes and his followers think, or it comes about by mere alteration, etc. — Cleanthes understanding in the strict sense the (imprinting) conceived with indentation and protrusion. — Since, then, the soul and the ruling part is breath, or something finer in its parts than breath, as they say, one will not be able to conceive an imprinting in it, either by indentation and protrusion, as we see in the case of seals, or the marvel-tale alterative [imprinting]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.485.1",
+   "text": "But if I do not reach the highest grade, I shall at least pass the second, for I have worked by lamplight not only by Aristophanes' [lamp] but also by Cleanthes'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.485.2",
+   "text": "The second grade is explained in § 7: to which the old grammar rises, which shows how the poet has formed, compounded, or inflected each word."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.486.1",
+   "text": ": unless perhaps they will wish to cite what is in Cleanthes, who says that poetic and musical examples are better, and that, while the discourse of philosophy is able adequately to proclaim things divine and human, but does not have, when bare, words proper to the divine magnitudes, metres and melodies and rhythms come as close as possible to the truth of the contemplation of the divine."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.486.2",
+   "text": "The name of Cleanthes is also recognised at p. 57, 3 Kemke, but no sense [can be made]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.487.1",
+   "text": "For, as Cleanthes used to say, just as our breath gives a clearer sound when a trumpet, having drawn it through the narrows of a long tube, pours it out at the wider final opening, so the tight constraint of verse makes our thoughts clearer."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.488.1",
+   "text": "For Cleanthes and Archedemus call predicates *lekta* (\"sayables\")."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.489.1",
+   "text": "The Master Argument appears to have been propounded from some such starting points: since there is a common conflict among these three with one another — that everything past and true is necessary, that the impossible does not follow from the possible, and that there is something possible which neither is true nor will be — Diodorus, perceiving this conflict, used the plausibility of the first two to establish that nothing is possible which neither is true nor will be. Then someone will keep these two of them: that there is something possible which neither is true nor will be, and that the impossible does not follow from the possible; but not everything past and true is necessary — as Cleanthes and his followers seem to hold, whom Antipater largely supported. Others [keep] the other two: that there is something possible which neither is true nor will be, and that everything past and true is necessary; but the impossible does follow from the possible. But to keep all three is impossible, because of their common conflict."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.489.2",
+   "text": "For all true things in the past are necessary, as Chrysippus holds, disagreeing with his teacher Cleanthes, because they are unchangeable and past things cannot turn from true to false."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.490.1",
+   "text": "Cleanthes, then, says that art is a disposition accomplishing everything methodically."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.490.2",
+   "text": "For whether, as Cleanthes held, art is a power effecting a way, that is, an order. — Cf."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.491.1",
+   "text": "To this substance of it the definition will best fit, that rhetoric is the science of speaking well. For it embraces at once all the virtues of speech, and also directly the character of the orator, since no one can speak well unless he is good. The same holds for that definition of Chrysippus, drawn from Cleanthes: the science of speaking rightly."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.492.1",
+   "text": "Cleanthes did indeed write an art of rhetoric — but in such a way that if anyone should wish to become dumb, he need read nothing else."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.493.1",
+   "text": "They hold that there are two principles of the whole, the active and the passive. The passive is unqualified substance, matter; the active is the reason in it, god. For this, being everlasting, fashions each thing throughout all of it. This doctrine is laid down by... Cleanthes in his On Atoms."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.494.1",
+   "text": "So the forms were not introduced by these divine men for the use of ordinary naming, as Chrysippus and Archedemus and most of the Stoics later supposed... nor indeed are the ideas concepts for them, as Cleanthes later said."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.495.1",
+   "text": "But Cleanthes, raising his head from the well, laughs at your doctrine and himself draws up the true principles, god and matter. And [he says] that earth changes into water, water into air, and air is carried ⟨upward⟩, and fire goes into the regions around the earth, and the soul pervades the whole cosmos, and by sharing in a part of it we are ensouled."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.496.1",
+   "text": "All this form of the nature of things, at first dispersed in a thin and empty mass, he (i.e. Virgil) reports was condensed into four elements, and from these all things were afterwards shaped. ⟨So⟩ the Stoics teach, Zeno of Citium and Speusippus (read Chrysippus) of Soli and Cleanthes of Thasos (read of Assos)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.497.1",
+   "text": "Cleanthes says something like this: when the whole has been set ablaze, its middle first settles together, then the parts next to it are quenched throughout. And when the whole has become moist, the outermost part of the fire, the middle resisting it, turns back again ⟨to act⟩ in the opposite direction; and then, as it turns thus, he says it grows from above and begins to order the whole; and as it always makes such a cycle and ordering, the tension in the substance of the whole does not cease. For just as all the parts of one thing grow from seeds at the appropriate times, so too the parts of the whole, among which are animals and plants, grow at the appropriate times. And just as certain principles of the parts, coming together into the seed, are mixed and again separated as the parts come to be, so all things come from one and from all things [into] one are combined, the cycle proceeding methodically and harmoniously."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.498.1",
+   "text": "Cleanthes alone of the Stoics declared fire to be cone-shaped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.499.1",
+   "text": "Cleanthes held that the ruling part of the cosmos is the sun, because it is the greatest of the stars and contributes most to the governance of the whole, making day and year and the other seasons."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.499.2",
+   "text": "And the world consists of four elements, earth, water, fire, air. Its ruling part some think is the sun, as Cleanthes [does]. — Cleanthes the Stoic said that the ruling part of the cosmos is in the sun. — Cleanthes, who is a Stoic of the greater clans, so to speak, a hearer of Zeno, thinks that the sun rules and is master of things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.500.1",
+   "text": "Cleanthes thought that the Greeks ought to indict Aristarchus of Samos for impiety, for moving the hearth of the cosmos, because the man tried to save the phenomena by supposing that the heaven stays still and that the earth revolves along an oblique circle while also spinning about its own axis."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.501.1",
+   "text": "Cleanthes [says] the sun is an intelligent kindling from the sea."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.501.2",
+   "text": "What then? Do you not hold that all fire needs fuel and cannot last at all unless it is fed, and that the sun, moon and other stars are fed by waters, some by fresh, some by sea water? And Cleanthes gives this as the reason why the sun turns back and does not go further than the summer circle and likewise the winter one: so as not to depart too far from its food. — Macrobius, Sat. I 23, 2: for this reason, as both Posidonius and Cleanthes affirm, the sun's course does not leave the zone called torrid, because under it runs Ocean, which surrounds and divides the earth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.501.3",
+   "text": "The Stoics [say] that the sun passes within the extent of the food lying beneath it: this is Ocean or earth, on whose exhalation it feeds."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.502.1",
+   "text": "These people have not read Cleanthes the philosopher, who outright calls the sun a plectrum: for at its risings, thrusting its rays, as if striking the cosmos, it leads [the light] into its harmonious course."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.502.2",
+   "text": "Later, however, they dedicated a golden plectrum to the god, attending, it seems, to Scythinus, who says of the lyre which Zeus' fair son Apollo tunes, gathering up every beginning and end: \"and he has as bright plectrum the light of the sun.\""
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.503.1",
+   "text": "(speaking of Apollo, that is, of the Sun). He has been brought in as a musician and lyre-player because he strikes every part of the cosmos harmoniously and makes it sing in concord with all the [other] parts, no discord among them being observed in the things that exist; and further because he keeps the proportion of the times to one another at its highest pitch, as in rhythms, and renders the voices of living creatures, as also the sounds of other bodies, in particular ⟨through⟩ the air being usefully dried by ⟨him⟩, and makes them wonderfully attuned to our hearing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.504.1",
+   "text": "And Cleanthes thinks that they (the stars) are wholly fiery is confirmed by the testimony of two senses, touch and sight. For the brightness of the sun is more brilliant than that of any fire, seeing that it shines so far and wide over the immense cosmos; and its touch is such that it not only warms but often even burns. It would do neither of these unless it were fiery. 'Therefore,' he says, 'since the sun is fiery and is nourished by the moisture of Ocean, because no fire could last without some food, it must be like either the fire we use for our needs and our living, or that which is contained in the bodies of living creatures. But this fire of ours, which the needs of life require, is a destroyer and consumer of all things, and wherever it has spread, it throws everything into confusion and scatters it. The other, by contrast, the bodily fire, life-giving and health-giving, preserves, nourishes, increases and sustains all things and endows them with sensation.' He says, therefore, that there is no doubt which of these fires the sun resembles, since it too causes all things to flourish and each to come to maturity in its own kind. Therefore, since the fire of the sun is like the fires that are in the bodies of living creatures, the sun too must be a living creature, and so too the other stars, which arise in the heavenly blaze that is called aether or heaven."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.505.1",
+   "text": "Some of the ancients, among whom is also Cleanthes the Stoic philosopher, declared that beneath the torrid zone, between the tropics, the Ocean is spread out."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.506.1",
+   "text": "Cleanthes [says] the moon is fire-like, and felt-cap-shaped in form."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.507.1",
+   "text": "Anaxagoras, Democritus [and] Cleanthes [say] that all the stars move from east to west. — Anaxagoras, Democritus and Cleanthes think that the stars move from east to west."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.508.1",
+   "text": "The other ⟨Stoics⟩ [say] they (the stars) are spherical, but Cleanthes [that they are] cone-shaped. — Cleanthes: cone-shaped (the stars). — Cleanthes says that they (the stars) have a cone-shaped form. — Cleanthes the Stoic [says] cone-shaped."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.509.1",
+   "text": "Come, meanwhile let us posit between ourselves that the universe is ungenerated and everlasting, following what the teaching of the most celebrated philosophers suggests, as Parmenides, Empedocles, Zeno, Cleanthes and other godlike men write, a true and properly sacred company, as it were. Now, if from ungenerated matter some part is generated or destroyed, partly through the providence of god, partly on account of the order of things, why do we wonder? For each of the other craftsmen too is not accustomed to generate his material, but shapes and forms what he takes for himself, and imposes on it the order of his craft. — — Therefore, according to a hypothesis of this kind, god did not generate the primary matter from eternity, but, taking matter for use, made through it heaven and earth and the kinds of animals and plants and all things — —. Which nonetheless in no way prevents there being providence, even if the cosmos is supposed ungenerated together with matter. — How? Because it is proper to providence not only to create and produce matter, but also to preserve and govern what has been made."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.510.1",
+   "text": "Further, then, Cleanthes, contending in support of the conflagration, says that the sun will assimilate the moon and the remaining stars all to itself and change them into itself. But [if] ⟨even⟩ the stars, being gods, cooperate with the sun towards their own destruction, contributing something to the conflagration, it would ⟨then⟩ be a great joke for us to pray to them for safety and to regard as saviours of men those whose nature it is to hasten towards their own destruction and annihilation."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.511.1",
+   "text": "It (the cosmos, when set ablaze) must change either into flame or into radiance: into flame, as Cleanthes thought, into radiance, as Chrysippus [thought]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.512.1",
+   "text": "Zeno, Cleanthes and Chrysippus hold that substance changes into fire as into a seed, and that from this again the world-order is brought to completion such as it was before."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.513.1",
+   "text": "Cleanthes also teaches by these arguments how great a force of heat is present in every body: for he says that there is no food so heavy that it is not digested in a night and a day; and even in its remains, which nature has rejected, heat is present. (Perhaps the words that precede, ibid. § 23, were also taken by Posidonius from Cleanthes:) For the case is this: all things that are nourished and that grow contain in themselves a force of heat, without which they could neither be nourished nor grow. For everything hot and fiery is stirred and driven by its own motion; and what is nourished and grows makes use of a certain fixed and even motion; as long as this remains in us, so long do sensation and life remain; but when the heat has cooled and been extinguished, we ourselves perish and are extinguished (the words copied above follow)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.514.1",
+   "text": "Heracles is the tension in the universe, by which nature is strong and mighty, being unconquerable and unsurpassable, and imparting strength and prowess also to the individual parts. (then he discusses the son of Alcmena and Amphitryon, whose deeds were mixed up by later writers with the deeds of the god, so that what properly belongs to the god has become hard to distinguish from what is told about the hero) Perhaps the lion-skin and the club were transferred to this man from the ancient theology. — — Each would be a symbol of strength and nobility: for the lion is the most valiant of beasts, and the club the stoutest of weapons. And the god might be represented as an archer both because he reaches everywhere and because the flight of arrows has something of tension in it. — — The Coans fittingly handed down that he lives with Hebe, as being, again, more robust ⟨in body than⟩ in mind. For, as ⟨Euripides says⟩, 'the hands of the young are more vigorous for doing, but the minds of the older are much better.' I suspect too that the servitude with Omphale belongs more plausibly to him, the ancients showing again by this that even the strongest must subject themselves to reason and do what it commands, even if something rather womanish befalls in contemplation and logical inquiry: the voice (*omphē*), which they might, not inappropriately, seem to have called Omphale. The twelve labours can be referred, not unfittingly, to the god, as Cleanthes too did; but one must not be thought to give pride of place everywhere to ingenuity in argument."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.515.1",
+   "text": "Cleanthes, then, said that, although he did not assert that animals share in reason, he chanced upon a sight of this kind: ants came to another anthill carrying a dead ant; others, coming up out of the anthill, as it were met with them and went down again; and this happened two or three times; finally the ones from below brought up a grub, as a ransom for the dead one, and the others took it up, handed over the dead one, and went away. — Cleanthes of Assos, who argued strongly and with all his might against [it], was forced even against his will to yield and to concede to animals that they too are not wholly lacking in reasoning, by a story of this kind, they say. Cleanthes happened to be sitting and, indeed, having rather a lot of leisure besides; well then, there were many ants at his feet; and he sees other ants carrying a dead ant from some other path to the home of others not of their own nest, and standing at the lip of the anthill with the dead one itself, and others coming up from below and meeting the strangers as if for some purpose, then the same ones going down, and this several times; and finally they brought a grub, as if a ransom; and the others took it, but gave up the dead one they had brought; and those [below] received it gladly, as if recovering a son or a brother."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.516.1",
+   "text": "Hence Cleanthes too says that they (pigs) have their soul instead of salt, so that the meat does not rot. Cf."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.517.1",
+   "text": "Cleanthes said that the uneducated differ from beasts in shape alone."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.517.2",
+   "text": "The same."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.518.1",
+   "text": "Cleanthes too holds that the likeness of parents is reproduced in their children, as from a mirror, not only in the lineaments of the body but also in the marks of the soul, namely of character, talents and affections; but that likeness and unlikeness belong to body; and therefore the soul [is] a body, being subject to likeness or unlikeness. Likewise, that the affections of corporeal and incorporeal things do not communicate with each other. Further, that the soul suffers with the body, feeling pain with it when it is injured by blows, wounds, sores; and the body with the soul, falling sick with it when it is afflicted by care, anguish, love, through the impairment of its partner's vigour, whose shame and fear it attests by blushing and pallor. Therefore the soul [is] a body, from the sharing of corporeal affections."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.518.2",
+   "text": "Cleanthes weaves the following syllogism: 'Not only', he says, 'do we become like our parents in body, but also in soul, in affections, in characters, in dispositions. But likeness and unlikeness belong to body, not to the incorporeal; therefore the soul is a body.' ... Further, Cleanthes says: 'Nothing incorporeal suffers with a body, nor a body with an incorporeal thing, but body with body; but the soul suffers with the body when it is sick and being cut; and the body with the soul: at any rate when it is ashamed [the body] becomes red, and when it is afraid, pale; therefore the soul is a body.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.518.3",
+   "text": "From where, I ask you, do we also correspond to our parents in likeness of soul as regards talents, according to the testimony of Cleanthes, if we are not brought forth from the seed of the soul? Cf."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.519.1",
+   "text": "Concerning the soul, Cleanthes, setting out the doctrines of Zeno for comparison with the other natural philosophers, says that Zeno calls the soul a perceptive exhalation, as Heraclitus does. For [Heraclitus], wishing to make plain that souls, being exhaled, always become intelligent, likened them to rivers, speaking thus: 'Upon those who step into the same rivers, different and different waters flow.' And souls too are exhaled from moist things. So Zeno, like Heraclitus, declares the soul an exhalation; and he says it is perceptive for this reason, etc. — Cf."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.520.1",
+   "text": "For one might justly be indignant with Zeno and Cleanthes for having discussed it (that is, the soul) so very outrageously, and for both having said the same thing, that the soul is an exhalation of the solid body. — For both (Zeno and Cleanthes) [say] that the soul is an exhalation of the solid body."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.521.1",
+   "text": "But if he (that is, Diogenes of Babylon) should follow Cleanthes and Chrysippus and Zeno, who said that the soul is nourished from blood, but that its substance is breath (*pneuma*), etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.522.1",
+   "text": "Cleanthes, then, [held that] all (that is, souls) survive until the conflagration, but Chrysippus only those of the wise."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.523.1",
+   "text": "Pythagoras, Anaxagoras, Plato, Xenocrates, Cleanthes [hold] that mind enters from outside. Whoever said this of Cleanthes seems to have misunderstood the philosopher."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.524.1",
+   "text": "*Kranteres* is the name for the teeth that come up later, from *krainein*, 'to complete' and fill out one's age; for these teeth grow when we have already become young men. Cleanthes calls them *sophronisteres* ('chasteners', wisdom teeth). Here [it means] simply the teeth. They are *sophronisteres* because at the same time as they come up we also acquire soundness of mind."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.525.1",
+   "text": "Cleanthes and his pupil Chrysippus do not agree on what walking is: Cleanthes says it is breath sent from the ruling part down to the feet; Chrysippus [says it is] the ruling part itself."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.526.1",
+   "text": "Cleanthes the philosopher says that [the moly] signifies allegorically reason, by which the impulses and passions are softened."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.527.1",
+   "text": "Lead me, O Zeus, and you too, Destiny, wherever I have been appointed by you, since I shall follow without hesitation; and if I am unwilling, becoming wicked, I shall follow none the less."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.527.2",
+   "text": "Line 1 is quoted by [...]; lines 1–2 by [...]. And so let us address Jupiter, by whose helm this mass [of the world] is steered, as our Cleanthes addresses him in most eloquent verses, which I am permitted to turn into our language after the example of Cicero, a most eloquent man. If they please you, take them kindly; if they displease you, you will know that in this I followed Cicero's example. 'Lead, O father and ruler of the lofty sky, wherever you have pleased: there is no delay in obeying. I am here, unflagging. Suppose I am unwilling: I shall go along groaning, and suffer as a wicked man what I could have suffered as a good one. The fates lead the willing, the unwilling they drag.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.528.1",
+   "text": "Our Cleanthes indeed said that notions of the gods were formed in men's minds for four reasons. He put first the one I spoke of just now, which arose from foreknowledge of future things; the second, the one we have taken from the greatness of the benefits that are received from the temperate climate, the fertility of the lands, and the abundance of very many other advantages; the third, that which terrified minds by thunderbolts, storms, rainclouds, snows, hailstorms, devastation, pestilence, earthquakes and often rumblings, showers of stones and drops of rain as if bloody, then landslips or sudden chasms in the earth, then portents in men and beasts contrary to nature, then torches seen in the sky, then those stars which the Greeks call comets and our people 'long-haired' ... then a doubled sun ... terrified by which men suspected that there was some heavenly and divine power. The fourth cause, and that the greatest, [he said] was the regularity of the motion and revolutions of the sky, and the distinctness, variety, beauty and order of the sun, the moon and all the stars, the very sight of which would show sufficiently that these things are not fortuitous. — For Cleanthes, as you said, thinks that notions of the gods are formed in men's minds in four ways. One way is ... that which is taken from foreknowledge of future things. The second from disturbances of the weather and other commotions. The third from the advantage and abundance of the things we receive. The fourth from the order of the stars and the constancy of the sky."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.529.1",
+   "text": "Cleanthes argued as follows: if one nature is better than another, there would be some best nature; if one soul is better than another, there would be some best soul; and so if one animal is better than another, there would be some strongest animal. For such things are not of a nature to run off to infinity. So just as nature could not increase to infinity in betterness, nor soul, neither [could] the animal. () But indeed one animal is better than another, as a horse than a tortoise, say, and a bull than a donkey and a lion than a bull; and of almost all animals on earth man excels and is strongest in both bodily and mental disposition. So he would be the strongest and best animal. () And yet man cannot at all be the strongest animal, for instance straightaway because he goes through all his time in vice, or if not, most of it (for even if he ever attains virtue, he attains it late and at the setting of life); and he is perishable and weak and in need of countless aids, such as food and coverings and the other care of the body, which stands over us like some harsh tyrant and demands its daily tribute, and threatens diseases and death if we do not provide so as to wash it and anoint it and clothe it and feed it. So man is not a perfect animal, but imperfect and far removed from the perfect. () The perfect and best would be better than man, and filled with all the virtues, and incapable of admitting any evil; and this will not differ from god. Therefore god exists. — cf."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.530.1",
+   "text": "Cleanthes, who heard Zeno together with the man I named just now (that is, Aristo), at one time says the world itself is god, at another gives this name to the mind and soul of the whole of nature, at another judges most certainly to be god that outermost and highest fire, poured round on all sides, the extreme, encircling and embracing all things, which is called aether; and the same man, as if raving, in the books he wrote against pleasure, at one time invents a certain form and appearance of the gods, at another assigns all divinity to the stars, at another holds that nothing is more divine than reason."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.531.1",
+   "text": "reason, ruling [the things] in the world."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.531.2",
+   "text": "at another holds that nothing is more divine than reason."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.531.3",
+   "text": "This scrap of Philodemus is probably referred to Cleanthes, both because of the place it occupies among the fragments () and because of its similarity to Cicero, who assigns this passage to the books *Against Pleasure*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.532.1",
+   "text": "Diogenes and Cleanthes and Oenopides [say that god is] the soul of the world."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.532.2",
+   "text": "at another gives this name to the mind and soul of the whole of nature. — Theophrastus and Zeno and Chrysippus and Cleanthes are themselves also of many forms, but all return to the unity of providence. For Cleanthes declared God to be now mind, now soul, now aether, most often reason."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.533.1",
+   "text": "Cleanthes heaps these [attributes] upon the spirit, which he affirms to be the pervader of the universe."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.534.1",
+   "text": "at another judges most certainly to be god that outermost and highest fire, poured round on all sides, the extreme, encircling and embracing all things, which is called aether. — Cleanthes and Anaximenes say that the aether is the supreme God."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.535.1",
+   "text": "One should not listen carelessly even to the words, but should decline Cleanthes' playfulness. For at times he mocks, pretending to explain 'Father Zeus, ruling from Ida' and 'Lord Zeus of Dodona', bidding us read [the latter] as one word, as though the air exhaled from the earth were *anadodonaios* because of its 'giving up' (*anadosis*)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.535.2",
+   "text": "Lord Zeus of Dodona] Some [read] *anadodonaie* as one word, from the 'giving up' (*anadosis*) of good things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.536.1",
+   "text": "But Chrysippus and Cleanthes, having filled, so to speak, heaven, earth, air and sea with gods in their account, have left not one of so many imperishable or eternal, except Zeus alone, into whom they consume all the others ... This does not [merely] follow from their doctrines, but they themselves, shouting loudly in their writings on the gods and on providence, fate and nature, say expressly that all the other gods have come into being and will be destroyed by fire, being meltable in their view as though made of wax or tin."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.537.1",
+   "text": "Of Cleanthes. Most glorious of immortals, many-named, almighty for ever, Zeus, first cause of nature, steering all things with law, hail! For it is right for all mortals to address you. For we are your offspring, having received alone the imitation of sound(?), of all mortal things that live and creep upon the earth. Therefore I will hymn you and sing your might for ever. This whole cosmos, whirling around the earth, obeys you wherever you lead it, and is willingly ruled by you. Such a servant you hold in your unconquerable hands, the two-edged, fiery, ever-living thunderbolt; for under its blow all the works of nature ⟨are accomplished⟩. With it you direct the common reason, which passes through all things, mingling with the great and the small lights; by which you, being so great, [are] highest king through all. Nor does any deed come to be on earth without you, god, nor in the divine heavenly pole, nor in the sea, except what the wicked do in their own follies. But you know how to make even what is odd, and to order what is disordered, and things not dear are dear to you. For thus you have fitted all things together into one, the good with the bad, so that there comes to be one reason of all things, ever existing, which those mortals who are wicked flee and neglect, ill-fated ones, who, though always longing for the possession of goods, neither see nor hear the common law of god, obeying which with understanding they would have a good life. But they, senseless, rush each to a different evil, some having a contentious zeal for glory, others turned to gain with no order, others to slackness and the pleasant works of the body. ⟨But they meet with evils⟩, and are carried now to one thing, now to another, hastening for the very opposite of these things to come about. But, all-giving Zeus, dark-clouded, of the bright thunderbolt, rescue men from baleful ignorance; scatter it, father, from the soul, and grant [them] to attain the judgement, trusting in which you steer all things with justice, so that, being honoured, we may repay you with honour, hymning your works continually, as befits one who is mortal; since there is no greater prize for mortals, nor for gods, than ever to hymn the common law in justice."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.538.1",
+   "text": "Cleanthes says that the good and the fine are pleasures, and he called the soul alone the human being, and said that the gods are mystic figures and sacred names, and declared the sun to be a torchbearer, and called the cosmos a mystery and those possessed by divine things initiators."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.539.1",
+   "text": "In the second [book] (namely of Chrysippus' On the Gods) he tries to accommodate to their opinions the things attributed to Orpheus and Musaeus, and those in Homer, Hesiod, Euripides and other poets, as Cleanthes also [did]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.540.1",
+   "text": "Cleanthes [says Apollo is so named] as making his risings from different places at different times, because he makes his risings from different declinations of places."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.541.1",
+   "text": "Cleanthes notes that Apollo is called Lycian because, just as wolves (*lykoi*) seize flocks, so he too snatches away moisture with his rays."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.542.1",
+   "text": "He is surnamed Loxias, as Oenopides says, because he travels the oblique (*loxos*) circle, moving from west to east, that is, because he proceeds along the oblique circle from setting to rising; or, as Cleanthes writes, since he moves in spirals, for these too are oblique, because he proceeds on a winding path."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.542.2",
+   "text": "Cf. The zodiac is also called *loxias* by some, since the sun travels its paths in it obliquely. And Apollo, who is called Loxias by the poets, is believed to be in the sun. — : Since the oracles he gives are oblique and tortuous, he has been named Loxias; or from the obliquity of the course he makes through the zodiac circle."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.543.1",
+   "text": "Cleanthes says that the *leschai* (club-rooms) were assigned to Apollo, and that they were like exedrae, and that Apollo himself is called by some Leschenorios. — The same — Harpocration, s.v., attests that this was recorded in the book On the Gods. — Cornutus, ch. 32, explains the reason for the surname more precisely: they also called him (Apollo) *leschenorios* because by day people are held together in *leschai* and in conversing with one another, while by night they rest by themselves. — Cf."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.544.1",
+   "text": "Cleanthes [says] that in Lesbos golden Aphrodite is honoured in this way."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.545.1",
+   "text": "There is a temple of Aphrodite the Prostitute among the Abydenes, as Pamphilus says: for when the city was held in slavery, the guards in it once sacrificed, as Cleanthes relates in his Mythical [Tales], and getting drunk took in a number of courtesans; one of them, seeing them fallen asleep, took the keys, climbed over the wall and reported to the Abydenes. They came at once with arms, killed the guards, and having taken the walls and become masters of their freedom, in thanks to the prostitute they founded a temple of Aphrodite the Prostitute.]"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.545.2",
+   "text": "[This has nothing to do with Cleanthes the Stoic. [An editor] wrote Neanthes for Cleanthes, meaning the Cyzicene; Kaibel in his edition of Athenaeus and Zeller have followed him.]"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.546.1",
+   "text": "Hence Cleanthes writes that he (Dionysus) is so surnamed from *dianysai* ('to accomplish'), because by his daily onrush from east to west, making day and night, he completes the course of the heavens."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.547.1",
+   "text": "Cleanthes says somewhere that Persephone is the breath (*pneuma*) that is carried (*pheromenon*) through the crops and slain (*phoneuomenon*)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.548.1",
+   "text": "The number of the planets benefits the universe; but it is for men endowed with leisure to count up the usefulness of each. These things are known not only by reason but also by sense, as providence moves them, which, as Chrysippus and Cleanthes say, has omitted nothing of what pertains to a surer and more useful ordering. And if it were better for the affairs of the world to be ordered otherwise, it would have taken its arrangement in that way, so far as nothing should occur to hinder god."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.549.1",
+   "text": "ὀλοόφρονος ('baleful-minded')] Cleanthes gives it rough breathing: ὁλοόφρονος, 'of one who thinks about the whole'. — Eustathius on Homer, p. 1389, 55: Atlas... some allegorise as the untiring and unwearying providence, the cause of all things, and understand such an Atlas as ὁλοόφρων, as one who thinks on behalf of the whole, that is, takes thought for the whole. Therefore Cleanthes too, as they say, gave the rough breathing to the o of the first syllable. — He (Atlas) is called ὁλοόφρων because he thinks about the whole and takes forethought for the preservation of all its parts."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.550.1",
+   "text": "But since the Stoics defended almost all those things, because Zeno had scattered them in his notes like certain seeds, and Cleanthes had made them somewhat more abundant, etc."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.551.1",
+   "text": "From which it follows that what is according to fate is also from providence, and in the same way what is according to providence is from fate, as Chrysippus thinks. But others [hold] that what comes from the authority of providence also comes about by fate, but not that what comes by fate is from providence, as Cleanthes [holds]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.552.1",
+   "text": "Cleanthes... rendered it thus: the end is to live in agreement with nature. — Cf. Zeno — said the end is to live in agreement with nature, which is to live according to virtue; for nature leads us towards this; and likewise Cleanthes in his On Pleasure. — Cleanthes (namely holds the end to be) to live in agreement with nature * in reasoning well, which he took to lie in the selection of things according to nature."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.553.1",
+   "text": "You will be ashamed of that picture which Cleanthes used to paint quite aptly in words. He told his hearers to imagine Pleasure painted on a panel, sitting on a throne in the most beautiful clothing and royal adornment; the Virtues standing by as little handmaids, who did nothing else and counted nothing their duty except to serve Pleasure, and only to warn her in her ear, if indeed this could be understood from a painting, to beware lest she unwittingly do anything that might offend people's minds, or anything from which some pain might arise. 'We Virtues, indeed, were born to serve you; we have no other business.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.553.2",
+   "text": "Cf. Philosophers who place the end of human good in virtue itself are accustomed, to put to shame certain philosophers who approve the virtues but measure them by the end of bodily pleasure, and think that pleasure is to be sought for itself and the virtues for its sake, to paint in words a certain picture, where Pleasure sits on a royal chair like some pampered queen, and the Virtues are placed under her as maidservants, watching her nod, to do what she commands; she bids Prudence watchfully inquire how Pleasure may reign and be safe; bids Justice render what benefits she can to win the friendships needed for bodily comforts, ⟨and⟩ do wrong to no one, lest, the laws being offended, Pleasure cannot live secure; bids Fortitude, if pain befalls the body that does not drive it to death, hold her mistress, that is Pleasure, bravely in the mind's thought, so that by recalling her former delights she may soften the stings of present pain; bids Temperance take only so much food, and of whatever delights, lest through excess something harmful disturb health and Pleasure, which the Epicureans place chiefly in bodily health too, be gravely offended. So the Virtues, with all the glory of their dignity, will serve Pleasure as if some domineering and disreputable little woman; they say nothing is more shameful and ugly than this picture, and nothing the sight of good men could less endure; and they speak the truth."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.554.1",
+   "text": "Happiness is a good flow of life. Cleanthes too has used this definition in his own writings, and so have Chrysippus and all their followers, saying that happiness is nothing other than the happy life, although they say that happiness is set before us as the target, while the end is to attain happiness, which is the same as being happy. — Happiness is, as Cleanthes and his school [say], a good flow of life."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.555.1",
+   "text": "By the nature in accordance with which one must live, Chrysippus understands both common nature and, specifically, human nature; but Cleanthes takes only common nature as the one that must be followed, and no longer also nature in particular."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.556.1",
+   "text": "Cleanthes used to say that if pleasure is the end, wisdom was given to human beings for an evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.557.1",
+   "text": "Cleanthes of Assos, the philosopher from the Stoa, who displays not a poetic theogony but a true theology, did not conceal what he thought about God: 'You ask me what the good is like? Then listen: ordered, just, holy, pious, master of itself, useful, fine, fitting, austere, forthright, always advantageous, fearless, painless, profitable, without anguish, beneficial, well-pleasing, secure, dear, honoured, ⟨gracious⟩, consistent, glorious, without vanity, careful, gentle, vehement, lasting, blameless, always abiding.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.557.2",
+   "text": "And hear Cleanthes the Stoic, who wrote these things about God in a certain poem: (the same verses follow, but the codex omits the words 'secure, dear, honoured', so that 'consistent' follows 'well-pleasing'). [Another writer] copying this passage gives it in the same form as the passage of the Protrepticus, from which it is inferred that Clement himself in Stromateis V presented the same form of the verses as in the Protrepticus, and that the copyist omitted the words 'secure — honoured'."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.558.1",
+   "text": "Therefore Cleanthes too, in the second book of On Pleasure, says that Socrates taught at every turn that the just man and the happy man are the same, and that he cursed the man who first separated the just from the advantageous, as one who had done an impious thing; for those who separate the advantageous from what is just according to law are in truth impious."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.558.2",
+   "text": "Cf. And so we have heard that Socrates used to curse those who first pulled apart in opinion these things that cohere by nature. With him the Stoics agreed so far as to hold both that whatever was honourable was useful, and that nothing was useful that was not honourable. — Socrates rightly used to curse the man who first separated advantage from right: for he complained that this was the source of all ruin."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.559.1",
+   "text": "And the poetry of Cleanthes the Stoic philosopher writes similar things somewhat thus: 'Do not look to opinion, if you wish to become wise quickly, and do not fear the undiscerning and shameless talk of the many; for the multitude does not have intelligent judgement, neither just nor fine; but you might find this among few men.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.560.1",
+   "text": "The same man (Cleanthes), by implication attacking the idolatry of the many, adds: 'Unfree is everyone who looks to opinion,' as if he would obtain something good from it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.560.2",
+   "text": "He joins these verses to the verses on the good, fr. 557, to which they do not belong."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.561.1",
+   "text": "'It is better to be ill spoken of than to speak ill.' Of Cleanthes. — Among the sayings of ecclesiastical writers this trimeter is quoted by [...] and by [...] ([...])."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.562.1",
+   "text": "Hence corrections in passing are not a bad thing either, which both Cleanthes and Antisthenes used: the one etc.... and Cleanthes, on wealth ('to give to friends, and when the body falls into sickness to save it by spending'), rewrote it thus: 'to give to whores, and when the body falls into sickness to wear it out with spending.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.562.2",
+   "text": "since against these very verses (namely [...]) one of the true philosophers spoke in reply, whom no one, I think, would ever say spoke contentiously in replying both to these and to the things said by Sophocles about wealth, to those briefly, to those of Sophocles at greater length, though not, as we do now, at great length, since he was not going through it on the spot with much licence, but writing in books."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.563.1",
+   "text": "Cleanthes, having said in his Physical Commentaries that tension is a stroke of fire, and if it becomes sufficient in the soul for accomplishing what falls to it, it is called strength and power, adds word for word: 'This strength and power, when it arises in matters that appear to call for steadfastness, is self-control; when in matters that call for endurance, courage; concerning worth, justice; concerning choices and avoidances, temperance.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.563.2",
+   "text": "Cf. And just as the strength of the body is sufficient tension in the sinews, so too the strength of the soul is sufficient tension in judging and in acting or not."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.564.1",
+   "text": "But if someone in turn should say that it is flattery to compare the king to the Pythian [god], Chrysippus and Cleanthes will not concede it to you, nor the whole tribe of philosophy, the chorus from the Painted [Stoa], who assert that the virtue and truth of man and god are the same."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.564.2",
+   "text": "Cf. Those from the Stoa have said that the virtue of gods and men is the same. — Now indeed virtue is the same in man and god, and in no other nature besides."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.565.1",
+   "text": "Cleanthes, Chrysippus and Antipater and their followers [hold that there are] more (virtues than four)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.566.1",
+   "text": "Between virtue and vice there is nothing. For all human beings have from nature starting-points towards virtue, and are, as it were, in the condition of half-iambic lines, according to Cleanthes; hence while incomplete they are bad, but when completed, good."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.567.1",
+   "text": "That it is teachable (I mean virtue) is said both by Chrysippus in the first book of On the End and by Cleanthes, and by Posidonius in his Protreptics."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.568.1",
+   "text": "And indeed Chrysippus [holds] virtue can be lost, Cleanthes that it cannot be lost: the one that it can be lost through drunkenness and melancholy, the other that it cannot be lost because of firm apprehensions."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.569.1",
+   "text": "They hold also that virtue is used continually, as Cleanthes and his school say. For it cannot be lost; and the good man always uses his soul, which is perfect."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.570.1",
+   "text": "Now he says the view of Cleanthes about the affective part of the soul appears from these verses: Reason: 'What is it that you want, Anger? Tell me this.' Anger: 'For you, Reason, to do everything I want.' R.: 'A royal wish ⟨you have spoken⟩; but still, say it again.' A.: 'That whatever I desire shall come about.' Posidonius says these exchanges are by Cleanthes, clearly showing his view about the affective part of the soul, since he has made Reason converse with Anger as one with another."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.571.1",
+   "text": "Posidonius... shows in his treatise On the Passions that we are governed by three powers, the desiring, the spirited and the reasoning; and Posidonius showed that Cleanthes too was of the same opinion."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.572.1",
+   "text": "For not only Chrysippus but also Cleanthes and Zeno readily posit it (namely that fears and griefs and all such passions arise in the heart)."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.573.1",
+   "text": "Whoever, desiring a shameful thing, holds back, will do it if he gets the chance."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.574.1",
+   "text": "But Cleanthes [held] that it (namely pleasure) is neither according to nature nor has worth in life, but just as cosmetics are not according to nature."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.575.1",
+   "text": "Cleanthes used to say that grief is a paralysis of the soul."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.576.1",
+   "text": "There are those who think the sole duty of the consoler is [to show] that the thing is not an evil at all, as Cleanthes holds."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.577.1",
+   "text": "For Cleanthes consoles the wise man, who has no need of consolation. For if you persuade a mourner that nothing is evil that is not shameful, you will take from him not his grief but his folly; and the time for teaching is ill-suited. And yet Cleanthes does not seem to me to have seen sufficiently that distress can sometimes be taken up from that very thing which he himself admitted to be the greatest evil."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.576x.1",
+   "text": "He who looks wholly to himself and benefits us because he cannot otherwise benefit himself is to me in the same position as — — one who feeds his captives so that they may sell better — — commerce, as Cleanthes says, is far from a benefit. — cf. For he did not want something given back to him in return (he who gives a benefit), or it was not a benefit but commerce."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.579.1",
+   "text": "Bare will does not make a benefit: but what would not be a benefit if fortune had failed the best and fullest will is equally not a benefit unless will preceded fortune; for you must not merely have helped me for me to be obliged to you for it, but have helped by design. Cleanthes uses an example of this kind: 'I sent two slave-boys,' he says, 'to look for Plato and fetch him from the Academy; one searched the whole colonnade, ran through other places too where he hoped he could be found, and came home no less tired than unsuccessful; the other sat down by the nearest street-performer, and while he loitered and wandered and played with the house-slaves, found Plato passing by, whom he had not looked for. We shall praise,' he says, 'the boy who, as far as was in him, did what he was told; this one, lucky in his idleness, we shall punish.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.580.1",
+   "text": "Cleanthes takes a harder line: 'Granted,' he says, 'that what he received is not a benefit, he is nonetheless ungrateful himself, because he would not have repaid it even if he had received it. So a man is a robber even before he stains his hands: because he is already armed for killing and has the will to rob and murder. Wickedness is exercised and revealed by the deed, it does not begin there. Temple-robbers pay the penalty, although no one stretches his hands as far as the gods.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.580.2",
+   "text": "From the book *On Gratitude*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.581.1",
+   "text": "Cleanthes said that one who swears either keeps his oath or breaks it at the time at which he swears. For if he swears in such a way as to fulfil what the oath requires, he keeps his oath; but if he has the intention of not fulfilling it, he breaks it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.582.1",
+   "text": "Cleanthes judges this part too to be useful (that is, of philosophy, the part which gives precepts proper to each role, and does not shape the human being as a whole, but advises a husband how to conduct himself towards his wife, a father how to bring up his children, a master how to govern his slaves), but weak unless it flows from the whole, unless it has learned the very doctrines and heads of philosophy."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.583.1",
+   "text": "Where on earth, then, does the breed of adulterers come from? From a man rutting like a barley-fed horse in matters of sex."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.584.1",
+   "text": "What did you think of the writings of Zeno, or of Diogenes and Cleanthes, all that their books contain teaching the eating of human flesh: that fathers should be boiled and eaten by their own children, and that if anyone were unwilling, or threw away some part of the loathsome food, he himself, the one who did not eat, should be devoured?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.585.1",
+   "text": "Among us the practice of sex between males is held to be shameful, or rather even unlawful, but among the Germans, so they say, not shameful — — and what wonder, when even those of the Cynic philosophy and the followers of Zeno of Citium and Cleanthes and Chrysippus say that this is indifferent?"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.586.1",
+   "text": "Nothing yet is more mischievous than slander; for, secretly deceiving the one who is persuaded, it fashions hatred against one who is in no way to blame."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.587.1",
+   "text": "Cleanthes too adequately posed an argument of this kind about the city's being something good. If a city is a structure built for dwelling, in which those who take refuge can give and receive justice, then is not a city a fine thing? But a city is in fact such a dwelling; therefore the city is a fine thing."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.588.1",
+   "text": "Ready and composed, I follow Zeno, Cleanthes, Chrysippus, none of whom, however, entered public life, yet none of whom did not send [others] into it."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.589.1",
+   "text": "And sometimes he (Zeno) exacted copper coins from those standing around him * * * * * * * to give so as not to be bothered, as Cleanthes says in his work *On Copper*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.590.1",
+   "text": "And Cleanthes, in his work *On the Pillar*, mentions it as being Diogenes' and praises it, and a little later in this same work, as elsewhere, he makes an exposition of certain [views]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.591.1",
+   "text": "Cleanthes the philosopher, in his work *On Change of Name*, says that both the Thericlean cup and the Deinias were named after those who made them. — Cleanthes, in his treatise *On Change of Name*, says: 'Inventions, then, and all such things are still left over, for example the Thericlean, the Deinias, the Iphicratid. For these formerly recorded along with them those who invented them, and this still appears even now. And if it does not do so, the name would have changed a little. But, as has been said, one cannot trust just anyone.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.592.1",
+   "text": "For Hellanicus and Cleanthes say [that] Maeon [was the father of Homer]."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.592.2",
+   "text": "Cf.: Those, then, who declare him a Smyrnaean say he was the son of a father Maeon. — For they say (that is, Hellanicus and Damastes and Pherecydes) [that] Maeon [was] Homer's father."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.593.1",
+   "text": "Cleanthes, in the fifth book of his *Mythical Tales*, [says he was] a Syrian, from Tyre in Syria (that is, Mnesarchus, the father of Pythagoras). And when a famine gripped the Samians, Mnesarchus sailed to the island on trade with grain, sold it, and was honoured with citizenship. Since Pythagoras from childhood was gifted for every kind of learning, Mnesarchus took him to Tyre, and there, introduced to the Chaldaeans, [he had him] share in their learning more fully; and Pythagoras, having returned from there to Ionia, first associated with Pherecydes of Syros, and second with Hermodamas the Creophylean in Samos, who was already growing old. And Cleanthes says there are others who declare that his father was a Tyrrhenian, one of those who settled Lemnos, and that he came from there on business to Samos, stayed, and became a citizen. And when Mnesarchus sailed to Italy, Pythagoras, still quite young, sailed with him to [a land] that was very prosperous, and later sailed off to it again. He also lists two brothers of his, Eunostus and Tyrrhenus, [both] older. — According to Neanthes, [Pythagoras was] a Syrian or a Tyrian. — Neanthes calls [Pythagoras] a Tyrian."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.594.1",
+   "text": "Beside [it] lies the Caucasus mountain; it was formerly called the Bed of Boreas for a reason of this kind. Boreas, out of erotic desire, carried off Chione, the daughter of Arcturus, brought her down onto a certain hill called Niphantes, and begot by the aforesaid a son, Hyrpax, who succeeded Heniochus in the kingship. And the mountain was renamed the Bed of Boreas. It was called Caucasus because of an event of this kind. After the battle of the Giants, Cronus, avoiding Zeus' threats, fled to the summit of the Bed of Boreas, and, changed into a crocodile, ⟨lay hidden; but Prometheus⟩, cutting open one of the local shepherds, Caucasus, and examining the disposition of his entrails, said the enemy were not far off. And Zeus appeared, bound his father with plaited wool and cast him down into Tartarus; and having renamed the mountain Caucasus in honour of the shepherd, he bound Prometheus to it and compelled him to be tortured by an entrail-eating eagle, because he had transgressed against the entrails, as Cleanthes relates in the third book of his *Battle of the Gods*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.595.1",
+   "text": "On it (the Caucasus) grows a plant called the Promethean, which Medea gathered and ground fine and used as a counter-charm against her father, as the same author (that is, Cleanthes) relates."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.596.1",
+   "text": "[Pseudo-Plutarch, *On Rivers* XVII 4.] On it (Taygetus) grows a plant called *Charisia*, which women hang about their necks at the beginning of spring and are loved more tenderly by their husbands, as Cleanthes relates in the first book of *On Mountains*."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.597.1",
+   "text": "They say too that Antigonus, who was his pupil, asked him why he drew water; and he said: 'Do I only draw water? What? Do I not dig? What? Do I not water [gardens]? And I do everything for the sake of philosophy.' For Zeno too trained him for this, and ordered him to bring an obol of his earnings. — Plutarch, *On Avoiding Debt* 7, 5 p. 830c. King Antigonus, seeing Cleanthes in Athens after some time, asked him: 'Are you still grinding [grain], Cleanthes?' 'I grind, your majesty,' he said, 'which I do so as not to abandon Zeno or philosophy.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.598.1",
+   "text": "Preferring his own life to that of the rich, he used to say that while they were playing ball he himself was working the hard and barren [earth], digging."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.599.1",
+   "text": "And when mocked by his fellow students he bore it, and accepted being called 'donkey', saying that he alone was able to carry Zeno's load."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.600.1",
+   "text": "And once, when reproached as a coward, he said: 'That is why I make few mistakes.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.601.1",
+   "text": "When someone reproached him for his old age, he said: 'I too want to depart; but when I consider myself healthy in every respect, and writing and reading, I stay again.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.602.1",
+   "text": "He often rebuked himself, too; hearing this, Ariston said: 'Whom are you rebuking?' And he laughed and said: 'An old man who has grey hairs, but no sense.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.603.1",
+   "text": "When Sositheus the poet said in the theatre, with him present, 'those whom the folly of Cleanthes drives like oxen', he kept the same posture. At which the audience, admiring him, applauded him and drove Sositheus off. When [Sositheus] repented of the abuse, he received him, saying that it was absurd that Dionysus and Heracles, when talked nonsense about by the poets, should not be angry, while he himself should be vexed at chance abuse."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.604.1",
+   "text": "When Cleanthes, from an ulcer that had formed on his tongue, could not take down food, and when he grew better and the doctor brought him food, he said: 'Do you want me, having already completed the greater part of the road, to turn back, and then to go the same way again from the beginning?' And he departed from life."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.605.1",
+   "text": "When someone said that Arcesilaus did not do what was proper, he said: 'Stop, and do not find fault. For even if in argument he abolishes appropriate action, in his deeds at least he upholds it.' And Arcesilaus said: 'I am not being flattered.' To which Cleanthes said: 'Yes, I am flattering you, in saying that you say one thing and do another.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.606.1",
+   "text": "He used to say too that the Peripatetics suffered something like lyres, which, though they sound beautifully, do not hear themselves."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.607.1",
+   "text": "Among these (that is, philosophers), a truly fickle man, Dionysius of Heraclea, having learned from Zeno to be brave, was unlearned of it by pain. For when he was suffering from his kidneys, in the very midst of his wailing he kept crying out that those things were false which he himself had previously thought about pain. When his fellow pupil Cleanthes asked him what reasoning had brought him away from his view, he replied: 'Because if, having given so much effort to philosophy, I still could not bear pain, that would be sufficient proof that pain is an evil. But I have spent very many years in philosophy and I cannot bear it: therefore pain is an evil.' Then Cleanthes, they say, striking the ground with his foot, spoke a line from the *Epigoni*: 'Do you hear this, Amphiaraus, hidden beneath the earth?' He meant Zeno, from whom he grieved that the man had degenerated."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.608.1",
+   "text": "Cleanthes, asked why among the ancients, though not many practised philosophy, more of them nonetheless shone out than now, said: 'Because then it was deeds that were practised, but now it is words.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.609.1",
+   "text": "Once, while conversing with a youth, he asked him whether he perceived; and when the youth nodded, he said: 'Why then do I not perceive that you perceive?'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.610.1",
+   "text": "When someone asked what advice one should give one's son, he said: 'Electra's words: \"Hush, hush, [let your] footstep [be] light.\"'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.611.1",
+   "text": "Or was not that Spartan boy such a one, who asked Cleanthes the philosopher whether toil is a good? For he seems to have been so well endowed by nature and so well brought up towards virtue that he thought toil nearer to the nature of the good than to that of the bad; since, treating it as agreed that it was not an evil, he asked whether it happened to be a good. That is why Cleanthes too, admiring the boy, said to him: 'You are of good blood, dear child, by the things you say.' — When some Spartan said that toil is a good, he, delighted, said: 'You are of good blood, dear child.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.612.1",
+   "text": "Cleanthes, when a companion was about to go away and asked how he might err least, said: 'If in each thing you do you were to think that I am present.' — Cf."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.613.1",
+   "text": "Hecaton says in his *Chreiai* that when a handsome youth said, 'If one who strikes at the belly \"bellies\", then one who strikes at the thighs \"thighs\"', he said: 'You keep your thighings to yourself, lad.' Analogous words do not always signify analogous things."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.614.1",
+   "text": "Now Cleanthes used to say that the beloved was held by him by the ears, but offered his rival lovers many handles which he himself did not touch, meaning the belly, the private parts and the throat."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.615.1",
+   "text": "When Cleanthes was silent and someone said, 'Why are you silent? Surely it is pleasant to converse with friends,' he said: 'Pleasant, yes; but the more pleasant it is, the more one should yield it to one's friends.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.616.1",
+   "text": "To the man who lived alone and talked to himself he said: 'You are not talking to a bad man.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.617.1",
+   "text": "Cleanthes, asked how one might be rich, said: 'If one were poor in desires.'"
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.618.1",
+   "text": "It is said that, when he maintained, following Zeno, that character can be grasped from appearance, some witty young men brought to him a *kinaidos* (passive homosexual) who had been hardened by work in the country, and asked him to give his verdict on his character; and that he, being at a loss, told the man to go away. But as the man was leaving he sneezed, and Cleanthes said: 'I have him: he is soft.' Cf. also the one who tells the same of Chrysippus at Tarsus (for they say one of the clever men there, etc.). Cf."
+  },
+  {
+   "ref": "urn:cts:greekLit:tlg1269.tlg002.1st1K-grc1.619.1",
+   "text": "Philosophers say things that are perhaps paradoxical, as Cleanthes too used to say, but not irrational. Cf."
+  }
+ ]
+}

@@ -1,0 +1,3388 @@
+{
+ "work_urn": "urn:rem:anonymous:m338",
+ "edition_urn": "urn:rem:anonymous:m338.ai-claude",
+ "source_edition": "urn:rem:anonymous:m338:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Nürnberger Stadtbuch (Satzungsbuch I/A) (Nürnberg, Staatsarchiv, Reichsstadt Nürnberg, Amts- und Standbücher Nr. 228): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m338:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of this copy is translated, but it holds only leaves 9 to 17 of the manuscript's 25. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of all that the corpus holds of this copy. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "9r.a.1": "10r.a.10–11: 'weder verkoufen noch versnîden' split across lines; English kept per line as nearly as possible. zeinær (10r.a.12): sense uncertain (perhaps a designated seller or stall for unsound meat); kept in italics. verhermüeterîn vleisch (10r.a.13): rendered as meat of a breeding sow. krâ, mittiger (10r.a.26): uncertain offal terms, rendered 'crop' and 'mesentery'. bolle: coarser meal as against semel, fine wheat flour. schupfen: ducking as punishment. selpschol: principal debtor.",
+  "11v.a.16": "13r.b.8: *seiben* (printed ſeiben) and *welzelen* are games not securely identified; *welzelen* is perhaps a rolling game, and *seiben* may be a misreading of *scheiben* ('discs'). 12r.a.9: *zapfen* is understood as a wine tap or tavern, so the clause forbids a tavern taking weapons as pledges. 13r.a.18: the sentence ends abruptly with 'as a stranger', and something such as 'does' or 'must' seems implied. 12r.b.10: a stray point in 'der. gast' has been ignored.",
+  "13v.a.26": "13v.b.14–16: 'dem wirte ein glas brichet der wîn schenket mit vâr' read as breaking deliberately a glass of the host who serves wine. 14r.b.24–25: *kriechen* rendered as bullace plums (Krieche, a small plum). 14v.a.17–18: 'haber oder korn' — *korn* here likely rye as distinct from oats. 15r.a.24ff.: *leister/leisten* is rendered as hostage/hostageship (Einlager, obligatory residence for debt security). 15v.b.1: 'sîn reht nemen' rendered as taking his oath. References 15r.b.16 and 15v.b.2 are absent from the stretch.",
+  "15v.b.18": "16r.b.6–7 'zwir ûz slahen': taken as pressing oil twice (ûz slahen of oil-pressing), given the context; uncertain. 16v.b.5–7 'gülligez smalz' rendered 'rancid fat' and 'schelmigez smalz' 'carrion fat' (from dead or diseased animals); 'heffen brennen' taken as distilling lees/yeast. 17r.b.22–17v.a.2: 'hebener', 'Mûrolfsteinær', 'Ufneschil', 'schilher' kept as bynames; their meaning (trade or origin) is unclear. 17v.b.3 'dâr' seems to stand for 'dâr über' (notwithstanding). 17v.b.9 'unbûw' rendered 'improper building', perhaps an encroachment or unlawful structure."
+ },
+ "nodes": [
+  {
+   "ref": "9r.a.1",
+   "text": "First, the burghers"
+  },
+  {
+   "ref": "9r.a.2",
+   "text": "of the council have appointed [as] masters"
+  },
+  {
+   "ref": "9r.a.3",
+   "text": "over the bread: in St Sebald's"
+  },
+  {
+   "ref": "9r.a.4",
+   "text": "parish, Sir Wölflein the Saxon"
+  },
+  {
+   "ref": "9r.a.5",
+   "text": "and Sir Heinrich the Eisvogel;"
+  },
+  {
+   "ref": "9r.a.6",
+   "text": "in St Lorenz's parish, Sir"
+  },
+  {
+   "ref": "9r.a.7",
+   "text": "Heinrich the Regenolt and"
+  },
+  {
+   "ref": "9r.a.8",
+   "text": "Heinrich of Schwabach. And to these"
+  },
+  {
+   "ref": "9r.a.9",
+   "text": "four burghers have been given"
+  },
+  {
+   "ref": "9r.a.10",
+   "text": "four masters from among the bakers: in"
+  },
+  {
+   "ref": "9r.a.11",
+   "text": "St Sebald's parish, the Binzberger"
+  },
+  {
+   "ref": "9r.a.12",
+   "text": "and Gotfried at the"
+  },
+  {
+   "ref": "9r.a.13",
+   "text": "wine market; in St Lorenz's"
+  },
+  {
+   "ref": "9r.a.14",
+   "text": "parish, Besolt the Bischolf"
+  },
+  {
+   "ref": "9r.a.15",
+   "text": "and the Wenger. All of these"
+  },
+  {
+   "ref": "9r.a.16",
+   "text": "shall see to it that of pure"
+  },
+  {
+   "ref": "9r.a.17",
+   "text": "fine wheat flour a loaf is baked for"
+  },
+  {
+   "ref": "9r.a.18",
+   "text": "one penny, and of coarse meal a"
+  },
+  {
+   "ref": "9r.a.19",
+   "text": "loaf for one penny, and that"
+  },
+  {
+   "ref": "9r.a.20",
+   "text": "the loaves are so marked that"
+  },
+  {
+   "ref": "9r.a.21",
+   "text": "one can tell one from the other."
+  },
+  {
+   "ref": "9r.a.22",
+   "text": "And they shall also see to it"
+  },
+  {
+   "ref": "9r.a.23",
+   "text": "that coarse meal and fine flour"
+  },
+  {
+   "ref": "9r.a.24",
+   "text": "are not mixed together. And whichever"
+  },
+  {
+   "ref": "9r.a.25",
+   "text": "kind of bread a master wishes"
+  },
+  {
+   "ref": "9r.a.26",
+   "text": "to bake of the two flours, he shall"
+  },
+  {
+   "ref": "9r.a.27",
+   "text": "take care that coarse meal and fine flour are"
+  },
+  {
+   "ref": "9r.b.1",
+   "text": "kept apart from each other. And whichever baker"
+  },
+  {
+   "ref": "9r.b.2",
+   "text": "bakes too small, he owes"
+  },
+  {
+   "ref": "9r.b.3",
+   "text": "the *schultheize* [the lord's town judge] the old"
+  },
+  {
+   "ref": "9r.b.4",
+   "text": "fine, that is six pennies."
+  },
+  {
+   "ref": "9r.b.5",
+   "text": "And whatever of the baker's [bread] is too small"
+  },
+  {
+   "ref": "9r.b.6",
+   "text": "baked, the masters shall"
+  },
+  {
+   "ref": "9r.b.7",
+   "text": "order it all to be carried out onto the benches,"
+  },
+  {
+   "ref": "9r.b.8",
+   "text": "and shall set the loaves at five for four"
+  },
+  {
+   "ref": "9r.b.9",
+   "text": "[pennies]. But whoever wants a pennyworth,"
+  },
+  {
+   "ref": "9r.b.10",
+   "text": "to him one shall give a quarter [loaf] besides,"
+  },
+  {
+   "ref": "9r.b.11",
+   "text": "and with two pennyworths"
+  },
+  {
+   "ref": "9r.b.12",
+   "text": "a half loaf. And when"
+  },
+  {
+   "ref": "9r.b.13",
+   "text": "the bread has been so set, whichever master [baker]"
+  },
+  {
+   "ref": "9r.b.14",
+   "text": "then does not bring all the bread out onto"
+  },
+  {
+   "ref": "9r.b.15",
+   "text": "the benches, or carries part of it"
+  },
+  {
+   "ref": "9r.b.16",
+   "text": "back home again from the bench"
+  },
+  {
+   "ref": "9r.b.17",
+   "text": "once it has been set out there, he"
+  },
+  {
+   "ref": "9r.b.18",
+   "text": "owes sixty pennies, to the"
+  },
+  {
+   "ref": "9r.b.19",
+   "text": "judge and to the town. But if he is a"
+  },
+  {
+   "ref": "9r.b.20",
+   "text": "hired servant who breaks the order,"
+  },
+  {
+   "ref": "9r.b.21",
+   "text": "he shall be ducked. The masters"
+  },
+  {
+   "ref": "9r.b.22",
+   "text": "shall also test the bread sold"
+  },
+  {
+   "ref": "9r.b.23",
+   "text": "every day. Also, one shall"
+  },
+  {
+   "ref": "9r.b.24",
+   "text": "bake only one [kind of] loaf for one"
+  },
+  {
+   "ref": "9r.b.25",
+   "text": "penny. And whatever bakers are settled"
+  },
+  {
+   "ref": "9r.b.26",
+   "text": "within two miles, they shall be under"
+  },
+  {
+   "ref": "9r.b.27",
+   "text": "the order as our bakers"
+  },
+  {
+   "ref": "9v.a.1",
+   "text": "and masters in the town; beyond"
+  },
+  {
+   "ref": "9v.a.2",
+   "text": "two miles, not. And whoever brings bread"
+  },
+  {
+   "ref": "9v.a.3",
+   "text": "in here and breaks the order,"
+  },
+  {
+   "ref": "9v.a.4",
+   "text": "thirty of his loaves shall be cut up,"
+  },
+  {
+   "ref": "9v.a.5",
+   "text": "each loaf into two pieces."
+  },
+  {
+   "ref": "9v.a.6",
+   "text": "Also every baker shall"
+  },
+  {
+   "ref": "9v.a.7",
+   "text": "lay a cloth under his bread."
+  },
+  {
+   "ref": "9v.a.8",
+   "text": "Whoever breaks that pays six"
+  },
+  {
+   "ref": "9v.a.9",
+   "text": "pennies. Whoever also brings bread or"
+  },
+  {
+   "ref": "9v.a.10",
+   "text": "grain in here, he and"
+  },
+  {
+   "ref": "9v.a.11",
+   "text": "his cattle and his wagon shall have safe-conduct,"
+  },
+  {
+   "ref": "9v.a.12",
+   "text": "unless he is a surety or"
+  },
+  {
+   "ref": "9v.a.13",
+   "text": "principal debtor. Whatever bread too is"
+  },
+  {
+   "ref": "9v.a.14",
+   "text": "brought from Forchheim, [the bringer] shall"
+  },
+  {
+   "ref": "9v.a.15",
+   "text": "set out pure fine-flour bread apart from the coarse."
+  },
+  {
+   "ref": "9v.a.16",
+   "text": "Wherever it is found mixed"
+  },
+  {
+   "ref": "9v.a.17",
+   "text": "beyond that, of his"
+  },
+  {
+   "ref": "9v.a.18",
+   "text": "mixed bread thirty loaves shall be cut up."
+  },
+  {
+   "ref": "9v.b.32",
+   "text": "Then over the meat have been"
+  },
+  {
+   "ref": "9v.b.33",
+   "text": "appointed Sir Markart the Viech,"
+  },
+  {
+   "ref": "9v.b.34",
+   "text": "Ulrich the Buck, Hermann the"
+  },
+  {
+   "ref": "9v.b.35",
+   "text": "Milla, Friedrich the Ilsung, the"
+  },
+  {
+   "ref": "9v.b.36",
+   "text": "Lengenfelder, Friedrich the Pomer,"
+  },
+  {
+   "ref": "9v.b.37",
+   "text": "Ulrich the Kotzler and the"
+  },
+  {
+   "ref": "9v.b.38",
+   "text": "Würstlein. They shall see to it"
+  },
+  {
+   "ref": "9v.b.39",
+   "text": "that no one slaughters any ox"
+  },
+  {
+   "ref": "10r.a.1",
+   "text": "unless they have first inspected it."
+  },
+  {
+   "ref": "10r.a.2",
+   "text": "Also no one shall cut any"
+  },
+  {
+   "ref": "10r.a.3",
+   "text": "pork onto the benches"
+  },
+  {
+   "ref": "10r.a.4",
+   "text": "unless they have first inspected it."
+  },
+  {
+   "ref": "10r.a.5",
+   "text": "Whoever breaks one of these orders"
+  },
+  {
+   "ref": "10r.a.6",
+   "text": "owes the town and the"
+  },
+  {
+   "ref": "10r.a.7",
+   "text": "judge sixty pennies. And"
+  },
+  {
+   "ref": "10r.a.8",
+   "text": "whenever meat is declared measly,"
+  },
+  {
+   "ref": "10r.a.9",
+   "text": "then it shall no longer be"
+  },
+  {
+   "ref": "10r.a.10",
+   "text": "on the proper meat benches either"
+  },
+  {
+   "ref": "10r.a.11",
+   "text": "sold or cut up,"
+  },
+  {
+   "ref": "10r.a.12",
+   "text": "except by the *zeinær*. Also"
+  },
+  {
+   "ref": "10r.a.13",
+   "text": "no one shall give another meat of"
+  },
+  {
+   "ref": "10r.a.14",
+   "text": "a breeding sow"
+  },
+  {
+   "ref": "10r.a.15",
+   "text": "to buy, except knowingly."
+  },
+  {
+   "ref": "10r.a.16",
+   "text": "Whoever breaks the order pays"
+  },
+  {
+   "ref": "10r.a.17",
+   "text": "sixty pennies. But whoever"
+  },
+  {
+   "ref": "10r.a.18",
+   "text": "the meat that the masters have declared"
+  },
+  {
+   "ref": "10r.a.19",
+   "text": "measly, sells,"
+  },
+  {
+   "ref": "10r.a.20",
+   "text": "on the proper meat benches there-"
+  },
+  {
+   "ref": "10r.a.21",
+   "text": "after, pays a pound. All"
+  },
+  {
+   "ref": "10r.a.22",
+   "text": "pork loin shall be"
+  },
+  {
+   "ref": "10r.a.23",
+   "text": "chopped into sausages. Whoever otherwise"
+  },
+  {
+   "ref": "10r.a.24",
+   "text": "sells it pays two"
+  },
+  {
+   "ref": "10r.a.25",
+   "text": "shillings, as often as he"
+  },
+  {
+   "ref": "10r.a.26",
+   "text": "does it. Also one shall not wind crop or mesentery"
+  },
+  {
+   "ref": "10r.a.27",
+   "text": "into the lard; nor"
+  },
+  {
+   "ref": "10r.b.1",
+   "text": "slaughter any calf throughout the"
+  },
+  {
+   "ref": "10r.b.2",
+   "text": "year, neither Christians nor the Jews."
+  },
+  {
+   "ref": "10r.b.3",
+   "text": "Whoever breaks that pays as a fine"
+  },
+  {
+   "ref": "10r.b.4",
+   "text": "sixty pennies, and the"
+  },
+  {
+   "ref": "10r.b.5",
+   "text": "meat shall be forfeit. Whoever sells meat"
+  },
+  {
+   "ref": "10r.b.6",
+   "text": "shall stand within"
+  },
+  {
+   "ref": "10r.b.7",
+   "text": "his table. Whoever breaks that"
+  },
+  {
+   "ref": "10r.b.8",
+   "text": "pays as a fine two shillings."
+  },
+  {
+   "ref": "10r.b.9",
+   "text": "Also every butcher shall"
+  },
+  {
+   "ref": "10r.b.10",
+   "text": "keep his meat separate, the"
+  },
+  {
+   "ref": "10r.b.11",
+   "text": "goat's from the mutton, and"
+  },
+  {
+   "ref": "10r.b.12",
+   "text": "shall sell each meat as that"
+  },
+  {
+   "ref": "10r.b.13",
+   "text": "which it is. As often as he breaks that,"
+  },
+  {
+   "ref": "10r.b.14",
+   "text": "so often he pays sixty"
+  },
+  {
+   "ref": "10r.b.15",
+   "text": "pennies. On all days, daily,"
+  },
+  {
+   "ref": "10r.b.16",
+   "text": "on which meat is eaten, one shall"
+  },
+  {
+   "ref": "10r.b.17",
+   "text": "have meat in the evening,"
+  },
+  {
+   "ref": "10r.b.18",
+   "text": "whether it is a holiday or not. As often as"
+  },
+  {
+   "ref": "10r.b.19",
+   "text": "anyone breaks that he pays sixty"
+  },
+  {
+   "ref": "10r.b.20",
+   "text": "pennies, unless he swears that"
+  },
+  {
+   "ref": "10r.b.21",
+   "text": "he was not at home here, so that he"
+  },
+  {
+   "ref": "10r.b.22",
+   "text": "could not prepare it. The"
+  },
+  {
+   "ref": "10r.b.23",
+   "text": "same masters shall also report every"
+  },
+  {
+   "ref": "10r.b.24",
+   "text": "butcher who"
+  },
+  {
+   "ref": "10r.b.25",
+   "text": "buys stolen or plundered meat;"
+  },
+  {
+   "ref": "10r.b.26",
+   "text": "for whoever does that"
+  },
+  {
+   "ref": "10r.b.27",
+   "text": "pays the fine which of old has been"
+  },
+  {
+   "ref": "10v.a.1",
+   "text": "set for it. Also one shall not have any"
+  },
+  {
+   "ref": "10v.a.2",
+   "text": "fresh meat for sale longer"
+  },
+  {
+   "ref": "10v.a.3",
+   "text": "than two days. Whoever"
+  },
+  {
+   "ref": "10v.a.4",
+   "text": "breaks that pays sixty pennies."
+  },
+  {
+   "ref": "10v.a.5",
+   "text": "And whatever animal the masters"
+  },
+  {
+   "ref": "10v.a.6",
+   "text": "declare liable to a fine, of it shall be"
+  },
+  {
+   "ref": "10v.a.7",
+   "text": "cut off so much of the tail that"
+  },
+  {
+   "ref": "10v.a.8",
+   "text": "it can be recognised by that. That"
+  },
+  {
+   "ref": "10v.a.9",
+   "text": "shall no master inspect"
+  },
+  {
+   "ref": "10v.a.10",
+   "text": "any more. Also no one shall drive any"
+  },
+  {
+   "ref": "10v.a.11",
+   "text": "cattle out of the land."
+  },
+  {
+   "ref": "10v.a.12",
+   "text": "Whoever breaks that pays, for"
+  },
+  {
+   "ref": "10v.a.13",
+   "text": "the ox, sixty pennies;"
+  },
+  {
+   "ref": "10v.a.14",
+   "text": "for the pig, thirty-six;"
+  },
+  {
+   "ref": "10v.a.15",
+   "text": "for the sheep, two"
+  },
+  {
+   "ref": "10v.a.16",
+   "text": "shillings. Whoever on that account"
+  },
+  {
+   "ref": "10v.a.17",
+   "text": "leaves the town and will not"
+  },
+  {
+   "ref": "10v.a.18",
+   "text": "submit to the statute shall"
+  },
+  {
+   "ref": "10v.a.19",
+   "text": "no longer be received as a burgher,"
+  },
+  {
+   "ref": "10v.a.20",
+   "text": "unless he first gives the town ten pounds"
+  },
+  {
+   "ref": "10v.a.21",
+   "text": "of pennies. Also two butchers"
+  },
+  {
+   "ref": "10v.a.22",
+   "text": "may well, between"
+  },
+  {
+   "ref": "10v.a.23",
+   "text": "St Walburga's day and St"
+  },
+  {
+   "ref": "10v.a.24",
+   "text": "Giles's day, have in common"
+  },
+  {
+   "ref": "10v.a.25",
+   "text": "together an ox or a"
+  },
+  {
+   "ref": "10v.a.26",
+   "text": "pig on the benches. Beyond that same"
+  },
+  {
+   "ref": "10v.a.27",
+   "text": "period neither shall have with the"
+  },
+  {
+   "ref": "10v.b.1",
+   "text": "other any partnership."
+  },
+  {
+   "ref": "10v.b.2",
+   "text": "It is also ordered to our masters [butchers]:"
+  },
+  {
+   "ref": "10v.b.3",
+   "text": "whichever of them buys cattle, or"
+  },
+  {
+   "ref": "10v.b.4",
+   "text": "their partners, or their servants,"
+  },
+  {
+   "ref": "10v.b.5",
+   "text": "within ten miles, they shall"
+  },
+  {
+   "ref": "10v.b.6",
+   "text": "not sell it elsewhere than"
+  },
+  {
+   "ref": "10v.b.7",
+   "text": "here in the town. Whoever breaks that"
+  },
+  {
+   "ref": "10v.b.8",
+   "text": "pays the aforesaid fine:"
+  },
+  {
+   "ref": "10v.b.9",
+   "text": "for the ox, sixty pennies;"
+  },
+  {
+   "ref": "10v.b.10",
+   "text": "for the pig, thirty-six;"
+  },
+  {
+   "ref": "10v.b.11",
+   "text": "for the sheep, two shillings."
+  },
+  {
+   "ref": "10v.b.12",
+   "text": "Also no butcher shall"
+  },
+  {
+   "ref": "10v.b.13",
+   "text": "kill any animal in the"
+  },
+  {
+   "ref": "10v.b.14",
+   "text": "street, except on the slaughter-bridge,"
+  },
+  {
+   "ref": "10v.b.15",
+   "text": "on pain of the aforesaid"
+  },
+  {
+   "ref": "10v.b.16",
+   "text": "fine. The eight masters shall also"
+  },
+  {
+   "ref": "10v.b.17",
+   "text": "see to it that no one drives any"
+  },
+  {
+   "ref": "10v.b.18",
+   "text": "cattle out of the land. And"
+  },
+  {
+   "ref": "10v.b.19",
+   "text": "it is laid on them on their oath that"
+  },
+  {
+   "ref": "10v.b.20",
+   "text": "they themselves do not do so, nor"
+  },
+  {
+   "ref": "10v.b.21",
+   "text": "have any partnership in it."
+  },
+  {
+   "ref": "10v.b.22",
+   "text": "And wherever they learn of anyone who"
+  },
+  {
+   "ref": "10v.b.23",
+   "text": "breaks it, him they shall report on"
+  },
+  {
+   "ref": "10v.b.24",
+   "text": "their oath. He then pays for the"
+  },
+  {
+   "ref": "10v.b.25",
+   "text": "ox sixty pennies; for"
+  },
+  {
+   "ref": "10v.b.26",
+   "text": "the pig, thirty-six;"
+  },
+  {
+   "ref": "10v.b.27",
+   "text": "for the sheep, two shillings."
+  },
+  {
+   "ref": "11r.a.1",
+   "text": "It is also forbidden that any"
+  },
+  {
+   "ref": "11r.a.2",
+   "text": "Jew shall kill any animal unless he"
+  },
+  {
+   "ref": "11r.a.3",
+   "text": "has first rightly and duly"
+  },
+  {
+   "ref": "11r.a.4",
+   "text": "bought it. Also no"
+  },
+  {
+   "ref": "11r.a.5",
+   "text": "butcher shall kill any animal"
+  },
+  {
+   "ref": "11r.a.6",
+   "text": "on Friday before midday"
+  },
+  {
+   "ref": "11r.a.7",
+   "text": "between St Walburga's day"
+  },
+  {
+   "ref": "11r.a.8",
+   "text": "and St Giles's day. Whoever"
+  },
+  {
+   "ref": "11r.a.9",
+   "text": "breaks that pays the fine that is"
+  },
+  {
+   "ref": "11r.a.10",
+   "text": "set on meat."
+  },
+  {
+   "ref": "11r.b.20",
+   "text": "The masters are also appointed"
+  },
+  {
+   "ref": "11r.b.21",
+   "text": "over the coarse cloth: in"
+  },
+  {
+   "ref": "11r.b.22",
+   "text": "St Sebald's parish, Ulrich,"
+  },
+  {
+   "ref": "11r.b.23",
+   "text": "Fritz's brother, Hermann the"
+  },
+  {
+   "ref": "11r.b.24",
+   "text": "Griusinger, Ulrich the Fule; in"
+  },
+  {
+   "ref": "11r.b.25",
+   "text": "St Lorenz's parish, Merkel"
+  },
+  {
+   "ref": "11r.b.26",
+   "text": "the Rumel, Berthold Sumerlein,"
+  },
+  {
+   "ref": "11r.b.27",
+   "text": "Rüdiger the Brüeler. They"
+  },
+  {
+   "ref": "11r.b.28",
+   "text": "have sworn on this by"
+  },
+  {
+   "ref": "11r.b.29",
+   "text": "the saints that they shall"
+  },
+  {
+   "ref": "11r.b.30",
+   "text": "see to it that the coarse"
+  },
+  {
+   "ref": "11r.b.31",
+   "text": "cloths are woven in the width and"
+  },
+  {
+   "ref": "11r.b.32",
+   "text": "fulled in the thickness as twenty"
+  },
+  {
+   "ref": "11r.b.33",
+   "text": "years ago. Also no one shall"
+  },
+  {
+   "ref": "11r.b.34",
+   "text": "sell any coarse cloth"
+  },
+  {
+   "ref": "11r.b.35",
+   "text": "unless three or two of the aforesaid"
+  },
+  {
+   "ref": "11r.b.36",
+   "text": "masters"
+  },
+  {
+   "ref": "11v.a.1",
+   "text": "at the very least have first inspected it,"
+  },
+  {
+   "ref": "11v.a.2",
+   "text": "that it is so worked and fulled"
+  },
+  {
+   "ref": "11v.a.3",
+   "text": "as is laid down. They shall"
+  },
+  {
+   "ref": "11v.a.4",
+   "text": "then put the town's mark"
+  },
+  {
+   "ref": "11v.a.5",
+   "text": "on it when they have inspected it."
+  },
+  {
+   "ref": "11v.a.6",
+   "text": "When it is then marked, he shall"
+  },
+  {
+   "ref": "11v.a.7",
+   "text": "then sell it and not"
+  },
+  {
+   "ref": "11v.a.8",
+   "text": "before. Whoever sells it in spite of that"
+  },
+  {
+   "ref": "11v.a.9",
+   "text": "unmarked pays as a fine, for each"
+  },
+  {
+   "ref": "11v.a.10",
+   "text": "ell, two hellers. It has"
+  },
+  {
+   "ref": "11v.a.11",
+   "text": "also been decreed and ordered"
+  },
+  {
+   "ref": "11v.a.12",
+   "text": "that no one shall put any coarse cloth"
+  },
+  {
+   "ref": "11v.a.13",
+   "text": "or any linen cloth on"
+  },
+  {
+   "ref": "11v.a.14",
+   "text": "display or sell it"
+  },
+  {
+   "ref": "11v.a.15",
+   "text": "on Friday or on Saturday"
+  },
+  {
+   "ref": "11v.a.16",
+   "text": "other than in the cloth hall."
+  },
+  {
+   "ref": "11v.a.17",
+   "text": "Whoever displays it nonetheless"
+  },
+  {
+   "ref": "11v.a.18",
+   "text": "or sells [it] elsewhere,"
+  },
+  {
+   "ref": "11v.a.19",
+   "text": "pays as a penalty for each piece"
+  },
+  {
+   "ref": "11v.a.20",
+   "text": "sixty pennies."
+  },
+  {
+   "ref": "11v.b.1",
+   "text": "It has also been forbidden that any"
+  },
+  {
+   "ref": "11v.b.2",
+   "text": "swords and any pointed knives"
+  },
+  {
+   "ref": "11v.b.3",
+   "text": "that are not beaten blunt,"
+  },
+  {
+   "ref": "11v.b.4",
+   "text": "and any forbidden weapons, these"
+  },
+  {
+   "ref": "11v.b.5",
+   "text": "may be carried by anyone, except the"
+  },
+  {
+   "ref": "11v.b.6",
+   "text": "*lantrihter* [provincial judge] when he is here, and"
+  },
+  {
+   "ref": "11v.b.7",
+   "text": "his household who eat his bread, and"
+  },
+  {
+   "ref": "11v.b.8",
+   "text": "no one further; and the *lantvoget* [imperial bailiff]"
+  },
+  {
+   "ref": "11v.b.9",
+   "text": "and his household who eat his"
+  },
+  {
+   "ref": "11v.b.10",
+   "text": "bread; and the *Schultheiß* [town magistrate] and his"
+  },
+  {
+   "ref": "11v.b.11",
+   "text": "daily household who eat his bread;"
+  },
+  {
+   "ref": "11v.b.12",
+   "text": "and the town beadle. Whoever"
+  },
+  {
+   "ref": "11v.b.13",
+   "text": "nonetheless carries a sword or knife"
+  },
+  {
+   "ref": "11v.b.14",
+   "text": "or a forbidden weapon openly"
+  },
+  {
+   "ref": "11v.b.15",
+   "text": "pays the judge and the town sixty"
+  },
+  {
+   "ref": "11v.b.16",
+   "text": "pennies. But if he carries it dangerously,"
+  },
+  {
+   "ref": "11v.b.17",
+   "text": "to do someone harm, then he"
+  },
+  {
+   "ref": "11v.b.18",
+   "text": "owes two pounds. If"
+  },
+  {
+   "ref": "11v.b.19",
+   "text": "he carries them secretly, he likewise"
+  },
+  {
+   "ref": "11v.b.20",
+   "text": "owes two pounds. Whoever"
+  },
+  {
+   "ref": "11v.b.21",
+   "text": "does not have the pennies,"
+  },
+  {
+   "ref": "11v.b.22",
+   "text": "his hand is struck off. Also, whoever"
+  },
+  {
+   "ref": "11v.b.23",
+   "text": "runs with a forbidden weapon dangerously"
+  },
+  {
+   "ref": "11v.b.24",
+   "text": "to a fight"
+  },
+  {
+   "ref": "11v.b.25",
+   "text": "also pays two pounds. Also,"
+  },
+  {
+   "ref": "11v.b.26",
+   "text": "no one who carries a forbidden weapon"
+  },
+  {
+   "ref": "11v.b.27",
+   "text": "shall be given any goods for sale to buy."
+  },
+  {
+   "ref": "12r.a.1",
+   "text": "Nor shall any innkeeper"
+  },
+  {
+   "ref": "12r.a.2",
+   "text": "knowingly give him his wine. If"
+  },
+  {
+   "ref": "12r.a.3",
+   "text": "he does so nonetheless, he pays sixty pennies."
+  },
+  {
+   "ref": "12r.a.4",
+   "text": "If the server carries it to him"
+  },
+  {
+   "ref": "12r.a.5",
+   "text": "knowingly, he also pays"
+  },
+  {
+   "ref": "12r.a.6",
+   "text": "sixty pennies. If he does not have them, he shall sit for a day"
+  },
+  {
+   "ref": "12r.a.7",
+   "text": "and a night in the stocks."
+  },
+  {
+   "ref": "12r.a.8",
+   "text": "We also forbid that anyone"
+  },
+  {
+   "ref": "12r.a.9",
+   "text": "at any tap should take"
+  },
+  {
+   "ref": "12r.a.10",
+   "text": "either a sword or pointed knives"
+  },
+  {
+   "ref": "12r.a.11",
+   "text": "or any dangerous weapon"
+  },
+  {
+   "ref": "12r.a.12",
+   "text": "[as a pledge]. Whoever takes it nonetheless"
+  },
+  {
+   "ref": "12r.a.13",
+   "text": "pays for each pledge"
+  },
+  {
+   "ref": "12r.a.14",
+   "text": "sixty pennies. If he does not have the"
+  },
+  {
+   "ref": "12r.a.15",
+   "text": "pennies, he is put in"
+  },
+  {
+   "ref": "12r.a.16",
+   "text": "the stocks and must sit there"
+  },
+  {
+   "ref": "12r.a.17",
+   "text": "until he wins the favour of the *Schultheiß*"
+  },
+  {
+   "ref": "12r.a.18",
+   "text": "and of the council."
+  },
+  {
+   "ref": "12r.a.19",
+   "text": "And these fines fall"
+  },
+  {
+   "ref": "12r.a.20",
+   "text": "half to the *Schultheiß*"
+  },
+  {
+   "ref": "12r.a.21",
+   "text": "and half to the town."
+  },
+  {
+   "ref": "12r.a.22",
+   "text": "Also, whenever a stranger rides"
+  },
+  {
+   "ref": "12r.a.23",
+   "text": "or walks in here, the innkeeper,"
+  },
+  {
+   "ref": "12r.a.24",
+   "text": "or the housewife if the innkeeper"
+  },
+  {
+   "ref": "12r.a.25",
+   "text": "is not at home, or his household,"
+  },
+  {
+   "ref": "12r.a.26",
+   "text": "shall have the strangers' knives and swords"
+  },
+  {
+   "ref": "12r.a.27",
+   "text": "left lying. If the stranger nonetheless"
+  },
+  {
+   "ref": "12r.b.1",
+   "text": "carries it, neither the innkeeper nor the"
+  },
+  {
+   "ref": "12r.b.2",
+   "text": "housewife shall lodge him. And they shall"
+  },
+  {
+   "ref": "12r.b.3",
+   "text": "give neither the stranger nor his servant"
+  },
+  {
+   "ref": "12r.b.4",
+   "text": "nor their horses anything to eat"
+  },
+  {
+   "ref": "12r.b.5",
+   "text": "or to drink, unless he leaves"
+  },
+  {
+   "ref": "12r.b.6",
+   "text": "sword and knife at the inn."
+  },
+  {
+   "ref": "12r.b.7",
+   "text": "But if the stranger nonetheless carries it"
+  },
+  {
+   "ref": "12r.b.8",
+   "text": "out of the inn, then"
+  },
+  {
+   "ref": "12r.b.9",
+   "text": "the innkeeper shall pay sixty pennies,"
+  },
+  {
+   "ref": "12r.b.10",
+   "text": "whether the stranger is gone or not,"
+  },
+  {
+   "ref": "12r.b.11",
+   "text": "and shall have them on the stranger's"
+  },
+  {
+   "ref": "12r.b.12",
+   "text": "pledge. But if the innkeeper and the housewife"
+  },
+  {
+   "ref": "12r.b.13",
+   "text": "keep silent and do not"
+  },
+  {
+   "ref": "12r.b.14",
+   "text": "tell the stranger to leave"
+  },
+  {
+   "ref": "12r.b.15",
+   "text": "sword or knife lying, then they"
+  },
+  {
+   "ref": "12r.b.16",
+   "text": "shall pay the same sixty pennies."
+  },
+  {
+   "ref": "12r.b.17",
+   "text": "Also, no one shall take"
+  },
+  {
+   "ref": "12r.b.18",
+   "text": "knife or sword to any"
+  },
+  {
+   "ref": "12r.b.19",
+   "text": "jousting, nor any forbidden"
+  },
+  {
+   "ref": "12r.b.20",
+   "text": "weapon, nor any staff,"
+  },
+  {
+   "ref": "12r.b.21",
+   "text": "in the town or out into the field, unless he"
+  },
+  {
+   "ref": "12r.b.22",
+   "text": "intends to ride more than"
+  },
+  {
+   "ref": "12r.b.23",
+   "text": "a quarter of a mile, or"
+  },
+  {
+   "ref": "12r.b.24",
+   "text": "to the forest at the least. Whoever"
+  },
+  {
+   "ref": "12r.b.25",
+   "text": "breaks this pays sixty pennies."
+  },
+  {
+   "ref": "12v.a.1",
+   "text": "The burghers have also"
+  },
+  {
+   "ref": "12v.a.2",
+   "text": "resolved: whoever commits an outrage"
+  },
+  {
+   "ref": "12v.a.3",
+   "text": "by hair-pulling and by striking or by"
+  },
+  {
+   "ref": "12v.a.4",
+   "text": "wounding, one burgher against another,"
+  },
+  {
+   "ref": "12v.a.5",
+   "text": "shall atone for it to the judge as"
+  },
+  {
+   "ref": "12v.a.6",
+   "text": "has come down from old custom"
+  },
+  {
+   "ref": "12v.a.7",
+   "text": "and is also right. And to the town"
+  },
+  {
+   "ref": "12v.a.8",
+   "text": "he shall make amends thus: that he"
+  },
+  {
+   "ref": "12v.a.9",
+   "text": "shall be away from the town for a month,"
+  },
+  {
+   "ref": "12v.a.10",
+   "text": "more than a mile. If within the month he comes"
+  },
+  {
+   "ref": "12v.a.11",
+   "text": "back in here, he shall"
+  },
+  {
+   "ref": "12v.a.12",
+   "text": "avoid the town for a year. If he comes"
+  },
+  {
+   "ref": "12v.a.13",
+   "text": "back in within the year, he shall"
+  },
+  {
+   "ref": "12v.a.14",
+   "text": "have lost his citizenship"
+  },
+  {
+   "ref": "12v.a.15",
+   "text": "forever. And wherever an outrage happens"
+  },
+  {
+   "ref": "12v.a.16",
+   "text": "by hair-pulling or by striking"
+  },
+  {
+   "ref": "12v.a.17",
+   "text": "or by wounding, whoever"
+  },
+  {
+   "ref": "12v.a.18",
+   "text": "wishes to clear himself of it shall come"
+  },
+  {
+   "ref": "12v.a.19",
+   "text": "after the event on the Wednesday"
+  },
+  {
+   "ref": "12v.a.20",
+   "text": "of the next council [session] and"
+  },
+  {
+   "ref": "12v.a.21",
+   "text": "shall bring forward his innocence there."
+  },
+  {
+   "ref": "12v.a.22",
+   "text": "If he does not do so, then on the"
+  },
+  {
+   "ref": "12v.a.23",
+   "text": "next day after that same"
+  },
+  {
+   "ref": "12v.a.24",
+   "text": "council he shall leave the town, as is"
+  },
+  {
+   "ref": "12v.a.25",
+   "text": "written above. And if he does not"
+  },
+  {
+   "ref": "12v.a.26",
+   "text": "go out, and does not clear himself either, as"
+  },
+  {
+   "ref": "12v.a.27",
+   "text": "is written above, he must"
+  },
+  {
+   "ref": "12v.b.1",
+   "text": "suffer a double penalty, that is,"
+  },
+  {
+   "ref": "12v.b.2",
+   "text": "to be away from the town eight weeks. But if"
+  },
+  {
+   "ref": "12v.b.3",
+   "text": "a stranger seizes a burgher by"
+  },
+  {
+   "ref": "12v.b.4",
+   "text": "his hair, or strikes him or shoves"
+  },
+  {
+   "ref": "12v.b.5",
+   "text": "him, he owes for it five"
+  },
+  {
+   "ref": "12v.b.6",
+   "text": "pounds. If he does not have the pennies,"
+  },
+  {
+   "ref": "12v.b.7",
+   "text": "his hand is struck off. Also, whenever"
+  },
+  {
+   "ref": "12v.b.8",
+   "text": "a quarrel happens"
+  },
+  {
+   "ref": "12v.b.9",
+   "text": "with hair-pulling or striking,"
+  },
+  {
+   "ref": "12v.b.10",
+   "text": "if one of the town's sworn men"
+  },
+  {
+   "ref": "12v.b.11",
+   "text": "was present and says on his"
+  },
+  {
+   "ref": "12v.b.12",
+   "text": "oath that the one who was mistreated there"
+  },
+  {
+   "ref": "12v.b.13",
+   "text": "brought it upon himself with insolent words"
+  },
+  {
+   "ref": "12v.b.14",
+   "text": "against the other, then the other shall be"
+  },
+  {
+   "ref": "12v.b.15",
+   "text": "free of the aforesaid penalty toward the town."
+  },
+  {
+   "ref": "12v.b.16",
+   "text": "If none of the sworn men"
+  },
+  {
+   "ref": "12v.b.17",
+   "text": "was present, but two"
+  },
+  {
+   "ref": "12v.b.18",
+   "text": "other honourable men were present,"
+  },
+  {
+   "ref": "12v.b.19",
+   "text": "[and] they establish by their oath that"
+  },
+  {
+   "ref": "12v.b.20",
+   "text": "that man well deserved"
+  },
+  {
+   "ref": "12v.b.21",
+   "text": "to be mistreated, the other shall likewise"
+  },
+  {
+   "ref": "12v.b.22",
+   "text": "benefit from it. But the judge shall"
+  },
+  {
+   "ref": "12v.b.23",
+   "text": "lose nothing of his right, if"
+  },
+  {
+   "ref": "12v.b.24",
+   "text": "complaint is made to him, wherever the guilt"
+  },
+  {
+   "ref": "12v.b.25",
+   "text": "falls. But if two"
+  },
+  {
+   "ref": "12v.b.26",
+   "text": "mistreat each other where no one"
+  },
+  {
+   "ref": "12v.b.27",
+   "text": "was present, they shall come"
+  },
+  {
+   "ref": "13r.a.1",
+   "text": "before the council on the next Wednesday,"
+  },
+  {
+   "ref": "13r.a.2",
+   "text": "and when their"
+  },
+  {
+   "ref": "13r.a.3",
+   "text": "statements have been heard, however the council"
+  },
+  {
+   "ref": "13r.a.4",
+   "text": "then settles it between them,"
+  },
+  {
+   "ref": "13r.a.5",
+   "text": "both parties shall"
+  },
+  {
+   "ref": "13r.a.6",
+   "text": "keep to it. It has been so decided"
+  },
+  {
+   "ref": "13r.a.7",
+   "text": "in the council and enacted by the"
+  },
+  {
+   "ref": "13r.a.8",
+   "text": "council: if the one who was mistreated"
+  },
+  {
+   "ref": "13r.a.9",
+   "text": "does not make complaint at the next"
+  },
+  {
+   "ref": "13r.a.10",
+   "text": "council on the Wednesday, he too"
+  },
+  {
+   "ref": "13r.a.11",
+   "text": "shall be away from the town four weeks."
+  },
+  {
+   "ref": "13r.a.12",
+   "text": "It is also enacted: any servant who"
+  },
+  {
+   "ref": "13r.a.13",
+   "text": "is not hired for a quarter of a"
+  },
+  {
+   "ref": "13r.a.14",
+   "text": "year or a half year or"
+  },
+  {
+   "ref": "13r.a.15",
+   "text": "a whole year is not under the burghers'"
+  },
+  {
+   "ref": "13r.a.16",
+   "text": "ordinance; he must make amends for hair-pulling"
+  },
+  {
+   "ref": "13r.a.17",
+   "text": "and striking or any"
+  },
+  {
+   "ref": "13r.a.18",
+   "text": "other outrage as a stranger [does]."
+  },
+  {
+   "ref": "13r.b.1",
+   "text": "The burghers have also"
+  },
+  {
+   "ref": "13r.b.2",
+   "text": "resolved that no burgher nor"
+  },
+  {
+   "ref": "13r.b.3",
+   "text": "any burgher's child shall in a day"
+  },
+  {
+   "ref": "13r.b.4",
+   "text": "and a night lose in play more"
+  },
+  {
+   "ref": "13r.b.5",
+   "text": "than sixty heller, at any"
+  },
+  {
+   "ref": "13r.b.6",
+   "text": "kind of game, whether with dice,"
+  },
+  {
+   "ref": "13r.b.7",
+   "text": "with balls, with skittles,"
+  },
+  {
+   "ref": "13r.b.8",
+   "text": "with *seiben*, with *welzelen*, or"
+  },
+  {
+   "ref": "13r.b.9",
+   "text": "with any game that may be called"
+  },
+  {
+   "ref": "13r.b.10",
+   "text": "a game. Whoever breaks this and"
+  },
+  {
+   "ref": "13r.b.11",
+   "text": "loses more than sixty heller,"
+  },
+  {
+   "ref": "13r.b.12",
+   "text": "as much as he loses beyond"
+  },
+  {
+   "ref": "13r.b.13",
+   "text": "the sixty heller, that he owes"
+  },
+  {
+   "ref": "13r.b.14",
+   "text": "to give to the judge and the town,"
+  },
+  {
+   "ref": "13r.b.15",
+   "text": "and to the other no more than"
+  },
+  {
+   "ref": "13r.b.16",
+   "text": "the sixty heller. Also the"
+  },
+  {
+   "ref": "13r.b.17",
+   "text": "winner, as much as he wins beyond"
+  },
+  {
+   "ref": "13r.b.18",
+   "text": "the sixty heller,"
+  },
+  {
+   "ref": "13r.b.19",
+   "text": "so much he owes the judge"
+  },
+  {
+   "ref": "13r.b.20",
+   "text": "and the town. And the fine shall fall half"
+  },
+  {
+   "ref": "13r.b.21",
+   "text": "to the judge and half to the"
+  },
+  {
+   "ref": "13r.b.22",
+   "text": "town. All burghers'"
+  },
+  {
+   "ref": "13r.b.23",
+   "text": "servants shall also be under the ordinance."
+  },
+  {
+   "ref": "13r.b.26",
+   "text": "Also, no tavern-keeper shall,"
+  },
+  {
+   "ref": "13v.a.1",
+   "text": "either in the house or on the street,"
+  },
+  {
+   "ref": "13v.a.2",
+   "text": "give out his drink after"
+  },
+  {
+   "ref": "13v.a.3",
+   "text": "the curfew bell is rung, except"
+  },
+  {
+   "ref": "13v.a.4",
+   "text": "[to] the burghers' messengers [to take] home,"
+  },
+  {
+   "ref": "13v.a.5",
+   "text": "unless a judge is riding or going"
+  },
+  {
+   "ref": "13v.a.6",
+   "text": "the watch; he may well"
+  },
+  {
+   "ref": "13v.a.7",
+   "text": "be given drink if he asks for it;"
+  },
+  {
+   "ref": "13v.a.8",
+   "text": "or [anyone] who is on business of the council or of the *schepfen* [aldermen]"
+  },
+  {
+   "ref": "13v.a.9",
+   "text": "in the town, he too"
+  },
+  {
+   "ref": "13v.a.10",
+   "text": "may well be given drink."
+  },
+  {
+   "ref": "13v.a.11",
+   "text": "If the servant who sits"
+  },
+  {
+   "ref": "13v.a.12",
+   "text": "over the wine breaks the ordinance,"
+  },
+  {
+   "ref": "13v.a.13",
+   "text": "if that happened with his master's"
+  },
+  {
+   "ref": "13v.a.14",
+   "text": "will, the master pays sixty"
+  },
+  {
+   "ref": "13v.a.15",
+   "text": "pennies. But if he did it"
+  },
+  {
+   "ref": "13v.a.16",
+   "text": "without his master's word, he pays"
+  },
+  {
+   "ref": "13v.a.17",
+   "text": "the sixty. If he does not have the pennies,"
+  },
+  {
+   "ref": "13v.a.18",
+   "text": "he shall sit in the stocks for a"
+  },
+  {
+   "ref": "13v.a.19",
+   "text": "day. Also, no"
+  },
+  {
+   "ref": "13v.a.20",
+   "text": "stranger shall shift the wine that he has brought"
+  },
+  {
+   "ref": "13v.a.21",
+   "text": "here from Franconia or from the"
+  },
+  {
+   "ref": "13v.a.22",
+   "text": "Neckar from one"
+  },
+  {
+   "ref": "13v.a.23",
+   "text": "wagon or one cart"
+  },
+  {
+   "ref": "13v.a.24",
+   "text": "onto another. Whatever he has brought it"
+  },
+  {
+   "ref": "13v.a.25",
+   "text": "here on, on that he shall sell it."
+  },
+  {
+   "ref": "13v.a.26",
+   "text": "Whoever breaks this"
+  },
+  {
+   "ref": "13v.a.27",
+   "text": "pays sixty pennies for each cask."
+  },
+  {
+   "ref": "13v.b.1",
+   "text": "Also no citizen shall"
+  },
+  {
+   "ref": "13v.b.2",
+   "text": "store any outsider's wine"
+  },
+  {
+   "ref": "13v.b.3",
+   "text": "either in a cellar, in a house, or under"
+  },
+  {
+   "ref": "13v.b.4",
+   "text": "his roof. Whoever breaks this"
+  },
+  {
+   "ref": "13v.b.5",
+   "text": "pays a pound for each [cask-]bottom,"
+  },
+  {
+   "ref": "13v.b.6",
+   "text": "as often as he breaks it. Whoever has any"
+  },
+  {
+   "ref": "13v.b.7",
+   "text": "partnership with an"
+  },
+  {
+   "ref": "13v.b.8",
+   "text": "outsider, be it in wine or in other"
+  },
+  {
+   "ref": "13v.b.9",
+   "text": "merchandise, shall pay on each"
+  },
+  {
+   "ref": "13v.b.10",
+   "text": "pound threefold *losung* [civic tax]."
+  },
+  {
+   "ref": "13v.b.11",
+   "text": "Also there shall be no tavern"
+  },
+  {
+   "ref": "13v.b.12",
+   "text": "outside the ring wall. Whoever"
+  },
+  {
+   "ref": "13v.b.13",
+   "text": "breaks this pays for each [cask-]bottom"
+  },
+  {
+   "ref": "13v.b.14",
+   "text": "sixty pennies. Also whoever"
+  },
+  {
+   "ref": "13v.b.15",
+   "text": "breaks a glass of the host who serves wine,"
+  },
+  {
+   "ref": "13v.b.16",
+   "text": "with intent, pays sixty"
+  },
+  {
+   "ref": "13v.b.17",
+   "text": "pennies for each glass."
+  },
+  {
+   "ref": "13v.b.18",
+   "text": "Also whatever boy gives warning in the"
+  },
+  {
+   "ref": "13v.b.19",
+   "text": "cellar when the measure-masters come in,"
+  },
+  {
+   "ref": "13v.b.20",
+   "text": "and whom the measure-masters for that"
+  },
+  {
+   "ref": "13v.b.21",
+   "text": "accuse on their oaths, he owes"
+  },
+  {
+   "ref": "13v.b.22",
+   "text": "sixty pennies. If he does not have the pennies,"
+  },
+  {
+   "ref": "13v.b.23",
+   "text": "then he shall sit one day at"
+  },
+  {
+   "ref": "13v.b.24",
+   "text": "the stocks. But if it seems to"
+  },
+  {
+   "ref": "13v.b.25",
+   "text": "the measure-masters that a boy"
+  },
+  {
+   "ref": "13v.b.26",
+   "text": "has given warning, they shall"
+  },
+  {
+   "ref": "13v.b.27",
+   "text": "charge him for it, and shall take his"
+  },
+  {
+   "ref": "14r.a.1",
+   "text": "oath on it if he"
+  },
+  {
+   "ref": "14r.a.2",
+   "text": "denies it. If an outsider brings here"
+  },
+  {
+   "ref": "14r.a.3",
+   "text": "Alsatian or Italian wine"
+  },
+  {
+   "ref": "14r.a.4",
+   "text": "which he wishes to sell, if he cannot"
+  },
+  {
+   "ref": "14r.a.5",
+   "text": "sell it on the wagon,"
+  },
+  {
+   "ref": "14r.a.6",
+   "text": "then he may well set it down"
+  },
+  {
+   "ref": "14r.a.7",
+   "text": "on the ground without a roof. Also"
+  },
+  {
+   "ref": "14r.a.8",
+   "text": "no wine-porter shall store wine for any"
+  },
+  {
+   "ref": "14r.a.9",
+   "text": "outsider in the suburb."
+  },
+  {
+   "ref": "14r.a.10",
+   "text": "Nor shall any citizen"
+  },
+  {
+   "ref": "14r.a.11",
+   "text": "draw off wine for any outsider in the suburb."
+  },
+  {
+   "ref": "14r.a.12",
+   "text": "Whoever breaks this pays for each"
+  },
+  {
+   "ref": "14r.a.13",
+   "text": "[cask-]bottom sixty pennies,"
+  },
+  {
+   "ref": "14r.a.14",
+   "text": "both the citizen and the wine-porter."
+  },
+  {
+   "ref": "14r.a.15",
+   "text": "Also no one shall serve any"
+  },
+  {
+   "ref": "14r.a.16",
+   "text": "wine on the street,"
+  },
+  {
+   "ref": "14r.a.17",
+   "text": "unless it is an outsider on his"
+  },
+  {
+   "ref": "14r.a.18",
+   "text": "wagon or on his cart."
+  },
+  {
+   "ref": "14r.a.19",
+   "text": "Whoever breaks this pays for each"
+  },
+  {
+   "ref": "14r.a.20",
+   "text": "[cask-]bottom sixty pennies."
+  },
+  {
+   "ref": "14r.a.21",
+   "text": "The measure-masters are appointed over this"
+  },
+  {
+   "ref": "14r.a.22",
+   "text": "to report it, and also the wine-brokers"
+  },
+  {
+   "ref": "14r.a.23",
+   "text": "who help to buy"
+  },
+  {
+   "ref": "14r.a.24",
+   "text": "and sell wine."
+  },
+  {
+   "ref": "14r.a.25",
+   "text": "Also each wine-broker shall"
+  },
+  {
+   "ref": "14r.a.26",
+   "text": "swear on the saints that he will report to the"
+  },
+  {
+   "ref": "14r.b.1",
+   "text": "citizens their statutes wherever"
+  },
+  {
+   "ref": "14r.b.2",
+   "text": "he knows them to be broken concerning"
+  },
+  {
+   "ref": "14r.b.3",
+   "text": "wine. Also he shall never take from the"
+  },
+  {
+   "ref": "14r.b.4",
+   "text": "outsider more than six pennies for the cartload,"
+  },
+  {
+   "ref": "14r.b.5",
+   "text": "and from the"
+  },
+  {
+   "ref": "14r.b.6",
+   "text": "citizen nothing, except what he willingly"
+  },
+  {
+   "ref": "14r.b.7",
+   "text": "gives him at the market. Also"
+  },
+  {
+   "ref": "14r.b.8",
+   "text": "no wine-measurer shall take more"
+  },
+  {
+   "ref": "14r.b.9",
+   "text": "for the *eimer* [liquid measure] than a"
+  },
+  {
+   "ref": "14r.b.10",
+   "text": "half-penny, and for a small"
+  },
+  {
+   "ref": "14r.b.11",
+   "text": "half *eimer* also a half-penny."
+  },
+  {
+   "ref": "14r.b.12",
+   "text": "Whatever is offered him beyond that,"
+  },
+  {
+   "ref": "14r.b.13",
+   "text": "he shall reward him for as is fitting."
+  },
+  {
+   "ref": "14r.b.14",
+   "text": "Also all forestalling is forbidden,"
+  },
+  {
+   "ref": "14r.b.15",
+   "text": "and all huckstering,"
+  },
+  {
+   "ref": "14r.b.16",
+   "text": "to all outsiders, innkeepers, all"
+  },
+  {
+   "ref": "14r.b.17",
+   "text": "Jews, all huckster-women, on all"
+  },
+  {
+   "ref": "14r.b.18",
+   "text": "days, daily, until the day-mass is"
+  },
+  {
+   "ref": "14r.b.19",
+   "text": "rung at Saint Giles; and on"
+  },
+  {
+   "ref": "14r.b.20",
+   "text": "Friday the whole day, and"
+  },
+  {
+   "ref": "14r.b.21",
+   "text": "on Saturday until"
+  },
+  {
+   "ref": "14r.b.22",
+   "text": "midday. Whoever breaks this"
+  },
+  {
+   "ref": "14r.b.23",
+   "text": "pays for every thing"
+  },
+  {
+   "ref": "14r.b.24",
+   "text": "that a wagon carries, be it straw, grass"
+  },
+  {
+   "ref": "14r.b.25",
+   "text": "or hay, vetch, pears or bullace plums"
+  },
+  {
+   "ref": "14v.a.1",
+   "text": "or apples, whoever forestalls it,"
+  },
+  {
+   "ref": "14v.a.2",
+   "text": "as often as he does so, he pays"
+  },
+  {
+   "ref": "14v.a.3",
+   "text": "two shillings. Also no one shall"
+  },
+  {
+   "ref": "14v.a.4",
+   "text": "go out to meet any huckstering"
+  },
+  {
+   "ref": "14v.a.5",
+   "text": "in Saint Sebald's parish"
+  },
+  {
+   "ref": "14v.a.6",
+   "text": "further than to Konrad"
+  },
+  {
+   "ref": "14v.a.7",
+   "text": "Wiglein's house at the milk market"
+  },
+  {
+   "ref": "14v.a.8",
+   "text": "and to the house that was"
+  },
+  {
+   "ref": "14v.a.9",
+   "text": "Hartlieb's at the hay market,"
+  },
+  {
+   "ref": "14v.a.10",
+   "text": "and in Saint Lawrence's parish"
+  },
+  {
+   "ref": "14v.a.11",
+   "text": "up to Konrad Kranfuß's"
+  },
+  {
+   "ref": "14v.a.12",
+   "text": "house, and past the smith at the"
+  },
+  {
+   "ref": "14v.a.13",
+   "text": "little bridge. Also no one shall buy any"
+  },
+  {
+   "ref": "14v.a.14",
+   "text": "grain except what he"
+  },
+  {
+   "ref": "14v.a.15",
+   "text": "needs in his house. Whoever"
+  },
+  {
+   "ref": "14v.a.16",
+   "text": "breaks this pays for each *sümmer* [grain measure]"
+  },
+  {
+   "ref": "14v.a.17",
+   "text": "sixty pennies, be it oats"
+  },
+  {
+   "ref": "14v.a.18",
+   "text": "or rye, or whatever kind of"
+  },
+  {
+   "ref": "14v.a.19",
+   "text": "grain it is. This shall be supervised"
+  },
+  {
+   "ref": "14v.a.20",
+   "text": "in Saint Sebald's parish [by]"
+  },
+  {
+   "ref": "14v.a.21",
+   "text": "Eberhard Heuzze, Sibot"
+  },
+  {
+   "ref": "14v.a.22",
+   "text": "Hornlein, Rudolt the fodder-dealer, Kelner"
+  },
+  {
+   "ref": "14v.a.23",
+   "text": "the fodder-dealer; in Saint Lawrence's"
+  },
+  {
+   "ref": "14v.a.24",
+   "text": "parish [by] the Hagenauer, Heinrich"
+  },
+  {
+   "ref": "14v.a.25",
+   "text": "the fodder-dealer, Heinzel the fodder-dealer,"
+  },
+  {
+   "ref": "14v.a.26",
+   "text": "and Konrad the fodder-dealer at the"
+  },
+  {
+   "ref": "14v.a.27",
+   "text": "grain market. They shall all"
+  },
+  {
+   "ref": "14v.b.1",
+   "text": "swear this on the saints, that they"
+  },
+  {
+   "ref": "14v.b.2",
+   "text": "will keep the same, and also"
+  },
+  {
+   "ref": "14v.b.3",
+   "text": "report whoever breaks it."
+  },
+  {
+   "ref": "15r.a.1",
+   "text": "The citizens have also"
+  },
+  {
+   "ref": "15r.a.2",
+   "text": "resolved: if it happens that an outsider"
+  },
+  {
+   "ref": "15r.a.3",
+   "text": "sends to the judge for a"
+  },
+  {
+   "ref": "15r.a.4",
+   "text": "safe-conduct, then the judge shall ask"
+  },
+  {
+   "ref": "15r.a.5",
+   "text": "of whom he is afraid. If he then"
+  },
+  {
+   "ref": "15r.a.6",
+   "text": "names to him someone against whom"
+  },
+  {
+   "ref": "15r.a.7",
+   "text": "he has done [wrong], to him the judge shall"
+  },
+  {
+   "ref": "15r.a.8",
+   "text": "send and shall ask him for"
+  },
+  {
+   "ref": "15r.a.9",
+   "text": "a safe-conduct. But if the outsider says"
+  },
+  {
+   "ref": "15r.a.10",
+   "text": "that he knows of no one against"
+  },
+  {
+   "ref": "15r.a.11",
+   "text": "whom he has done [wrong], then the judge shall"
+  },
+  {
+   "ref": "15r.a.12",
+   "text": "himself consider whether he knows of anyone,"
+  },
+  {
+   "ref": "15r.a.13",
+   "text": "and shall send to him and shall"
+  },
+  {
+   "ref": "15r.a.14",
+   "text": "ask him for a safe-conduct. But if"
+  },
+  {
+   "ref": "15r.a.15",
+   "text": "the judge knows of no one, and"
+  },
+  {
+   "ref": "15r.a.16",
+   "text": "the outsider rides in here thus, when"
+  },
+  {
+   "ref": "15r.a.17",
+   "text": "the judge has given him safe-conduct, and"
+  },
+  {
+   "ref": "15r.a.18",
+   "text": "someone then comes to the judge"
+  },
+  {
+   "ref": "15r.a.19",
+   "text": "and complains, he shall then respect for the judge"
+  },
+  {
+   "ref": "15r.a.20",
+   "text": "his safe-conduct for that time."
+  },
+  {
+   "ref": "15r.a.21",
+   "text": "But the judge shall give that same man"
+  },
+  {
+   "ref": "15r.a.22",
+   "text": "no further safe-conduct without"
+  },
+  {
+   "ref": "15r.a.23",
+   "text": "that man's consent. Also all"
+  },
+  {
+   "ref": "15r.a.24",
+   "text": "hostages shall have peace and safe-conduct"
+  },
+  {
+   "ref": "15r.a.25",
+   "text": "who perform hostageship in the town, from citizens"
+  },
+  {
+   "ref": "15r.a.26",
+   "text": "and from all people. But if it were"
+  },
+  {
+   "ref": "15r.a.27",
+   "text": "that any hostage did wrong in the town"
+  },
+  {
+   "ref": "15r.a.28",
+   "text": "while he is in hostageship, he shall make amends for it"
+  },
+  {
+   "ref": "15r.a.29",
+   "text": "as is right."
+  },
+  {
+   "ref": "15r.b.1",
+   "text": "Every citizen who is obliged to perform hostageship"
+  },
+  {
+   "ref": "15r.b.2",
+   "text": "is not bound to perform it more"
+  },
+  {
+   "ref": "15r.b.3",
+   "text": "than once a day,"
+  },
+  {
+   "ref": "15r.b.4",
+   "text": "in the morning or at night, whichever"
+  },
+  {
+   "ref": "15r.b.5",
+   "text": "he wishes; with that he is discharged."
+  },
+  {
+   "ref": "15r.b.6",
+   "text": "On no Sunday nor on any"
+  },
+  {
+   "ref": "15r.b.7",
+   "text": "feast day is he"
+  },
+  {
+   "ref": "15r.b.8",
+   "text": "bound to perform hostageship. Every"
+  },
+  {
+   "ref": "15r.b.9",
+   "text": "citizen who is in a hostageship,"
+  },
+  {
+   "ref": "15r.b.10",
+   "text": "if he wishes to travel on his own business,"
+  },
+  {
+   "ref": "15r.b.11",
+   "text": "or on the town's business, or"
+  },
+  {
+   "ref": "15r.b.12",
+   "text": "if he wishes to go on pilgrimage, or travel on"
+  },
+  {
+   "ref": "15r.b.13",
+   "text": "trade, the hostageship shall"
+  },
+  {
+   "ref": "15r.b.14",
+   "text": "not hinder him, nor harm him in his"
+  },
+  {
+   "ref": "15r.b.15",
+   "text": "good faith."
+  },
+  {
+   "ref": "15r.b.17",
+   "text": "Also no one shall go about with ill intent"
+  },
+  {
+   "ref": "15r.b.18",
+   "text": "on the street; the judge shall watch over this"
+  },
+  {
+   "ref": "15r.b.19",
+   "text": "and his men. If a"
+  },
+  {
+   "ref": "15r.b.20",
+   "text": "citizen is caught on the street"
+  },
+  {
+   "ref": "15r.b.21",
+   "text": "at night after the curfew bell,"
+  },
+  {
+   "ref": "15r.b.22",
+   "text": "if he is known, he shall"
+  },
+  {
+   "ref": "15r.b.23",
+   "text": "not be arrested. If he is a citizen's"
+  },
+  {
+   "ref": "15r.b.24",
+   "text": "servant and is known, he shall"
+  },
+  {
+   "ref": "15r.b.25",
+   "text": "also not be arrested. He shall be"
+  },
+  {
+   "ref": "15r.b.26",
+   "text": "summoned in the morning. If he"
+  },
+  {
+   "ref": "15r.b.27",
+   "text": "had then gone on his lord's"
+  },
+  {
+   "ref": "15v.a.1",
+   "text": "business, he owes no fine."
+  },
+  {
+   "ref": "15v.a.2",
+   "text": "But if he had gone on"
+  },
+  {
+   "ref": "15v.a.3",
+   "text": "his own business, he shall pay sixty"
+  },
+  {
+   "ref": "15v.a.4",
+   "text": "pennies. Also if an"
+  },
+  {
+   "ref": "15v.a.5",
+   "text": "outsider is caught on the street and names"
+  },
+  {
+   "ref": "15v.a.6",
+   "text": "his host, he shall be"
+  },
+  {
+   "ref": "15v.a.7",
+   "text": "taken there. If the host then"
+  },
+  {
+   "ref": "15v.a.8",
+   "text": "declares him innocent, he shall pay no"
+  },
+  {
+   "ref": "15v.a.9",
+   "text": "fine. But whoever is unknown"
+  },
+  {
+   "ref": "15v.a.10",
+   "text": "and is caught on the street"
+  },
+  {
+   "ref": "15v.a.11",
+   "text": "pays sixty pennies."
+  },
+  {
+   "ref": "15v.a.12",
+   "text": "But whoever carries a light, him shall"
+  },
+  {
+   "ref": "15v.a.13",
+   "text": "no one stop. Whoever is stopped"
+  },
+  {
+   "ref": "15v.a.14",
+   "text": "on the street, who becomes liable"
+  },
+  {
+   "ref": "15v.a.15",
+   "text": "for the fine, shall be"
+  },
+  {
+   "ref": "15v.a.16",
+   "text": "handed over to the beadle, and nothing at all"
+  },
+  {
+   "ref": "15v.a.17",
+   "text": "shall be taken from him, be it day or"
+  },
+  {
+   "ref": "15v.a.18",
+   "text": "night. When he pays his fine,"
+  },
+  {
+   "ref": "15v.a.19",
+   "text": "nothing at all of his"
+  },
+  {
+   "ref": "15v.a.20",
+   "text": "shall be withheld from him. Also"
+  },
+  {
+   "ref": "15v.a.21",
+   "text": "neither the judge nor his man shall"
+  },
+  {
+   "ref": "15v.a.22",
+   "text": "arrest anyone who is a citizen here,"
+  },
+  {
+   "ref": "15v.a.23",
+   "text": "except for a homicide. If"
+  },
+  {
+   "ref": "15v.a.24",
+   "text": "a citizen is in fact arrested for"
+  },
+  {
+   "ref": "15v.a.25",
+   "text": "a homicide, and one of his"
+  },
+  {
+   "ref": "15v.a.26",
+   "text": "kinsmen wishes to bail him out, pending justice,"
+  },
+  {
+   "ref": "15v.a.27",
+   "text": "then the judge shall release him to him, and"
+  },
+  {
+   "ref": "15v.b.1",
+   "text": "shall take his oath if he denies it."
+  },
+  {
+   "ref": "15v.b.3",
+   "text": "But if a quarrel arises among"
+  },
+  {
+   "ref": "15v.b.4",
+   "text": "the citizens, and one among them"
+  },
+  {
+   "ref": "15v.b.5",
+   "text": "were so well connected or so powerful"
+  },
+  {
+   "ref": "15v.b.6",
+   "text": "that he would not give"
+  },
+  {
+   "ref": "15v.b.7",
+   "text": "peace, two of the"
+  },
+  {
+   "ref": "15v.b.8",
+   "text": "council may well go to him, or two aldermen,"
+  },
+  {
+   "ref": "15v.b.9",
+   "text": "or one of the council and one alderman,"
+  },
+  {
+   "ref": "15v.b.10",
+   "text": "if it is requested, or if they do it themselves"
+  },
+  {
+   "ref": "15v.b.11",
+   "text": "out of propriety. And these same"
+  },
+  {
+   "ref": "15v.b.12",
+   "text": "two may well command him to keep a peace"
+  },
+  {
+   "ref": "15v.b.13",
+   "text": "on pain of five pounds for fourteen"
+  },
+  {
+   "ref": "15v.b.14",
+   "text": "days. If he refuses the peace, he shall"
+  },
+  {
+   "ref": "15v.b.15",
+   "text": "be distrained for those same"
+  },
+  {
+   "ref": "15v.b.16",
+   "text": "five pounds, and that same peace"
+  },
+  {
+   "ref": "15v.b.17",
+   "text": "shall be commanded of him every day"
+  },
+  {
+   "ref": "15v.b.18",
+   "text": "on pain of five pounds, to be kept for fourteen days."
+  },
+  {
+   "ref": "15v.b.19",
+   "text": "And as often as he"
+  },
+  {
+   "ref": "15v.b.20",
+   "text": "refuses the peace, he shall"
+  },
+  {
+   "ref": "15v.b.21",
+   "text": "be distrained for five pounds. If"
+  },
+  {
+   "ref": "15v.b.22",
+   "text": "he does not have the pennies, he shall"
+  },
+  {
+   "ref": "15v.b.23",
+   "text": "be held for it. And whenever"
+  },
+  {
+   "ref": "15v.b.24",
+   "text": "the peace is commanded, it shall last fourteen"
+  },
+  {
+   "ref": "15v.b.25",
+   "text": "days and nights, until the morning"
+  },
+  {
+   "ref": "15v.b.26",
+   "text": "when the day-mass is rung at Saint"
+  },
+  {
+   "ref": "16r.a.1",
+   "text": "Giles's. And wherever the five pounds"
+  },
+  {
+   "ref": "16r.a.2",
+   "text": "are forfeited, in any matter,"
+  },
+  {
+   "ref": "16r.a.3",
+   "text": "four of them belong to the"
+  },
+  {
+   "ref": "16r.a.4",
+   "text": "town and one to the judge; for that"
+  },
+  {
+   "ref": "16r.a.5",
+   "text": "he shall help with the distraint. And whenever"
+  },
+  {
+   "ref": "16r.a.6",
+   "text": "the principal peace is given, whichever"
+  },
+  {
+   "ref": "16r.a.7",
+   "text": "of his kinsmen then breaks the peace"
+  },
+  {
+   "ref": "16r.a.8",
+   "text": "shall be a peace-breaker, unless he swears"
+  },
+  {
+   "ref": "16r.a.9",
+   "text": "then on the relics that he"
+  },
+  {
+   "ref": "16r.a.10",
+   "text": "did not know of the peace."
+  },
+  {
+   "ref": "16r.a.11",
+   "text": "Also no miller shall"
+  },
+  {
+   "ref": "16r.a.12",
+   "text": "take more than his miller's measure."
+  },
+  {
+   "ref": "16r.a.13",
+   "text": "Whichever miller breaks this"
+  },
+  {
+   "ref": "16r.a.14",
+   "text": "gives sixty pennies as often as"
+  },
+  {
+   "ref": "16r.a.15",
+   "text": "he breaks it. But if"
+  },
+  {
+   "ref": "16r.a.16",
+   "text": "the servant did it at his master's word,"
+  },
+  {
+   "ref": "16r.a.17",
+   "text": "then [the master] shall again give sixty. But if"
+  },
+  {
+   "ref": "16r.a.18",
+   "text": "he did it without his master's will"
+  },
+  {
+   "ref": "16r.a.19",
+   "text": "and word, then the servant shall give the"
+  },
+  {
+   "ref": "16r.a.20",
+   "text": "sixty pennies. If the servant does not have"
+  },
+  {
+   "ref": "16r.a.21",
+   "text": "the pennies, he shall sit one"
+  },
+  {
+   "ref": "16r.a.22",
+   "text": "day by the stocks. It is also forbidden"
+  },
+  {
+   "ref": "16r.a.23",
+   "text": "to the millers and their"
+  },
+  {
+   "ref": "16r.a.24",
+   "text": "servants to sell any flour"
+  },
+  {
+   "ref": "16r.a.25",
+   "text": "in the mill, because the citizens"
+  },
+  {
+   "ref": "16r.a.26",
+   "text": "fear that poor people's flour may be"
+  },
+  {
+   "ref": "16r.b.1",
+   "text": "mixed in with it."
+  },
+  {
+   "ref": "16r.b.2",
+   "text": "It is also ordered to be forbidden that"
+  },
+  {
+   "ref": "16r.b.3",
+   "text": "anyone shall adulterate any oil, or"
+  },
+  {
+   "ref": "16r.b.4",
+   "text": "mix it. Whoever breaks this gives"
+  },
+  {
+   "ref": "16r.b.5",
+   "text": "sixty pennies as often as he breaks it."
+  },
+  {
+   "ref": "16r.b.6",
+   "text": "Also no one shall press [oil] twice."
+  },
+  {
+   "ref": "16r.b.7",
+   "text": "Whoever does so must also give"
+  },
+  {
+   "ref": "16r.b.8",
+   "text": "sixty pennies as often as"
+  },
+  {
+   "ref": "16r.b.9",
+   "text": "he does it. Over this are appointed Konrad"
+  },
+  {
+   "ref": "16r.b.10",
+   "text": "the toll-collector, and Halbkes, Hermann"
+  },
+  {
+   "ref": "16r.b.11",
+   "text": "the miller, and the miller behind"
+  },
+  {
+   "ref": "16r.b.12",
+   "text": "the meat-stalls. They shall"
+  },
+  {
+   "ref": "16r.b.13",
+   "text": "swear to report this"
+  },
+  {
+   "ref": "16r.b.14",
+   "text": "and also to see that it is kept."
+  },
+  {
+   "ref": "16r.b.15",
+   "text": "Also no fisherman shall buy any"
+  },
+  {
+   "ref": "16r.b.16",
+   "text": "fish except at the"
+  },
+  {
+   "ref": "16r.b.17",
+   "text": "water where it is caught, unless"
+  },
+  {
+   "ref": "16r.b.18",
+   "text": "he wishes to serve his lord"
+  },
+  {
+   "ref": "16r.b.19",
+   "text": "with it. Whichever fisherman breaks this,"
+  },
+  {
+   "ref": "16r.b.20",
+   "text": "as often as he does it, gives two"
+  },
+  {
+   "ref": "16r.b.21",
+   "text": "shillings. Also no citizen shall"
+  },
+  {
+   "ref": "16r.b.22",
+   "text": "sell his fish for any outsider"
+  },
+  {
+   "ref": "16r.b.23",
+   "text": "here in the market. Whoever"
+  },
+  {
+   "ref": "16r.b.24",
+   "text": "breaks this gives, for each"
+  },
+  {
+   "ref": "16v.a.1",
+   "text": "day, two shillings, as often as"
+  },
+  {
+   "ref": "16v.a.2",
+   "text": "he breaks it."
+  },
+  {
+   "ref": "16v.a.3",
+   "text": "It is also to be known: whoever breaks anything"
+  },
+  {
+   "ref": "16v.a.4",
+   "text": "of the town's fortifications, whether on the wall"
+  },
+  {
+   "ref": "16v.a.5",
+   "text": "or on the moat, or on anything else with which"
+  },
+  {
+   "ref": "16v.a.6",
+   "text": "the town is fortified, whoever"
+  },
+  {
+   "ref": "16v.a.7",
+   "text": "breaks this owes ten pounds."
+  },
+  {
+   "ref": "16v.a.8",
+   "text": "If he does not have the pennies,"
+  },
+  {
+   "ref": "16v.a.9",
+   "text": "his hand shall be struck off, if"
+  },
+  {
+   "ref": "16v.a.10",
+   "text": "it is proved against him as is right. [As for] bar"
+  },
+  {
+   "ref": "16v.a.11",
+   "text": "or barrier-beam or palisade,"
+  },
+  {
+   "ref": "16v.a.12",
+   "text": "whoever breaks that gives one pound."
+  },
+  {
+   "ref": "16v.a.13",
+   "text": "If he does not have the pennies,"
+  },
+  {
+   "ref": "16v.a.14",
+   "text": "his hand shall be struck off. Also whoever"
+  },
+  {
+   "ref": "16v.a.15",
+   "text": "wishes to build shall build with brick"
+  },
+  {
+   "ref": "16v.a.16",
+   "text": "or with clay. He shall also"
+  },
+  {
+   "ref": "16v.a.17",
+   "text": "roof with tiles. Whoever breaks this"
+  },
+  {
+   "ref": "16v.a.18",
+   "text": "owes five pounds, four"
+  },
+  {
+   "ref": "16v.a.19",
+   "text": "to the town and one to the judge."
+  },
+  {
+   "ref": "16v.a.20",
+   "text": "Also all those to whom it has been"
+  },
+  {
+   "ref": "16v.a.21",
+   "text": "permitted to roof with boards shall"
+  },
+  {
+   "ref": "16v.a.22",
+   "text": "have roofed with tiles by Saint"
+  },
+  {
+   "ref": "16v.a.23",
+   "text": "Giles's day. Whoever does not do so"
+  },
+  {
+   "ref": "16v.a.24",
+   "text": "shall be distrained for five pounds."
+  },
+  {
+   "ref": "16v.b.1",
+   "text": "Also no one shall prepare any flax"
+  },
+  {
+   "ref": "16v.b.2",
+   "text": "within the ring-wall."
+  },
+  {
+   "ref": "16v.b.3",
+   "text": "Whoever breaks this gives"
+  },
+  {
+   "ref": "16v.b.4",
+   "text": "sixty pennies for each day."
+  },
+  {
+   "ref": "16v.b.5",
+   "text": "Also no one shall render any rancid"
+  },
+  {
+   "ref": "16v.b.6",
+   "text": "fat nor any carrion"
+  },
+  {
+   "ref": "16v.b.7",
+   "text": "fat, nor distil any lees"
+  },
+  {
+   "ref": "16v.b.8",
+   "text": "within the wall."
+  },
+  {
+   "ref": "16v.b.9",
+   "text": "Whoever does it notwithstanding gives"
+  },
+  {
+   "ref": "16v.b.10",
+   "text": "sixty pennies as often as he"
+  },
+  {
+   "ref": "16v.b.11",
+   "text": "breaks it."
+  },
+  {
+   "ref": "16v.b.12",
+   "text": "It is also to be known that no"
+  },
+  {
+   "ref": "16v.b.13",
+   "text": "citizen shall summon another before any"
+  },
+  {
+   "ref": "16v.b.14",
+   "text": "ecclesiastical court, at Bamberg"
+  },
+  {
+   "ref": "16v.b.15",
+   "text": "or anywhere else, over any secular"
+  },
+  {
+   "ref": "16v.b.16",
+   "text": "matter. Whoever does it notwithstanding,"
+  },
+  {
+   "ref": "16v.b.17",
+   "text": "or causes it, or whoever counsels"
+  },
+  {
+   "ref": "16v.b.18",
+   "text": "or helps in it, shall make good to the one who is"
+  },
+  {
+   "ref": "16v.b.19",
+   "text": "summoned his damage,"
+  },
+  {
+   "ref": "16v.b.20",
+   "text": "and besides that he shall give to the town and the"
+  },
+  {
+   "ref": "16v.b.21",
+   "text": "judge five pounds."
+  },
+  {
+   "ref": "16v.b.22",
+   "text": "It is also to be known: whoever"
+  },
+  {
+   "ref": "16v.b.23",
+   "text": "insults the council or the *schepfen* [aldermen] upon their oath,"
+  },
+  {
+   "ref": "17r.a.1",
+   "text": "or reproaches them over any things"
+  },
+  {
+   "ref": "17r.a.2",
+   "text": "that they ordain or that they"
+  },
+  {
+   "ref": "17r.a.3",
+   "text": "adjudge upon their oath, has thereby"
+  },
+  {
+   "ref": "17r.a.4",
+   "text": "forfeited five pounds, and he shall"
+  },
+  {
+   "ref": "17r.a.5",
+   "text": "be distrained for it, and"
+  },
+  {
+   "ref": "17r.a.6",
+   "text": "of those five pounds"
+  },
+  {
+   "ref": "17r.a.7",
+   "text": "four go to the town and one to the judge."
+  },
+  {
+   "ref": "17r.a.8",
+   "text": "If also anyone reproaches any alderman"
+  },
+  {
+   "ref": "17r.a.9",
+   "text": "over his judgment, or"
+  },
+  {
+   "ref": "17r.a.10",
+   "text": "assails him with evil words"
+  },
+  {
+   "ref": "17r.a.11",
+   "text": "when he goes about the court's business,"
+  },
+  {
+   "ref": "17r.a.12",
+   "text": "he too owes the same"
+  },
+  {
+   "ref": "17r.a.13",
+   "text": "five pounds. But in the court,"
+  },
+  {
+   "ref": "17r.a.14",
+   "text": "whoever then impugns the aldermen"
+  },
+  {
+   "ref": "17r.a.15",
+   "text": "on their oath owes the"
+  },
+  {
+   "ref": "17r.a.16",
+   "text": "old fine, that is, to the judge a"
+  },
+  {
+   "ref": "17r.a.17",
+   "text": "*vrevel* [fine for an offence], and to each alderman twelve"
+  },
+  {
+   "ref": "17r.a.18",
+   "text": "shillings. Also whoever"
+  },
+  {
+   "ref": "17r.a.19",
+   "text": "mistreats another on account of the court,"
+  },
+  {
+   "ref": "17r.a.20",
+   "text": "with words or with deeds,"
+  },
+  {
+   "ref": "17r.a.21",
+   "text": "owes to the town and the judge"
+  },
+  {
+   "ref": "17r.a.22",
+   "text": "five pounds."
+  },
+  {
+   "ref": "17r.a.23",
+   "text": "All dovecotes are also forbidden,"
+  },
+  {
+   "ref": "17r.a.24",
+   "text": "and that anyone should keep any flying pigeons"
+  },
+  {
+   "ref": "17r.a.25",
+   "text": "beyond eight days after Saint Thomas's day;"
+  },
+  {
+   "ref": "17r.a.26",
+   "text": "and with whomever"
+  },
+  {
+   "ref": "17r.b.1",
+   "text": "they are found thereafter, since they shall be searched for"
+  },
+  {
+   "ref": "17r.b.2",
+   "text": "every eight days, and as"
+  },
+  {
+   "ref": "17r.b.3",
+   "text": "often as they are found when they are searched for,"
+  },
+  {
+   "ref": "17r.b.4",
+   "text": "so often must he give sixty"
+  },
+  {
+   "ref": "17r.b.5",
+   "text": "pennies, of which thirty fall to the judge"
+  },
+  {
+   "ref": "17r.b.6",
+   "text": "and thirty to the town."
+  },
+  {
+   "ref": "17r.b.7",
+   "text": "It is also forbidden that anyone"
+  },
+  {
+   "ref": "17r.b.8",
+   "text": "climb or break into another's garden"
+  },
+  {
+   "ref": "17r.b.9",
+   "text": "and carry off his fruit or his herbs"
+  },
+  {
+   "ref": "17r.b.10",
+   "text": "or anything out of it that he"
+  },
+  {
+   "ref": "17r.b.11",
+   "text": "has planted in it. Whoever does it"
+  },
+  {
+   "ref": "17r.b.12",
+   "text": "notwithstanding, if he is caught at it"
+  },
+  {
+   "ref": "17r.b.13",
+   "text": "by day, gives sixty pennies;"
+  },
+  {
+   "ref": "17r.b.14",
+   "text": "but if he is caught at it by"
+  },
+  {
+   "ref": "17r.b.15",
+   "text": "night, he gives one pound."
+  },
+  {
+   "ref": "17r.b.16",
+   "text": "Also whoever is caught in any man's meadow"
+  },
+  {
+   "ref": "17r.b.17",
+   "text": "or in his grain"
+  },
+  {
+   "ref": "17r.b.18",
+   "text": "by night also gives sixty"
+  },
+  {
+   "ref": "17r.b.19",
+   "text": "pennies."
+  },
+  {
+   "ref": "17r.b.20",
+   "text": "There have also been appointed and taken"
+  },
+  {
+   "ref": "17r.b.21",
+   "text": "from the cutlers two masters,"
+  },
+  {
+   "ref": "17r.b.22",
+   "text": "Merkel the Hebener and Otto"
+  },
+  {
+   "ref": "17r.b.23",
+   "text": "the Murolfsteiner, and from the"
+  },
+  {
+   "ref": "17r.b.24",
+   "text": "blade-smiths two, Friedrich"
+  },
+  {
+   "ref": "17v.a.1",
+   "text": "Ufneschil and Heinrich"
+  },
+  {
+   "ref": "17v.a.2",
+   "text": "the Schilher. They shall see to it"
+  },
+  {
+   "ref": "17v.a.3",
+   "text": "upon their oath that no one henceforth"
+  },
+  {
+   "ref": "17v.a.4",
+   "text": "forges any blade unless he steels"
+  },
+  {
+   "ref": "17v.a.5",
+   "text": "it as it ought rightly to have"
+  },
+  {
+   "ref": "17v.a.6",
+   "text": "steel. Whoever notwithstanding"
+  },
+  {
+   "ref": "17v.a.7",
+   "text": "forges them unsteeled gives as a fine"
+  },
+  {
+   "ref": "17v.a.8",
+   "text": "sixty pennies."
+  },
+  {
+   "ref": "17v.a.9",
+   "text": "It is also to be known that the council"
+  },
+  {
+   "ref": "17v.a.10",
+   "text": "of the town always appoints and removes the scribe's office,"
+  },
+  {
+   "ref": "17v.a.11",
+   "text": "the beadle's office, measure-masters and"
+  },
+  {
+   "ref": "17v.a.12",
+   "text": "watchmen in the market and gatekeepers"
+  },
+  {
+   "ref": "17v.a.13",
+   "text": "and herdsmen, and no one"
+  },
+  {
+   "ref": "17v.a.14",
+   "text": "else."
+  },
+  {
+   "ref": "17v.a.15",
+   "text": "The citizens of the council also"
+  },
+  {
+   "ref": "17v.a.16",
+   "text": "forbid that anyone with coarse"
+  },
+  {
+   "ref": "17v.a.17",
+   "text": "cloth or with linen cloth"
+  },
+  {
+   "ref": "17v.a.18",
+   "text": "shall stand at market unless he has"
+  },
+  {
+   "ref": "17v.a.19",
+   "text": "a bench in the cloth hall; there"
+  },
+  {
+   "ref": "17v.a.20",
+   "text": "he shall stand on Fridays and Saturdays"
+  },
+  {
+   "ref": "17v.a.21",
+   "text": "and nowhere else. As"
+  },
+  {
+   "ref": "17v.a.22",
+   "text": "often as he breaks this, so often he gives"
+  },
+  {
+   "ref": "17v.a.23",
+   "text": "sixty pennies for the day"
+  },
+  {
+   "ref": "17v.a.24",
+   "text": "on which he breaks it."
+  },
+  {
+   "ref": "17v.b.1",
+   "text": "It is also forbidden by the council"
+  },
+  {
+   "ref": "17v.b.2",
+   "text": "that anyone shall have any beer for sale"
+  },
+  {
+   "ref": "17v.b.3",
+   "text": "or serve it. Whoever"
+  },
+  {
+   "ref": "17v.b.4",
+   "text": "has it for sale or serves it gives for each"
+  },
+  {
+   "ref": "17v.b.5",
+   "text": "*eimer* [a liquid measure] sixty pennies, and"
+  },
+  {
+   "ref": "17v.b.6",
+   "text": "besides that it shall be knocked out [of the cask] for him wherever"
+  },
+  {
+   "ref": "17v.b.7",
+   "text": "it is found."
+  },
+  {
+   "ref": "17v.b.8",
+   "text": "The citizens of the council have also ordained:"
+  },
+  {
+   "ref": "17v.b.9",
+   "text": "whoever makes an improper building"
+  },
+  {
+   "ref": "17v.b.10",
+   "text": "in the town, and the building-masters,"
+  },
+  {
+   "ref": "17v.b.11",
+   "text": "whoever are building-masters at the time,"
+  },
+  {
+   "ref": "17v.b.12",
+   "text": "command him to clear it away, whoever"
+  },
+  {
+   "ref": "17v.b.13",
+   "text": "breaks the command and does not"
+  },
+  {
+   "ref": "17v.b.14",
+   "text": "do it gives for each day after it"
+  },
+  {
+   "ref": "17v.b.15",
+   "text": "is commanded him by the building-masters"
+  },
+  {
+   "ref": "17v.b.16",
+   "text": "one pound of pennies, while he delays"
+  },
+  {
+   "ref": "17v.b.17",
+   "text": "and does not do it."
+  }
+ ]
+}

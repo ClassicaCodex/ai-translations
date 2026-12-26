@@ -1,0 +1,2588 @@
+{
+ "work_urn": "urn:rem:anonymous:m501",
+ "edition_urn": "urn:rem:anonymous:m501.ai-claude",
+ "source_edition": "urn:rem:anonymous:m501:norm",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-17",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Lilienfelder Andachtsbuch (Wien, Österr. Nationalbibl., Cod. 2739*): AI translation (Claude)",
+  "author": "Anonymous",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's urn:rem:anonymous:m501:norm, from the Referenzkorpus Mittelhochdeutsch, ReM 2.1 (CC BY-SA 4.0), one English line for each line of the original. All that the corpus holds of this copy is translated, but lines 370 to 372 are missing, and most of line 369. It was chosen because we could find no complete English translation of it by a person.",
+  "statement": "An AI-generated translation of all that the corpus holds of this copy. A newer Claude model read all of it against the original, and its corrections went in where a third Claude model preferred them blind. A second AI, Codex, checked these German translations only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit the Referenzkorpus Mittelhochdeutsch, ReM 2.1 and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "1a": "1a etc.: Latin rubrics translated. 10: 'ich stên hier mit unsiten unde in sorgen' is Adam's reply, though run on in the text. 22: 'den einen' perhaps 'the one [God]' (tres vidit et unum adoravit). 66: 'an sünde unde an schande' read as 'âne' (without). 83: 'prüevet' taken as 'planned'. 99: 'meines' read as 'meines(e)' stain. 107: 'vliuch' may be 'he flees'; prophet citation uncertain. 112: sense unclear (perhaps 'he had set [questions] before the teachers'). 117: 'dizeichen' read as 'diu zeichen'. 133a: 'occidens' read as 'cadens'. 163: 'gernt sint' read as 'gernde sint'. 166: 'giel' taken as 'gulf, jaws'. 172: 'vertragent dechein schulde' = tolerate no offence; uncertain.",
+  "182": "Lines 199-202: the sense is obscure. In 202 the word '...uchen' is damaged (perhaps 'suochen' or 'ruochen'), and only part of the line is translated. Lines 204-210 are fragmentary in the edition and are translated as isolated fragments. In 208 'sælicheit' is translated as 'beatitude' to follow the glossary, but here it may simply mean 'bliss'. Line 225: 'mennische' is taken as plural 'people'. Line 326: 'heil unde hêrre' is uncertain; it seems to echo 'Lord, save us'.",
+  "346": "357: 'sancte marien swester' is probably an error for St Martha's sister. 369, 444, 469, 470, 516–518, 522, 525 and 527 are fragmentary; lines 370–372 and 446 are missing. 404 'des ende' is a fragment of unclear sense. 421: a word ('hêrre') seems lost after 'unser'. 424: sense uncertain. 445: rendered loosely; the line seems garbled. 461: 'schuldigen' (guilty) is perhaps an error for 'unschuldigen'. 467: a noun such as 'lant' seems lost after 'Herôdes'. 374: 'antlâz' rendered as Maundy Thursday.",
+  "536": "562 'mit ivben ich êre' stands for 'mit iu bin ich (ie)mêre', 'I am with you evermore' (cf. Matthew 28:20). 569–570: the sense seems to echo John 16:7, but the text is translated as it stands. 576 'hê diu si wolten unde' seems corrupt. It is read tentatively as 'heal of whatever they wished', and the bracketed words in 576–577 are conjectural. Latin rubrics 539a–571a contain abbreviations: 'ih̄c' is Jesus, 'tyb͛iadis' Tiberiadis, 'ſp̄c ſ̄ci' Spiritus Sancti."
+ },
+ "nodes": [
+  {
+   "ref": "1a",
+   "text": "The serpent deceived the woman"
+  },
+  {
+   "ref": "1",
+   "text": "Lady Eve and Adam the wise"
+  },
+  {
+   "ref": "2",
+   "text": "dwelt not long in paradise,"
+  },
+  {
+   "ref": "3",
+   "text": "until they were lied to"
+  },
+  {
+   "ref": "4",
+   "text": "by the devil, the serpent, wickedly, and deceived through gluttony."
+  },
+  {
+   "ref": "5a",
+   "text": "The Lord said: Where are you, Adam?"
+  },
+  {
+   "ref": "5",
+   "text": "Now [when] Adam and Eve had eaten the fruit,"
+  },
+  {
+   "ref": "6",
+   "text": "they at once knew themselves, alas, naked."
+  },
+  {
+   "ref": "7",
+   "text": "Then God too had come there"
+  },
+  {
+   "ref": "8",
+   "text": "and wished to look for Adam."
+  },
+  {
+   "ref": "9",
+   "text": "Then he had hidden himself."
+  },
+  {
+   "ref": "10",
+   "text": "God said: Where are you, Adam? – I stand here in shame and in sorrow, [said Adam]."
+  },
+  {
+   "ref": "11a",
+   "text": "The expulsion of Adam from paradise."
+  },
+  {
+   "ref": "11",
+   "text": "God drove them both out through the door"
+  },
+  {
+   "ref": "12",
+   "text": "and said to the angel: Stand before it"
+  },
+  {
+   "ref": "13",
+   "text": "with your fiery sword,"
+  },
+  {
+   "ref": "14",
+   "text": "and do not let them back in,"
+  },
+  {
+   "ref": "15",
+   "text": "lest they perhaps eat"
+  },
+  {
+   "ref": "16",
+   "text": "of the fruit by which they would forget death."
+  },
+  {
+   "ref": "17a",
+   "text": "Abraham saw three and worshipped one"
+  },
+  {
+   "ref": "17",
+   "text": "Abraham had sat down for coolness"
+  },
+  {
+   "ref": "18",
+   "text": "in the doorway of his palace."
+  },
+  {
+   "ref": "19",
+   "text": "He was in great honour;"
+  },
+  {
+   "ref": "20",
+   "text": "his joy was to increase."
+  },
+  {
+   "ref": "21",
+   "text": "He saw three young men there;"
+  },
+  {
+   "ref": "22",
+   "text": "he went to meet them and at once worshipped the one."
+  },
+  {
+   "ref": "23a",
+   "text": "Abraham sacrificing his son Isaac"
+  },
+  {
+   "ref": "23",
+   "text": "God wished to test Abraham"
+  },
+  {
+   "ref": "24",
+   "text": "through Isaac, his offspring."
+  },
+  {
+   "ref": "25",
+   "text": "He commanded him such deeds"
+  },
+  {
+   "ref": "26",
+   "text": "and showed him up onto a mountain,"
+  },
+  {
+   "ref": "27",
+   "text": "whether he would do God's will,"
+  },
+  {
+   "ref": "28",
+   "text": "that he should offer him his son."
+  },
+  {
+   "ref": "29",
+   "text": "In this he was obedient to God."
+  },
+  {
+   "ref": "30",
+   "text": "The father took the child"
+  },
+  {
+   "ref": "31",
+   "text": "and wanted to kill it now."
+  },
+  {
+   "ref": "32",
+   "text": "Then the angel helped him out of his distress"
+  },
+  {
+   "ref": "33",
+   "text": "and said: Do not kill the little child;"
+  },
+  {
+   "ref": "34",
+   "text": "[take] instead the little ram behind you."
+  },
+  {
+   "ref": "35a",
+   "text": "The bush that Moses had seen"
+  },
+  {
+   "ref": "35",
+   "text": "Moses saw a bush burning"
+  },
+  {
+   "ref": "36",
+   "text": "without any harm to it."
+  },
+  {
+   "ref": "37",
+   "text": "By this recognise Mary, the pure maiden,"
+  },
+  {
+   "ref": "38",
+   "text": "who before Christ's birth and after kept her chastity well."
+  },
+  {
+   "ref": "39a",
+   "text": "The Lord gave the law to Moses on Mount Sinai"
+  },
+  {
+   "ref": "39",
+   "text": "When Jesus Christ, the heavenly God,"
+  },
+  {
+   "ref": "40",
+   "text": "wrote the ten commandments for Moses,"
+  },
+  {
+   "ref": "41",
+   "text": "then he commanded young and old"
+  },
+  {
+   "ref": "42",
+   "text": "to keep two of them especially:"
+  },
+  {
+   "ref": "43",
+   "text": "that they should love their creator with all their heart,"
+  },
+  {
+   "ref": "44",
+   "text": "and that every person should be faithful to his fellow Christian."
+  },
+  {
+   "ref": "45a",
+   "text": "The angel Gabriel was sent to the virgin Mary"
+  },
+  {
+   "ref": "45",
+   "text": "Have you ever heard stranger tidings"
+  },
+  {
+   "ref": "46",
+   "text": "than [those] this honourable messenger"
+  },
+  {
+   "ref": "47",
+   "text": "announces to the maiden:"
+  },
+  {
+   "ref": "48",
+   "text": "that the Holy Spirit will overshadow and bedew her,"
+  },
+  {
+   "ref": "49",
+   "text": "so that she shall bear,"
+  },
+  {
+   "ref": "50",
+   "text": "being a virgin, a son, noble and lofty?"
+  },
+  {
+   "ref": "51a",
+   "text": "The Salutation of St Mary"
+  },
+  {
+   "ref": "51",
+   "text": "When this message had come about,"
+  },
+  {
+   "ref": "52",
+   "text": "within half a year after,"
+  },
+  {
+   "ref": "53",
+   "text": "Mary visited her kinswoman Elizabeth,"
+  },
+  {
+   "ref": "54",
+   "text": "for they had complete love for each other."
+  },
+  {
+   "ref": "55",
+   "text": "Therefore they embraced one another."
+  },
+  {
+   "ref": "56",
+   "text": "Mary was received beautifully, as was fitting."
+  },
+  {
+   "ref": "57",
+   "text": "John rejoiced at it in his mother's womb,"
+  },
+  {
+   "ref": "58",
+   "text": "for Jesus was there, whom he afterwards preached and likened to a lamb."
+  },
+  {
+   "ref": "59a",
+   "text": "The Nativity of our Lord Jesus Christ"
+  },
+  {
+   "ref": "59",
+   "text": "In scripture I find for truth"
+  },
+  {
+   "ref": "60",
+   "text": "that Anne bore three daughters,"
+  },
+  {
+   "ref": "61",
+   "text": "who were all called Mary."
+  },
+  {
+   "ref": "62",
+   "text": "Of the first, free of falsehood,"
+  },
+  {
+   "ref": "63",
+   "text": "Jesus Christ was born,"
+  },
+  {
+   "ref": "64",
+   "text": "Emmanuel, God with us."
+  },
+  {
+   "ref": "65a",
+   "text": "The shepherds said to one another"
+  },
+  {
+   "ref": "65",
+   "text": "At Bethlehem in that land"
+  },
+  {
+   "ref": "66",
+   "text": "the herdsmen tended, without sin and without shame,"
+  },
+  {
+   "ref": "67",
+   "text": "the cattle, and when they were on their watch,"
+  },
+  {
+   "ref": "68",
+   "text": "there appeared to them an angel, lofty and good."
+  },
+  {
+   "ref": "69",
+   "text": "He announced to them glad tidings:"
+  },
+  {
+   "ref": "70",
+   "text": "namely that [he] was born,"
+  },
+  {
+   "ref": "71",
+   "text": "God, whom Isaiah calls a child."
+  },
+  {
+   "ref": "72",
+   "text": "He reveals peace through him to all people on earth who are of good will."
+  },
+  {
+   "ref": "73a",
+   "text": "The magi coming with gifts"
+  },
+  {
+   "ref": "73",
+   "text": "In the time of King Herod"
+  },
+  {
+   "ref": "74",
+   "text": "a star appeared far and wide,"
+  },
+  {
+   "ref": "75",
+   "text": "by which the kings were reminded"
+  },
+  {
+   "ref": "76",
+   "text": "that the Saviour was born,"
+  },
+  {
+   "ref": "77",
+   "text": "the redeemer of the world."
+  },
+  {
+   "ref": "78",
+   "text": "They did him fair honour."
+  },
+  {
+   "ref": "79a",
+   "text": "Herod ordered the boys to be killed"
+  },
+  {
+   "ref": "79",
+   "text": "Herod afterwards had killed"
+  },
+  {
+   "ref": "80",
+   "text": "very many hundred thousand children,"
+  },
+  {
+   "ref": "81",
+   "text": "those of two years,"
+  },
+  {
+   "ref": "82",
+   "text": "who still sucked and were not weaned."
+  },
+  {
+   "ref": "83",
+   "text": "He planned the murder and their dying"
+  },
+  {
+   "ref": "84",
+   "text": "because he wished to destroy Jesus."
+  },
+  {
+   "ref": "85a",
+   "text": "Joseph and Mary offered Jesus in the temple"
+  },
+  {
+   "ref": "85",
+   "text": "After this God was"
+  },
+  {
+   "ref": "86",
+   "text": "brought to the temple, as was commanded"
+  },
+  {
+   "ref": "87",
+   "text": "by the law of his people."
+  },
+  {
+   "ref": "88",
+   "text": "Now recognise the great honour and bliss"
+  },
+  {
+   "ref": "89",
+   "text": "that is and was in God's mother,"
+  },
+  {
+   "ref": "90",
+   "text": "as I read it in the truth."
+  },
+  {
+   "ref": "91",
+   "text": "She is what she was,"
+  },
+  {
+   "ref": "92",
+   "text": "and is called the child's palace,"
+  },
+  {
+   "ref": "93",
+   "text": "so that motherhood"
+  },
+  {
+   "ref": "94",
+   "text": "in no way impairs maidenhood."
+  },
+  {
+   "ref": "95",
+   "text": "The Christian faith says of her"
+  },
+  {
+   "ref": "96",
+   "text": "that she is mother and maiden."
+  },
+  {
+   "ref": "97",
+   "text": "She did not go to the temple for purification,"
+  },
+  {
+   "ref": "98",
+   "text": "as still happens to women today;"
+  },
+  {
+   "ref": "99",
+   "text": "she is wholly free of stain,"
+  },
+  {
+   "ref": "100",
+   "text": "for her body was ever pure, clean and clear."
+  },
+  {
+   "ref": "101a",
+   "text": "Joseph fled with Jesus and Mary into Egypt."
+  },
+  {
+   "ref": "101",
+   "text": "At one time, when Joseph slept,"
+  },
+  {
+   "ref": "102",
+   "text": "in his sleep God's angel called to him."
+  },
+  {
+   "ref": "103",
+   "text": "He said: Arise and take the child at once,"
+  },
+  {
+   "ref": "104",
+   "text": "and with it his mother, and flee into Egypt,"
+  },
+  {
+   "ref": "105",
+   "text": "and stay there until I tell you."
+  },
+  {
+   "ref": "106",
+   "text": "Thus speaks the prophet:"
+  },
+  {
+   "ref": "107",
+   "text": "Flee from the Jews to the heathen, to whom you are unknown."
+  },
+  {
+   "ref": "108",
+   "text": "He came to his own, and his own did not receive him."
+  },
+  {
+   "ref": "109a",
+   "text": "His parents found Jesus sitting in the midst of the teachers"
+  },
+  {
+   "ref": "109",
+   "text": "According to custom Jesus had come"
+  },
+  {
+   "ref": "110",
+   "text": "to Jerusalem, and his kin there heard"
+  },
+  {
+   "ref": "111",
+   "text": "much wisdom from him."
+  },
+  {
+   "ref": "112",
+   "text": "He had set [it] before the teachers."
+  },
+  {
+   "ref": "113",
+   "text": "The Holy Spirit had sent him from heaven;"
+  },
+  {
+   "ref": "114",
+   "text": "he was also to make true God known to mankind."
+  },
+  {
+   "ref": "115a",
+   "text": "Jesus came to the Jordan, to John, to be baptised"
+  },
+  {
+   "ref": "115",
+   "text": "Jesus received baptism"
+  },
+  {
+   "ref": "116",
+   "text": "from the forerunner, St John."
+  },
+  {
+   "ref": "117",
+   "text": "The signs and witness show"
+  },
+  {
+   "ref": "118",
+   "text": "that he hallowed baptism for us, to bring us out of sin."
+  },
+  {
+   "ref": "119a",
+   "text": "Jesus was led into the rough desert to be tempted. Say that these stones become bread"
+  },
+  {
+   "ref": "119",
+   "text": "As soon as God was baptised,"
+  },
+  {
+   "ref": "120",
+   "text": "it was no longer delayed:"
+  },
+  {
+   "ref": "121",
+   "text": "by the Holy Spirit Jesus was brought"
+  },
+  {
+   "ref": "122",
+   "text": "into the wilderness. There the devil thought"
+  },
+  {
+   "ref": "123",
+   "text": "that he would tempt God without need."
+  },
+  {
+   "ref": "124",
+   "text": "He said: If you are the Son of God, then say that these stones become bread."
+  },
+  {
+   "ref": "125",
+   "text": "God answered then:"
+  },
+  {
+   "ref": "126",
+   "text": "Do not tempt your God and Lord so."
+  },
+  {
+   "ref": "127a",
+   "text": "If you are the Son of God, throw yourself down"
+  },
+  {
+   "ref": "127",
+   "text": "After that, in a short time,"
+  },
+  {
+   "ref": "128",
+   "text": "he took our Lord Jesus Christ"
+  },
+  {
+   "ref": "129",
+   "text": "into the holy city and wished to tempt him a second time:"
+  },
+  {
+   "ref": "130",
+   "text": "On the temple roof: Let yourself down below,"
+  },
+  {
+   "ref": "131",
+   "text": "and by this make yourself known,"
+  },
+  {
+   "ref": "132",
+   "text": "if you are the Saviour."
+  },
+  {
+   "ref": "133a",
+   "text": "All these I will give you if, falling down, you worship me"
+  },
+  {
+   "ref": "133",
+   "text": "A third time he would not desist:"
+  },
+  {
+   "ref": "134",
+   "text": "Satan wished to tempt God."
+  },
+  {
+   "ref": "135",
+   "text": "That happened on a high mountain."
+  },
+  {
+   "ref": "136",
+   "text": "Will you hear how he spoke?"
+  },
+  {
+   "ref": "137",
+   "text": "If you will worship me,"
+  },
+  {
+   "ref": "138",
+   "text": "the world and its glory I give"
+  },
+  {
+   "ref": "139",
+   "text": "to you, with power over all."
+  },
+  {
+   "ref": "140",
+   "text": "After that the angels came with jubilation"
+  },
+  {
+   "ref": "141",
+   "text": "and served God, as was fitting."
+  },
+  {
+   "ref": "142",
+   "text": "Satan had to depart from him."
+  },
+  {
+   "ref": "143a",
+   "text": "Jesus, seeing the crowds, went up the mountain"
+  },
+  {
+   "ref": "143",
+   "text": "God saw at one time"
+  },
+  {
+   "ref": "144",
+   "text": "a crowd; he and his disciples began"
+  },
+  {
+   "ref": "145",
+   "text": "to hasten up a mountain."
+  },
+  {
+   "ref": "146",
+   "text": "He taught them to do holy works."
+  },
+  {
+   "ref": "147",
+   "text": "But at the last he spoke thus:"
+  },
+  {
+   "ref": "148",
+   "text": "Blessed are those who for the name of Alpha and O"
+  },
+  {
+   "ref": "149",
+   "text": "suffer hardship here in their bodies;"
+  },
+  {
+   "ref": "150",
+   "text": "their reward is great in heaven, where they escape all evil."
+  },
+  {
+   "ref": "151a",
+   "text": "Blessed are the poor in spirit; cursed the spirits of pride"
+  },
+  {
+   "ref": "151",
+   "text": "The holy evangelist wishes"
+  },
+  {
+   "ref": "152",
+   "text": "that the humble not have too much"
+  },
+  {
+   "ref": "153",
+   "text": "and be poor willingly."
+  },
+  {
+   "ref": "154",
+   "text": "For this my Lord gives them the kingdom of heaven."
+  },
+  {
+   "ref": "155",
+   "text": "Of this the proud are deprived;"
+  },
+  {
+   "ref": "156",
+   "text": "in hell it falls to them to lie."
+  },
+  {
+   "ref": "157a",
+   "text": "Blessed are those who mourn; cursed those who rejoice in the worst things"
+  },
+  {
+   "ref": "157",
+   "text": "God names one of the beatitudes:"
+  },
+  {
+   "ref": "158",
+   "text": "that a person should weep for his sins here."
+  },
+  {
+   "ref": "159",
+   "text": "Whoever mourns will be comforted by God;"
+  },
+  {
+   "ref": "160",
+   "text": "those who rejoice in evil things will be roasted by the devil."
+  },
+  {
+   "ref": "161a",
+   "text": "Blessed are those who hunger and thirst for justice; cursed the greedy"
+  },
+  {
+   "ref": "161",
+   "text": "Blessed also are those"
+  },
+  {
+   "ref": "162",
+   "text": "who let themselves thirst and hunger here"
+  },
+  {
+   "ref": "163",
+   "text": "[and] are eager for righteousness."
+  },
+  {
+   "ref": "164",
+   "text": "Woe to the wicked who with greed"
+  },
+  {
+   "ref": "165",
+   "text": "so consider themselves"
+  },
+  {
+   "ref": "166",
+   "text": "that their souls sink into the gulf of hell."
+  },
+  {
+   "ref": "167a",
+   "text": "Blessed the meek; cursed impatience."
+  },
+  {
+   "ref": "167",
+   "text": "I have also read this:"
+  },
+  {
+   "ref": "168",
+   "text": "that all those are blessed"
+  },
+  {
+   "ref": "169",
+   "text": "who are gentle-minded."
+  },
+  {
+   "ref": "170",
+   "text": "Cursed also are the children [of men]"
+  },
+  {
+   "ref": "171",
+   "text": "who live in impatience"
+  },
+  {
+   "ref": "172",
+   "text": "and bear no fault [of others]."
+  },
+  {
+   "ref": "173a",
+   "text": "Blessed the peacemakers; cursed the quarrelsome."
+  },
+  {
+   "ref": "173",
+   "text": "Will you now know more:"
+  },
+  {
+   "ref": "174",
+   "text": "that it goes well for all those"
+  },
+  {
+   "ref": "175",
+   "text": "who are peaceable;"
+  },
+  {
+   "ref": "176",
+   "text": "they are called our Lord's children."
+  },
+  {
+   "ref": "177",
+   "text": "But those who practise strife"
+  },
+  {
+   "ref": "178",
+   "text": "and trouble Christendom,"
+  },
+  {
+   "ref": "179",
+   "text": "they suffer fear and distress"
+  },
+  {
+   "ref": "180",
+   "text": "and go with it into eternal death."
+  },
+  {
+   "ref": "181a",
+   "text": "Blessed the merciful; cursed the fierce"
+  },
+  {
+   "ref": "181",
+   "text": "One beatitude I must name to you,"
+  },
+  {
+   "ref": "182",
+   "text": "which pleases God beyond measure:"
+  },
+  {
+   "ref": "183",
+   "text": "those are the merciful,"
+  },
+  {
+   "ref": "184",
+   "text": "who, [seeing] the want and pain of the poor,"
+  },
+  {
+   "ref": "185",
+   "text": "give them food when they are hungry,"
+  },
+  {
+   "ref": "186",
+   "text": "and besides will never forget their neighbour."
+  },
+  {
+   "ref": "187",
+   "text": "Those who also over the poor"
+  },
+  {
+   "ref": "188",
+   "text": "will not have mercy,"
+  },
+  {
+   "ref": "189",
+   "text": "of them I will say for truth"
+  },
+  {
+   "ref": "190",
+   "text": "that they will be buried in hell without mercy."
+  },
+  {
+   "ref": "191a",
+   "text": "Blessed the pure in heart; cursed the malevolent"
+  },
+  {
+   "ref": "191",
+   "text": "The good Saint Matthew"
+  },
+  {
+   "ref": "192",
+   "text": "writes in his book thus:"
+  },
+  {
+   "ref": "193",
+   "text": "that no one may see God"
+  },
+  {
+   "ref": "194",
+   "text": "except one whose heart can be seen to be"
+  },
+  {
+   "ref": "195",
+   "text": "with purity and with virtue."
+  },
+  {
+   "ref": "196",
+   "text": "Where now are the young,"
+  },
+  {
+   "ref": "197",
+   "text": "and also here and there the old,"
+  },
+  {
+   "ref": "198",
+   "text": "who have kept themselves so"
+  },
+  {
+   "ref": "199",
+   "text": "that they will thus avenge themselves"
+  },
+  {
+   "ref": "200",
+   "text": "that they speak to the wickedest"
+  },
+  {
+   "ref": "201",
+   "text": "[to] oppress,"
+  },
+  {
+   "ref": "202",
+   "text": "and in their service with slander [...]"
+  },
+  {
+   "ref": "203a",
+   "text": "Blessed are they who suffer persecution for the sake of justice; cursed the persecutors."
+  },
+  {
+   "ref": "204",
+   "text": "the best."
+  },
+  {
+   "ref": "205",
+   "text": "it is Saint Peter's"
+  },
+  {
+   "ref": "206",
+   "text": "faith"
+  },
+  {
+   "ref": "207",
+   "text": "while one even in"
+  },
+  {
+   "ref": "208",
+   "text": "beatitude."
+  },
+  {
+   "ref": "209",
+   "text": "that burns them"
+  },
+  {
+   "ref": "210",
+   "text": "persecute good people here."
+  },
+  {
+   "ref": "211a",
+   "text": "A wedding was held in Cana of Galilee."
+  },
+  {
+   "ref": "211",
+   "text": "A wedding was held"
+  },
+  {
+   "ref": "212",
+   "text": "at one time, as Saint John writes to us."
+  },
+  {
+   "ref": "213",
+   "text": "Joseph and Mary were invited there;"
+  },
+  {
+   "ref": "214",
+   "text": "the holy apostles were there with him."
+  },
+  {
+   "ref": "215",
+   "text": "The Lady among the guests"
+  },
+  {
+   "ref": "216",
+   "text": "saw the want there,"
+  },
+  {
+   "ref": "217",
+   "text": "that they had no more wine."
+  },
+  {
+   "ref": "218",
+   "text": "It happened in Cana of Galilee,"
+  },
+  {
+   "ref": "219",
+   "text": "the first sign that God ever performed,"
+  },
+  {
+   "ref": "220",
+   "text": "to reveal his name and at his mother's request:"
+  },
+  {
+   "ref": "221",
+   "text": "he made water into wine"
+  },
+  {
+   "ref": "222",
+   "text": "and had it poured for the lord *architriclinus* [master of the feast]."
+  },
+  {
+   "ref": "223a",
+   "text": "Of the five loaves and two fishes, how Jesus fed five thousand men in the desert, distributing to them with his own hands"
+  },
+  {
+   "ref": "223",
+   "text": "All the world greatly wondered"
+  },
+  {
+   "ref": "224",
+   "text": "how God Jesus fed five thousand"
+  },
+  {
+   "ref": "225",
+   "text": "people in a wilderness,"
+  },
+  {
+   "ref": "226",
+   "text": "and from two fishes, you should be shown."
+  },
+  {
+   "ref": "227",
+   "text": "Who still today gives this world its nourishment,"
+  },
+  {
+   "ref": "228",
+   "text": "which is more than a hundred thousand, and has it in his care,"
+  },
+  {
+   "ref": "229",
+   "text": "except God of the kingdom of heaven?"
+  },
+  {
+   "ref": "230",
+   "text": "These wonders are all alike to one another."
+  },
+  {
+   "ref": "231a",
+   "text": "Of the Canaanite woman who asked Jesus for her daughter, troubled by a demon, and received healing."
+  },
+  {
+   "ref": "231",
+   "text": "When Mary's child came walking"
+  },
+  {
+   "ref": "232",
+   "text": "to Sidon and Tyre, there began"
+  },
+  {
+   "ref": "233",
+   "text": "to believe and pray a heathen woman."
+  },
+  {
+   "ref": "234",
+   "text": "She said, 'Have mercy on me, for my daughter's body"
+  },
+  {
+   "ref": "235",
+   "text": "is possessed by the evil spirit."
+  },
+  {
+   "ref": "236",
+   "text": "I beg you most of all:"
+  },
+  {
+   "ref": "237",
+   "text": "free my daughter.' He said at once to her,"
+  },
+  {
+   "ref": "238",
+   "text": "'According to your faith be it done to you.'"
+  },
+  {
+   "ref": "239a",
+   "text": "Of the bent woman who could not look upward, [and] was straightened by Christ Jesus"
+  },
+  {
+   "ref": "239",
+   "text": "It happened in a place"
+  },
+  {
+   "ref": "240",
+   "text": "that God performed a great sign"
+  },
+  {
+   "ref": "241",
+   "text": "on a poor woman"
+  },
+  {
+   "ref": "242",
+   "text": "who with a bent body"
+  },
+  {
+   "ref": "243",
+   "text": "had lived for a long time."
+  },
+  {
+   "ref": "244",
+   "text": "She was healthy ever after."
+  },
+  {
+   "ref": "245a",
+   "text": "Of the woman suffering a flow of blood, who touched the hem of the Lord and was healed."
+  },
+  {
+   "ref": "245",
+   "text": "A crowd followed after God."
+  },
+  {
+   "ref": "246",
+   "text": "Among them was a woman who wished to kneel to him in prayer,"
+  },
+  {
+   "ref": "247",
+   "text": "because she had been seized by"
+  },
+  {
+   "ref": "248",
+   "text": "a sickness, severe and long,"
+  },
+  {
+   "ref": "249",
+   "text": "which is called 'the blood'."
+  },
+  {
+   "ref": "250",
+   "text": "She had firm faith and spirit"
+  },
+  {
+   "ref": "251",
+   "text": "that if she touched his mantle"
+  },
+  {
+   "ref": "252",
+   "text": "she would be healed without flaw."
+  },
+  {
+   "ref": "253",
+   "text": "This too happened,"
+  },
+  {
+   "ref": "254",
+   "text": "for God gave her his grace and declared [it]."
+  },
+  {
+   "ref": "255a",
+   "text": "Of the adulterous woman whom the Jews accused before Jesus in the temple, and, when all had gone out, he absolved her sins"
+  },
+  {
+   "ref": "255",
+   "text": "The Jews had once intended"
+  },
+  {
+   "ref": "256",
+   "text": "to stone a woman; then she was brought"
+  },
+  {
+   "ref": "257",
+   "text": "to God; they all cried thus:"
+  },
+  {
+   "ref": "258",
+   "text": "she had committed adultery. Meanwhile Jesus wrote"
+  },
+  {
+   "ref": "259",
+   "text": "on the ground with his finger:"
+  },
+  {
+   "ref": "260",
+   "text": "'He who is without sin, let him throw the stone at her.'"
+  },
+  {
+   "ref": "261a",
+   "text": "Of the Samaritan woman who, carrying a water jar to the well, truly recognised Jesus sitting on it."
+  },
+  {
+   "ref": "261",
+   "text": "The source of all joy"
+  },
+  {
+   "ref": "262",
+   "text": "came [and] sat by a well,"
+  },
+  {
+   "ref": "263",
+   "text": "from weariness; his humanity compelled him."
+  },
+  {
+   "ref": "264",
+   "text": "A woman was there ready."
+  },
+  {
+   "ref": "265",
+   "text": "Then he asked her at once to give him water."
+  },
+  {
+   "ref": "266",
+   "text": "That good one would give her, with such water, eternal life."
+  },
+  {
+   "ref": "267a",
+   "text": "Of the deaf and dumb man whom the Lord healed"
+  },
+  {
+   "ref": "267",
+   "text": "Jesus, the fullness of all grace,"
+  },
+  {
+   "ref": "268",
+   "text": "made a man whole"
+  },
+  {
+   "ref": "269",
+   "text": "who was a mute and a deaf man."
+  },
+  {
+   "ref": "270",
+   "text": "Now pray, sinners, that he"
+  },
+  {
+   "ref": "271",
+   "text": "open our mouth and ears so fully"
+  },
+  {
+   "ref": "272",
+   "text": "that his holy teaching may truly flow out and in."
+  },
+  {
+   "ref": "273",
+   "text": "Jesus drove out of a man"
+  },
+  {
+   "ref": "274",
+   "text": "a devil that was dumb and always liked to stay"
+  },
+  {
+   "ref": "275",
+   "text": "with people, and still likes to stay;"
+  },
+  {
+   "ref": "276",
+   "text": "he passes the time with them"
+  },
+  {
+   "ref": "277",
+   "text": "in such a way that he locks their mouth,"
+  },
+  {
+   "ref": "278",
+   "text": "so that their sins do not become known to the priests."
+  },
+  {
+   "ref": "279a",
+   "text": "Of the man with dropsy whom he healed on the Sabbath in the presence of the Jews"
+  },
+  {
+   "ref": "279",
+   "text": "God came walking"
+  },
+  {
+   "ref": "280",
+   "text": "into the house of a ruler of the Jews. There he was reached by"
+  },
+  {
+   "ref": "281",
+   "text": "a man who had dropsy."
+  },
+  {
+   "ref": "282",
+   "text": "He asked him to give him the fruit of health."
+  },
+  {
+   "ref": "283",
+   "text": "Then God spoke and asked the learned men,"
+  },
+  {
+   "ref": "284",
+   "text": "who were divided in heart and perverse,"
+  },
+  {
+   "ref": "285",
+   "text": "'Is it lawful to heal on the feast day?'"
+  },
+  {
+   "ref": "286",
+   "text": "They were silent and made him no reply about it."
+  },
+  {
+   "ref": "287",
+   "text": "Yet he healed the sick man"
+  },
+  {
+   "ref": "288",
+   "text": "with his hand; he went away from there joyfully."
+  },
+  {
+   "ref": "289a",
+   "text": "Of the two blind men who, coming to Jesus, were at once given light when he touched their eyes"
+  },
+  {
+   "ref": "289",
+   "text": "Because of great wonders that happened"
+  },
+  {
+   "ref": "290",
+   "text": "through Jesus, there also began to hurry"
+  },
+  {
+   "ref": "291",
+   "text": "two blind men; where they found him"
+  },
+  {
+   "ref": "292",
+   "text": "they asked at that same hour,"
+  },
+  {
+   "ref": "293",
+   "text": "three times, for his name's sake,"
+  },
+  {
+   "ref": "294",
+   "text": "that they be freed from blindness."
+  },
+  {
+   "ref": "295a",
+   "text": "Of the man born blind, whose eyes Jesus smeared with mud which he made from his spittle on the ground."
+  },
+  {
+   "ref": "295",
+   "text": "A child whom its mother bore blind"
+  },
+  {
+   "ref": "296",
+   "text": "remained so until the year"
+  },
+  {
+   "ref": "297",
+   "text": "when God, for the sake of sinners, would"
+  },
+  {
+   "ref": "298",
+   "text": "suffer more want than he needed to."
+  },
+  {
+   "ref": "299",
+   "text": "The Jews one day asked him,"
+  },
+  {
+   "ref": "300",
+   "text": "for they often murmured and asked questions against him,"
+  },
+  {
+   "ref": "301",
+   "text": "for what sin he had been born blind."
+  },
+  {
+   "ref": "302",
+   "text": "God spoke gently and without anger:"
+  },
+  {
+   "ref": "303",
+   "text": "'He has not sinned, that it should have happened for that,"
+  },
+  {
+   "ref": "304",
+   "text": "that he now lacks his sight,"
+  },
+  {
+   "ref": "305",
+   "text": "but especially so that God may be honoured by it"
+  },
+  {
+   "ref": "306",
+   "text": "and his works magnified in him.'"
+  },
+  {
+   "ref": "307a",
+   "text": "Of the ten leprous men who came to Jesus and all received health, and one, as the others went away, fell down before the feet of Jesus."
+  },
+  {
+   "ref": "307",
+   "text": "God came walking into a village."
+  },
+  {
+   "ref": "308",
+   "text": "Ten lepers ran towards him, loud and clear;"
+  },
+  {
+   "ref": "309",
+   "text": "they cried together as from one mouth,"
+  },
+  {
+   "ref": "310",
+   "text": "'Jesus, master, have mercy on us and make us well.'"
+  },
+  {
+   "ref": "311",
+   "text": "He said, 'Go and show yourselves to the priesthood.'"
+  },
+  {
+   "ref": "312",
+   "text": "On the way they were cleansed of their affliction."
+  },
+  {
+   "ref": "313",
+   "text": "When one among the ten saw"
+  },
+  {
+   "ref": "314",
+   "text": "that the leprosy had broken off him,"
+  },
+  {
+   "ref": "315",
+   "text": "he turned back to where he found Jesus"
+  },
+  {
+   "ref": "316",
+   "text": "and fell at his feet for such grace as he had bestowed on him."
+  },
+  {
+   "ref": "317a",
+   "text": "Of Jesus sleeping in the boat, how his disciples woke him when the little boat was overwhelmed by the waves as a storm arose"
+  },
+  {
+   "ref": "317",
+   "text": "Jesus went into a little boat,"
+  },
+  {
+   "ref": "318",
+   "text": "and also with him, as I know it, those"
+  },
+  {
+   "ref": "319",
+   "text": "who were called his disciples."
+  },
+  {
+   "ref": "320",
+   "text": "When they pushed off onto the sea,"
+  },
+  {
+   "ref": "321",
+   "text": "by God's command there began to grow rough"
+  },
+  {
+   "ref": "322",
+   "text": "the sea, and the winds to blow so strongly"
+  },
+  {
+   "ref": "323",
+   "text": "that the little boat was nearly covered with water."
+  },
+  {
+   "ref": "324",
+   "text": "It brought the apostles near"
+  },
+  {
+   "ref": "325",
+   "text": "to great fear, until among other things"
+  },
+  {
+   "ref": "326",
+   "text": "they had to sing altogether 'Save [us] and Lord' because of the storm."
+  },
+  {
+   "ref": "327a",
+   "text": "Of the dead girl who, lying dead in the house, was raised by Jesus, when all had been put out except the girl's father and mother [and] the disciples of Jesus"
+  },
+  {
+   "ref": "327",
+   "text": "A ruler's daughter had died,"
+  },
+  {
+   "ref": "328",
+   "text": "as I read it in the truth."
+  },
+  {
+   "ref": "329",
+   "text": "No greater sorrow could have befallen him."
+  },
+  {
+   "ref": "330",
+   "text": "Therefore he came to our Lord."
+  },
+  {
+   "ref": "331",
+   "text": "He told him the distress of his grief"
+  },
+  {
+   "ref": "332",
+   "text": "and lamented that his daughter was dead."
+  },
+  {
+   "ref": "333",
+   "text": "He trusted him that he would grant"
+  },
+  {
+   "ref": "334",
+   "text": "that, if he pleased, she would have life again."
+  },
+  {
+   "ref": "335",
+   "text": "You must know that on that very spot"
+  },
+  {
+   "ref": "336",
+   "text": "God granted the ruler's request."
+  },
+  {
+   "ref": "337a",
+   "text": "Of the dead man whom four men carried, and when Jesus met them and touched the bier he rose up alive as the crowds looked on"
+  },
+  {
+   "ref": "337",
+   "text": "It happened that God went to Nain,"
+  },
+  {
+   "ref": "338",
+   "text": "his disciples with him. Then there was brought to him"
+  },
+  {
+   "ref": "339",
+   "text": "a dead man who was laid on a bier."
+  },
+  {
+   "ref": "340",
+   "text": "His mother grieved over it greatly,"
+  },
+  {
+   "ref": "341",
+   "text": "who was a widow and had no other child."
+  },
+  {
+   "ref": "342",
+   "text": "She cried 'alas' very often,"
+  },
+  {
+   "ref": "343",
+   "text": "so that God had to have pity"
+  },
+  {
+   "ref": "344",
+   "text": "on the aforesaid poor woman,"
+  },
+  {
+   "ref": "345",
+   "text": "and he revived the young man with the word:"
+  },
+  {
+   "ref": "346",
+   "text": "\"Stand up, have life here and there.\""
+  },
+  {
+   "ref": "347a",
+   "text": "Of Lazarus, whom the Lord raised from the tomb on the fourth day, while his sisters and the Jews looked on."
+  },
+  {
+   "ref": "347",
+   "text": "The third dead man whom God bade rise"
+  },
+  {
+   "ref": "348",
+   "text": "was the brother of St Mary Magdalene."
+  },
+  {
+   "ref": "349",
+   "text": "He had lain buried until the fourth day,"
+  },
+  {
+   "ref": "350",
+   "text": "and lay dead in the grave,"
+  },
+  {
+   "ref": "351",
+   "text": "when God was willing to give back"
+  },
+  {
+   "ref": "352",
+   "text": "this life to him at his sisters' request."
+  },
+  {
+   "ref": "353",
+   "text": "He revived him with great effort"
+  },
+  {
+   "ref": "354",
+   "text": "before the Jews; in this his Father in heaven stood ready for him."
+  },
+  {
+   "ref": "355a",
+   "text": "Mary, who anointed the feet of the Lord Jesus."
+  },
+  {
+   "ref": "355",
+   "text": "Jesus came into a prince's house"
+  },
+  {
+   "ref": "356",
+   "text": "for the sake of the sick. Then this was heard of by"
+  },
+  {
+   "ref": "357",
+   "text": "Mary, St Mary's sister."
+  },
+  {
+   "ref": "358",
+   "text": "Because of her sickness [her resolve] grew ever firmer,"
+  },
+  {
+   "ref": "359",
+   "text": "how gladly she wished to partake of the drink of penance."
+  },
+  {
+   "ref": "360",
+   "text": "She came to the physician Jesus and let flow"
+  },
+  {
+   "ref": "361",
+   "text": "the tears from her eyes,"
+  },
+  {
+   "ref": "362",
+   "text": "with which she desired to still and deaden"
+  },
+  {
+   "ref": "363",
+   "text": "God's wrath and his lasting blow,"
+  },
+  {
+   "ref": "364",
+   "text": "and the sickness that lay on her soul."
+  },
+  {
+   "ref": "365a",
+   "text": "Jesus came to Jerusalem sitting on an ass."
+  },
+  {
+   "ref": "365",
+   "text": "That happened on Palm Sunday,"
+  },
+  {
+   "ref": "366",
+   "text": "when God was seen riding on the ass."
+  },
+  {
+   "ref": "367",
+   "text": "The children were then quick to serve him."
+  },
+  {
+   "ref": "368",
+   "text": "They said: \"This is the king of the Jews, of Israel.\""
+  },
+  {
+   "ref": "369",
+   "text": "They"
+  },
+  {
+   "ref": "373a",
+   "text": "Of the Lord's Supper."
+  },
+  {
+   "ref": "373",
+   "text": "God ate with his disciples,"
+  },
+  {
+   "ref": "374",
+   "text": "as is kept on Maundy Thursday."
+  },
+  {
+   "ref": "375",
+   "text": "He said: \"One of you will betray me tonight.\""
+  },
+  {
+   "ref": "376",
+   "text": "Then a great clamour arose among them."
+  },
+  {
+   "ref": "377",
+   "text": "Then each one of them said:"
+  },
+  {
+   "ref": "378",
+   "text": "\"God willing, master, it is not I.\""
+  },
+  {
+   "ref": "379",
+   "text": "Then Judas said it,"
+  },
+  {
+   "ref": "380",
+   "text": "who was full of faithlessness:"
+  },
+  {
+   "ref": "381",
+   "text": "\"It is not I, surely, lord?\""
+  },
+  {
+   "ref": "382",
+   "text": "Yes, St John then asked him:"
+  },
+  {
+   "ref": "383",
+   "text": "\"Master, which of us shall it be?\""
+  },
+  {
+   "ref": "384",
+   "text": "Then our Lord said:"
+  },
+  {
+   "ref": "385",
+   "text": "\"He to whom I give the dipped bread.\""
+  },
+  {
+   "ref": "386",
+   "text": "He then offered it to Judas."
+  },
+  {
+   "ref": "387a",
+   "text": "Of the betrayal by Judas."
+  },
+  {
+   "ref": "387",
+   "text": "Judas dealt wickedly in his lord's affair."
+  },
+  {
+   "ref": "388",
+   "text": "He went to his fellow murderers."
+  },
+  {
+   "ref": "389",
+   "text": "He gave him to them for thirty pennies."
+  },
+  {
+   "ref": "390",
+   "text": "That was a murderous bargain"
+  },
+  {
+   "ref": "391",
+   "text": "for a lord so praiseworthy,"
+  },
+  {
+   "ref": "392",
+   "text": "that he took no more for him."
+  },
+  {
+   "ref": "393a",
+   "text": "How Jesus washed the feet of the disciples."
+  },
+  {
+   "ref": "393",
+   "text": "Jesus said: \"If I do not wash you,\""
+  },
+  {
+   "ref": "394",
+   "text": "to St Peter, \"you have no part with me otherwise.\""
+  },
+  {
+   "ref": "395",
+   "text": "Peter then spoke"
+  },
+  {
+   "ref": "396",
+   "text": "to our Lord thus:"
+  },
+  {
+   "ref": "397",
+   "text": "\"That would be a great misfortune to me,"
+  },
+  {
+   "ref": "398",
+   "text": "if I were never to have any part"
+  },
+  {
+   "ref": "399",
+   "text": "ever with you."
+  },
+  {
+   "ref": "400",
+   "text": "In truth, my dear Christ, before we"
+  },
+  {
+   "ref": "401",
+   "text": "must part,"
+  },
+  {
+   "ref": "402",
+   "text": "[I wish] that, besides the feet, you"
+  },
+  {
+   "ref": "403",
+   "text": "wash my head and hands.\""
+  },
+  {
+   "ref": "404",
+   "text": "the end of it"
+  },
+  {
+   "ref": "405a",
+   "text": "Of the prayer of the Lord on the Mount of Olives."
+  },
+  {
+   "ref": "405",
+   "text": "He then went away with his disciples"
+  },
+  {
+   "ref": "406",
+   "text": "to Olivet, about as far as a man"
+  },
+  {
+   "ref": "407",
+   "text": "could throw with a stone."
+  },
+  {
+   "ref": "408",
+   "text": "There he prayed, for it was holy and pure."
+  },
+  {
+   "ref": "409",
+   "text": "He said: \"Father, if it is possible,"
+  },
+  {
+   "ref": "410",
+   "text": "grant me what I ask of you:"
+  },
+  {
+   "ref": "411",
+   "text": "spare me this great torment.\""
+  },
+  {
+   "ref": "412",
+   "text": "The sweat flowed from him onto the earth;"
+  },
+  {
+   "ref": "413",
+   "text": "it was as red as blood."
+  },
+  {
+   "ref": "414",
+   "text": "Great was the distress of his heart."
+  },
+  {
+   "ref": "415",
+   "text": "Christ said: \"Now let your will be done,"
+  },
+  {
+   "ref": "416",
+   "text": "Father in heaven, and not mine.\""
+  },
+  {
+   "ref": "417a",
+   "text": "Of the betrayal of Jesus and the kiss of Judas."
+  },
+  {
+   "ref": "417",
+   "text": "Judas said: \"The one I kiss there is"
+  },
+  {
+   "ref": "418",
+   "text": "my master Jesus Christ."
+  },
+  {
+   "ref": "419",
+   "text": "Lead him away securely;"
+  },
+  {
+   "ref": "420",
+   "text": "so you will act wisely.\""
+  },
+  {
+   "ref": "421",
+   "text": "Then our [Lord] said to Judas:"
+  },
+  {
+   "ref": "422",
+   "text": "\"Judas, how now?"
+  },
+  {
+   "ref": "423",
+   "text": "With this kiss you sell the Maiden's son."
+  },
+  {
+   "ref": "424",
+   "text": "If you will not [do] well, then I must do [it] myself.\""
+  },
+  {
+   "ref": "425",
+   "text": "They seized [him] rudely."
+  },
+  {
+   "ref": "426",
+   "text": "St Peter quickly took"
+  },
+  {
+   "ref": "427",
+   "text": "boldly a sword."
+  },
+  {
+   "ref": "428",
+   "text": "He would gladly have defended his lord against [his] enemies."
+  },
+  {
+   "ref": "429",
+   "text": "He struck from the bishop's servant"
+  },
+  {
+   "ref": "430",
+   "text": "an ear, not the left but the right."
+  },
+  {
+   "ref": "431a",
+   "text": "How the Jews seized Jesus."
+  },
+  {
+   "ref": "431",
+   "text": "There went against the Saviour"
+  },
+  {
+   "ref": "432",
+   "text": "the enemies of God,"
+  },
+  {
+   "ref": "433",
+   "text": "with swords and with clubs;"
+  },
+  {
+   "ref": "434",
+   "text": "they were enraged at him."
+  },
+  {
+   "ref": "435",
+   "text": "Christ said: \"Whom do you seek here?\""
+  },
+  {
+   "ref": "436",
+   "text": "\"We seek the Saviour,\" they said,"
+  },
+  {
+   "ref": "437",
+   "text": "\"Jesus of Nazareth.\""
+  },
+  {
+   "ref": "438",
+   "text": "Then God said: \"I am.\""
+  },
+  {
+   "ref": "439",
+   "text": "At once he was seized."
+  },
+  {
+   "ref": "440",
+   "text": "Then great sorrow had befallen his disciples."
+  },
+  {
+   "ref": "441a",
+   "text": "Of Peter's denial before the maidservant."
+  },
+  {
+   "ref": "441",
+   "text": "It was cold at that time."
+  },
+  {
+   "ref": "442",
+   "text": "In the courtyard was a fire; there stood many men, young and old."
+  },
+  {
+   "ref": "443",
+   "text": "Peter too went to stand there."
+  },
+  {
+   "ref": "444",
+   "text": "[...] to call out to [him]:"
+  },
+  {
+   "ref": "445",
+   "text": "\"As he is, such are you"
+  },
+  {
+   "ref": "447",
+   "text": "with the deceiver.\""
+  },
+  {
+   "ref": "448",
+   "text": "The words were grievous to him."
+  },
+  {
+   "ref": "449",
+   "text": "Peter said: \"I do not know who he is,"
+  },
+  {
+   "ref": "450",
+   "text": "the one you call Christ.\""
+  },
+  {
+   "ref": "451",
+   "text": "Straight away another woman came in."
+  },
+  {
+   "ref": "452",
+   "text": "She at once began to call out to him:"
+  },
+  {
+   "ref": "453",
+   "text": "\"You too are one of them"
+  },
+  {
+   "ref": "454",
+   "text": "with Jesus of Nazareth.\" Then he said no."
+  },
+  {
+   "ref": "455a",
+   "text": "Of the leading of Jesus with bound hands to the governor, and of the hanging of Judas."
+  },
+  {
+   "ref": "455",
+   "text": "Very early the next morning"
+  },
+  {
+   "ref": "456",
+   "text": "the Jews came at him again"
+  },
+  {
+   "ref": "457",
+   "text": "and shoved him very hard"
+  },
+  {
+   "ref": "458",
+   "text": "before Pilate the judge."
+  },
+  {
+   "ref": "459",
+   "text": "Pilate then spoke"
+  },
+  {
+   "ref": "460",
+   "text": "to the Jews thus:"
+  },
+  {
+   "ref": "461",
+   "text": "\"You have brought me a guilty man;"
+  },
+  {
+   "ref": "462",
+   "text": "tell [me], what has he done?"
+  },
+  {
+   "ref": "463",
+   "text": "I can find nothing in him"
+  },
+  {
+   "ref": "464",
+   "text": "for which he should lose his life.\""
+  },
+  {
+   "ref": "465a",
+   "text": "Of the crown of thorns which they placed on his head, putting a scarlet cloak around him."
+  },
+  {
+   "ref": "465",
+   "text": "You have well heard"
+  },
+  {
+   "ref": "466",
+   "text": "that Jesus had come from Galilee"
+  },
+  {
+   "ref": "467",
+   "text": "out of Herod's [land],"
+  },
+  {
+   "ref": "468",
+   "text": "who was eager for his death,"
+  },
+  {
+   "ref": "469",
+   "text": "back"
+  },
+  {
+   "ref": "470",
+   "text": "out of enmity [...] to their ill will."
+  },
+  {
+   "ref": "471",
+   "text": "Then he had him clothed in a white garment"
+  },
+  {
+   "ref": "472",
+   "text": "and sent him back to where Pilate the count was found."
+  },
+  {
+   "ref": "473",
+   "text": "There he was mocked"
+  },
+  {
+   "ref": "474",
+   "text": "and crowned with a crown of thorns."
+  },
+  {
+   "ref": "475a",
+   "text": "And spitting in his face they struck him with fists and scourged him with rods."
+  },
+  {
+   "ref": "475",
+   "text": "At once they waited no longer."
+  },
+  {
+   "ref": "476",
+   "text": "They spat in his face."
+  },
+  {
+   "ref": "477",
+   "text": "They bound him fast to the pillar,"
+  },
+  {
+   "ref": "478",
+   "text": "and in that same hour"
+  },
+  {
+   "ref": "479",
+   "text": "they gave him many blows on the neck"
+  },
+  {
+   "ref": "480",
+   "text": "and began to ask him"
+  },
+  {
+   "ref": "481",
+   "text": "who had struck him on the ear,"
+  },
+  {
+   "ref": "482",
+   "text": "which he bore meekly,"
+  },
+  {
+   "ref": "483",
+   "text": "for he said nothing against it,"
+  },
+  {
+   "ref": "484",
+   "text": "neither 'oh' nor 'alas'."
+  },
+  {
+   "ref": "485",
+   "text": "At a place called Calvary"
+  },
+  {
+   "ref": "486",
+   "text": "they bound him to the cross by hands and feet,"
+  },
+  {
+   "ref": "487",
+   "text": "so that his mother saw it."
+  },
+  {
+   "ref": "488",
+   "text": "Faithfully he said to her:"
+  },
+  {
+   "ref": "489",
+   "text": "\"Lady, let John be entrusted to you in place of a child."
+  },
+  {
+   "ref": "490",
+   "text": "John, with the same faith I entrust my mother to you.\""
+  },
+  {
+   "ref": "491",
+   "text": "Then the noble Maiden stood"
+  },
+  {
+   "ref": "492",
+   "text": "together with the disciple in great sorrow:"
+  },
+  {
+   "ref": "493",
+   "text": "\"Son Jesus, I give you thanks"
+  },
+  {
+   "ref": "494",
+   "text": "for what you have done with me.\""
+  },
+  {
+   "ref": "495a",
+   "text": "Here Joseph of Arimathea took the body of Jesus from the cross and laid it in his new tomb."
+  },
+  {
+   "ref": "495",
+   "text": "Joseph was God's disciple and a noble man as well."
+  },
+  {
+   "ref": "496",
+   "text": "At that same hour he came before Pilate"
+  },
+  {
+   "ref": "497",
+   "text": "and asked him as his heart desired."
+  },
+  {
+   "ref": "498",
+   "text": "His request was then granted."
+  },
+  {
+   "ref": "499",
+   "text": "At once he took down from the cross"
+  },
+  {
+   "ref": "500",
+   "text": "the holy body of God."
+  },
+  {
+   "ref": "501",
+   "text": "He wrapped him in fine cloths"
+  },
+  {
+   "ref": "502",
+   "text": "and laid him in his grave, where no dead man had ever been known."
+  },
+  {
+   "ref": "503a",
+   "text": "On the third day the Lord rose from the dead, out of the sepulchre, and how the guards were terrified."
+  },
+  {
+   "ref": "503",
+   "text": "On the third day God rose, not alone:"
+  },
+  {
+   "ref": "504",
+   "text": "from death, one by one, many bones of the dead"
+  },
+  {
+   "ref": "505",
+   "text": "[rose] with him, as Scripture says."
+  },
+  {
+   "ref": "506",
+   "text": "Before that a great judgment was declared"
+  },
+  {
+   "ref": "507",
+   "text": "on those who kept the grave."
+  },
+  {
+   "ref": "508",
+   "text": "At an angel's blow they were so terrified that they lay as if dead."
+  },
+  {
+   "ref": "509a",
+   "text": "Two disciples came to the sepulchre of the Lord."
+  },
+  {
+   "ref": "509",
+   "text": "Without any doubt,"
+  },
+  {
+   "ref": "510",
+   "text": "God appeared first to St Mary Magdalene"
+  },
+  {
+   "ref": "511",
+   "text": "after his resurrection:"
+  },
+  {
+   "ref": "512",
+   "text": "\"I send you to my disciples.\""
+  },
+  {
+   "ref": "513",
+   "text": "She told them the news"
+  },
+  {
+   "ref": "514",
+   "text": "that Christ had risen."
+  },
+  {
+   "ref": "515",
+   "text": "It was Peter and John"
+  },
+  {
+   "ref": "516",
+   "text": "who then came running"
+  },
+  {
+   "ref": "517",
+   "text": "end"
+  },
+  {
+   "ref": "518",
+   "text": "send"
+  },
+  {
+   "ref": "519a",
+   "text": "Two disciples recognised the Lord in the breaking of bread in the village of Emmaus."
+  },
+  {
+   "ref": "519",
+   "text": "On that same day God resolved"
+  },
+  {
+   "ref": "520",
+   "text": "to join two of his disciples"
+  },
+  {
+   "ref": "521",
+   "text": "as they were going toward the village of Emmaus."
+  },
+  {
+   "ref": "522",
+   "text": "They asked him there [to stay] with [them]."
+  },
+  {
+   "ref": "523",
+   "text": "That it was Jesus they could not well perceive."
+  },
+  {
+   "ref": "524",
+   "text": "He said that he wished to go further,"
+  },
+  {
+   "ref": "525",
+   "text": "yet [he stayed] with them."
+  },
+  {
+   "ref": "526",
+   "text": "At table he opened their minds,"
+  },
+  {
+   "ref": "527",
+   "text": "when he broke the bread and [gave it] to them."
+  },
+  {
+   "ref": "528",
+   "text": "At once they became aware"
+  },
+  {
+   "ref": "529",
+   "text": "that it was Jesus,"
+  },
+  {
+   "ref": "530",
+   "text": "their master and their lord."
+  },
+  {
+   "ref": "531a",
+   "text": "Jesus stood in the midst of the disciples in Jerusalem, and they offered him a piece of roast fish and a honeycomb."
+  },
+  {
+   "ref": "531",
+   "text": "After that our Lord came"
+  },
+  {
+   "ref": "532",
+   "text": "to Jerusalem, where his disciples"
+  },
+  {
+   "ref": "533",
+   "text": "shut in a house"
+  },
+  {
+   "ref": "534",
+   "text": "were; he said to his companions in arms"
+  },
+  {
+   "ref": "535",
+   "text": "\"Peace be with you\" a second time."
+  },
+  {
+   "ref": "536",
+   "text": "\"See what kind of torment"
+  },
+  {
+   "ref": "537",
+   "text": "I have suffered for the sake of the world:"
+  },
+  {
+   "ref": "538",
+   "text": "body, hands, feet are cut for me.\""
+  },
+  {
+   "ref": "539a",
+   "text": "How Jesus showed Thomas [his] hands and side in the temple, the doors being shut"
+  },
+  {
+   "ref": "539",
+   "text": "When God had appeared to his disciples,"
+  },
+  {
+   "ref": "540",
+   "text": "Saint Thomas had not been there then;"
+  },
+  {
+   "ref": "541",
+   "text": "he began to doubt greatly"
+  },
+  {
+   "ref": "542",
+   "text": "in his lordly master,"
+  },
+  {
+   "ref": "543",
+   "text": "and said that unless he saw the wounds with his eyes"
+  },
+  {
+   "ref": "544",
+   "text": "and touched them, he would not believe it,"
+  },
+  {
+   "ref": "545",
+   "text": "until God then showed it to him"
+  },
+  {
+   "ref": "546",
+   "text": "and inclined mercifully towards him."
+  },
+  {
+   "ref": "547a",
+   "text": "Jesus showed himself to the disciples fishing at the sea of Tiberias"
+  },
+  {
+   "ref": "547",
+   "text": "The fourth time, be sure of this,"
+  },
+  {
+   "ref": "548",
+   "text": "God appeared by the sea of Tiberias,"
+  },
+  {
+   "ref": "549",
+   "text": "where they had gone fishing;"
+  },
+  {
+   "ref": "550",
+   "text": "they could not catch any of them"
+  },
+  {
+   "ref": "551",
+   "text": "until God revealed himself to them;"
+  },
+  {
+   "ref": "552",
+   "text": "he bade them set the net"
+  },
+  {
+   "ref": "553",
+   "text": "on the right-hand side into the water;"
+  },
+  {
+   "ref": "554",
+   "text": "then they caught a good many little fish."
+  },
+  {
+   "ref": "555a",
+   "text": "Jesus appeared to his eleven disciples on a mountain of Galilee, saying: \"Going into all the world\""
+  },
+  {
+   "ref": "555",
+   "text": "The fifth time Jesus came"
+  },
+  {
+   "ref": "556",
+   "text": "to his eleven in Galilee,"
+  },
+  {
+   "ref": "557",
+   "text": "where the Saviour"
+  },
+  {
+   "ref": "558",
+   "text": "had summoned them before."
+  },
+  {
+   "ref": "559",
+   "text": "He said: \"You shall make [it] known to them,"
+  },
+  {
+   "ref": "560",
+   "text": "in the name of the Father and the Son"
+  },
+  {
+   "ref": "561",
+   "text": "and also of the Holy Spirit; you shall preach my teaching."
+  },
+  {
+   "ref": "562",
+   "text": "I am with you evermore\""
+  },
+  {
+   "ref": "563a",
+   "text": "The ascension of the Lord into heaven from the Mount of Olives, the disciples watching"
+  },
+  {
+   "ref": "563",
+   "text": "Know what I tell you:"
+  },
+  {
+   "ref": "564",
+   "text": "after his resurrection, on the fortieth day,"
+  },
+  {
+   "ref": "565",
+   "text": "in the sight of his disciples"
+  },
+  {
+   "ref": "566",
+   "text": "he went straight up to heaven."
+  },
+  {
+   "ref": "567",
+   "text": "At this they became sad and joyless."
+  },
+  {
+   "ref": "568",
+   "text": "The Lord had said before thus:"
+  },
+  {
+   "ref": "569",
+   "text": "\"If I were not [to go],"
+  },
+  {
+   "ref": "570",
+   "text": "then you would lose great comfort.\""
+  },
+  {
+   "ref": "571a",
+   "text": "The coming of the Holy Spirit upon the disciples in Jerusalem in tongues of fire from heaven"
+  },
+  {
+   "ref": "571",
+   "text": "On the tenth day after that"
+  },
+  {
+   "ref": "572",
+   "text": "the Holy Spirit provided the eleven"
+  },
+  {
+   "ref": "573",
+   "text": "with bright, manifold gifts."
+  },
+  {
+   "ref": "574",
+   "text": "He gave them the power"
+  },
+  {
+   "ref": "575",
+   "text": "that their dear friends"
+  },
+  {
+   "ref": "576",
+   "text": "[they might heal, from] whatever they wished, and"
+  },
+  {
+   "ref": "577",
+   "text": "[free them from] the devil and sickness."
+  },
+  {
+   "ref": "578",
+   "text": "That has since come to the benefit of the world."
+  }
+ ]
+}

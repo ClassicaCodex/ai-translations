@@ -1,0 +1,431 @@
+{
+ "work_urn": "urn:cts:latinLit:tmp370.tmp370",
+ "edition_urn": "urn:cts:latinLit:tmp370.tmp370.ai-claude",
+ "source_edition": "tmp370.tmp370.opp-lat1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Epistolae Et Decreta: AI translation (Claude)",
+  "author": "SS Bonifacius I",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's tmp370.tmp370.opp-lat1, from Open Greek and Latin's Patrologia Latina (CC BY-SA 4.0), one English line for each line of the original. All of that text is translated. It was chosen because we could find no complete English translation of it by a person. Parts of it have been translated: letters III, VII, VIII and XII, in D. L. d'Avray, Papal Jurisprudence c. 400 (2019), the African council's letter (II), in Henry R. Percival, The Seven Ecumenical Councils (Nicene and Post-Nicene Fathers, second series, 14, 1900), Augustine's (VI), which opens his Against Two Letters of the Pelagians, by Peter Holmes and Robert Ernest Wallis (first series, 5, 1887), and the emperors' letters (VIII to XI), in P. R. Coleman-Norton, Roman State and Christian Church (1966).",
+  "statement": "An AI-generated translation of the library's whole text of this work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's Patrologia Latina and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:latinLit:tmp370.tmp370.opp-lat1.head": "Stray footnote letters (b, c, d, etc.) omitted. Readings corrected: 'tero' as vero, 'advivimus' as vidimus, 'perires' as per tres (possibly 'through three of our fellow priests'; rendered 'through our fellow priests'), 'cieri' as cleri, 'doles' as dotes, 'cusam' as causam, 'latero' as latere, 'habentos' as habentes, 'cautis' as causis, '(??)actandis' as tractandis. In 3.3 the address 'Aurelius valentinus' probably names two senders, Aurelius [of Carthage] and Valentinus of the primatial see of Numidia; the comma is supplied. The canon references in 4 are as the edition gives them (Serdica, canons 7 and 17).",
+  "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.5": "Letter 2, §5: 'typhum' read for scanned 'typlium' (arrogance); 'non disserentibus' kept, though 'non dicentibus' or similar may be meant. The opening clause of §5 is awkwardly constructed in the text; rendered as closely as possible. §6: 'Galera' read as 'Caetera'. Letter 3: 'Valentinos' read as 'Valentinae' (Valence); 'Monaxio' consul 419 is Monaxius. 'Nicolausi, epist. 39' is an editor's cross-reference (presumably Nicholas I). In the Monitum, 'artis' read as 'actis', 'seda' as 'sed a', 'Miratos' as 'Miratus'.",
+  "urn:cts:latinLit:tmp370.tmp370.opp-lat1.5.2": "Letter IV, section 3: the text is damaged (marked ?? in the edition) in the passage beginning 'Quis ... bitet' ('Who doubts'); the gaps are given as [...] and the surrounding words are rendered tentatively. 'Patrenibus' is read as 'Patrensibus' (people of Patras). In 5.2, 'eo quoquo ordine' is read as 'eo quoque ordine' ('first in order too'). Letter V, section 3: 'jam vocabat' has a footnote mark and the construction is abrupt; 'quos fraterna charitate complexi' needs 'sumus', as the editor's insertion indicates. The editor's notice argues that the fourth sections of Letters IV and V have been transposed.",
+  "urn:cts:latinLit:tmp370.tmp370.opp-lat1.7.4": "Letter 5 §4: 'vel diligentiae tuae electae jamdudum' is obscure; rendered literally. 'cos' read as 'eos'. The editor's '(Forte nec)' is followed in supplying '[not]'. Letter VII heading: 'Seucsupplicatio' read as 'Seu supplicatio'. In Letter VII 'conventus n' and 'quod... sui' passages are awkward; 'religioni tum' in Letter VIII read as 'religioni tuae' ('your Religiousness'). 'Dens', 'camis', 'Imperatur' read as 'Deus', 'causis'(?)/'cuius', 'Imperator'; the clause 'ne camis ejus... agitatus' is uncertain and rendered by sense. Stray letters (footnote marks) omitted; canon-law references (dist. xcvii, c. 2; dist. lxxix, c. 8) omitted as editorial marginalia.",
+  "urn:cts:latinLit:tmp370.tmp370.opp-lat1.11.head": "Letter IX head: the edition's bracketed dating '(14 Jul. ann. 421)' and source references are omitted as editorial; 'Pf. P.' read as praefectus praetorio. Letter XII: 'Lutubensis' is the church of Lodève (Luteva); 'Data hv idus' read as 'v idus' (9 February 422). In Letter X, 'principium sacerdotium' read as 'principatum sacerdotii' (the editor supplies 'accepit'). In Letter XIII 'luis' read as 'tuis', 'sun' as 'sua', 'aute' as 'ante', 'inis' as 'tuis', 'armare' as 'armare' (imperative passive, 'arm yourself'). In Letter XI 'sospitalem ... nomen' is corrupt; translated as 'safety'. The Nicene quotation is garbled in the text and rendered loosely.",
+  "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.3": "15.3: 'Perrevii' is translated as a personal name; it may instead mean a bishop of Perrhaebia (in Thessaly). 'ita ut enim ecclesia' is read as 'ita ut eum ecclesia', and 'luam' as 'tuam'. 15.5: The edition's bracketed date '(Martii 3 ann. 422)' is kept as printed; the fifth day before the Ides is 11 March. 16.4: 'licentes' is read as 'libenter'/'licenter', 'freely'. 17.1a: 'ab hoc' is obscure and is taken to refer back to the Lord's sentence. 17.2a: 'quod exagitati dicimus' is obscure and may be corrupt. 17.3: The opening is corrupt ('mea directa secunda ... complicuit ... mundavi'). It is read as 'secundo ... complacuit ... mandavi', and the sense is uncertain. 17.4: 'tibi' is read as 'sibi'.",
+  "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.5": "17.5: the clause 'a cujus dilecto consultum semper superhabens concilii recognoscat arcanum' is corrupt in this text and could not be construed; it is marked [...] and only 'it may examine the secret of the council' is translated. 'rependis' read as 'reperietis' (you will find). 17.7 'audentiam' (17.8) read as 'audaciam'."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.head",
+   "text": "THE LETTERS AND DECREES OF ST BONIFACE I, POPE."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.1.head",
+   "text": "NOTICE ON THE THREE LETTERS THAT FOLLOW."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.1.1",
+   "text": "Various documents concerning the election and ordination of Boniface, and the origin of the schism that arose at that time, were first copied by Baronius from a Vatican manuscript, and he published them at the end of the year 418, or at the beginning of 419, in the order in which they are written in the original. First comes the report of Symmachus, dated 29 December 418, in which that prefect tries to persuade Honorius that Eulalius had been duly elected pontiff of the city of Rome, \"and Boniface\" ordained \"against the order of sacred law and the principle of custom.\" Then follows the rescript of Honorius to the same Symmachus, dated 3 January 419, in which he declares that he holds the ordination of Eulalius valid and that of Boniface void; and therefore he bars the latter from the City, or, if he does not comply of his own accord, orders that \"if he resists too stubbornly he be expelled against his will.\" This rescript is followed by a second report of Symmachus, dated 8 January, in which he informs the Emperor that he received his order on the day \"on which the solemnity of the holy day (Epiphany) was to be celebrated,\" and that he set to work without delay to carry out what had been commanded; but that Boniface, ordered to refrain from the procession he had announced, refused to obey. But Symmachus gained nothing by this. For the Roman presbyters, not bearing that he should deceive the Emperor any longer, judged that a more truthful account must be set against his lying narrative. They therefore drew up a petition, which Honorius, writing back to Symmachus himself on 15 January, attests that he has received. From this it is inferred that it was sent either on the very day of Symmachus' second report, or not much later. Moreover, among the documents written on this matter, none is more important to give here than the petition just mentioned, since in it the ordination of Boniface and his merits are set out more plainly and more truthfully by his own clergy."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.2.head",
+   "text": "LETTER I."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.2.1",
+   "text": "OF THE ROMAN PRESBYTERS TO THE EMPEROR HONORIUS, OR COPY OF THE PETITION OF THE PRESBYTERS ON BEHALF OF BONIFACE."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.2.2",
+   "text": "That the ordination of Boniface was lawful, that of Eulalius unlawful."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.2.1a",
+   "text": "1. We petition your Clemency, most pious and most clement emperors Honorius and Theodosius, ever Augusti. After the departure of the holy Pope Zosimus of the Catholic Church of the city of Rome, as custom required and the very discipline of religion dictated, many of us priests came together, to deliberate by common judgement on appointing a successor. But since the archdeacon Eulalius, impiously disregarding the funeral of the supreme priest, had occupied the Lateran church with deacons, very few presbyters and a crowd of disorderly common people, almost all the entrances being blocked, on the next day (28 December), after consulting all together, we hastened to the same church where everyone had first assembled; and there, having taken counsel with the Christian people, we elected him whom God commanded. For the venerable man Boniface, a presbyter of long standing, most learned in the law, approved for good conduct, and, what adorned him still more, unwilling, we, with the acclamation of the whole people and the consent of the better sort of the city, saw consecrated according to the order of divine institution. For it is established that, with some seventy presbyters subscribing and nine bishops of various provinces present, the benediction was celebrated at the proper time. And before that, everything the solemnity required was fulfilled."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.2.2a",
+   "text": "2. But when the aforesaid Eulalius, who had earlier been admonished on the authority of many, through our fellow priests, not to take anything upon himself rashly without the knowledge of the senior clergy, having got round a very few presbyters, ill-treating and putting into various places of custody those who had come with letters to prevent him, and producing also, with others, the bishop of Ostia, who it is established was summoned when nearly dead (for the old man's illness testifies that he was dragged there unwilling), had rushed through intrigue into a place not due to him, with no regard for the order of religion, he began to defend his deed in an unseemly way through men untrained in discipline and ignorant of religion, supposing that by human disturbances he could confound the divine verdict."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.2.3",
+   "text": "3. And since it is evident that your Clemency was deceived by a lying report, so that you decreed something or other to the injury of the divine judgement (for whatever the choice of so many confirms is divine), we petition your Piety to order the earlier decrees to be revoked, and that Eulalius, who crept into the place of others, be brought with his backers to the court of your Perpetuity. For we declare that the holy Pope Boniface will be present with our priests. For, a single presbyter being left in each of the titular churches, all will be present to declare their will, that is, the judgement of God. Let your Clemency also order all whom the case concerns to be present, and those unwilling, who will not allow themselves to be brought, to be even cast out of the city. You will find, when the inquiry begins to be conducted within, what is not only abhorrent to divine laws, but could also displease human ones; so that, having obtained this, we may give your eternal Empire the greatest and most abundant thanks."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.head",
+   "text": "LETTER II"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.1",
+   "text": "SENT BY THE WHOLE AFRICAN COUNCIL TO BONIFACE, BISHOP OF THE CITY OF ROME, THROUGH FAUSTINUS THE BISHOP AND PHILIP AND ASELLUS THE PRESBYTERS, LEGATES OF THE ROMAN CHURCH."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.2",
+   "text": "On the cases of clerics and on the appeals of bishops, they declare that they will observe what is contained in the memorandum of Zosimus, until they have examined authentic copies of the Council of Nicaea."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.3",
+   "text": "To the most blessed lord and honourable brother Boniface, Aurelius, Valentinus of the primatial see of the province of Numidia, and the rest of us who were present, 217 in number, from the whole council of Africa."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.1a",
+   "text": "1. Since it has pleased the Lord that our lowliness should reply concerning the matters which our holy brothers, our fellow bishop Faustinus and fellow presbyters Philip and Asellus, transacted with us, not to Bishop Zosimus of blessed memory, from whom they brought us instructions and letters, but to your Veneration, who have been divinely appointed in his place, we ought briefly to set out what was concluded by the agreement of both sides, not what is contained in the lengthy volumes of the proceedings, in which, charity indeed preserved, yet not without no small labour of dispute, we were long occupied, culling from the proceedings what now pertains to the case. Although he too, were he still in the body, would receive this more gladly, seeing it concluded more peaceably, lord brother."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.2a",
+   "text": "2. The presbyter Apiarius, from whose ordination, excommunication and appeal there had arisen no slight scandal not only to the church of Sicca but to that of all Africa, asking pardon for all his errors, has been restored to communion. But before that our fellow bishop Urbanus of Sicca corrected without any hesitation what seemed to need correcting in him. But because it was necessary to provide for the peace and quiet of the Church not only for the present but also for the future, since many such things had gone before, so that similar or even graver ones had to be guarded against hereafter, we resolved that the presbyter Apiarius should be removed from the church of Sicca, retaining, that is, the honour of his rank, and, having received a letter, should exercise the office of presbyter wherever else he wished and could. This we granted without difficulty to him himself, when he asked for it by his own letter."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.3a",
+   "text": "3. Indeed, before this case was closed with this conclusion, among other things that we were treating in lengthy discussions, since reason itself demanded that we should ask our brothers, our fellow bishop Faustinus and fellow presbyters Philip and Asellus, in the presence of the church record, to bring forward whatever they had been instructed to transact with us, they set out some things by word of mouth without any writing; but when we demanded rather what they carried in writing, they produced a memorandum, which was read to us and has also been attached to the proceedings that they are bringing with them to you. In it they were instructed to transact four matters with us: first, on the appeals of bishops to the priest of the Roman Church; second, that bishops should not sail to the court importunately; third, on dealing with the cases of presbyters and deacons before neighbouring bishops, if they have been wrongly excommunicated by their own; fourth, on excommunicating Bishop Urbanus, or even summoning him to Rome, unless he corrected what seemed to need correcting."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.4",
+   "text": "4. Of all these, concerning the first and third, that is, that bishops may appeal to Rome, and that the cases of clerics be settled before the bishops of their own provinces, already last year in our letter to the same Bishop Zosimus of venerable memory we took care to state that we would allow these to be observed for a little while, without any injury to him, until the statutes of the Council of Nicaea had been looked into. And now we ask of your Holiness that, just as these things were enacted or established by the fathers at Nicaea, so you would have them kept by us, and would have put into practice there among you what they brought in the memorandum, that is: \"If a bishop has been accused, and the assembled bishops of that region have judged him and deposed him from his rank, and he is seen to have appealed and has fled for refuge to the most blessed bishop of the Roman Church and wishes to be heard, and he thinks it just that the examination be renewed, let him deign to write to those bishops who are in the neighbouring and adjacent province, that they themselves may diligently inquire into everything and decide according to the faith of truth. But if he who asks that his case be heard again moves the Roman bishop by his entreaty to send a presbyter from his side, it will be in the bishop's power what he wishes and what he judges. And if he decides that men should be sent to judge in person with the bishops, having the authority of him by whom they were sent, it will be at his discretion. But if he believes the bishops suffice to put an end to the matter, he will do what he judges by his most wise counsel.\" Likewise on presbyters and deacons (Council of Serdica, canon 7): \"If any bishop is irascible, which he ought not to be, and is quickly or harshly roused against his presbyter or deacon and wishes to drive him out of the Church, provision must be made that an innocent man is not condemned or loses communion: let the one ejected have the power to appeal to the neighbouring [bishops], and let his case be heard and handled more diligently, since a hearing ought not to be denied him when he asks; and let that bishop who rightly or wrongly cast him out patiently accept that the matter be examined, so that his sentence may either be approved or corrected\" (Canon 17)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.5",
+   "text": "5. These things at any rate, until the arrival [of the copies], until authentic copies of the Council of Nicaea are brought, have been inserted in the proceedings; and if these were kept there in the way they were established, and in the way contained in that very memorandum which the brothers sent from the apostolic see brought forward among us, and were kept in that order among you in Italy too, we would in no way be compelled either to tolerate such things as we no longer wish to recall, or to suffer intolerable things. But we believe, with the mercy of the Lord our God helping, that with your Holiness presiding over the Roman Church we shall no longer have to suffer that arrogance; and there will be observed towards us, with brotherly charity, what ought to be kept even without our arguing for it, what you yourself also perceive, according to the wisdom and justice which the Most High has given you, ought to be observed, unless perhaps the canons of the Council of Nicaea are otherwise. For although we have read very many codices, yet nowhere have we read in the Latin codices of the Council of Nicaea [the canons] in the way they were sent from there in the aforesaid memorandum. Nevertheless, because we have not been able to find them here in any Greek codex, we desire rather that they be brought to us from the Eastern churches, where it is said that the same decrees can also be found in authentic form. For this reason we also beseech your Veneration that you too deign to write to the priests of those parts, that is, of the church of Antioch, of Alexandria and of Constantinople, and to others too if it please your Holiness, so that from there the same canons established by the fathers at the city of Nicaea may come to us, you above all conferring this benefit, with the Lord's help, on all the Western churches. For who would doubt that those copies of the Council of Nicaea, assembled in Greece, are most true, which, brought and compared from such diverse and noble Greek churches, agree? Until this is done, we profess that we shall observe, until proof [is given], the things alleged to us in the aforesaid memorandum on the appeals of bishops to the priest of the Roman Church and on settling the cases of clerics before the bishops of their own provinces, and we trust that your Beatitude will help us in this according to the will of God."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.3.6",
+   "text": "6. The other things that were done or confirmed in our synod, since our aforesaid brothers, the fellow bishop Faustinus and the fellow presbyters Philip and Asellus, are bringing them with them, they will make known to your Holiness, if you deign [to hear]. And in another hand: May our Lord keep you for us for very many years, most blessed brother. Alypius, Augustine, Possidius, Marianus and the other bishops also signed."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.4.head",
+   "text": "LETTER III"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.4.1",
+   "text": "Concerning Maximus, bishop of the city of Valence, accused of various crimes: that the case be examined in a synod of that province."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.4.2",
+   "text": "Bishop Boniface to Patroclus, Remigius, Maximus, Hilary, Severus, Valerius, Julian, Castorius, Leontius, Constantine, John, Montanus, Marinus, Mauricius, and the other bishops established throughout the Gauls and the Seven Provinces."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.4.1a",
+   "text": "1. The clergy of the city of Valence have approached us, setting out in a petition crimes which they assert, with the whole province as witness, that Maximus has committed; [stating] that, although the hearing was so often delegated, he always evaded the appointed trials, and did not, trusting in his conscience, hasten to be cleared after everything was examined, if he were innocent; these things, so often decreed, we have learned also from the information in our own records. He on the contrary proved true of himself what has been said, for, when summoned to refute them, numberless as they were, the hearing having been delegated to the province by my predecessors, he is also said to have avoided [it] and to have been quite unwilling to appear. And no one doubts that the guilty man evades judgement just as the innocent man seeks it in order to be acquitted. But the cunning quibbling of those who think one should act by crafty counsels will never earn the name of innocence. For whoever thinks he can evade judgement by delays confesses to everything. Let him who is so described nevertheless come forward at some point: it does him no good to have hidden so often, to have evaded so often, when his deeds and misdeeds, the crimes laid against him, if they are true, pursue him wherever he flees. I ought indeed already now to pass a sentence worthy of his deeds, as accused in our court, since he thought the hearing and the decreed trial could be mocked by often declining them; but lest anyone perhaps judge [the sentence] premature, and he who is absent, though summoned by us, should say that nothing had been reserved for him, we preferred that it be put off by allowing an interval of time, since his accusers also asserted this, that Maximus, so secure about his designs and conduct, commits things the more deserving of condemnation the later he presents himself before the appointed court. They charge that, wrapped in the darkness of the Manichaeans, he long ago so defiled his mind with that foul sect that he cannot wash it clean, bringing forward synodal proceedings in proof of the matter charged; and that, wrapped on all sides in the outrages he committed, he had no regard for soundness. They charged that through his fury and mad rashness he came even before the tribunals of secular judges, subjected to examination under torture, which is most shameful even in a lowly person, and they assert that he was condemned for homicide, producing the proceedings openly; and they complain with great grief that such a man, after so many and such crimes, still claims for himself the name of the episcopate in his hiding places, to the disgrace of his own city, and wishes to pollute the holy name by claiming it for himself."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.4.2a",
+   "text": "2. And therefore, dearest brothers, since he refused to present himself to be heard, lest perhaps, convicted by the clergy accusing him, he might at last, presented before an episcopal court, be struck with a fitting sentence of judgement (although, when this is pronounced against him, what loss of this name can there be for one who is said never to have had the modesty of the priesthood, and not to have kept his place for even a short time?), we have nevertheless granted a delay, and have decreed that your judgement should take place within the province and that a synod should be assembled before the day of the Kalends of November: so that if he is willing to attend, he may answer the charges in person, if he is confident; but if he neglects to attend, he may not gain a postponement of the sentence from his absence. For it is plain that he confesses to the crime who does not use the opportunity of clearing himself when a trial has been granted and so often delegated. For it makes no difference whether everything that has been said is proved at a present examination, since his very absence, so often contrived, stands as a confession. We, moreover, are sending letters through all the provinces, so that he may not put forward the excuse of ignorance, and so that he may be compelled to come to the province and present himself there before the appointed court. Whatever your Charity thinks fit to decree in this case, when it has been reported to us, must, as is fitting, be confirmed by our authority. Given on the Ides of June (13 June 419), in the consulship of Monaxius, a man of senatorial rank."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.5.head",
+   "text": "NOTICE"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.5.1",
+   "text": "ON THE TWO FOLLOWING LETTERS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.5.1a",
+   "text": "1. Both were read out in the Roman council under Boniface II and inserted in its acts, and were afterwards published by Lucas Holstenius in the Roman Collection in two parts. Boniface wrote them on the occasion of Perigenes, who, born at Corinth, reborn [in baptism] in the same church and admitted to its clergy, after he had earned his way through all the grades of the clergy, had been ordained bishop for the people of Patras by the prelate of the Corinthians, with the synod of the whole province approving; but, rejected by the people, he was afterwards chosen as bishop by the Corinthians themselves. Some opposed their request, among whom the scruple prevailed that they feared the canons forbidding the translations of bishops would be violated if those once ordained for one church, even though never received by it, were set over another. For this reason the Corinthians approached the apostolic see with petitions, so as to obtain their wish by its authority. Boniface was surprised that no letters of Rufus were attached to the Corinthians' petitions, although the care of Achaea, together with the other provinces of Illyricum, had already been entrusted to him. Therefore, even though he judged their petition fair, he nevertheless did not wish to reply to them before he had received Rufus' letters, \"so that both the authority of the apostolic see and the honour due to its vicar might be preserved\" (Letter 2, no. 4); and also \"so that nothing premature might seem to be done by this see\" (Letter 15, no. 2). But when he received Rufus' writings about Perigenes, which fully agreed with his wishes, then, by a second letter sent to the same Rufus, \"which pleased the whole presbyterate\", that is, the whole Roman clergy (ibid. no. 3), he established Perigenes as bishop of the church of the Corinthians."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.5.2",
+   "text": "2. Since it is clear from this account that two letters were written by Boniface about the aforesaid business, one by which he held the Corinthians' expectation in suspense, the other by which he granted Perigenes to their requests, it can more easily be decided which of the following letters should be judged the earlier. For it is plain that the one which was read first in the Roman council was also written first in order, from the fact that in it Boniface speaks as one who had not yet himself entrusted to Rufus the care of the churches throughout Achaea and Macedonia, but had only learned from the records of his archive that it had been entrusted to him by his predecessors; and he then adds that he is led by this example of his predecessors to make known to Rufus the petitions of the Corinthians, who were asking for Perigenes as bishop. By these words, indeed, he indicates clearly enough that he was then writing to this bishop of Thessalonica about the business of Perigenes for the first time. But it is evident that the other was written at a time when Boniface and Rufus had received letters from each other in turn; and not only had Rufus written to Boniface about the state of the churches entrusted to him, but he had also received answers from him, \"which he had brought to the knowledge of each\" (Letter 2, no. 2)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.5.3",
+   "text": "3. Yet in Tillemont's judgement (Tillemont, vol. 12, p. 667), Boniface in the earlier letter seems to confirm the election of Perigenes, of which, in the last part of the other letter, he gives Rufus the first notice in such a way as to signify that he had wished to decide nothing about it until he had received Rufus' own letters on the matter. Moved by this, that learned man judges that the earlier letter is suspected of forgery and cannot be defended on any ground, unless it is said that it was indeed written by Boniface when he had first decided to approve and confirm the Corinthians' petition with his assent, but was not sent at all, because he afterwards thought such a confirmation should be deferred until Rufus had written to him about the matter. But this is prevented from being said or thought both by Boniface's own Letter 15, where mention is made of two letters directed to Rufus on this case, and by the acts of the Roman council under Boniface II, in which both letters are mentioned, not as brought out of the archive of the Roman Church, but as brought to Rome from the archive of the church of Thessalonica. Nor can the earlier letter be held suspect without the other too, indeed all the other writings read in the same council, being sprinkled with equal suspicion. For the authority of one or another is not different, but that of all is equal. For Theodosius, bishop of Echinus in Thessaly, produced each of them; and when he asked that their genuineness be examined from the archive of the apostolic see, and Pope Boniface II assented and ordered it, they were read and inserted in the acts. However, we strongly suspect that the endings of the two following letters have been confused and disordered. Certainly, if what is contained in the fourth section of each is detached from both, and what has been wrongly sewn onto one is restored in turn to the other, there will then be nothing that does not cohere fittingly. Nor should it seem surprising that in writings which are sometimes presented cut short, certain things have also been moved from their place."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.6.head",
+   "text": "LETTER IV."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.6.1",
+   "text": "That the Corinthians should receive Perigenes, whom they seek, as bishop."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.6.2",
+   "text": "Boniface to his most beloved brother Rufus."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.6.1a",
+   "text": "1. The blessed apostle Peter, to whom the citadel of the priesthood was granted by the Lord's voice, is lifted up to boundless rejoicing whenever he sees that he has sons of unbroken peace as guardians of the honour granted to him by the Lord. For what should he weigh with greater joy than that he recognises that the rights of the power he received are kept unharmed? For truly the consultation sent by various people on various matters seeks an immovable foundation, when it consults the inner sanctuary of that see which, it is agreed, was raised up by the favour of the spiritual rock."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.6.2a",
+   "text": "2. Accordingly, as the records of our archive declare, frequent writings have flowed from its fountain to your Charity, by which it is certain that the care of the churches situated throughout Macedonia and Achaea has been entrusted to your Fraternity, who we know preserve ecclesiastical discipline by knowledge of the canons. Nor do we consider that this was done undeservedly. For the apostolic see imparts this favour to your Affection in return for diligent service. Hence it is that we make your Holiness aware of this business, which has been sent and brought to our ears from that province whose care was long ago entrusted to your prudence."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.6.3",
+   "text": "3. For the Corinthians, once praised by the preaching of blessed Paul, whose petitions we have thought should rather be appended than narrated, desire not so much to receive as to retain as priest of their city Perigenes, a holy man strong in the quality of the best way of life, as the page sent long ago by the holy synod concerning his name bears witness. If I should think the course of his ordination ought to be set out in full order, there must needs be an increase of his praise; and it will surely profit him if we make mention, in due course, of both the ordainer and the ordained. Who [...] doubts [it] to be ascribed to his merits; who [...] to have been [the will?] of God, that therefore he was not received by the people of Patras [...], and was long held in suspense over the aforesaid church with great deliberation, so that he might become shepherd of this fold, in whose pens he had spent his life from the cradle? The judgements of God are a great deep (Ps. 35:7): which we fittingly apply as an example, and no one would have believed that he could ever be substituted in the place of his ordainer, because he had been ordained by others. I do not doubt that this was then the decision of heaven."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.6.4",
+   "text": "4. Therefore, with the consent also of those who represented the authority of the apostolic see there, we receive him into the number of our own; and against those who are said, after this, to be stirring up the people against our act without our knowledge, we must, if they persist, put forth the force of censure. And we wish your Affection also to do this against them on our instruction, so that we may curb the licence of those to whom we have entrusted nothing of the kind."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.7.head",
+   "text": "LETTER V."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.7.1",
+   "text": "The vigilance of Rufus in fulfilling the office of vicar of the apostolic see is praised, and that office is explained. Boniface recalls that many bishops approved his letters, brought to them through Rufus' efforts; and on this occasion he digresses into praise of Perigenes."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.7.2",
+   "text": "Boniface to his most beloved brother Rufus."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.7.1a",
+   "text": "1. We believed that, after our letters sent for the observance of ecclesiastical discipline, access would be shut to all presumptuous acts, since we had given to the consultation of your Affection the answer due according to the assessment of the cases, laying down that those things must be observed which ecclesiastical discipline requires. But as far as the report of your Holiness has now disclosed to us, what we wrote has prevailed with most; but with some we have learned that our admonition was ineffective. Nor can we impute this to your Fraternity, since we perceive, both from deeds and from letters, that you are anxious for the care of the churches entrusted to you. We praise the diligence of your vigilance, for, lest you seem to neglect what is entrusted to you, you do not omit to indicate by letter what the censure of the apostolic see ought to correct: professing that you have that fear of our God which most wisely befits a priest; who will be able to be glorious to you only if we find that the things committed to your care benefit the churches. For the most blessed apostle Peter, as you yourself have faithfully said in your letters, watches with his own eyes how you exercise the office of chief ruler. Nor can he fail to be near you, he who was established as perpetual shepherd of the Lord's sheep; nor can he fail to care for any church placed anywhere, he in whom we read that the foundation of the universal Church was laid."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.7.2a",
+   "text": "2. Therefore, dearest brother, the whole care of all the churches looks to you, which you will recognise have been entrusted to you by us in the stead of the apostolic see: so that you may both correct what is wrong and set in order what is scattered; and if any cases arise between bishops, you may decide them under the fear of divine judgement: so that you may use justly and prudently, against all the waves of rising storms, the helm entrusted to you by the apostolic see."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.7.3",
+   "text": "3. You said that you brought our letters to the knowledge of each of those to whom we had already written beforehand what course they ought to keep: to which very many priests, mindful of the sacred traditions, professed that they lend due consent; and these we have embraced with brotherly charity. Such we know to be our fellow bishop Adelphius, and brother Perigenes, to whom the word of the blessed council long ago came as supporter. The judgement of God, I say, was already calling him to the watchtower of the episcopate, God whose benefits we often believe to be adverse; and we turn into the contrary things which we afterwards recognise to have been of profit. The example of the present business bears this out. Without doubt our fellow bishop Perigenes was sad when no one would receive him once ordained. Was it not expedient for him that the people of Patras should keep him from their city with a united voice of opposition? But the more he was brought low when no one received him after his ordination, the more exalted he is now, when he is asked for by his own people, he who had been rejected by outsiders. For the judgement of God is evident and manifest, who willed to wait for that time at which he would deserve to preside over this church, in which he is said to have been both born and reborn."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.7.4",
+   "text": "4. Dearest brother, since the weight of matters enjoined upon or delegated to you rests on your prudence, the petition of the suppliants looks to you, either because of your diligence, chosen long ago, or by reason of neighbourhood. This petition indeed we read through not without surprise, because it lacked your letters. When everything has been carried out in the order that the matter requires, send us some writing: for we do not wish to address our letter to our fellow bishop Perigenes before we receive your letters, to whose ordering all things seem to have been delegated. You will hasten to do this because of the longing of those who petition. For you are pleased to know better that they are fervent in this request, as I think, solely from devotion towards religion; especially since they assert that he remained blamelessly for countless years in the honour of the presbyterate, and came to the highest summit not by an undue leap but by degrees. For the fullness of the confirmation of his episcopate only this remains, that he has not yet received our address in his honour. I do not doubt, however, that your Charity understands this, not without surprise: that we seem both not to have sent our letter to him and [not] to have given an answer to the suppliants. This has been done by us so that both the authority of the apostolic see and the honour due to your Affection might be preserved. Given on the thirteenth day before the Kalends of October (September 19, in the year 419), in the consulship of Monaxius, vir clarissimus."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.8.head",
+   "text": "LETTER VI"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.8.1",
+   "text": "OF AUGUSTINE, BISHOP OF HIPPO, TO POPE BONIFACE."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.8.2",
+   "text": "Augustine, after a eulogy of Boniface, sets out the necessity of replying to the letters of the heretics. Then he indicates that he has addressed this work to him above all, not that he might learn, but that he might examine, or even correct, it."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.8.1a",
+   "text": "1. I knew you indeed through the proclamation of most widespread fame, and from very frequent and very truthful reports I had learned how full you were of the grace of God, most blessed and venerable Pope Boniface. But after my brother Alypius also saw you in bodily presence, and, received by you most kindly and sincerely, exchanged conversation with you at the prompting of mutual love, and, living with you, though for a short time, joined to you by great affection, poured himself and me together into your mind, and brought you back to me in his own, my knowledge of your Holiness has become greater in proportion as our friendship has become more certain. For you, who are not high-minded, though you preside on high, do not disdain to be a friend of the lowly, and to return the love bestowed on you. For what else is friendship, which has taken its name from nowhere but from love, and is nowhere faithful except in Christ, in whom alone it can also be everlasting and happy? Hence, having received greater confidence through that brother, through whom I have come to know you more intimately, I have dared to write something to your Beatitude about those matters which at this time rouse our episcopal care, if there is any in us, with a fresher goad to vigilance for the Lord's flock."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.8.2a",
+   "text": "2. For the new heretics, enemies of the grace of God which is given to small and great through Jesus Christ our Lord, although they are now shown by more open condemnation to be plainly to be guarded against, nevertheless do not rest from trying by their writings the hearts of the less cautious or less learned. They would certainly have to be answered, lest they confirm themselves or their followers in that wicked error, even if we did not fear that they might deceive any Catholic with plausible speech. But since they do not cease to roar at the folds of the Lord's flock, and to search out entrances from every side to tear apart the sheep redeemed at so great a price, and since the pastoral watchtower is common to all of us who discharge the office of the episcopate (although you yourself stand pre-eminent in it on a loftier summit), I do what I can, for my small part of the charge, as much as the Lord, with your prayers helping, deigns to grant me, to set healing and protecting writings against their pestilent and treacherous writings, by which the madness with which they rage may either itself be healed, or be driven back from harming others."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.8.3",
+   "text": "3. These things, then, with which I reply to two letters of theirs — namely to one which Julian is said to have sent to Rome, I believe so that through it he might either find or make whomever he could his own; and to the other, which eighteen so-called bishops, sharers of his error, dared to write to Thessalonica, not to just anyone, but to tempt with their cunning the bishop of that very place and, if it could be done, to draw him over to their side — these things, therefore, with which, as I said, I reply in this disputation to those two letters of theirs, I have resolved to address above all to your Holiness, not so much to be learned as to be examined, and, where perhaps something displeases you, to be corrected. For my brother informed me that you yourself deigned to give him those letters, which could not have come into your hands but for the most vigilant diligence of our brothers, your sons. And I thank your most sincere benevolence towards us, that you did not wish me to remain unaware of those letters of the enemies of the grace of God, in which you found my name expressed slanderously and openly."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.9.head",
+   "text": "LETTER VII (??)"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.9.1",
+   "text": "Or a supplication that it be established by the emperor that a pontiff should never be ordained in the city of Rome through canvassing."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.9.2",
+   "text": "BISHOP BONIFACE TO HONORIUS AUGUSTUS"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.9.3",
+   "text": "The care of my Church, to which our God has assigned my priesthood while you rule human affairs, constrains me, lest, although I am still held back by bodily infirmity, I should fail before the ears of the most Christian prince, I who am shaken by the gatherings of all the priests and clergy and by the disturbances of the Christian people of that Church. For if anything should turn out otherwise than it ought, it will not seem that you have done it, who order all things with fair moderation; but that we, keeping silent through our sloth, have allowed what could overturn the quiet of the city and the peace of the Church. For since you, a worshipper of divine religion, preside over human affairs by the Lord's favour, it will be our fault if, under your glory, which it is certain has always favoured divine things with a readier mind, there is not guarded by firm and stable right what has prevailed through a series of so many years, even under those princes whom no care for our religion constrained, that is, the pagans, and if under the rule of your Clemency things that are unlawful are not feared. For the Church herself appeals to your devotion, most Christian Emperor, in my words indeed, but with her own venerable affection, she whom Christ our God, the faithful ruler and governor of your Empire, keeps as a virgin betrothed to himself alone and untouched (II Cor. 11:2), that you may not allow any waves of treacherous storms to dash against her, and her quiet face to be troubled by the swelling of an unaccustomed tempest, most glorious and most tranquil Emperor Augustus. She therefore, the Church, who though betrothed to one is nevertheless your mother, appeals to your piety by this embassy which she has entrusted to her priests, and recalls things past and present. While you rule religiously, she says, the people is now safe, as faithful to God as to you, a Christian prince. For behold, amid the very mysteries, amid her prayers which she offers for the happiness of your Empire, with Saint Peter as witness, before whom and concerning whose see the matter is treated, she cries out with voices anxious for the observance of religion: with anxious petition prayer is mingled, that discord, once torn loose, should not, at the tempter's instigation, draw these people away into various courses from their accustomed worship. She would plead at greater length, most Christian prince, were she not secure of her causes with you, and had she not prevailed, through your faith, in the suppression of idols and the correction of heretics, with divine worship ever flourishing together with the Empire. She has a refuge, the mind of your Mildness joined with veneration for her religion: since whatever profits her, you do it; may you confer with my brothers and fellow priests, most approved men, sent as envoys to you by me and by all who make up this Church: and we pray that, as they pursue the cause of sacred religion in your Mildness's city, with the same mind with which you grant what is asked, you may provide for the state of the universal Church for ever. Given on the Kalends of July (1 July, in the year 420)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.10.head",
+   "text": "LETTER VIII"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.10.1",
+   "text": "OR RESCRIPT OF HONORIUS AUGUSTUS TO POPE BONIFACE. In which the Emperor decrees that if two bishops should again be ordained at Rome, both are to be driven from the city. Victor Honorius, renowned triumpher, ever Augustus, to the holy and venerable Boniface, pope of the eternal City."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.10.2",
+   "text": "We have received the writings of your Beatitude with the rejoicing due to reverence, and having read them through, we gave the greatest thanks to almighty God, because we learned that your Holiness, after a long illness, has been restored to the health desired. And therefore, as the venerable men return, we seal our joy with the attestation of sacred letters, and we ask that your Apostleship may deign to devote its zeal and prayer in daily prayers to our safety and Empire. But know that this has greatly pleased our Piety, that your Holiness is anxious about disturbance of the churches or of the people. Our Clemency has believed that sufficient provision has been made that this cannot happen in any way. Finally, we wish this to come to the knowledge of all the clergy through your Beatitude's proclamation: that if by chance anything should happen to your Religiousness by human lot, which we do not wish, all should know that they must cease from canvassing. And if by chance two should be ordained against right through the rashness of contenders, neither of them shall be priest at all; but he alone shall remain in the apostolic see whom, from the number of the clergy, by a new ordination, divine judgement and the consent of all shall have chosen. Hence it must be observed that all keep a tranquil mind and peaceful spirits in accordance with the admonition of our Serenity, and do not attempt anything through seditious conspiracies, since it is certain that their zeal will profit neither of the parties."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.11.head",
+   "text": "LETTER IX"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.11.1",
+   "text": "By which the rights of the church of Constantinople are extended into Illyricum."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.11.2",
+   "text": "Theodosius Augustus to Philippus, praetorian prefect of Illyricum. All innovation ceasing, we command that antiquity and the former ecclesiastical canons, which have held until now, be observed throughout all the provinces of Illyricum; so that if any doubt should arise, it must be reserved for the assembly of priests and holy judgement, not without the knowledge of the most reverend man, the bishop of the sacrosanct law of the city of Constantinople, which rejoices in the prerogative of old Rome. Given the day before the Ides of July, Eustathius and Agricola being consuls."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.12.head",
+   "text": "LETTER X"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.12.1",
+   "text": "OR COPY OF THE LETTER OF THE MOST PIOUS EMPEROR HONORIUS TO THEODOSIUS AUGUSTUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.12.2",
+   "text": "That he should abrogate the preceding constitution."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.12.3",
+   "text": "Indeed in all cases in which our help is requested, we cannot refuse intercession before the ears of your Clemency; but we necessarily owe greater care and zeal to those which contain the desires of the holy apostolic see. For since our Empire is always governed by divine favour, without doubt the church of that city is to be venerated by us with special reverence, from which we have received both the Roman sovereignty and [it received] the chief priesthood. Indeed the embassy sent has asked nothing else of our Piety except what accords with the discipline and equity of the catholic faith. For it asks that these privileges, which were long ago established by the fathers and have been preserved up to our times, may endure unshaken. In this matter your Serenity sees that nothing at all is to be taken away from the ancient decrees, if any have been written down in the rules of the canons; nor is the reverence of so many centuries now to be wounded by new prejudicial measures, lord. Wherefore let your Majesty, having considered the words of our Piety, mindful of the Christianity which heavenly mercy pours into our breasts, setting aside all things which are said to have been obtained throughout Illyricum by the surreptitious requests of various bishops, command that the ancient order be preserved: lest under Christian princes the Roman Church should lose what it did not lose under other emperors."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.13.head",
+   "text": "LETTER XI"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.13.1",
+   "text": "OR RESCRIPT OF THEODOSIUS AUGUSTUS TO HONORIUS AUGUSTUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.13.2",
+   "text": "That he has commanded that, the things surreptitiously obtained from him being set aside, the privileges of the Roman bishop throughout Illyricum be preserved unharmed."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.13.3",
+   "text": "Whoever is seen to bring the words of the everlasting prince to our Clemency deserves a worthy judgement, holy lord, venerable father Augustus, and especially out of regard for the Christian religion, which has been so poured into the venerable mind of your Majesty that it is preserved, extended more widely, through our hearts. For God the author made the descendants of Christian princes rulers for this reason, that, all surreptitious dealing being frustrated, what was established by our ancestors should be preserved. And although the words of your Perennity are observed by us with prompt affection and received with all veneration, not only in those matters which divine favour has kept uncorrupted, this matter is especially so, because the name of that renowned city has hitherto kept the safety of the age and of our whole realm. Wherefore, all the surreptitious dealing of the petitioning bishops throughout Illyricum being set aside, we have decreed that what the ancient apostolic discipline and the old canons declare be observed. On this matter, according to the form of the oracle of your Perennity, we have sent letters to the illustrious men, the praetorian prefects of our Illyricum, that, the surreptitious dealings of the bishops ceasing, they should especially cause the ancient order to be kept: lest the venerable church of the most holy City, which has consecrated to us the everlasting empire of its name, should lose the privileges established by the ancients."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.14.head",
+   "text": "LETTER XII"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.14.1",
+   "text": "OF BONIFACE I, POPE, TO HILARY, BISHOP OF NARBONNE."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.14.2",
+   "text": "That in each province no one be ordained bishop in contempt of the metropolitan."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.14.3",
+   "text": "Boniface, bishop of the city of Rome, to Hilary, bishop of Narbonne."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.14.1a",
+   "text": "1. We indeed give credence with difficulty to complaints whose charge strikes at priests of the Lord, especially when they say that these have attempted something against the statutes of the fathers; but frequently, as now, a multitude of complainants asserts them. For see, as your Charity learns from what is appended, the order of the clergy, or of the people, of the church of Lutubensis have sent us their prayers and tears, so far as can be understood, with great grief, saying that our fellow bishop Patroclus, their own petition being disregarded, has ordained some person or other, in another province, in the place of the deceased bishop, passing over the metropolitan, against the rules of the fathers. This we can by no means bear patiently, since it befits us to be diligent guardians of the fathers' sanctions. For to no one, it seems, is the constitution of the synod of Nicaea unknown, which commands thus, that we may set down its very words: that in each province there must be the right of [having] individual metropolitans, and that two [provinces] must not be subject to anyone. This they decreed to be observed at the prompting of the Holy Spirit, for it must not be believed otherwise."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.14.2a",
+   "text": "2. Wherefore, dearest brother, if matters are so, and the boundary of your province includes the aforesaid church, admonished by our authority, as indeed you ought to do of your own accord, having regard to the desires and will of the petitioners, go to that same place in which such an ordination is said to have been celebrated, armed with the right of a metropolitan and relying on our precepts: understanding that whatever is to be done according to the rules of the fathers has been granted by us to your judgement; so that, all things having been completed, whatever you decide may become clear to the apostolic see by your report, since it is evident that the ordination of the whole province has been entrusted to you. Let no one, therefore, as a bold violator, exceed their boundaries, nor let anyone, to their injury, claim for his own parts what are not seen to be granted to him. Let the presumption of those who extend themselves beyond the lawful limit of their dignity cease, checked by our authority. We say this so that your Charity may observe that we so keep the precepts of the canons that our constitution also defines that each province should always await the ordination of its metropolitan in all things. Given on the fifth day before the Ides of February, our lords Honorius for the thirteenth time and Theodosius for the tenth time, Augusti, being consuls."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.head",
+   "text": "LETTER XIII"
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.1",
+   "text": "Boniface admonishes Rufus concerning the dignity and office of vicar of blessed Peter granted to him, and communicates with him both what he has written to the Thessalians about the various matters being stirred up in those parts, and what remains for him to do."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.2",
+   "text": "Boniface to his most beloved brother Rufus."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.1a",
+   "text": "1. What was formerly enjoined on your predecessors by the apostolic see concerning the provinces ought to be diligently fulfilled by your Charity. For the causes of the churches situated throughout those provinces are to be cared for with watchful circumspection. For blessed Peter the apostle committed all things to the church of Thessalonica in his stead in such a way that it should understand that the care of many rests on it: which new attempts, which can have no force, ought not to diminish. For we must not yield to the efforts of those whom novelty and the desire of an undue dignity inflame; but we must labour, and, with our God granting favour, strive, so that whoever strives against what is lawful may recognise that he is opposed in all things. Wherefore, dearest brother, relying on the authority long since received by you, arm yourself as a fit soldier of our God against the hostile troops. Here you will fear nothing doubtful, you will dread no uncertain outcome. You have blessed Peter the apostle, who can resist before you with his own strength. I do not want you to be terrified by the disturbance of the stirred-up sea. For it is certain that the faith which you carry in the secret of your breast is greater than all things. In nothing will the whirlwind, in nothing at all will the storm trouble you. That fisherman does not allow the privilege of his see to perish while you labour. All the swelling of the waves, every storm will cease, with him favouring your efforts to whom alone the sea was passable. He will surely be present, and by God's authority will restrain the violators of the canons and enemies of ecclesiastical law, he who always frustrates the wishes of such minds."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.2a",
+   "text": "2. Exercise also the right of the power granted [to you] against the other contumacious. For you see no place left idle by us. We have sent letters full of threat and reproof to the Thessalians. To the synod which is said to be unlawfully assembling (at Corinth) concerning the case of our brother and fellow bishop Perigenes, whose standing we have written can by no means at all be disturbed, we have sent such writings that all the brothers may understand, first, that they ought not to have assembled without your knowledge; next, that our judgement is not to be reconsidered. For it has never been lawful for what has once been decided by the apostolic see to be discussed again. In which page of ours, as was fitting, we have preserved the honour due to your Holiness, as your Charity will learn by reading it."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.3",
+   "text": "3. But as for the matter of our fellow bishop Perrevius, of which a petition sent to us by him has informed us, to whom his fellow priests are said to be exceedingly troublesome, so that they believed he ought to be driven from his church: we wish your Charity to hear [it] diligently, after meeting with our aforesaid fellow bishops, whose violence he laments that he endures. Then at last, so that they may understand that, if anything has been done by them contrary to custom, it must first be annulled, let your Charity, once everything has been investigated, make haste to report to us, so that the judgement delivered by your Fraternity may be strengthened by our sentence."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.4",
+   "text": "4. Indeed, we wish you to recognise that in the letter sent to the Thessalian brothers it was written by us that Pausianus, Cyriacus and Calliopus are to be wholly removed from our communion, so that they may know that they have as their only remedy the favour of your intervention. But Maximus, who, as your Charity has reported, was wrongly ordained, we decree is to be deprived entirely of the honour of the priesthood."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.15.5",
+   "text": "5. It is for your Charity, once everything has been accomplished, to send back with all speed Severus, notary of the apostolic see, most acceptable to our mind, sent from our own side, so that we may learn the course of events when he returns the more quickly. Given on the fifth day before the Ides of March (Martii 3 ann. 422), in the consulship of Honorius for the thirteenth time and Theodosius for the tenth time, the Augusti."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.16.head",
+   "text": "LETTER XIV."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.16.1",
+   "text": "The power granted to Rufus, which some were despising, is confirmed, the authority of the apostolic see having first been asserted."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.16.2",
+   "text": "Boniface to his most beloved brothers, all the bishops established throughout Thessaly."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.16.1a",
+   "text": "1. The establishment of the universal Church at its birth took its beginning from the honour of blessed Peter, in whom its government and headship consist. For from his source the discipline of the Church flowed through all the Churches, as the cultivation of religion was now growing. The precepts of the synod of Nicaea bear witness to nothing else: so much so that it did not dare to establish anything over him, since it saw that nothing could be conferred beyond his merit; in short, it knew that everything had been granted to him by the word of the Lord. It is certain, therefore, that this [Church] is to the Churches spread through the whole world as the head of its own members: whoever cuts himself off from it becomes an exile from the Christian religion, since he has ceased to be in the same structure."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.16.2a",
+   "text": "2. I hear that certain of the bishops, despising apostolic right, are attempting something new directly against the precepts of Christ, while they strive to separate themselves from the communion, and, to speak more truly, from the power of the apostolic see, seeking the help of those whom the sanction of the ecclesiastical rules has not granted to be of greater power. For the precepts of our forebears are read, and we find to whom they gave any right over the Churches. He is already a violator of ecclesiastical discipline who, though nothing is owed to him, creeps in upon its laws, claiming for himself those things which are seen to have been denied him by the fathers."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.16.3",
+   "text": "3. Receive, therefore, our admonition and our reproof, of which we offer the one to the bishops, the other to those who dissent. For this is why the Apostle says: What do you wish? Shall I come to you with a rod, or in charity and in a spirit of gentleness? (I Cor. iv, 21). For you know that both were possible to blessed Peter, that is, to reprove the meek with gentleness, the proud with the rod."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.16.4",
+   "text": "4. Preserve, therefore, the honour due to the head: for we do not wish the members to fight among themselves, so that their quarrel is carried all the way to us, while you hold our brother and fellow bishop Rufus worthy of contempt; to whom our authority grants nothing new, following the favour of our predecessors, by which the care of the churches is seen often to have been entrusted to him. We wish this act to be kept inviolate in the future, just as the form of this arrangement has been kept by the fathers. It is not fitting for brothers to be stung by another's dignity. Certainly, if in anyone's case his reproof seemed beyond what was due, since the apostolic see holds the primacy precisely so that it may freely receive the complaints of all, it would have been proper for us to be appealed to about this by sending a delegation, us whom you see to have the care of all affairs. Let this new presumption cease. Let no one dare to hope for what is not lawful. Let no one strive to violate what has been done by the fathers and kept for so long a time. Let whoever recognises himself to be a bishop obey our ordinance. Let no one presume to ordain bishops throughout Illyricum without the knowledge of our fellow bishop Rufus, etc. Given on the fifth day before the Ides of March, in the consulship of Honorius for the thirteenth time and Theodosius for the tenth time, the Augusti."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.head",
+   "text": "LETTER XV."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.1",
+   "text": "Boniface makes known that it is not lawful for the bishops of Illyricum to examine and review the case of Perigenes, whom he had not without deliberation given to the Corinthians as bishop; and that if any undertake this, they will not remain in his communion. He sets out repeatedly, but more explicitly at the end, the power of Rufus over these same provinces."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.2",
+   "text": "Boniface to his most beloved brothers Rufus and the other bishops established throughout Macedonia, Achaea, Thessaly, Old Epirus, New Epirus, Praevalis and Dacia."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.1a",
+   "text": "1. Blessed Peter the apostle retains, by the Lord's sentence, the care of the universal Church received from it; for he knows, as the Gospel bears witness (Matth. xvi, 18), that it was founded upon him: nor can his honour ever be free of cares, since it is certain that the sum of affairs hangs upon his deliberation. This matter extends my mind even to the regions of the East, which through that same care we in some way see. For I ceaselessly ask everyone who comes from there about the peace of the brothers, that is, about the tranquillity of the bishops, which is accustomed, whenever the devil envies it, to be disturbed by someone's presumption. Since, then, report had brought to us up to now that everything was kept in its proper order, we were greatly astonished, stunned, as the account of what was reported demanded, at the thing which a new design has attempted to the injury of the fathers."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.2a",
+   "text": "2. For we have learned from a sure informant that at Corinth, which we call stirred up, a synod is to be assembled to examine the standing of him whom the apostolic see, after everything had been examined and discussed, established as bishop for the Corinthians; following the will of God, which, as far as is shown by the passing of time, wished this very man to be shepherd of that fold in which he had grown up and for which he had grown up. If your Charity were ignorant of this ordination, I would gladly recount from its origin what was done in the past concerning him, so that to those whose view of his affair is clouded not through ignorance but through partisanship it might become clear by demonstration that the sentence concerning him was in particular divine, by which, as we have said, the heavenly judgement kept him for the Church of the Corinthians as its own nursling. The assent of all the citizens and clergy earnestly requested this of us. Yet our command did not establish it abruptly: but, as ecclesiastical discipline required, we ordered our brother and fellow bishop Rufus to search more diligently into the inner details of the affair, and to weigh the substance of the petition with his own judgement from near at hand, so that nothing premature might be seen to be done by this see, which has often restrained the presumptions of others. After some space of time letters came to us on this matter from our aforesaid bishop (Rufus), which agreed with the requests previously made: following their most evident reasoning, we gave this man to be bishop of that Church in which he had spent his past life through each grade of honour."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.3",
+   "text": "3. For the carrying out of this matter I at once entrusted it by my authority to the said bishop, sent a second time, which pleased the whole presbytery, following our predecessors of old, who always held the Church of Thessalonica, which was familiar to them and served [them] in the charity of fellowship, worthy of this honour, as the record of the archives asserts. This [honour] the favour of the apostolic see grants to brother Rufus also for the future, following the Lord, who exalts the humbled and always humbles the proud, since he gives grace to the former and resists the latter (I Pet. v, 6)."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.4",
+   "text": "4. How great, then, is the gift of humility, which is weighed in the balance of divine grace? And how great is the punishment of pride, which the Lord and ruler of the whole world himself opposes? But I leave it to your Fraternity the better to understand who is the master of humility and who of pride. But far be it from the priests of the Lord that any of them should fall into this guilt, that by attempting something through a new usurpation he should make the decrees of our forebears hostile to himself, knowing that he has as his rival in particular him with whom our Christ placed the headship of the priesthood. Whoever rises up to insult him cannot be a dweller in the heavenly kingdoms. To you, he says, I will give the keys of the kingdom of heaven (Matth. xvi, 19), into which no one will enter without the favour of the doorkeeper. You are, he says, Peter, and upon this rock I will build my Church (Ibid., 18). Whoever, therefore, desires to be reckoned in the dignity of the priesthood also before our God, since one comes to God with Peter receiving [him], upon whom, as we mentioned above, it is certain that the universal Church was founded, must be meek and humble of heart, lest, as a contumacious disciple of him whose pride he has imitated, he begin to undergo the punishment of [his] teacher."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.5",
+   "text": "5. So, to return to the case of this injury, a synod is being assembled, so that [...] it may examine the secret of the council: and there will happen what certainly cannot happen at all according to the rules, that the standing of our brother and fellow bishop Perigenes, whom our sentence placed in the see of the aforesaid Church, becomes doubtful and uncertain. Who, then, as an untrained accuser, perhaps only now returning from abroad, has attacked him? Which of the bishops, at any rate, ordered the crowd of brethren to assemble, after our letters had been read? Since the occasion demands it, if you care to review the sanctions of the canons, you will find which is the second see after the Roman Church, and which is the third. The order of things has been distinguished by them in such a way that the bishops of the other Churches, though under one and the same priesthood, may recognise to whom, with charity preserved, they ought to be subject for the sake of ecclesiastical discipline. And indeed this sentence of the canons has endured from antiquity (Nicholas I, epist. 8, to the emperor Michael), as it endures until now, with our Christ's favour. No one has ever boldly raised hands in opposition against the apostolic summit, whose judgement may not be reopened: no one has shown himself rebellious in this, except one who wished to be judged himself. The great Churches named above, Alexandria and Antioch, keep the dignities [assigned] through the canons, having knowledge of ecclesiastical law. They keep, I say, the statutes of our forebears, deferring in all things, and receiving in return the favour which they know that they owe to us in the Lord, who is our peace."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.6",
+   "text": "6. But since the matter requires it, it must be proved by documents that the greatest Churches of the East, in great affairs in which there was need of a higher adjudication, have always consulted the Roman see, and as often as need demanded, have asked for its help. Athanasius and Peter of holy memory, bishops of the Church of Alexandria, asked for the help of this see. When the Church of Antioch was in distress for a long time, so that journeys were often made from there for this very reason, it is plain that the apostolic see was consulted, first under Meletius, afterwards under Flavian. No one doubts that, after the many things done by our Church, Flavian received the grace of communion on its authority; this he would have lacked forever, had letters on this matter not issued from here. The prince Theodosius of most clement memory, judging that the ordination of Nectarius had no firmness because it had not come to our knowledge, sent courtiers from his side together with bishops and asked that a *formata* [letter of communion] be sent to him from the Roman see in due form, to strengthen his priesthood. A short time ago, that is, under my predecessor Innocent of blessed memory, the bishops of the Eastern Churches, grieving that they were cut off from the communion of blessed Peter, asked for peace through legates (See the letters of Innocent, 19 and following), as your charity remembers. At that time the apostolic see granted everything without difficulty, obeying that master who says (II Cor. ii, 10, 11): But if you have forgiven anyone anything, I [forgive] too; for I too, if I have forgiven anything, [did so] for your sakes in the person of Christ, so that we may not be possessed by Satan; for we are not ignorant of his wiles (Nicholas I praises these words at the end of epist. 42): that is, because he always rejoices in dissension."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.7",
+   "text": "7. Since, then, I judge that the examples we have given suffice to prove the truth, dearest brothers, although more are held in your knowledge, we wish, without injury to [your] fraternity, to forestall your assembly with this letter, which you see has been sent by us through Severus, notary of the apostolic see, most welcome to our mind, dispatched from our side, warning you, brothers, as is fitting, that no one who wishes to remain in our communion should again bring into the open for discussion the name of our brother and fellow bishop Perigenes: whose priesthood the apostle Peter has already once confirmed at the prompting of the Holy Spirit, leaving no question about it for the future, since it is established that, when he was appointed by us, nothing at all was objected against him during the period for which [the see] was vacant. Let the accusation cease, whose author we find to be envy. Let the engine of falsehood constructed against him be dismantled; for he came to the priesthood with the favour of our God and of all good men."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.8",
+   "text": "8. Certainly, since a place must be kept for the accuser, lest we seem to be wholly encouraging audacity, if anything is said to have been committed by him, after he was established as bishop by our authority, against the discipline and purpose of the priesthood, our fellow bishop Rufus, to whom we entrust everything in our stead, will see to hearing the affair with other brethren whom he himself shall choose; he is to refer to our knowledge everything which the course and order of events reveal to his inquiry."
+  },
+  {
+   "ref": "urn:cts:latinLit:tmp370.tmp370.opp-lat1.17.9",
+   "text": "9. This also, since our authority ought not to be without its customary admonition, we urge, and with words often repeated we command: that you yield obedience to this man in all his arrangements. Let no one, as we have often said, presume to perform anyone's ordination without the knowledge of him to whom, as was said above, we entrust everything in our stead. The authors of such presumption will certainly have themselves to blame hereafter, when they see themselves exiles from apostolic charity. Given on the fifth day before the Ides of March (11 March, year 422), in the consulship of Honorius for the thirteenth time and Theodosius for the tenth time, Augusti."
+  }
+ ]
+}

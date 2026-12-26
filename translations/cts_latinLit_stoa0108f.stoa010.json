@@ -1,0 +1,259 @@
+{
+ "work_urn": "urn:cts:latinLit:stoa0108f.stoa010",
+ "edition_urn": "urn:cts:latinLit:stoa0108f.stoa010.ai-claude",
+ "source_edition": "stoa0108f.stoa010.opp-lat1",
+ "language": "eng",
+ "translator": "Claude (AI-generated)",
+ "model": "claude-opus-5-5",
+ "made": "2026-12-23",
+ "updated": "2026-12-26",
+ "whole_work": true,
+ "header": {
+  "title": "Liber De Pascate Sive Cyclus Paschalis: AI translation (Claude)",
+  "author": "Dionysius Exiguus",
+  "publisher": "Classica Codex AI translations",
+  "date": "2026",
+  "source": "Translated by Claude (claude-opus-5-5, Anthropic) from the library's stoa0108f.stoa010.opp-lat1, from Open Greek and Latin's Patrologia Latina (CC BY-SA 4.0), one English line for each line of the original. All of the text given here is translated, but the Easter tables themselves, which belong between the preface and the rules, are not here. It was chosen because our first search found no complete English translation of it by a person, but a closer search has since found it in English: the preface in D. P. Curtin, Letters on the Calculation of Easter (2024), of which we have seen only some lines, and the rest by Michael Deckers (tertullian.org). Some of the preface is also at tertullian.org, by Roger Pearse, who says that a much better version is in Gustav Teres, Time Computations and Dionysius Exiguus (Journal for the History of Astronomy 15, 1984), which we have not seen. Two short additions, in brackets here in the third and fourth rules, we did not find in English.",
+  "statement": "An AI-generated translation of all that the library's text has of the work, checked against the original by a second AI only in samples. No specialist has reviewed it.",
+  "availability": "CC BY-SA 4.0, as its source requires: credit Open Greek and Latin's Patrologia Latina and this AI translation, and share adaptations under the same licence."
+ },
+ "notes": {
+  "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab1": "Single letters and numerals scattered through the text are footnote marks and have been omitted. Scanning errors read as evident: Judiacii = Judaicis, bujus = hujus, Thcophilus/t yrillus = Theophilus/Cyrillus, Mercentur = serventur, interpolasse taken as 'corrupted'. In 5, 'septeno annorum ... circuitu' (cycle of seven years) is as the text gives it; the full solar cycle is normally 28 years. In 7, 'sive potius sanctionis' is odd and may be corrupt.",
+  "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.9": "Line 11: 'reper es ralsitate' read as 'reperies falsitate'. Line 12 is an editorial note quoting Bede, De temporum ratione (garbled as 'HaI. temp.'); text read as 'secundo anno circuli … completus est annus … juxta concursum'. Line 16: the text has 'remanent III', but 525 divided by 19 leaves 12 (12 × 11 = 132), so 12 is translated. Line 18: 'Dum' read as 'Duae'. Line 19: 'i pro bis' read as 'I pro his'; the sense of 'melius indicavi' is uncertain. Line 26: 'September to March' is as the text has it; 7 months fits September to March inclusive. Line 27: 'pro XXII die, xx XII …' is obscure and probably corrupt; it is translated literally. Line 28: 'ut puta m, indict. II' read as 'indict. III, II'. Line 29: the rule as printed is defective: 675 divided by 19 leaves 10, and 10 × 11 = 110, which divided by 30 leaves 20. The steps 'divide by 19, multiply by 11' have probably fallen out, and the text is translated as printed. Heading ab15: 'citimi' is uncertain, possibly for 'termini' (Easter limit). 'si asse' is rendered 'if one'.",
+  "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.31": "Line 31: 'si asse, ca' is garbled; the scheme (remainder 1 = first day) requires 'dominica', Sunday, rendered so. Line 33: the arithmetic is confused in the text (188 divided by thirty leaves 8, not 9; the role of dividing 85 by sixty is unclear); translated as it stands. Line 35: 'the one day added by the Egyptians' is the saltus lunae. Line 39: '133 years' (CXXXIII) is probably an error for 33; 'thirteenth before the Kalends of January' contradicts the following 'eighth', which is probably meant; 'anni n' read as 'anni II', two years. Line 40: 'tu horas' read as 'tres horas'. Line 41: the printed figures DCXX, CII and the remainder DCCLX are evidently errors for 720, 120 and 1,760 (also ICCCC for 1,400); the corrected figures are used, as the arithmetic requires."
+ },
+ "nodes": [
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab1",
+   "text": "HERE BEGINS THE BOOK OF DIONYSIUS EXIGUUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab2",
+   "text": "PREFACE."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.1",
+   "text": "To the lord most blessed and most greatly longed-for father, Bishop Petronius, Dionysius Exiguus."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.2",
+   "text": "The reckoning of the Easter feast, which the insistence of many has long and often demanded of us, we have now, aided by your prayers, taken care to set out. In everything we follow the venerable three hundred and eighteen bishops who met at Nicaea, a city of Bithynia, against the madness of Arius, and [follow] their already complete and true judgment on this matter. They fixed the fourteenth moons of the Easter observance, firm and unmoved, through the cycle of nineteen years that always returns upon itself; and these, through all ages, from the same starting point at which they recur, run on without any straying into variation. This rule of the aforesaid cycle they sanctioned not so much by worldly skill as by the illumination of the Holy Spirit, and they are seen to have set it as a firm and stable anchor for this reckoning of the lunar measure. Afterwards some, either despising it out of arrogance or overstepping it out of ignorance, led on by Jewish fables, handed down a different and contrary form of this single feast. And since no structure can stand without a solid foundation, they chose to fix the Lord's Easter and the reckoning of the moon quite otherwise in certain years, ordering disordered cycles, which show not only no stability of return, but even a course remarkable for error."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.3",
+   "text": "But the archbishop of the city of Alexandria, blessed Athanasius, who was himself present at the Council of Nicaea, being then deacon and helper in all things to the holy bishop Alexander, and after him the venerable Theophilus and Cyril, did not at all depart from this venerable decree of the synod. Rather, carefully keeping the same nineteen-year cycle, which in the Greek word is called the enneakaidekaeteris, they are shown to have corrupted the Easter course with no variations. Indeed Pope Theophilus, dedicating a course of a hundred years to the emperor Theodosius the elder, and Saint Cyril, composing a cycle of times of ninety-five years, kept in every respect this tradition of the holy council for observing the fourteenth Easter moons. And since the rule of this same cycle ought to cling more firmly to those who study and seek to know what is true, we have thought it should be written out after our preface."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.4",
+   "text": "So this cycle of ninety-five years we have striven to set out with what zeal we could, placing first in this work of ours the last, that is the fifth, cycle of the same blessed Cyril, because six years of it still remained; and we declare that after it we have arranged five others according to the norm of that same bishop, or rather of the often-mentioned Council of Nicaea. But since Saint Cyril began his first cycle from the hundred and fifty-third year of Diocletian and ended his last in the two hundred and forty-seventh, we, beginning from the two hundred and forty-eighth year of that same tyrant rather than emperor, did not wish to bind the memory of an impious man and persecutor into our cycles, but chose rather to mark the times of the years from the incarnation of our Lord Jesus Christ, so that the beginning of our hope might be better known to us, and the cause of mankind's restoration, that is, the passion of our Redeemer, might shine out more clearly."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.5",
+   "text": "We have thought the reader should further be warned of this: that this cycle of ninety-five years which we have made, when its time is finished and it begins to return upon itself, does not keep the proposed firmness in every respect. For although the years of our Lord Jesus Christ keep their order in continuous series, and the indictions run through fifteen years in their usual revolution, and you may find noted by fixed rules the epacts, as the Greeks call them, that is, the yearly lunar additions of eleven [days], which return upon themselves at the end of thirty days, and you may also find the nineteen-year return and the Easter fourteenth moons the same in the revolution of all ages, yet a like constant tenor cannot be kept by the concurrent days of the weeks, and the day of the Lord's Easter, and the moon of that Lord's day itself. Now the reckoning of the concurrents of the weeks, which comes from the course of the sun, is completed in a continuous circuit of seven years. In it you will take care to count one for each year; only in the year in which there is a leap day you will add two. This cause also makes this cycle of ninety-five years seem not to agree in every respect with its own return. For while it does not disagree in the other years, in those alone in which the leap day inserts itself the Lord's Easter with its moon falls out by a varying manner of reckoning. But those things which run through all times in fixed order can, by their stable circuit, without any difficulty guide the fall of the movable ones. And therefore after the completion of the 95 years, when one careful in these matters wishes to return to the beginning, let him run back attentively not to the fifth cycle of Saint Cyril, which we necessarily set first, but to our first; and in the order we have stated, by means of those that keep a firm course, let him support the progress of those that seem to totter."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.6",
+   "text": "This too we have judged must be noted with no less care, that we not be deceived in recognising the first month. For from this arises almost all the error of Easter discrepancy, when the beginning of the time is not known. For when the almighty Lord appointed this most sacred solemnity to be celebrated by the children of Israel, who were being freed from Egyptian slavery, he said in the book of Exodus to Moses and Aaron in the land of Egypt: This month [shall be] the beginning of months; it shall be first among the months of the year. And likewise in the same place: In the first month, he says, on the fourteenth day of the month, at evening you shall eat unleavened bread, until the twenty-first of the same at evening. In Deuteronomy too the same lawgiver Moses thus reminds the people of this matter, saying: Observe the month of new crops and the first of the spring season, that you may make the passover to the Lord your God, for in that month the Lord your God led you out of Egypt by night. By so great a divine authority it has been made clear that the Easter feast ought to be celebrated in the first month, on the fourteenth day, at evening, until the twenty-first. But since it is not plainly read there where this month takes its beginning or where it ends, the aforesaid venerable three hundred and eighteen bishops, investigating very skilfully the observance of ancient custom handed down from then by holy Moses, as is related in the seventh book of the Ecclesiastical History, said that the moon born from the eighth day before the Ides of March up to the day of the Nones of April makes the beginning of the first month; and that the fourteenth moon is to be very carefully sought from the twelfth day before the Kalends of April up to the fourteenth before the Kalends of May; so that, since it does not revolve evenly with the course of the sun, it may within the space of so many days come upon the meeting of the spring equinox, which by the judgment of all the Easterners, and especially of the Egyptians, who are skilled in calculation above all, is specially marked at the twelfth day before the Kalends of April. And even if the fourteenth moon should fall on it on a Saturday, which plainly happens once in ninety-five years, the same holy synod laid down without ambiguity that Easter is to be celebrated on the following Lord's day, that is the eleventh before the Kalends of April, on the fifteenth moon, warning by all means that no one should seek the fourteenth moon of the Easter feast before the twelfth before the Kalends of April, since it was established that this [moon] belongs not to the first month but to the last."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.7",
+   "text": "Nor did we think this should be passed over: that those err greatly who, thinking that the moon completes the course of its cycle in spaces of thirty days, count twelve lunar months in three hundred and sixty days, to which they also add five days, which antiquity called intercalary, so that they may seem to fill out the solar year; whereas careful inquiry into the truth has shown that in two lunar cycles not sixty days but fifty-nine should be counted. And by this, in twelve lunar months, a sum of three hundred and fifty-four days is gathered, to which the Egyptians fit the yearly epacts, that is eleven days, so that only thus the lunar measure may be made equal to the reckoning of the sun. That this is most true and most certain is proved by the judgment of the Fathers written above, who handed down the fourteenth moons of the Easter observance according to this calculation of the Egyptians. But some, ignorant of so great a subtlety, or rather of the sanction, while they search out other methods of computation, depart from the path of truth. Hence it often happens that the moon which the often-mentioned Fathers set as the fourteenth, these suppose to be the fifteenth; and what is the twenty-first, they declare to be the twenty-second. But for us, who have love and care for the Christian religion, it is fitting by no reasoning at all to depart from the decree of so many bishops, but to keep with most sincere devotion the Easter rule fixed beforehand by them."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.8",
+   "text": "How greatly we rely on the authority of these Fathers in the Churches spread over the whole world is no labour to show, since the holy council meeting at Antioch not so long afterwards judged that the definition they first issued concerning the Easter reckoning must in no way be violated. Indeed in the holy canons, under the seventy-ninth title, which is the first of that Council of Antioch, it is found expressed in these words: All who dare to dissolve the definition of the holy and great council which was gathered at Nicaea, in the presence of the most pious and venerable emperor Constantine, concerning the saving solemnity of Easter, we judge are to be excommunicated and driven from the Church, if indeed they persist too contentiously against what has been well decreed. And let this be said of the laity. But if any of those who preside over the Church, whether bishop, or presbyter, or deacon, after this definition attempts, to the subversion of the peoples and the disturbance of the Churches, to gather [people] apart and celebrate Easter with the Jews, the holy synod has judged him from now on an alien from the Church, since he has become a cause of corruption and disturbance not only to himself but to very many. And it not only removes such men from the ministry, but those too who after such condemnation attempt to communicate [with them] are condemned, deprived also of all outward honour which the holy rule and the priesthood of God had earned. Not unlike this, the venerable Pope Leo, head of the apostolic see, declares, saying: Against the statutes of the fathers' canons, which very many ages ago were founded by spiritual decrees in the city of Nicaea, no one is permitted to dare anything; so that if anyone wishes to decree anything different, he diminishes himself rather than corrupts them. If these are kept inviolate by all bishops, as is fitting, there will be peace and firm concord through all the churches. And again: In all ecclesiastical causes, he says, we obey those laws which the Holy Spirit established through the three hundred and eighteen bishops for the peaceful observance of all priests; so that even if many more should decree otherwise than they established, whatever differs from the decree of the aforesaid is to be held in no reverence."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.9",
+   "text": "It is, we think, sufficiently made known to all that from now on the most holy Easter is not to be celebrated otherwise than as was established by the holy Fathers. But if anyone should perhaps, with an obstinate mind, despise the testimonies of so many priests, he will also find the like briefly set out in the Ecclesiastical History; and from the account of many bishops, and especially of the blessed Athanasius, whom we mentioned above, he will learn that these same things were made public. The letter of Saint Proterius, bishop of the city of Alexandria, sent to the same Pope Leo on this same Easter question, bears witness to this very thing. Having translated it from the Greek some years ago, we have judged that it should be attached to this work. We have also added below the methods worked out by the skill of the Egyptians, by which, if they should perhaps be unknown, the Easter headings can easily be found: that is, which year it is from the incarnation of the Lord, which indiction it is, which lunar cycle also, or which [year of the] nineteen-year [cycle] it is; and the rest may be found by a like shortcut of computation. May divine grace deign to keep your Blessedness, praying for us."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.10",
+   "text": "Here ends the preface."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab3",
+   "text": "THE NINETEEN-YEAR CYCLE OF DIONYSIUS."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.11",
+   "text": "Here begins the nineteen-year cycle, which the Greeks call the enneakaidekaeteris, established by the holy Fathers, in which you will find the Easter fourteenth [moons] at all times without any falsehood; only remember in each single year which [year of the] lunar cycle and which [of the] nineteen-year [cycle] it is. For at present it is the third indiction, in the consulship of Probus the Younger, the thirteenth [year of the] nineteen-year cycle, the tenth of the lunar."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.12",
+   "text": "Bede, in the book On the Reckoning of Time, chapter 45, mentions this year with its characteristics from the cycle of Dionysius in these words: Since, therefore, in the second year of the cycle which Dionysius wrote first, the five hundred and twenty-third year from the incarnation of the Lord was completed, that is surely, according to the concourse of the stars, the very one in which he deigned to become incarnate; because this second year of the nineteen-year [cycle] is the eighteenth of the lunar cycle, having 11 epacts, 5 concurrent days of the week, and the fourteenth moon of Easter on the eighth before the Kalends of April."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.head",
+   "text": "EASTER RULES."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab4",
+   "text": "HERE BEGIN THE RULES FOR THE EASTER HEADINGS, SKILFULLY WORKED OUT BY THE EGYPTIANS, SO THAT THEY MAY SHOW THE PRESENT [YEAR]."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab5",
+   "text": "FIRST RULE. On the years of Christ."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.14",
+   "text": "If you wish to know which year it is from the incarnation of our Lord Jesus Christ, reckon fifteen times 34: they make 510; to these always add 12 regulars: they make 522; add also the indiction of whatever year you wish, for example the third, in the consulship of Probus the Younger: together they make 525 years. These are the years from the incarnation of the Lord."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab6",
+   "text": "RULE II. On the indiction."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.15",
+   "text": "If you wish to know which indiction it is, for example in the consulship of Probus the Younger, take the years from the incarnation of our Lord Jesus Christ, 525. To these always add 3: they make 528. Divide these by 15: 3 remain. It is the third indiction. But if nothing remains, it is the fifteenth indiction."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab7",
+   "text": "RULE III. On the epacts."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.16",
+   "text": "If you wish to learn how many the epacts are, that is the lunar additions, take the years from the incarnation of our Lord Jesus Christ, however many they are: 525. Divide these by 19: 12 remain. Multiply by 11: they make 132. Divide these likewise by 30: 12 remain. The lunar additions are twelve."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.17",
+   "text": "[Likewise another computation. Count from the first year up to whichever you wish, for example to the 10th year. Always leave out 1: 9 remain. Multiply the 11 yearly epacts by 9 years, and you will make nine times eleven, 99. Divide these by 30, that is three times thirty, 90: 9 remain. The epact of the nineteen-year cycle is the ninth. So in the 11th year: leave out one, 10 remain; ten times eleven, 110. Divide these by 30: 20 remain. The lunar epact in the 11th year of the nineteen-year cycle will be the twentieth. So you will compute through all nineteen years with this brevity.]"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab8",
+   "text": "RULE IV. On the concurrents."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.18",
+   "text": "If you wish to know the additions of the sun, that is the concurrent days of the week, take the years from the incarnation of the Lord, however many they are, for example 525; for the third indiction always add also the fourth part of the years there are, that is, now 131, which together make 656. To these add 4: they make 660. Divide these by 7: 2 remain. Two are the epacts of the sun, that is the concurrent days of the week, for the indiction written above, in the consulship of Probus the Younger."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.19",
+   "text": "[Likewise, recently found: I have shown it better, if it is laid out briefly. Compute in the same way from the year that is after the consulship of our lord Tiberius the Younger, Augustus, only that at the end, where the calculation above has 4 added, you now add not 4 but 1 in their place.]"
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab9",
+   "text": "RULE V. On the nineteen-year cycle."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.20",
+   "text": "If you wish to know which year of the cycle of 19 years it is, take the years of the Lord, for example 525, and always add one: they make 526. Divide these by 19: 13 remain. It is the thirteenth year of the nineteen-year cycle. But if nothing remains, it is the nineteenth."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab10",
+   "text": "RULE VI. On the lunar cycle."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.21",
+   "text": "If you wish to know which [year of the] cycle of the moon it is, which is contained in the nineteen-year cycle, take the years of the Lord, for example 525, and always subtract 2, and 523 remain. Divide these by 19: 10 remain. It is the tenth [year of the] cycle of the moon of the nineteen-year cycle. But whenever nothing remains, it is the nineteenth."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab11",
+   "text": "RULE VII. On the fourteenth moon in the month of March."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.22",
+   "text": "If you wish to know in which years of the nineteen-year cycle the Easter 14th moon falls in the month of March: years 2, 5, 7, 10, 13, 16, 18; these 7 years written above you will find in the month of March; but the remaining 12 you will without doubt calculate in the month of April, according to the rule attached below."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab12",
+   "text": "RULE VIII. On the leap day."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.23",
+   "text": "If you wish to know when the leap day is, take the years of the Lord, for example 525. Divide these by 4. If nothing remains, it is a leap year. If 1 or 2 or 3 remain, it is not a leap year. Lest some fog of error perhaps come upon you: in every computation by which you divide, if nothing is left over, recognise that it is the same number as that by which you divide; for example, if you divide by 19 and nothing is left over, it is the 19th; if by 15, the fifteenth; and if by 7, the seventh."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab13",
+   "text": "RULE IX. On the Easter moon in the month of March."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.25",
+   "text": "If you wish to learn which moon falls on the Easter feast: if Easter is celebrated in the month of March, count the months from September to March: they make 6. To these always add 2 regulars: they make 8; add the epacts, that is the lunar additions, of whatever year you wish, for example of the third indiction, 12: they make 20; and the day of the month on which Easter is celebrated, that is March 30: together they make 50. Take away 30: 20 remain; it is the twentieth [moon] on the day of the Lord's resurrection."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.26",
+   "text": "In the month of April. But if we celebrate Easter in the month of April, count the months from September to March: they make 7. To these always add 2: they make 9. Add the epacts of the moon of whatever year you wish, for example of the 4th indiction, 23, which make 32, and the day of the month on which we celebrate Easter, that is April 19, which together make 51; take away 30: 21 remain. It is the 21st moon on the day of the Lord's resurrection."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.27",
+   "text": "If you seek from September to December, you should always add three regulars in these 4 months; but in a leap year only you will count two regulars for the months written above, and instead of the 22nd day, you will take 20 [and] 12 in each year in the month of December at the end."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab14",
+   "text": "RULE X. On the day of the week, the Easter weekday."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.28",
+   "text": "If you wish to learn which day of the week it is, take the days from January up to the month you wish, for example to the 30th day of the month of March: they make 89. To these you will always add one: they make 90; and always add the epacts of the sun, that is the concurrent days of the week, of whatever year you wish, for example of the 3rd indiction, 2: together they make 92. Divide these by 7: one remains: that is the Lord's day of the Easter feast. So, by computing, you will find which weekday any day from the Kalends of January up to the 30th day of the month of December is, provided you take together the one regular and the concurrents, which always begin from the month of January."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab15",
+   "text": "RULE XI. On the moon of the nearest Easter [limit]."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.29",
+   "text": "If you wish to know which moon it is on the eleventh before the Kalends of April, take the years of the incarnation of our Lord Jesus Christ, for example 675. Divide these by 11: they make 110. Divide by thirty: 20 remain: it is the twentieth moon on the eleventh before the Kalends of April. But if 7, the seventh; if one, the first."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab16",
+   "text": "RULE XII."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.31",
+   "text": "If you wish to know on which weekday the Kalends of January fall in each year, take the years of the incarnation of our Lord Jesus Christ, for example 675 years. Take away one: 674 remain. Divide these into a fourth part, and add the fourth part you have divided off to the 674: together they make 842. Divide these by 7: 2 remain. The day of the Kalends of January is the second [weekday]. If 5, the fifth weekday; if one, Sunday; if nothing, Saturday."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab17",
+   "text": "RULE XIII. On the moon of the Kalends of January."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.32",
+   "text": "If you wish to know which moon it is on the Kalends of January, find out which year of the lunar cycle it is, for instance year 15. Keep one for yourself, that is, the Kalends of January itself, and multiply five times fifteen: they make 75; add these to the one, and they make 76. Likewise multiply six times fifteen: they make 90; add these to the 76, and so the sum of the numbers is 166; divide these by thirty: 16 remain. It is the sixteenth moon on the Kalends of January, and 16 points. In this way you will always reckon through the 19 years of the lunar cycle, and you will find without error which moon it is on the Kalends of January."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.33",
+   "text": "But when you come to the 17th year of the lunar cycle and have multiplied five times seventeen for the Kalends of January, which make 85, if you divide by sixty and add the one itself, they make 86. Then multiply six times seventeen: they make 102. Add these to the 86, and they make 188. Divide this by thirty: 9 remain. It is the ninth moon on the Kalends of January, and 26 points. You will do the same in the 18th and 19th year of the cycle. But from the first year of the lunar cycle up to the sixteenth, do not divide by sixty, lest you fall into error."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab18",
+   "text": "RULE XIV. On which weekday the fourteenth moon falls in the first year of the nineteen-year cycle."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.35",
+   "text": "Here begins the calculation of how it can be found on which weekday of each year the paschal fourteenth moon falls, that is, of the first nineteen-year cycle. In the first year, because it has no lunar epacts (since the 18 of the preceding nineteenth year, with its 11 epacts, and with the one day added by the Egyptians as well, make 30, that is, one whole lunar month, and nothing of the epacts remains), and because in that year the paschal fourteenth moon falls in the month of April, keep the regulars for it, always 35; subtract 30, that is, the whole moon itself, and 5 remain. On the fifth day from the Kalends, that is, the Nones of April, the paschal fourteenth moon falls. Keep the 5 written above, add also the concurrents of the same year, 4: they make 9. Add also the regulars, always 7 in the same month of April: they make 16. Divide these by 7, that is, twice seven is 14: 2 remain. The paschal fourteenth moon falls on the second weekday, and the Lord's day of the Easter feast on the twentieth moon."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.36",
+   "text": "In the second year. — Likewise the second year of the aforesaid cycle, from which the epacts take their beginning, 11. In that year the paschal fourteenth moon falls in the month of March. Keep the regulars for it, always 36; subtract the epacts, always 11: 25 remain. On the twenty-fifth day from the Kalends of March, which is the eighth before the Kalends of April, the paschal fourteenth moon falls. Keep the 25 written above, add the concurrents of the same year, 5: they make 30. Always add at the end in this month the regulars, 4; divide these by 7, that is, seven times four is 28: 6 remain. The paschal fourteenth moon falls on the sixth weekday, and the Lord's day of the Easter feast on the sixteenth moon."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.37",
+   "text": "In the third year. — Likewise in the month of April in the third year of the often-mentioned first cycle. Always keep in this month first of all the regulars, 35. Subtract the epacts of the same year, 22: 13 remain. On the thirteenth day of the month, that is, the Ides of April, the paschal fourteenth moon falls. Keep these 13, add the concurrents, 6: they make 19. Add, always below in April, the regulars, 7: they make 26. Divide these by 7: three times seven is 21: five remain. The paschal fourteenth moon will be on the fifth weekday, and the Lord's day of the Easter feast on the seventeenth moon. So you will calculate for each year from the first up to the ninety-fifth year."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.38",
+   "text": "Whenever the paschal fourteenth moon falls in the month of March, keep first of all 36 regulars, take away from them the epacts of whatever year you wish, add the concurrents, and at the end always increase by 4 regulars. But in the month of April always keep 35 at the head, from which [take away] the epacts as stated above, and, having added the concurrents of the same year, increase at the end by their regulars, 7. For so you will calculate all the Easter rules more easily and briefly. This, however, should also be known to the reader: whenever in either of the months written above it happens in the first rule that, when the epacts are taken away, more than 30 remain, drop the 30. And if one or two or more are left over, the paschal fourteenth moon will be on that many days of the month from the Kalends. But when, after the epacts are taken away, below 30 remain, for instance 20, or more or fewer, which clearly happens once in 19 years, the paschal fourteenth moon will be on the thirtieth day of April."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab19",
+   "text": "RULE XV. On the day of the equinox and the solstice."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.39",
+   "text": "On the day on which the Lord Jesus Christ was born according to the flesh from the Virgin Mary in Bethlehem, on that [day] the daylight begins to grow. The first equinox is on the eighth before the Kalends of April, on which the day is made equal with the night. On the same day Gabriel brings the message to Saint Mary, saying: The Holy Spirit will come upon you, and the power of the Most High will overshadow you. Therefore what will be born of you will be called the Son of God. On this [day] also Christ suffered according to the flesh. The second solstice is on the eighth before the Kalends of July, when also Saint John the Baptist was born, and on which the daylight begins to decrease. The second equinox is on the eighth before the Kalends of October, on which day John the Baptist was conceived. And from then on the day becomes shorter than the night, up to the birthday of the Lord Saviour. From the eighth before the Kalends of April to the eighth before the Kalends of January 271 days are counted. Hence, according to the number of days, Christ our Lord was conceived on the Lord's day, the eighth before the Kalends of April, and Christ our Lord was born on the third weekday, the thirteenth before the Kalends of January. To the day on which he suffered there are 133 years and 3 months, which are 12,414 days. Hence, according to the number of his days, it stands that he was born on the third weekday and suffered on the sixth weekday: born on the eighth before the Kalends of January, suffered on the eighth before the Kalends of April. From when Jesus Christ our Lord was baptised there are 2 years, and 90 days are counted, which make 820 with their leap days, and so he is baptised on the day of the eighth before the Ides of January, the fifth weekday, and suffered, as I said above, on the eighth before the Kalends of April, the sixth weekday. With their leap days the days together make 12,415, and from the eighth before the Ides of January to the eighth before the Kalends of April there are 90 days."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.ab20",
+   "text": "RULE XVI. On the reckoning of the leap day."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.40",
+   "text": "It is not to be believed that the leap day comes about on account of that day, as some think, on which Joshua prayed the sun to stand still: for that day both was and has passed. But it is called bissextus from this, that in each month one point accrues. One point is a quarter of an hour. Four points make one hour; twelve points amount to three hours. Therefore in 4 years three hours [each], which are 12, make a day, which is added to February when it has had the sixth before the Kalends of March, so that it has the same on the next day. For example, if today is the sixth before the Kalends of March, that day is added when the fourth year is completed; none the less the next day is also counted as the sixth before the Kalends of March. And it is called bissextus for this reason, because February has the sixth before the Kalends of March twice."
+  },
+  {
+   "ref": "urn:cts:latinLit:stoa0108f.stoa010.opp-lat1.41",
+   "text": "In six days God made the world; on the seventh he rested. So that it may be understood more fully, then, reckon how many hours one day has, and divide them into 7 parts, and as much as remains, from that the leap day comes about. First reckon 300 days, how many hours they have: ten times three hundred is three thousand. Again you do: twice three hundred is six hundred: in three hundred days there are 3,600 hours. Again you do: ten times sixty is 600, and twice sixty is 120. So in sixty days there are 720 hours. Again you do: ten times five is 50, and twice five is 10. See, you have 60 hours in five days. Together in the whole year, in 365 days, there are 4,380 hours, and as many again in the night; together the days and nights of the whole year make 8,760 hours. Divide these into 7 parts. First you do: seven times a thousand is 7,000: 1,760 remain. Again you do: seven times two hundred makes 1,400: 360 remain. Again you do: seven times fifty makes 350: 10 remain. Again you do: seven times one is 7: 3 remain. These three hours make a day in 4 years."
+  }
+ ]
+}
